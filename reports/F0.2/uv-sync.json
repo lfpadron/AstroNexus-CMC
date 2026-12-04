@@ -1,0 +1,15 @@
+{
+  "name": "uv-sync",
+  "command": [
+    "uv",
+    "sync",
+    "--locked"
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:36:57.565167+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": "Resolved 57 packages in 3ms\nChecked 56 packages in 3ms\n"
+}

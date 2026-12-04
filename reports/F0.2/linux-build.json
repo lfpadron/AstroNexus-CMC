@@ -1,0 +1,19 @@
+{
+  "name": "linux-build",
+  "command": [
+    "podman",
+    "build",
+    "-t",
+    "localhost/astronexus-cmc_public:0.1",
+    "-f",
+    "infrastructure/containers/public.Containerfile",
+    "."
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:50:13.018160+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "[1/2] STEP 1/9: FROM docker.io/library/node:24.14.0-bookworm-slim AS build\n[1/2] STEP 2/9: WORKDIR /app/frontend/public-site\n--> Using cache 73e0ba570adc7a54b14f45f7f03f9e36299bb5af4c52f08d480edb0e516f3fcd\n--> 73e0ba570adc\n[1/2] STEP 3/9: ENV ASTRO_TELEMETRY_DISABLED=1\n--> Using cache 686323f39beff25466e649f9dd3d74736350d9b9d286567092265189ee3ae1cc\n--> 686323f39bef\n[1/2] STEP 4/9: COPY frontend/public-site/package*.json ./\n--> Using cache 87541c2152985b66d0873cac2c1883a3d2c5c9a72f93c58bb6221e3e6e80330f\n--> 87541c215298\n[1/2] STEP 5/9: RUN npm ci\n--> Using cache fd7b5cc806702e2e16727b05ce0f8157544197a81ec94fbddafc498f1c50a296\n--> fd7b5cc80670\n[1/2] STEP 6/9: COPY frontend/public-site ./\n--> 8151fb2b27c5\n[1/2] STEP 7/9: COPY institution.json /app/institution.json\n--> 0aa8f7f71417\n[1/2] STEP 8/9: COPY institution.schema.json /app/institution.schema.json\n--> 841eb048fc1b\n[1/2] STEP 9/9: RUN npm run build\n\n> astronexus-cmc-public-foundation@0.1.0 build\n> node scripts/build.mjs\n\n23:50:08 [types] Generated 480ms\n23:50:08 [build] output: \"static\"\n23:50:08 [build] mode: \"static\"\n23:50:08 [build] directory: /app/frontend/public-site/dist/\n23:50:08 [build] Collecting build info...\n23:50:08 [build] ✓ Completed in 513ms.\n23:50:08 [build] Building static entrypoints...\n23:50:08 [vite] ✓ built in 406ms\n23:50:08 [vite] ✓ built in 40ms\n23:50:08 [build] Rearranging server assets...\n\n generating static routes \n23:50:08   ├─ /404.html (+22ms) \n23:50:08   ├─ /acceso/index.html (+8ms) \n23:50:08   ├─ /aviso-de-privacidad/index.html (+7ms) \n23:50:08   ├─ /robots.txt (+4ms) \n23:50:09   ├─ /index.html (+8ms) \n23:50:09 ✓ Completed in 67ms.\n\n23:50:09 [build] ✓ Completed in 585ms.\n23:50:09 [build] 4 page(s) built in 1.10s\n23:50:09 [build] Complete!\n--> 6ff6c23936b5\n[2/2] STEP 1/8: FROM docker.io/library/python:3.14.3-slim-bookworm\n[2/2] STEP 2/8: RUN useradd --uid 10001 --create-home app\n--> Using cache f68aaf33705b1f6dc44fbbb8c30e6bd0f7298dd188978ffcb7398051eabf17e4\n--> f68aaf33705b\n[2/2] STEP 3/8: WORKDIR /site\n--> Using cache 139c9e7323746abc741a2bf9e9126850c5ac001d82cf2b51e6bc9f48613a6791\n--> 139c9e732374\n[2/2] STEP 4/8: COPY --from=build /app/frontend/public-site/dist ./\n--> Using cache 6151217b1153ffbfd87806a3695fac3d8945a0dfb48d83ac033719f9d7cfe0e3\n--> 6151217b1153\n[2/2] STEP 5/8: COPY infrastructure/containers/serve_static.py /usr/local/bin/serve_static.py\n--> Using cache 40688bf6b3222f107272696d1638e26eeb237d3de518a5403c6ca7582a41f36e\n--> 40688bf6b322\n[2/2] STEP 6/8: USER 10001:10001\n--> Using cache 4d8bc40e4d8aa604081fae7fe836a579a3d5a111803dd605e4486c01a261e7f1\n--> 4d8bc40e4d8a\n[2/2] STEP 7/8: EXPOSE 4321\n--> Using cache d98aeebf4abd170ca316fbf00bbe20fae1d39241328cb4290a4ec443e885458c\n--> d98aeebf4abd\n[2/2] STEP 8/8: CMD [\"python\", \"/usr/local/bin/serve_static.py\", \"--port\", \"4321\", \"--bind\", \"0.0.0.0\"]\n--> Using cache 2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae\n[2/2] COMMIT localhost/astronexus-cmc_public:0.1\n--> 2b0949fd66b9\nSuccessfully tagged localhost/astronexus-cmc_public:0.1\n2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae\n",
+  "stderr": ""
+}

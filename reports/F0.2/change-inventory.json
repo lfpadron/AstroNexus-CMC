@@ -1,0 +1,597 @@
+{
+  "timestamp": "2026-12-04T23:52:12.259912+00:00",
+  "base": "648c0763de993373c8483600a490fe2be39d6c72",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "change": "modified",
+      "bytes": 174
+    },
+    {
+      "path": ".gitignore",
+      "change": "modified",
+      "bytes": 401
+    },
+    {
+      "path": "AGENTS.md",
+      "change": "modified",
+      "bytes": 3317
+    },
+    {
+      "path": "README.md",
+      "change": "modified",
+      "bytes": 4202
+    },
+    {
+      "path": "docs/00-project-overview.md",
+      "change": "modified",
+      "bytes": 1914
+    },
+    {
+      "path": "docs/01-functional-scope.md",
+      "change": "modified",
+      "bytes": 3172
+    },
+    {
+      "path": "docs/02-architecture.md",
+      "change": "modified",
+      "bytes": 3112
+    },
+    {
+      "path": "docs/03-domain-model.md",
+      "change": "modified",
+      "bytes": 2433
+    },
+    {
+      "path": "docs/05-real-estate-catalog.md",
+      "change": "modified",
+      "bytes": 1838
+    },
+    {
+      "path": "docs/07-document-management.md",
+      "change": "modified",
+      "bytes": 2453
+    },
+    {
+      "path": "docs/08-document-reading-traceability.md",
+      "change": "modified",
+      "bytes": 1519
+    },
+    {
+      "path": "docs/12-integration-contracts.md",
+      "change": "modified",
+      "bytes": 2255
+    },
+    {
+      "path": "docs/14-risk-register.md",
+      "change": "modified",
+      "bytes": 7680
+    },
+    {
+      "path": "docs/15-acceptance-criteria.md",
+      "change": "modified",
+      "bytes": 9330
+    },
+    {
+      "path": "docs/16-delivery-roadmap.md",
+      "change": "modified",
+      "bytes": 1713
+    },
+    {
+      "path": "docs/17-decision-register.md",
+      "change": "modified",
+      "bytes": 2993
+    },
+    {
+      "path": "docs/19-development-environment.md",
+      "change": "modified",
+      "bytes": 5822
+    },
+    {
+      "path": "docs/20-backup-and-recovery.md",
+      "change": "modified",
+      "bytes": 2495
+    },
+    {
+      "path": "docs/22-institutional-website.md",
+      "change": "created",
+      "bytes": 8493
+    },
+    {
+      "path": "docs/23-institutional-content-guide.md",
+      "change": "created",
+      "bytes": 6386
+    },
+    {
+      "path": "docs/24-test-artifact-retention.md",
+      "change": "created",
+      "bytes": 2520
+    },
+    {
+      "path": "docs/adr/005-static-institutional-publication-gate.md",
+      "change": "created",
+      "bytes": 1428
+    },
+    {
+      "path": "frontend/public-site/astro.config.mjs",
+      "change": "modified",
+      "bytes": 522
+    },
+    {
+      "path": "frontend/public-site/package.json",
+      "change": "modified",
+      "bytes": 782
+    },
+    {
+      "path": "frontend/public-site/playwright.config.ts",
+      "change": "modified",
+      "bytes": 525
+    },
+    {
+      "path": "frontend/public-site/public/assets/institution/demo-favicon.svg",
+      "change": "created",
+      "bytes": 316
+    },
+    {
+      "path": "frontend/public-site/scripts/build.mjs",
+      "change": "created",
+      "bytes": 811
+    },
+    {
+      "path": "frontend/public-site/scripts/check-dist.mjs",
+      "change": "created",
+      "bytes": 1724
+    },
+    {
+      "path": "frontend/public-site/scripts/validate-content.mjs",
+      "change": "created",
+      "bytes": 347
+    },
+    {
+      "path": "frontend/public-site/src/components/Contact.astro",
+      "change": "created",
+      "bytes": 1801
+    },
+    {
+      "path": "frontend/public-site/src/components/Footer.astro",
+      "change": "created",
+      "bytes": 525
+    },
+    {
+      "path": "frontend/public-site/src/components/Header.astro",
+      "change": "created",
+      "bytes": 770
+    },
+    {
+      "path": "frontend/public-site/src/components/InstitutionalImage.astro",
+      "change": "created",
+      "bytes": 751
+    },
+    {
+      "path": "frontend/public-site/src/layouts/Base.astro",
+      "change": "modified",
+      "bytes": 2159
+    },
+    {
+      "path": "frontend/public-site/src/lib/institution.mjs",
+      "change": "created",
+      "bytes": 8533
+    },
+    {
+      "path": "frontend/public-site/src/pages/404.astro",
+      "change": "created",
+      "bytes": 464
+    },
+    {
+      "path": "frontend/public-site/src/pages/acceso.astro",
+      "change": "created",
+      "bytes": 636
+    },
+    {
+      "path": "frontend/public-site/src/pages/aviso-de-privacidad.astro",
+      "change": "created",
+      "bytes": 952
+    },
+    {
+      "path": "frontend/public-site/src/pages/index.astro",
+      "change": "modified",
+      "bytes": 1517
+    },
+    {
+      "path": "frontend/public-site/src/pages/robots.txt.ts",
+      "change": "created",
+      "bytes": 334
+    },
+    {
+      "path": "frontend/public-site/src/styles/tokens.css",
+      "change": "modified",
+      "bytes": 8021
+    },
+    {
+      "path": "frontend/public-site/tests/config.test.mjs",
+      "change": "created",
+      "bytes": 6830
+    },
+    {
+      "path": "frontend/public-site/tests/foundation.spec.ts",
+      "change": "modified",
+      "bytes": 2502
+    },
+    {
+      "path": "frontend/public-site/tests/institutional.spec.ts",
+      "change": "created",
+      "bytes": 9175
+    },
+    {
+      "path": "infrastructure/__init__.py",
+      "change": "created",
+      "bytes": 0
+    },
+    {
+      "path": "infrastructure/containers/__init__.py",
+      "change": "created",
+      "bytes": 0
+    },
+    {
+      "path": "infrastructure/containers/public.Containerfile",
+      "change": "modified",
+      "bytes": 730
+    },
+    {
+      "path": "infrastructure/containers/serve_static.py",
+      "change": "created",
+      "bytes": 1846
+    },
+    {
+      "path": "institution.json",
+      "change": "modified",
+      "bytes": 2260
+    },
+    {
+      "path": "institution.schema.json",
+      "change": "created",
+      "bytes": 14704
+    },
+    {
+      "path": "pyproject.toml",
+      "change": "modified",
+      "bytes": 1905
+    },
+    {
+      "path": "reports/F0.2/accessibility/axe-access.json",
+      "change": "created",
+      "bytes": 871
+    },
+    {
+      "path": "reports/F0.2/accessibility/axe-home.json",
+      "change": "created",
+      "bytes": 947
+    },
+    {
+      "path": "reports/F0.2/accessibility/axe-not-found.json",
+      "change": "created",
+      "bytes": 881
+    },
+    {
+      "path": "reports/F0.2/accessibility/axe-privacy.json",
+      "change": "created",
+      "bytes": 884
+    },
+    {
+      "path": "reports/F0.2/accessibility/first-attempt/.last-run.json",
+      "change": "created",
+      "bytes": 96
+    },
+    {
+      "path": "reports/F0.2/accessibility/first-attempt/institutional-HP-A11Y-004--32333--all-controls-without-traps/error-context.md",
+      "change": "created",
+      "bytes": 17789
+    },
+    {
+      "path": "reports/F0.2/accessibility/first-attempt/institutional-HP-A11Y-004--32333--all-controls-without-traps/test-failed-1.png",
+      "change": "created",
+      "bytes": 39959
+    },
+    {
+      "path": "reports/F0.2/accessibility/playwright-initial.json",
+      "change": "created",
+      "bytes": 44568
+    },
+    {
+      "path": "reports/F0.2/accessibility/playwright.json",
+      "change": "created",
+      "bytes": 25083
+    },
+    {
+      "path": "reports/F0.2/accessibility/test-results/.last-run.json",
+      "change": "created",
+      "bytes": 45
+    },
+    {
+      "path": "reports/F0.2/baseline-manifest.json",
+      "change": "created",
+      "bytes": 16631
+    },
+    {
+      "path": "reports/F0.2/change-inventory.json",
+      "change": "created",
+      "bytes": 12775
+    },
+    {
+      "path": "reports/F0.2/compose-syntax.json",
+      "change": "created",
+      "bytes": 284
+    },
+    {
+      "path": "reports/F0.2/dist-inspection.json",
+      "change": "created",
+      "bytes": 1035
+    },
+    {
+      "path": "reports/F0.2/django-check.json",
+      "change": "created",
+      "bytes": 347
+    },
+    {
+      "path": "reports/F0.2/django-migrate-check.json",
+      "change": "created",
+      "bytes": 369
+    },
+    {
+      "path": "reports/F0.2/django-migrations.json",
+      "change": "created",
+      "bytes": 367
+    },
+    {
+      "path": "reports/F0.2/final-services.json",
+      "change": "created",
+      "bytes": 502
+    },
+    {
+      "path": "reports/F0.2/initial-inspection.json",
+      "change": "created",
+      "bytes": 19351
+    },
+    {
+      "path": "reports/F0.2/integrity-check.json",
+      "change": "created",
+      "bytes": 15929
+    },
+    {
+      "path": "reports/F0.2/linux-build.json",
+      "change": "created",
+      "bytes": 3602
+    },
+    {
+      "path": "reports/F0.2/manual-accessibility-checklist.md",
+      "change": "created",
+      "bytes": 5000
+    },
+    {
+      "path": "reports/F0.2/mypy.json",
+      "change": "created",
+      "bytes": 303
+    },
+    {
+      "path": "reports/F0.2/npm-audit-command.json",
+      "change": "created",
+      "bytes": 709
+    },
+    {
+      "path": "reports/F0.2/performance.json",
+      "change": "created",
+      "bytes": 239
+    },
+    {
+      "path": "reports/F0.2/podman-runtime.json",
+      "change": "created",
+      "bytes": 1794
+    },
+    {
+      "path": "reports/F0.2/publication-rejection.json",
+      "change": "created",
+      "bytes": 1018
+    },
+    {
+      "path": "reports/F0.2/python-audit-command.json",
+      "change": "created",
+      "bytes": 443
+    },
+    {
+      "path": "reports/F0.2/python-audit.json",
+      "change": "created",
+      "bytes": 3281
+    },
+    {
+      "path": "reports/F0.2/regression/backup-baseline.json",
+      "change": "created",
+      "bytes": 1532
+    },
+    {
+      "path": "reports/F0.2/regression/backup.json",
+      "change": "created",
+      "bytes": 1532
+    },
+    {
+      "path": "reports/F0.2/regression/baseline-desktop.png",
+      "change": "created",
+      "bytes": 106763
+    },
+    {
+      "path": "reports/F0.2/regression/checks-baseline.json",
+      "change": "created",
+      "bytes": 1370
+    },
+    {
+      "path": "reports/F0.2/regression/coverage-baseline.json",
+      "change": "created",
+      "bytes": 32146
+    },
+    {
+      "path": "reports/F0.2/regression/coverage-baseline.xml",
+      "change": "created",
+      "bytes": 14486
+    },
+    {
+      "path": "reports/F0.2/regression/coverage.json",
+      "change": "created",
+      "bytes": 35428
+    },
+    {
+      "path": "reports/F0.2/regression/coverage.xml",
+      "change": "created",
+      "bytes": 15879
+    },
+    {
+      "path": "reports/F0.2/regression/playwright-baseline.json",
+      "change": "created",
+      "bytes": 7451
+    },
+    {
+      "path": "reports/F0.2/regression/pytest-baseline.xml",
+      "change": "created",
+      "bytes": 5246
+    },
+    {
+      "path": "reports/F0.2/regression/pytest.xml",
+      "change": "created",
+      "bytes": 5754
+    },
+    {
+      "path": "reports/F0.2/retention-inventory.json",
+      "change": "created",
+      "bytes": 7313
+    },
+    {
+      "path": "reports/F0.2/ruff-format.json",
+      "change": "created",
+      "bytes": 324
+    },
+    {
+      "path": "reports/F0.2/ruff.json",
+      "change": "created",
+      "bytes": 292
+    },
+    {
+      "path": "reports/F0.2/screenshots/access-mobile.png",
+      "change": "created",
+      "bytes": 43851
+    },
+    {
+      "path": "reports/F0.2/screenshots/foundation-regression.png",
+      "change": "created",
+      "bytes": 107620
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-desktop.png",
+      "change": "created",
+      "bytes": 115965
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-high-contrast.png",
+      "change": "created",
+      "bytes": 105835
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-laptop.png",
+      "change": "created",
+      "bytes": 110773
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-mobile-375.png",
+      "change": "created",
+      "bytes": 93923
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-mobile-small.png",
+      "change": "created",
+      "bytes": 92149
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-mobile.png",
+      "change": "created",
+      "bytes": 94723
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-tablet.png",
+      "change": "created",
+      "bytes": 99507
+    },
+    {
+      "path": "reports/F0.2/screenshots/home-zoom-200.png",
+      "change": "created",
+      "bytes": 333811
+    },
+    {
+      "path": "reports/F0.2/screenshots/not-found.png",
+      "change": "created",
+      "bytes": 45015
+    },
+    {
+      "path": "reports/F0.2/screenshots/privacy-desktop.png",
+      "change": "created",
+      "bytes": 50746
+    },
+    {
+      "path": "reports/F0.2/security-review.json",
+      "change": "created",
+      "bytes": 442
+    },
+    {
+      "path": "reports/F0.2/staging-review.json",
+      "change": "created",
+      "bytes": 4250
+    },
+    {
+      "path": "reports/F0.2/unit-tests-final.json",
+      "change": "created",
+      "bytes": 1513
+    },
+    {
+      "path": "reports/F0.2/unit-tests.json",
+      "change": "created",
+      "bytes": 381
+    },
+    {
+      "path": "reports/F0.2/uv-lock.json",
+      "change": "created",
+      "bytes": 284
+    },
+    {
+      "path": "reports/F0.2/uv-sync.json",
+      "change": "created",
+      "bytes": 313
+    },
+    {
+      "path": "reports/F0.2/validations.json",
+      "change": "created",
+      "bytes": 75855
+    },
+    {
+      "path": "reports/F0.2/visual-review.json",
+      "change": "created",
+      "bytes": 804
+    },
+    {
+      "path": "reports/F0.2/windows-build.json",
+      "change": "created",
+      "bytes": 402
+    },
+    {
+      "path": "results-F0.2.md",
+      "change": "created",
+      "bytes": 19006
+    },
+    {
+      "path": "scripts/backup_restore.py",
+      "change": "modified",
+      "bytes": 4572
+    },
+    {
+      "path": "tests/test_static_server.py",
+      "change": "created",
+      "bytes": 2393
+    }
+  ],
+  "note": "Final exact change list can be reproduced with git diff --name-status baseline-f0.1 HEAD; report metadata sizes change during documentary close."
+}

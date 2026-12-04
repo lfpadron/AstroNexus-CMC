@@ -1,0 +1,77 @@
+{
+  "uv": {
+    "command": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "exit_code": 0,
+    "output": "Resolved 57 packages in 3ms\nChecked 56 packages in 4ms\n"
+  },
+  "lock": {
+    "command": [
+      "uv",
+      "lock",
+      "--check"
+    ],
+    "exit_code": 0,
+    "output": "Resolved 57 packages in 2ms\n"
+  },
+  "ruff": {
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "exit_code": 0,
+    "output": "All checks passed!\n"
+  },
+  "format": {
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "exit_code": 0,
+    "output": "61 files already formatted\n"
+  },
+  "mypy": {
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "."
+    ],
+    "exit_code": 0,
+    "output": "Success: no issues found in 32 source files\n"
+  },
+  "django": {
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "exit_code": 0,
+    "output": "System check identified no issues (0 silenced).\n"
+  },
+  "migrations": {
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "exit_code": 0,
+    "output": "No changes detected\n"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "mypy",
+  "command": [
+    "uv",
+    "run",
+    "mypy",
+    "."
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:37:00.153890+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "Success: no issues found in 36 source files\n",
+  "stderr": ""
+}

@@ -1,0 +1,7 @@
+---
+const { institution } = Astro.props;
+---
+<footer class="site-footer">
+  <div class="wrapper footer-top"><p class="footer-name">{institution.name}</p><a href="/aviso-de-privacidad/">{institution.privacy.title}</a></div>
+  <div class="wrapper footer-bottom"><p>{institution.location.city.value} · {institution.location.country.value}</p>{institution.technology.visible && <p class="technology">Plataforma {institution.technology.productLabel} · Tecnología de {institution.technology.developerLabel}</p>}</div>
+</footer>

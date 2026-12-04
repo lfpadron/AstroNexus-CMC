@@ -2,6 +2,8 @@
 .venv
 .env*
 .cache
+**/.cache
+**/reports
 **/node_modules
 **/__pycache__
 **/.astro

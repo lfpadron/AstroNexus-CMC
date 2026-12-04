@@ -1,26 +1,37 @@
 ---
-import institution from '../../../../institution.json';
+import { loadInstitution } from '../lib/institution.mjs';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
 import { messages } from '../i18n';
 import '../styles/tokens.css';
 const t = messages['es-MX'];
-const { title } = Astro.props;
+const institution = loadInstitution();
+const { title, description = institution.content.introduction, notFound = false } = Astro.props;
+const demo = institution.mode === 'DEMO';
+const pageTitle = `${demo ? 'Demostración · ' : ''}${title} · ${institution.name}`;
+const canonical = !demo && !notFound ? new URL(Astro.url.pathname, institution.domain.value).href : undefined;
+const colorVariables = Object.entries(institution.brand.colors).map(([name, value]) => `--color-${name.replace(/[A-Z]/g, letter => '-' + letter.toLowerCase())}:${value}`).join(';');
 ---
 <!doctype html>
-<html lang="es-MX">
+<html lang={institution.locale} style={colorVariables}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="robots" content="noindex, nofollow" />
-    <meta name="description" content="Demostración local de los fundamentos técnicos de AstroNexus CMC." />
-    <title>{title} · {institution.productName}</title>
+    {(demo || notFound) && <meta name="robots" content="noindex, nofollow" />}
+    <meta name="description" content={demo ? `Demostración local. ${description}` : description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={demo ? `Demostración local. ${description}` : description} />
+    {canonical && <><link rel="canonical" href={canonical} /><meta property="og:url" content={canonical} /></>}
+    {institution.brand.favicon.src && <link rel="icon" href={institution.brand.favicon.src} />}
+    <title>{pageTitle}</title>
   </head>
   <body>
     <a class="skip-link" href="#main">{t.skip}</a>
-    <header class="site-header wrapper">
-      <a class="wordmark" href="/" aria-label="AstroNexus CMC, inicio">AstroNexus <span>CMC</span></a>
-      <nav aria-label="Navegación principal"><a href="#foundation">Fundamentos</a><a href="#accessibility">Accesibilidad</a></nav>
-    </header>
+    {demo && <aside class="demo-banner" aria-label="Estado de demostración"><div class="wrapper"><strong>Demostración local</strong><span>Contenido e identidad provisionales. Sitio sin autorización de publicación.</span></div></aside>}
+    <Header institution={institution} />
     <main id="main" class="wrapper" tabindex="-1"><slot /></main>
-    <footer class="wrapper site-footer"><p>{institution.developer}</p><p>Conecta personas. Organiza espacios. Preserva la historia.</p><p>Demostración local · F0.1</p></footer>
+    <Footer institution={institution} />
   </body>
 </html>

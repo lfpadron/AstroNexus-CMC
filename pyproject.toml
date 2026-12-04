@@ -30,11 +30,11 @@ default-groups = ["dev", "test"]
 DJANGO_SETTINGS_MODULE = "config.settings.test"
 pythonpath = ["backend", "."]
 testpaths = ["tests"]
-addopts = "--strict-markers --cov --cov-report=term-missing --cov-report=xml:reports/coverage.xml --cov-report=json:reports/coverage.json --cov-fail-under=90 --junitxml=reports/pytest.xml"
+addopts = "--strict-markers --cov --cov-report=term-missing --cov-report=xml:reports/F0.2/regression/coverage.xml --cov-report=json:reports/F0.2/regression/coverage.json --cov-fail-under=90 --junitxml=reports/F0.2/regression/pytest.xml"
 markers = ["integration: requires real PostgreSQL"]
 
 [tool.coverage.run]
-source = ["backend/apps", "backend/config", "scripts"]
+source = ["backend/apps", "backend/config", "scripts", "infrastructure"]
 omit = [
     "*/migrations/*", "*/apps.py", "*/__init__.py",
     "*/config/settings/base.py", "*/config/settings/development.py",

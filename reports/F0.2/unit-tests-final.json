@@ -1,0 +1,15 @@
+{
+  "name": "unit-tests-final",
+  "command": [
+    "node",
+    "--test",
+    "tests/config.test.mjs"
+  ],
+  "cwd": "frontend\\public-site",
+  "timestamp": "2026-12-04T23:50:02.487117+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "✔ HP-016/017 DEMO accepts identified pending institutional data (4.3949ms)\n✔ HP-018 PUBLICATION rejects actual incomplete content and missing authorization (6.1372ms)\n✔ HP-018 complete synthetic configuration passes without deployment (3.75ms)\n✔ HP-002/003 alternate institution resources and identity need no component edits (1.9908ms)\n✔ HP-004 invalid confirmed phone and email are rejected (1.3073ms)\n✔ HP-016 unknown fields, missing names and malformed theme are rejected (0.8536ms)\n✔ HP-021 external assets and path traversal are rejected (2.8981ms)\n✔ HP-003 confirmed resource requires real local file and descriptive alternative (1.2513ms)\n✔ HP-005/006 unsafe or empty access links are rejected (0.5001ms)\n✔ HP-022 invalid canonical domain is rejected (3.2952ms)\n✔ HP-016 schema implementation fails closed on unsupported keywords (0.6791ms)\n✔ HP-019/021 static build contains only public assets and no active scripts/forms (9.2959ms)\n✔ HP-003/018 synthetic PUBLICATION builds in isolation with substituted assets and identity (3576.7465ms)\nℹ tests 13\nℹ suites 0\nℹ pass 13\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 3742.6406\n",
+  "stderr": ""
+}

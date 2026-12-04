@@ -27,3 +27,7 @@ Identidad global con UUID, relaciones `InstitutionMembership` futuras, `institut
 Antes de segunda institución: implementar membresías, contexto institucional en servicios, restricciones compuestas y validación de relaciones; pruebas de BOLA entre dos instituciones en API/exports/jobs/adjuntos; separación de claves de caché y storage; revisión de backups, delegaciones y operadores; considerar RLS con roles operativos. Nada de ello se declara implementado. UUID de institución en auditoría es opcional mientras solo se registran eventos de sistema.
 
 Producción futura: Ubuntu, Nginx, HTTPS y servidor WSGI apropiado; no usar `runserver` ni el servidor estático Python de esta demo. Sin Kubernetes, event sourcing integral ni acceso al socket desde aplicaciones.
+
+## Portal institucional F0.2
+
+Astro genera cuatro páginas estáticas y `robots.txt` desde una sola configuración raíz, `institution.json`, validada con `institution.schema.json`. Componentes comunes Header, Footer, InstitutionalImage y Contact; layout con semántica, tokens, metadatos y aviso DEMO. El navegador no recibe JavaScript propio ni llama a Django/PostgreSQL. La validación PUBLICATION exige recursos, datos y autorización completos; no despliega. Las opciones de composición no implementan un CMS ni multitenencia. Detalles y encabezados futuros: [22-institutional-website.md](22-institutional-website.md), ADR-005.

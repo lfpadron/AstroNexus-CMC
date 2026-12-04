@@ -47,3 +47,74 @@ Estados de ejecución: PASS, FAIL, BLOCKED, NOT RUN, NOT APPLICABLE. El informe 
 | TEN-001 Segunda institución | Transversal | BOLA, exports/jobs/storage/cache cruzados, backup | Gate obligatorio |
 
 No ejecutar pruebas futuras ficticias ni contabilizarlas como aprobadas.
+
+## Corte F0.2
+
+Resultados actuales, comandos y evidencias por ID en `reports/F0.2/validations.json`. Los criterios históricos permanecen arriba y en su reporte original. La siguiente tabla refleja alcance automatizado/documental; las seis verificaciones humanas se mantienen separadas.
+
+| ID | Criterio | Estado F0.2 |
+|---|---|---|
+| GIT-001 | Estado inicial del repositorio inspeccionado. | PASS |
+| GIT-002 | Archivos versionables identificados. | PASS |
+| GIT-003 | Secretos y artefactos privados excluidos. | PASS |
+| GIT-004 | Línea base F0.1 establecida mediante commit local verificable. | PASS |
+| GIT-005 | Etiqueta anotada `baseline-f0.1` creada o situación excepcional documentada. | PASS |
+| GIT-006 | Informe histórico preservado. | PASS |
+| GIT-007 | Evidencias históricas preservadas. | PASS |
+| GIT-008 | Manifiesto de integridad generado. | PASS |
+| GIT-009 | Ausencia de publicación remota. | PASS |
+| GIT-010 | DEC-007 a DEC-011 ratificadas documentalmente. | PASS |
+| GIT-011 | Cambios de ratificación separados de la línea base histórica. | PASS |
+| GIT-012 | Estado Git reproducible y documentado. | PASS |
+| RET-001 | Inventario de dumps y restauraciones generado. | PASS |
+| RET-002 | Política preliminar de retención documentada. | PASS |
+| RET-003 | Ausencia de operaciones destructivas. | PASS |
+| HP-001 | Home page institucional construido con Astro. | PASS |
+| HP-002 | Identidad institucional configurable. | PASS |
+| HP-003 | Soporte para logotipo y fotografías autorizadas. | PASS |
+| HP-004 | Información institucional y contacto configurables. | PASS |
+| HP-005 | Botón «Médicos y propietarios» funcional. | PASS |
+| HP-006 | Enlace «Acceso administrativo» funcional. | PASS |
+| HP-007 | Ruta de aviso de privacidad disponible. | PASS |
+| HP-008 | Diseño responsivo. | PASS |
+| HP-009 | Portal independiente de Django y PostgreSQL. | PASS |
+| HP-010 | Pruebas automatizadas de navegación y accesibilidad. | PASS |
+| HP-011 | Componentes preparados para evolución hacia AstroNexus. | PASS |
+| HP-012 | Guía de sustitución de contenido institucional. | PASS |
+| HP-013 | Página 404 accesible. | PASS |
+| HP-014 | Ausencia de información institucional inventada. | PASS |
+| HP-015 | Marcadores provisionales identificados. | PASS |
+| HP-016 | Configuración institucional validable. | PASS |
+| HP-017 | Modalidad DEMO funcional. | PASS |
+| HP-018 | Validación de preparación para publicación. | PASS |
+| HP-019 | Ausencia de formularios de captura de datos personales. | PASS |
+| HP-020 | Ausencia de publicidad médica no autorizada. | PASS |
+| HP-021 | Ausencia de dependencias externas durante navegación ordinaria. | PASS |
+| HP-022 | Metadatos y directivas de no indexación en DEMO. | PASS |
+| HP-023 | Capturas representativas generadas. | PASS |
+| HP-024 | Ausencia de despliegue remoto. | PASS |
+| HP-A11Y-001 | HTML semántico y landmarks. | PASS |
+| HP-A11Y-002 | Idioma y títulos correctos. | PASS |
+| HP-A11Y-003 | Jerarquía de encabezados. | PASS |
+| HP-A11Y-004 | Navegación automatizada mediante teclado. | PASS |
+| HP-A11Y-005 | Indicadores de foco. | PASS |
+| HP-A11Y-006 | Enlace para saltar contenido. | PASS |
+| HP-A11Y-007 | Nombres accesibles. | PASS |
+| HP-A11Y-008 | Textos alternativos. | PASS |
+| HP-A11Y-009 | Contraste automatizado. | PASS |
+| HP-A11Y-010 | Ampliación de texto. | PASS |
+| HP-A11Y-011 | Reflujo a 320 píxeles CSS. | PASS |
+| HP-A11Y-012 | Tamaño de controles. | PASS |
+| HP-A11Y-013 | Movimiento reducido. | PASS |
+| HP-A11Y-014 | Axe-core en todas las rutas implementadas. | PASS |
+| HP-A11Y-015 | Navegación responsiva. | PASS |
+| HP-A11Y-016 | Ausencia de trampas de teclado detectables. | PASS |
+| HP-A11Y-017 | Checklist humano específico del portal. | PASS |
+| MAN-A11Y-001 | Navegación integral exclusivamente con teclado. | NOT RUN |
+| MAN-A11Y-002 | Lectura mediante NVDA u otro lector de pantalla. | NOT RUN |
+| MAN-A11Y-003 | Ampliación de texto y zoom. | NOT RUN |
+| MAN-A11Y-004 | Reflujo y orientación. | NOT RUN |
+| MAN-A11Y-005 | Contraste y estados de interacción. | NOT RUN |
+| MAN-A11Y-006 | Interacción táctil en dispositivo real. | NOT RUN |
+
+Trazabilidad: GIT → M00/manifest e integridad; RET → M00/inventario y política; HP → M01/componentes, Node y Playwright; HP-A11Y → M01/axe, teclado y capturas; MAN-A11Y → evaluación humana pendiente. DEC-007–011 siguen en módulos/fases futuras, sin implementación.

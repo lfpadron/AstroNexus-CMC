@@ -4,7 +4,7 @@
 
 Usuarios: médicos propietarios y ocupantes, propietarios no médicos, personas morales mediante representantes, administración, servicios y comité. Una persona puede tener varias condiciones simultáneas.
 
-**Autorizado ahora:** F0.0 documental y F0.1 técnico. **Fuera de alcance permanente:** almacenamiento intencional de expedientes, diagnósticos, prescripciones, estudios e historias clínicas de pacientes. Adjuntos accidentales se consideran un riesgo, no un caso de uso.
+**Autorizado ahora:** F0.2A (línea base Git local) y F0.2B (portal institucional Astro), sobre F0.0/F0.1 aceptadas con reservas. Publicación y F1.1 requieren autorización adicional. **Fuera de alcance permanente:** almacenamiento intencional de expedientes, diagnósticos, prescripciones, estudios e historias clínicas de pacientes. Adjuntos accidentales se consideran un riesgo, no un caso de uso.
 
 ## Convenciones de estado
 
@@ -17,6 +17,6 @@ Usuarios: médicos propietarios y ocupantes, propietarios no médicos, personas 
 | Validado | Existe prueba ejecutada y evidencia identificada |
 | Fuera de alcance | No se implementa en esta ejecución |
 
-El estado efectivo de validación se consulta en el informe raíz y `reports/validations.json`. Los documentos de módulos futuros son especificaciones, no funcionalidades disponibles.
+El estado efectivo actual se consulta en `results-F0.2.md` y `reports/F0.2/validations.json`; `reports/validations.json` sigue siendo evidencia histórica F0.1. Los documentos de módulos futuros son especificaciones, no funcionalidades disponibles.
 
 Entrega por cortes utilizables y verificables; evitar microservicios, arquitectura distribuida innecesaria y deuda deliberada. Fecha de esta línea base: 4 de diciembre de 2026, México.

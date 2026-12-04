@@ -1,0 +1,14 @@
+{
+  "timestamp": "2026-12-04T23:52:08.299733+00:00",
+  "containers": [],
+  "ports": {
+    "4321": "closed",
+    "8000": "closed",
+    "55432": "closed"
+  },
+  "volume": "astronexus-cmc_postgres-data",
+  "volume_preserved": true,
+  "dumps_retained": 5,
+  "shutdown_command": "uv run python scripts/compose.py down",
+  "note": "Provider emitted notices for the backend container that had not been started; final project inventory and ports verified. Podman machine retained; no other project stopped."
+}

@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-12-04T23:34:50Z",
+  "command": "npm.cmd run test:unit",
+  "cwd": "frontend/public-site",
+  "status": "PASS",
+  "passed": 13,
+  "failed": 0,
+  "evidence_type": "Observed Node test runner output, recorded summary",
+  "coverage": "13 named cases in tests/config.test.mjs, including isolated full synthetic PUBLICATION build",
+  "ordinary_config_mode": "DEMO"
+}

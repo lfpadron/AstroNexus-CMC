@@ -1,0 +1,17 @@
+{
+  "name": "django-check",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "backend/manage.py",
+    "check"
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:37:01.471541+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "System check identified no issues (0 silenced).\n",
+  "stderr": ""
+}

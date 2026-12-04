@@ -1,0 +1,7 @@
+---
+const { resource, primary = false } = Astro.props;
+---
+<figure class:list={['institutional-image', { 'image-placeholder': !resource.src }]}>
+  {resource.src ? <img src={resource.src} alt={resource.alt} width={resource.width} height={resource.height} loading={primary ? 'eager' : 'lazy'} fetchpriority={primary ? 'high' : 'auto'} decoding="async" /> : <div class="photo-placeholder"><span class="placeholder-label">Recurso pendiente</span><div class="photo-frame" aria-hidden="true"><span></span></div><p>Imagen institucional</p><span>Se incorporará una fotografía autorizada de la institución.</span></div>}
+  <figcaption>{resource.caption ?? (resource.status === 'confirmed' ? '' : 'Recurso institucional provisional')}</figcaption>
+</figure>

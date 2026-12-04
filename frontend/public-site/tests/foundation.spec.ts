@@ -18,7 +18,9 @@ test('A11Y-003/004/005: keyboard skip link and disclosure', async ({ page }) => 
   await page.keyboard.press('Enter');
   await expect(page.getByRole('main')).toBeFocused();
   await page.keyboard.press('Tab');
-  await expect(page.getByRole('link', { name: 'Explorar la base del portal privado' })).toBeFocused();
+  await expect(page.getByRole('link', { name: 'Médicos y propietarios', exact: true })).toBeFocused();
+  await page.keyboard.press('Tab');
+  await expect(page.getByRole('link', { name: 'Acceso administrativo', exact: true })).toBeFocused();
   await page.keyboard.press('Tab');
   await expect(page.locator('summary')).toBeFocused();
   await page.keyboard.press('Enter');
@@ -37,7 +39,7 @@ test('A11Y-007/008: reflow, enlarged text and reduced motion', async ({ page }) 
 
 test('M01 smoke: static demo independent of the backend', async ({ page }) => {
   await page.goto('/');
-  await expect(page.getByText('Identidad en preparación')).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Explorar la base del portal privado' })).toHaveAttribute('href', 'http://127.0.0.1:8000/');
-  await page.screenshot({ path: '../../reports/public-desktop.png', fullPage: true });
+  await expect(page.getByText('Fotografía institucional pendiente de autorización')).toBeVisible();
+  await expect(page.getByRole('link', { name: 'Médicos y propietarios', exact: true })).toHaveAttribute('href', '/acceso/');
+  await page.screenshot({ path: '../../reports/F0.2/screenshots/foundation-regression.png', fullPage: true });
 });

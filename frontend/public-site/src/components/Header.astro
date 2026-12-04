@@ -1,0 +1,14 @@
+---
+const { institution } = Astro.props;
+const { logo } = institution.brand;
+---
+<header class="site-header wrapper">
+  <a class="institution-lockup" href="/">
+    {logo.src ? <img class="institution-logo" src={logo.src} alt={logo.alt} width={logo.width} height={logo.height} /> : <span class="logo-placeholder" aria-hidden="true">{institution.shortName}</span>}
+    <span class="institution-name">{institution.name}<small>{logo.status !== 'confirmed' ? 'Identidad gráfica provisional' : 'Información institucional'}</small></span>
+  </a>
+  <nav aria-label="Navegación principal">
+    {institution.sections.about && <a href="/#institucion">La institución</a>}
+    {institution.sections.location && <a href="/#ubicacion">Ubicación y contacto</a>}
+  </nav>
+</header>

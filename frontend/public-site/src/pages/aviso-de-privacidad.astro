@@ -1,0 +1,8 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadInstitution } from '../lib/institution.mjs';
+const institution = loadInstitution();
+---
+<Base title={institution.privacy.title} description="Estado del aviso de privacidad institucional.">
+  <section class="content-page" aria-labelledby="privacy-title"><p class="eyebrow">Información institucional</p><h1 id="privacy-title">{institution.privacy.title}</h1>{institution.privacy.status === 'confirmed' ? institution.privacy.paragraphs.map(paragraph => <p>{paragraph}</p>) : <><p class="document-status">Documento pendiente de aprobación</p><p class="lead">El aviso de privacidad institucional se incorporará después de su revisión y autorización.</p><p>Este texto provisional no es un aviso legal aprobado.</p><p>Esta demostración no incluye formularios, analítica de visitantes ni tecnologías de seguimiento.</p></>}<a class="text-link" href="/">Volver al inicio</a></section>
+</Base>

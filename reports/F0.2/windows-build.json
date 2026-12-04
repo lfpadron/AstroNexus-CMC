@@ -1,0 +1,10 @@
+{
+  "timestamp": "2026-12-04T23:36:18Z",
+  "command": "npm.cmd --prefix frontend/public-site run build",
+  "status": "PASS",
+  "pages": 4,
+  "robots": true,
+  "duration_seconds": 0.688,
+  "evidence_type": "Observed Astro build output recorded summary",
+  "dependency_install": "npm ci --ignore-scripts succeeded on Windows; npm ci executed without this flag in Linux image; lockfile bytes preserved"
+}

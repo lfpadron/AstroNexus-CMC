@@ -1,0 +1,15 @@
+{
+  "name": "publication-rejection",
+  "command": [
+    "npm.cmd",
+    "run",
+    "build:publication"
+  ],
+  "cwd": "frontend\\public-site",
+  "timestamp": "2026-12-04T23:37:09.046144+00:00",
+  "exit_code": 1,
+  "expected_exit_code": 1,
+  "status": "PASS",
+  "stdout": "\n> astronexus-cmc-public-foundation@0.1.0 build:publication\n> node scripts/build.mjs PUBLICATION\n\n",
+  "stderr": "Configuración institucional no válida (PUBLICATION):\n- Autorización explícita de publicación pendiente.\n- Contenido institucional pendiente de aprobación.\n- Colores e identidad institucional pendientes de aprobación.\n- Logotipo: recurso autorizado pendiente.\n- Favicon: recurso autorizado pendiente.\n- Fotografía 1: recurso autorizado pendiente.\n- Dirección postal completa pendiente de confirmación.\n- Contacto phone pendiente de confirmación.\n- Contacto email pendiente de confirmación.\n- Aviso de privacidad pendiente de aprobación.\n- Dominio institucional pendiente de confirmación.\n"
+}

@@ -1,0 +1,13 @@
+---
+const { institution } = Astro.props;
+const { location, contacts, sections } = institution;
+const confirmedPhone = contacts.phone.status === 'confirmed' && contacts.phone.value;
+const confirmedEmail = contacts.email.status === 'confirmed' && contacts.email.value;
+---
+<section class="contact-section" id="ubicacion" aria-labelledby="location-title">
+  <div class="section-heading"><p class="eyebrow">Encuéntranos</p><h2 id="location-title">Ubicación y contacto</h2></div>
+  <div class="contact-grid">
+    {sections.location && <div><h3>Ubicación de la institución</h3><dl class="location-list"><div><dt>Campus</dt><dd>{location.campus.value ?? 'Pendiente de confirmar'}</dd></div><div><dt>Torre</dt><dd>{location.tower.value ?? 'Pendiente de confirmar'}</dd></div><div><dt>Ciudad</dt><dd>{location.city.value}, {location.country.value}</dd></div></dl>{location.address.status === 'confirmed' ? <address>{location.address.lines.map(line => <span>{line}</span>)}</address> : <p class="pending-note">La referencia de campus no constituye una dirección postal completa. La dirección está pendiente de confirmación.</p>}</div>}
+    {sections.contact && <div class="contact-panel"><h3>Contacto con la administración</h3>{confirmedPhone && <p><a href={`tel:${contacts.phone.value}`}>{contacts.phone.value}</a></p>}{confirmedEmail && <p><a href={`mailto:${contacts.email.value}`}>{contacts.email.value}</a></p>}{!confirmedPhone && !confirmedEmail && <p>Los medios de contacto se incorporarán una vez confirmados por la institución.</p>}{institution.mode === 'DEMO' && <details><summary>Datos pendientes de confirmar</summary><p>Dirección postal completa, teléfono y correo de la administración.</p><p>Esta demostración no solicita datos personales.</p></details>}</div>}
+  </div>
+</section>

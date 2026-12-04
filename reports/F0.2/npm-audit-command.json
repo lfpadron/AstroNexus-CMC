@@ -1,0 +1,15 @@
+{
+  "name": "npm-audit-command",
+  "command": [
+    "npm.cmd",
+    "audit",
+    "--json"
+  ],
+  "cwd": "frontend\\public-site",
+  "timestamp": "2026-12-04T23:37:08.445093+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "{\n  \"auditReportVersion\": 2,\n  \"vulnerabilities\": {},\n  \"metadata\": {\n    \"vulnerabilities\": {\n      \"info\": 0,\n      \"low\": 0,\n      \"moderate\": 0,\n      \"high\": 0,\n      \"critical\": 0,\n      \"total\": 0\n    },\n    \"dependencies\": {\n      \"prod\": 177,\n      \"dev\": 5,\n      \"optional\": 88,\n      \"peer\": 0,\n      \"peerOptional\": 0,\n      \"total\": 269\n    }\n  }\n}\n",
+  "stderr": ""
+}

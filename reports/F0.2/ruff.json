@@ -1,0 +1,17 @@
+{
+  "name": "ruff",
+  "command": [
+    "uv",
+    "run",
+    "ruff",
+    "check",
+    "."
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:36:57.782865+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "All checks passed!\n",
+  "stderr": ""
+}

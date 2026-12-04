@@ -1,0 +1,16 @@
+{
+  "name": "compose-syntax",
+  "command": [
+    "docker",
+    "compose",
+    "config",
+    "--quiet"
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:37:02.190124+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": ""
+}

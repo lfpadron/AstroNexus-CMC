@@ -119,7 +119,10 @@ def verify_backup(engine: str, output: Path) -> dict[str, Any]:
         "restored_matches": before == restored,
         "retained": True,
     }
-    (ROOT / "reports" / "backup.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    # F0.1 evidence is protected; only the report destination changes in F0.2.
+    report_directory = ROOT / "reports" / "F0.2" / "regression"
+    report_directory.mkdir(parents=True, exist_ok=True)
+    (report_directory / "backup.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
     if not passed:
         raise RuntimeError("Restoration integrity comparison failed")
     return result

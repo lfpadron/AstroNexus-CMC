@@ -1,9 +1,39 @@
 {
+  "schemaVersion": 1,
+  "mode": "DEMO",
   "name": "Capital Medical Center",
+  "shortName": "CMC",
   "productName": "AstroNexus CMC",
   "developer": "Astrogato Labs",
   "locale": "es-MX",
   "timeZone": "America/Mexico_City",
   "brandStatus": "Identidad provisional · sin logotipo oficial",
-  "privatePortalUrl": "http://127.0.0.1:8000/"
+  "privatePortalUrl": "/acceso/",
+  "administrativePortalUrl": "/acceso/",
+  "domain": {"status": "pending", "value": null},
+  "publicationAuthorization": {"approved": false, "reference": null, "approvedAt": null},
+  "brand": {
+    "status": "provisional",
+    "logo": {"status": "pending", "src": null, "alt": "Logotipo de Capital Medical Center", "width": 160, "height": 80},
+    "favicon": {"status": "provisional", "src": "/assets/institution/demo-favicon.svg", "alt": "Identificador provisional de demostración", "width": 48, "height": 48},
+    "colors": {"primary": "#165772", "primaryHover": "#103f53", "background": "#f4f7fa", "surface": "#ffffff", "text": "#173247", "muted": "#4c6170", "border": "#bccbd5", "focus": "#8b3d00"}
+  },
+  "photos": [{"status": "pending", "src": null, "alt": "", "width": 1440, "height": 1080, "caption": "Fotografía institucional pendiente de autorización"}],
+  "content": {
+    "status": "provisional",
+    "eyebrow": "Información institucional",
+    "introduction": "Una comunidad de consultorios en la Ciudad de México.",
+    "about": "Capital Medical Center es una torre de consultorios de consulta externa. Este espacio reúne información institucional y prepara el acceso para médicos, propietarios y personal administrativo."
+  },
+  "location": {
+    "campus": {"status": "confirmed", "value": "Revolución 1225"},
+    "tower": {"status": "confirmed", "value": "CMC"},
+    "city": {"status": "confirmed", "value": "Ciudad de México"},
+    "country": {"status": "confirmed", "value": "México"},
+    "address": {"status": "pending", "lines": []}
+  },
+  "contacts": {"phone": {"status": "pending", "value": null}, "email": {"status": "pending", "value": null}},
+  "privacy": {"status": "pending", "title": "Aviso de privacidad", "paragraphs": []},
+  "technology": {"visible": true, "productLabel": "AstroNexus", "developerLabel": "Astrogato Labs"},
+  "sections": {"about": true, "location": true, "contact": true}
 }

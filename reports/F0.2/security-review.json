@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-12-04T23:44:24.389755+00:00",
+  "status": "PASS",
+  "method": "All versioned and nonignored candidate files plus dist compared to actual local secret values without emitting values; private-key pattern scan",
+  "checked_files": 186,
+  "findings": [],
+  "large_files_over_5MB": [],
+  "limitations": "No proof against unknown secrets or future malicious resources; reports are local review evidence, never public dist"
+}

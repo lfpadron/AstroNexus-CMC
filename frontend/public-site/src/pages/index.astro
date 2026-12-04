@@ -1,14 +1,12 @@
 ---
 import Base from '../layouts/Base.astro';
-import institution from '../../../../institution.json';
-import { messages } from '../i18n';
-const t = messages['es-MX'];
+import { loadInstitution } from '../lib/institution.mjs';
+import InstitutionalImage from '../components/InstitutionalImage.astro';
+import Contact from '../components/Contact.astro';
+const institution = loadInstitution();
 ---
-<Base title={t.demo}>
-  <section class="hero" aria-labelledby="page-title">
-    <div><p class="eyebrow">{institution.name} · Fundamentos</p><h1 id="page-title">{t.title}</h1><p class="lead">La memoria de una comunidad permanece cuando su información tiene un lugar seguro, claro y accesible.</p><p>Esta es una demostración de diseño y navegación. Las funciones de gestión todavía no están disponibles.</p><a class="button" href={institution.privatePortalUrl}>{t.privatePortal}</a></div>
-    <aside class="identity-card" aria-labelledby="identity-title"><div class="placeholder" aria-hidden="true">CMC</div><h2 id="identity-title">Identidad en preparación</h2><p>{institution.brandStatus}</p><p>Los recursos oficiales se incorporarán después de su autorización.</p></aside>
-  </section>
-  <section id="foundation" aria-labelledby="foundation-title"><p class="eyebrow">Una base compartida</p><h2 id="foundation-title">Personas, espacios e historia</h2><div class="cards"><article><h3>Personas</h3><p>Una identidad permanente, independiente del correo y de las funciones que cada persona desempeñe.</p></article><article><h3>Espacios</h3><p>Una estructura preparada para representar instituciones, edificios y consultorios.</p></article><article><h3>Historia</h3><p>Fundamentos de trazabilidad para conservar la continuidad institucional.</p></article></div><p class="note">El catálogo, las invitaciones y la gestión documental corresponden a fases posteriores.</p></section>
-  <section id="accessibility" class="accessibility" aria-labelledby="accessibility-title"><div><p class="eyebrow">Diseño para la comunidad</p><h2 id="accessibility-title">Navegación clara desde el inicio</h2><p>Usa el teclado para recorrer los enlaces. Puedes ampliar el texto con las herramientas de tu navegador.</p></div><details><summary>Sobre esta demostración</summary><p>El contenido es provisional. No hay formularios de registro, expedientes clínicos ni datos personales.</p><p>La revisión de accesibilidad combina pruebas automatizadas y comprobaciones manuales. No se declara conformidad completa.</p></details></section>
+<Base title="Información institucional">
+  <section class="hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">{institution.content.eyebrow}</p><h1 id="page-title">{institution.name}</h1><p class="lead">{institution.content.introduction}</p><div class="hero-actions"><a class="button" href={institution.privatePortalUrl}>Médicos y propietarios</a><a class="administrative-link" href={institution.administrativePortalUrl}>Acceso administrativo</a></div><p class="access-note">El portal privado se encuentra en preparación.</p></div><InstitutionalImage resource={institution.photos[0]} primary /></section>
+  {institution.sections.about && <section class="about-section" id="institucion" aria-labelledby="about-title"><div><p class="eyebrow">La institución</p><h2 id="about-title">Un espacio compartido</h2></div><div><p class="about-copy">{institution.content.about}</p><p class="place-label">{institution.location.campus.value} <span aria-hidden="true">·</span> {institution.location.city.value}</p></div>{institution.photos[1] && <InstitutionalImage resource={institution.photos[1]} />}</section>}
+  {(institution.sections.location || institution.sections.contact) && <Contact institution={institution} />}
 </Base>

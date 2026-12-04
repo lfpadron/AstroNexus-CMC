@@ -6,7 +6,12 @@
   "engines": {"node": ">=24.14.0 <25", "npm": ">=11 <12"},
   "scripts": {
     "dev": "astro dev --host 127.0.0.1",
-    "build": "astro build",
+    "build": "node scripts/build.mjs",
+    "build:publication": "node scripts/build.mjs PUBLICATION",
+    "validate:content": "node scripts/validate-content.mjs",
+    "validate:publication": "node scripts/validate-content.mjs PUBLICATION",
+    "test:unit": "node --test tests/config.test.mjs",
+    "check:dist": "node scripts/check-dist.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "test:e2e": "playwright test"
   },

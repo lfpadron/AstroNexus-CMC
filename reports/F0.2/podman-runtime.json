@@ -1,0 +1,63 @@
+{
+  "timestamp": "2026-12-04T23:51:48.632174+00:00",
+  "container": "astronexus-cmc_public_1",
+  "runtime": {
+    "user": "10001:10001",
+    "privileged": "false",
+    "read_only": "true",
+    "health": "healthy",
+    "ports": "{\"4321/tcp\":[{\"HostIp\":\"127.0.0.1\",\"HostPort\":\"4321\"}]}",
+    "image": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae"
+  },
+  "http_checks": [
+    {
+      "route": "/",
+      "status": 200,
+      "expected_status": 200,
+      "institution_present": true,
+      "demo_landmark": true,
+      "headers": {
+        "Content-Type": "text/html",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer"
+      }
+    },
+    {
+      "route": "/acceso/",
+      "status": 200,
+      "expected_status": 200,
+      "institution_present": true,
+      "demo_landmark": true,
+      "headers": {
+        "Content-Type": "text/html",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer"
+      }
+    },
+    {
+      "route": "/aviso-de-privacidad/",
+      "status": 200,
+      "expected_status": 200,
+      "institution_present": true,
+      "demo_landmark": true,
+      "headers": {
+        "Content-Type": "text/html",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer"
+      }
+    },
+    {
+      "route": "/ruta-inexistente/",
+      "status": 404,
+      "expected_status": 404,
+      "institution_present": true,
+      "demo_landmark": true,
+      "headers": {
+        "Content-Type": "text/html; charset=utf-8",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "no-referrer"
+      }
+    }
+  ],
+  "independence_evidence": "Final image: all four HTTP routes verified with Django and PostgreSQL ports closed. Also Playwright HP-009."
+}

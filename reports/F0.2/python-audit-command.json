@@ -1,0 +1,19 @@
+{
+  "name": "python-audit-command",
+  "command": [
+    "uv",
+    "run",
+    "pip-audit",
+    "--format",
+    "json",
+    "--output",
+    "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F0.2\\python-audit.json"
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:37:06.478439+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": "No known vulnerabilities found\n"
+}

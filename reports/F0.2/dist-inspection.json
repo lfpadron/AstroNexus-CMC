@@ -1,0 +1,15 @@
+{
+  "name": "dist-inspection",
+  "command": [
+    "npm.cmd",
+    "run",
+    "check:dist"
+  ],
+  "cwd": "frontend\\public-site",
+  "timestamp": "2026-12-04T23:37:09.580252+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "\n> astronexus-cmc-public-foundation@0.1.0 check:dist\n> node scripts/check-dist.mjs\n\n{\n  \"status\": \"PASS\",\n  \"files\": [\n    {\n      \"path\": \"404.html\",\n      \"bytes\": 2438\n    },\n    {\n      \"path\": \"acceso/index.html\",\n      \"bytes\": 2555\n    },\n    {\n      \"path\": \"assets/institution/demo-favicon.svg\",\n      \"bytes\": 316\n    },\n    {\n      \"path\": \"aviso-de-privacidad/index.html\",\n      \"bytes\": 2618\n    },\n    {\n      \"path\": \"index.html\",\n      \"bytes\": 4471\n    },\n    {\n      \"path\": \"robots.txt\",\n      \"bytes\": 26\n    },\n    {\n      \"path\": \"_astro/Base.BGKjzK8_.css\",\n      \"bytes\": 7038\n    }\n  ],\n  \"total_bytes\": 19462,\n  \"findings\": []\n}\n",
+  "stderr": ""
+}

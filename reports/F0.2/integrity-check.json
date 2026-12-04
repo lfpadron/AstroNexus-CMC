@@ -1,0 +1,363 @@
+{
+  "timestamp": "2026-12-04T23:52:12.095083+00:00",
+  "status": "PASS",
+  "method": "SHA-256 current bytes versus inspection before first commit",
+  "protected_files": [
+    {
+      "path": "backend/apps/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/apps.py",
+      "original_sha256": "f7a069cb556becd50d2e1170abc7cb59900032b030ee8a38e7f2d652255382f0",
+      "current_sha256": "f7a069cb556becd50d2e1170abc7cb59900032b030ee8a38e7f2d652255382f0",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/migrations/0001_initial.py",
+      "original_sha256": "11ef6b60776e5e5e2b84abb513559755761e24dac1e18f0c32c75472b003a336",
+      "current_sha256": "11ef6b60776e5e5e2b84abb513559755761e24dac1e18f0c32c75472b003a336",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/migrations/0002_append_only.py",
+      "original_sha256": "e42707f0fdf824ba83fb11d447db2fa325ef183f939d81a9ab202d969c558494",
+      "current_sha256": "e42707f0fdf824ba83fb11d447db2fa325ef183f939d81a9ab202d969c558494",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/migrations/0003_alter_auditevent_metadata.py",
+      "original_sha256": "6d31e10c3c686e522083288c8e0027fa5f1b40be5d37a5b1f1115d327e1bc6dd",
+      "current_sha256": "6d31e10c3c686e522083288c8e0027fa5f1b40be5d37a5b1f1115d327e1bc6dd",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/migrations/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/models.py",
+      "original_sha256": "156637711ebd69673b48894c6b135ad096056a2fa1f61e55d9f0fced68faf2b3",
+      "current_sha256": "156637711ebd69673b48894c6b135ad096056a2fa1f61e55d9f0fced68faf2b3",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/audit/service.py",
+      "original_sha256": "184380d331add084e928c595d9646e3fac88b2d554110f91983e935d81f27872",
+      "current_sha256": "184380d331add084e928c595d9646e3fac88b2d554110f91983e935d81f27872",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/apps.py",
+      "original_sha256": "0313612173a271e4e829eeca9bf5c1bb19870569c224f26d2454d23f4980b81a",
+      "current_sha256": "0313612173a271e4e829eeca9bf5c1bb19870569c224f26d2454d23f4980b81a",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/context.py",
+      "original_sha256": "0a2460df5204222d99347a7a9ec78ed156faa1917578093d9a6c1a502ca38eca",
+      "current_sha256": "0a2460df5204222d99347a7a9ec78ed156faa1917578093d9a6c1a502ca38eca",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/logging.py",
+      "original_sha256": "433bbc94d92afb3c844c848a3398b2b2e195af0f308740cbf6ad0a98a4b96acd",
+      "current_sha256": "433bbc94d92afb3c844c848a3398b2b2e195af0f308740cbf6ad0a98a4b96acd",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/middleware.py",
+      "original_sha256": "5b8954b804edcbaf0995232d33ea468ac52bf4ee3c60f6f2bda73b5cae01e6b3",
+      "current_sha256": "5b8954b804edcbaf0995232d33ea468ac52bf4ee3c60f6f2bda73b5cae01e6b3",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/migrations/0001_initial.py",
+      "original_sha256": "0c81b5cd86fdc564f5955f28dd3b19d92d98055563cc0ed3e9e594e8884fd344",
+      "current_sha256": "0c81b5cd86fdc564f5955f28dd3b19d92d98055563cc0ed3e9e594e8884fd344",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/migrations/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/models.py",
+      "original_sha256": "34c9f1e3e3a02ad7a4ba899a0a8a05458ca560fdd074388ea08b702c91a27d4a",
+      "current_sha256": "34c9f1e3e3a02ad7a4ba899a0a8a05458ca560fdd074388ea08b702c91a27d4a",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/permissions.py",
+      "original_sha256": "c7c8ae4b5fbf49c031d11d8953fab31d3c949f65d575736a6e0314791bf5b03e",
+      "current_sha256": "c7c8ae4b5fbf49c031d11d8953fab31d3c949f65d575736a6e0314791bf5b03e",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/apps/core/views.py",
+      "original_sha256": "2c686d5069c6e0fcd500adb62cdca05ca9b47304db04e9fd2f12953ba83edff8",
+      "current_sha256": "2c686d5069c6e0fcd500adb62cdca05ca9b47304db04e9fd2f12953ba83edff8",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/environment.py",
+      "original_sha256": "18371162f9171cbbd7c22c8e9bef5f50ffef5ade870d137d05b53514ba0afcfb",
+      "current_sha256": "18371162f9171cbbd7c22c8e9bef5f50ffef5ade870d137d05b53514ba0afcfb",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/settings/__init__.py",
+      "original_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "current_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/settings/base.py",
+      "original_sha256": "9fb664bd5dad7fbab9fb0b8348e0b9962fb88339a028d8f01b25a472edbf8770",
+      "current_sha256": "9fb664bd5dad7fbab9fb0b8348e0b9962fb88339a028d8f01b25a472edbf8770",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/settings/development.py",
+      "original_sha256": "f82caf5a9ac5c2c6e05e36dc91cce2ac255ae985630586c852318620769ee666",
+      "current_sha256": "f82caf5a9ac5c2c6e05e36dc91cce2ac255ae985630586c852318620769ee666",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/settings/migration.py",
+      "original_sha256": "7caa165ca9769d66e91dafac5654e69f9d089876f5f41827d30188ea067939d6",
+      "current_sha256": "7caa165ca9769d66e91dafac5654e69f9d089876f5f41827d30188ea067939d6",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/settings/production.py",
+      "original_sha256": "2d574f24eca7323ee6c3c72a371ff663912ac6694706c0d88f09847ffec6cdd8",
+      "current_sha256": "2d574f24eca7323ee6c3c72a371ff663912ac6694706c0d88f09847ffec6cdd8",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/settings/test.py",
+      "original_sha256": "5c52adb4914f6481ae39bd84a90f2f83de368d6ab8fdd5802b90d11297c03088",
+      "current_sha256": "5c52adb4914f6481ae39bd84a90f2f83de368d6ab8fdd5802b90d11297c03088",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/urls.py",
+      "original_sha256": "4e37536d78d598e145e682195e09342cd2271c9f355e8cfc14cc0365bcfb1a3c",
+      "current_sha256": "4e37536d78d598e145e682195e09342cd2271c9f355e8cfc14cc0365bcfb1a3c",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/config/wsgi.py",
+      "original_sha256": "5b3ab0458d9b0e1cc579807e7d7dd9efab8735e0fc6c06fa9683a5759e497ac0",
+      "current_sha256": "5b3ab0458d9b0e1cc579807e7d7dd9efab8735e0fc6c06fa9683a5759e497ac0",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/manage.py",
+      "original_sha256": "40764fb0d1ba1b1f2f9cbe90e34aa5dd1c011ca25a96bcee5031b034e1198cc0",
+      "current_sha256": "40764fb0d1ba1b1f2f9cbe90e34aa5dd1c011ca25a96bcee5031b034e1198cc0",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/static/foundation.css",
+      "original_sha256": "8de5bee6af2b4c66d7713a0839136687714e6b5fd53cd3cb799f6c21be1b1e17",
+      "current_sha256": "8de5bee6af2b4c66d7713a0839136687714e6b5fd53cd3cb799f6c21be1b1e17",
+      "status": "PASS"
+    },
+    {
+      "path": "backend/templates/demo.html",
+      "original_sha256": "77bb685159da5976daec564d5f31dfd5333629925427a254b625ac460985cc0d",
+      "current_sha256": "77bb685159da5976daec564d5f31dfd5333629925427a254b625ac460985cc0d",
+      "status": "PASS"
+    },
+    {
+      "path": "compose.yaml",
+      "original_sha256": "33ea2577106c336012dfa8d7fb6374d1be830f575fea64122b4592b1a0c351ca",
+      "current_sha256": "33ea2577106c336012dfa8d7fb6374d1be830f575fea64122b4592b1a0c351ca",
+      "status": "PASS"
+    },
+    {
+      "path": "frontend/public-site/package-lock.json",
+      "original_sha256": "27a22b6b9ee65c766a0f2844469cbd927803e6d4337a9b1f3fc5ca6e16cd7312",
+      "current_sha256": "27a22b6b9ee65c766a0f2844469cbd927803e6d4337a9b1f3fc5ca6e16cd7312",
+      "status": "PASS"
+    },
+    {
+      "path": "infrastructure/postgres/init.sh",
+      "original_sha256": "6de61714c300190d51d8c3c7c57bdf4848d39f9e4cf5b95da7a473452d9236e9",
+      "current_sha256": "6de61714c300190d51d8c3c7c57bdf4848d39f9e4cf5b95da7a473452d9236e9",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/backup.json",
+      "original_sha256": "97c697e770427aaa12a3a29c58103a25cf08f5a22ee54d958e3f06f941bcec8a",
+      "current_sha256": "97c697e770427aaa12a3a29c58103a25cf08f5a22ee54d958e3f06f941bcec8a",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/checks.json",
+      "original_sha256": "bdc8c434da587b4c51ab162e0131db3b00de91112a48e83dba689f9d2a80ffa3",
+      "current_sha256": "bdc8c434da587b4c51ab162e0131db3b00de91112a48e83dba689f9d2a80ffa3",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/containers.json",
+      "original_sha256": "c0c1cb57f4c8d74cdf8997c18d3eebb200482e92b7ca818973a404d0d2af4ab7",
+      "current_sha256": "c0c1cb57f4c8d74cdf8997c18d3eebb200482e92b7ca818973a404d0d2af4ab7",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/coverage.json",
+      "original_sha256": "b1ce40c1d345e67ca7dbb02647149993c04d127cd94aff2e5ca8d447460e4d70",
+      "current_sha256": "b1ce40c1d345e67ca7dbb02647149993c04d127cd94aff2e5ca8d447460e4d70",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/coverage.xml",
+      "original_sha256": "1c3c2082299fc53ec330ce72d04563dd125e8ddf47fd0109b90c8181e9683d27",
+      "current_sha256": "1c3c2082299fc53ec330ce72d04563dd125e8ddf47fd0109b90c8181e9683d27",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/environment.json",
+      "original_sha256": "bb78d26c371b8d47fe76806e8ed5c6e4ac6b6378c45b0e3172744254de128675",
+      "current_sha256": "bb78d26c371b8d47fe76806e8ed5c6e4ac6b6378c45b0e3172744254de128675",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/npm-audit.json",
+      "original_sha256": "b07ec9ae2f1afaad55e9507caf051173bfaae615ba490bfb8815674c3e80559a",
+      "current_sha256": "b07ec9ae2f1afaad55e9507caf051173bfaae615ba490bfb8815674c3e80559a",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/playwright.json",
+      "original_sha256": "33b52570dbc340db69fb73b780510c55f458a51342f9367271c391ad9cb45427",
+      "current_sha256": "33b52570dbc340db69fb73b780510c55f458a51342f9367271c391ad9cb45427",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/public-desktop.png",
+      "original_sha256": "d8eb1c078eca5fb8a0ab6352262572f9e2228a24067faa8d0b2a34af89854c57",
+      "current_sha256": "d8eb1c078eca5fb8a0ab6352262572f9e2228a24067faa8d0b2a34af89854c57",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/pytest.xml",
+      "original_sha256": "d0be25d235357c04cdc869fe74d2a4c450db46fbd23080dbd7c97a00263a28b3",
+      "current_sha256": "d0be25d235357c04cdc869fe74d2a4c450db46fbd23080dbd7c97a00263a28b3",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/python-audit.json",
+      "original_sha256": "74cc0b13b94fef36aef70ae347bc51bf41f9008c3b1dbc2a41526b5898be99bf",
+      "current_sha256": "74cc0b13b94fef36aef70ae347bc51bf41f9008c3b1dbc2a41526b5898be99bf",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/reconstruction.json",
+      "original_sha256": "943800c00a0c9ea5d205ed0a7e54454b7d3d44447aad247187214b10e5bfd238",
+      "current_sha256": "943800c00a0c9ea5d205ed0a7e54454b7d3d44447aad247187214b10e5bfd238",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/validations.json",
+      "original_sha256": "14fc066e1eda6e14dc37e37034281e85ae93c9008d05a4da9660978bc61c24be",
+      "current_sha256": "14fc066e1eda6e14dc37e37034281e85ae93c9008d05a4da9660978bc61c24be",
+      "status": "PASS"
+    },
+    {
+      "path": "results-F0.0-F0.1.md",
+      "original_sha256": "0853bf94cc43c2b96314b2c85000f2f7c1de18a0cf60668a3fddacfcc823efd9",
+      "current_sha256": "0853bf94cc43c2b96314b2c85000f2f7c1de18a0cf60668a3fddacfcc823efd9",
+      "status": "PASS"
+    },
+    {
+      "path": "scripts/compose.py",
+      "original_sha256": "b8ec44ead59e5006919c782708d9d719fada6f6f247894c726c0095505a9a5aa",
+      "current_sha256": "b8ec44ead59e5006919c782708d9d719fada6f6f247894c726c0095505a9a5aa",
+      "status": "PASS"
+    },
+    {
+      "path": "scripts/grant_runtime.py",
+      "original_sha256": "3eca5399be2f5249d944ad2f98d40c739f9888576e6e52ebb0e86f7adc830b8c",
+      "current_sha256": "3eca5399be2f5249d944ad2f98d40c739f9888576e6e52ebb0e86f7adc830b8c",
+      "status": "PASS"
+    },
+    {
+      "path": "scripts/init_env.py",
+      "original_sha256": "7d79c73fa9dff341fd2fc515d62e54f43c355c5103bc355081c38f8adf750fc0",
+      "current_sha256": "7d79c73fa9dff341fd2fc515d62e54f43c355c5103bc355081c38f8adf750fc0",
+      "status": "PASS"
+    },
+    {
+      "path": "tests/test_configuration.py",
+      "original_sha256": "9d4d3db83b064678597d05b39f23aa646c7d969ac50c98b7fd5dc84c9423dd46",
+      "current_sha256": "9d4d3db83b064678597d05b39f23aa646c7d969ac50c98b7fd5dc84c9423dd46",
+      "status": "PASS"
+    },
+    {
+      "path": "tests/test_foundation.py",
+      "original_sha256": "8681e2beb7a863be36e77c05383d0b3faf577f528b5b50db142cb7ed0ac67f0f",
+      "current_sha256": "8681e2beb7a863be36e77c05383d0b3faf577f528b5b50db142cb7ed0ac67f0f",
+      "status": "PASS"
+    },
+    {
+      "path": "tests/test_operations.py",
+      "original_sha256": "c7fd0821b2add8250449565716870a4c8e91e9ac939ca6da39b70f32313b8c7f",
+      "current_sha256": "c7fd0821b2add8250449565716870a4c8e91e9ac939ca6da39b70f32313b8c7f",
+      "status": "PASS"
+    },
+    {
+      "path": "uv.lock",
+      "original_sha256": "7878b7672bb817369f8a6f6e7d6db5b2012fe186825acda4173df5270723e030",
+      "current_sha256": "7878b7672bb817369f8a6f6e7d6db5b2012fe186825acda4173df5270723e030",
+      "status": "PASS"
+    },
+    {
+      "path": "reports/file-manifest.json",
+      "original_sha256": "0bcd00b7bdb44b6ad664d04460a541ca9c24b9e10fdadcc26aa961c92fbece01",
+      "current_sha256": "0bcd00b7bdb44b6ad664d04460a541ca9c24b9e10fdadcc26aa961c92fbece01",
+      "status": "PASS"
+    }
+  ],
+  "lockfiles": [
+    {
+      "path": "frontend/public-site/package-lock.json",
+      "original_sha256": "27a22b6b9ee65c766a0f2844469cbd927803e6d4337a9b1f3fc5ca6e16cd7312",
+      "current_sha256": "27a22b6b9ee65c766a0f2844469cbd927803e6d4337a9b1f3fc5ca6e16cd7312",
+      "status": "PASS"
+    },
+    {
+      "path": "uv.lock",
+      "original_sha256": "7878b7672bb817369f8a6f6e7d6db5b2012fe186825acda4173df5270723e030",
+      "current_sha256": "7878b7672bb817369f8a6f6e7d6db5b2012fe186825acda4173df5270723e030",
+      "status": "PASS"
+    }
+  ]
+}

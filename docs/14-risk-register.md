@@ -31,3 +31,26 @@ P/I: probabilidad/impacto A=alta, M=media, B=baja. Responsables propuestos, aún
 | R25 | Formateador alcanza caché de terceros | M/M | Excluir caches explícitamente y reconstruir entorno limpio | Desarrollo | F0.1 | Corregido; uv reinstalado desde caché nueva | Nuevas rutas de artefactos |
 
 Revisar riesgos en cada fase; no cerrar por un documento aprobado. Registrar responsable real, fecha, prueba y riesgo aceptado cuando se ratifiquen.
+
+## Actualización F0.2 — 2026-12-04
+
+Se conservan R01–R25. Esta actualización añade evidencia; no cierra riesgos ni cambia retrospectivamente el informe anterior.
+
+| ID | Evidencia o cambio | Estado residual |
+|---|---|---|
+| R01 | Build PUBLICATION rechaza 11 requisitos pendientes; DEMO sin captura ni recursos remotos | Abierto: flags no autentican aprobación; revisión institucional requerida |
+| R06 | DEC-010 ratificada condicionada; ningún otro proyecto inspeccionado ni integrado | Abierto: integración futura pendiente |
+| R07 | Commit histórico, etiqueta anotada y manifiesto; 15 informes/evidencias históricos idénticos | Parcial: Git local sigue en un solo host, sin respaldo externo autorizado |
+| R10 | DEC-007/008 aprobadas documentalmente; cuatro eventos y snapshot explícitos | Abierto: implementación y semántica de estadísticas futuras |
+| R14 | 21 Playwright aprobados; axe cuatro rutas y detalle; seis revisiones humanas NOT RUN | Parcial: NVDA, zoom humano y táctil real pendientes; no conformidad completa |
+| R15 | Build/HTTP/404 en Podman y Compose sintáctico aprobados | Abierto: Docker sin daemon y canal Windows predeterminado no operativo |
+| R16 | Build Astro Windows y contenedor Linux aprobado | Parcial: Ubuntu independiente NOT RUN |
+| R17 | Escaneo de archivos versionables y dist contra secretos locales; ignores y contenedor sin .env | Parcial: no garantiza detectar secretos futuros desconocidos |
+| R20 | Dos nuevas restauraciones aisladas con conteos/digests; origen intacto; cinco dumps conservados | Parcial: cifrado, offsite, RPO/RTO y custodia siguen pendientes |
+| R23 | Sin dependencias nuevas; lockfiles idénticos; pip-audit y npm audit sin vulnerabilidades reportadas | Parcial: no equivale a escaneo de bases OCI ni ausencia absoluta de vulnerabilidades |
+| R24 | F0.2 terminada para revisión; no F1.1, no remoto ni publicación | Abierto: siguiente fase requiere autorización |
+| R25 | Cachés anidadas excluidas de análisis/contexto de contenedores; no edición de dependencias | Mitigación mantenida; supervisar nuevas rutas |
+| R26 | Identidad o contacto provisional confundido con información oficial; M/A; UX/contenido institucional | Abierto: aviso DEMO, recursos etiquetados, contacto sin enlaces falsos y gate; faltan activos/aprobaciones de CMC |
+| R27 | Acumulación de dumps/bases sintéticos y pérdida de control de retención; M/M; DevOps/responsable | Abierto: inventario y política preliminar, sin limpieza; requiere custodia/plazos y autorización específica |
+
+R26 se refiere a veracidad/identidad pública, diferente de confidencialidad R01; R27 se refiere a conservación excesiva/clasificación, diferente de restaurabilidad R20. No se duplican como riesgos nuevos las limitaciones de accesibilidad, motores o backups.

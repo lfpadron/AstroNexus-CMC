@@ -1,0 +1,21 @@
+{
+  "timestamp": "2026-12-04T23:44:24.389755+00:00",
+  "type": "assistant visual inspection of Playwright captures, not human accessibility review",
+  "inspected": [
+    "home-laptop.png",
+    "home-mobile-small.png",
+    "home-desktop.png",
+    "home-mobile.png",
+    "home-tablet.png",
+    "access-mobile.png",
+    "privacy-desktop.png",
+    "not-found.png",
+    "home-zoom-200.png"
+  ],
+  "observations": [
+    "Jerarquía y accesos claros, alineación y espaciado consistentes; recursos pendientes inequívocos.",
+    "No recortes ni solapamientos observados en las capturas ordinarias.",
+    "Fuente 200% más viewport 320 CSS px divide algunas palabras y aumenta mucho la altura; no se ocultan controles. Comodidad y zoom real requieren revisión humana."
+  ],
+  "human_review_status": "NOT RUN"
+}

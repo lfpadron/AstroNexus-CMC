@@ -24,5 +24,8 @@ DEC-007–011 se ratifican como línea base funcional por autorización explíci
 | ADR-002 | UUID de identidad, sin superusuarios ni roles operativos ahora | Evitar acoplar identidad a correo o privilegio |
 | ADR-003 | Auditoría con listas cerradas y trigger PostgreSQL | Cubrir ORM/bulk/SQL sin prometer custodia privilegiada |
 | ADR-004 | uv/npm y proveedor Compose local en Windows | Reproducibilidad, fallo constatado del canal Docker/Podman |
+| ADR-005 | Portal estático, configuración única y validación DEMO/PUBLICATION | Recursos oficiales pendientes, sin dependencias de negocio; pruebas de configuración y Playwright |
+
+La retención de artefactos sintéticos propuesta en `24-test-artifact-retention.md` no resuelve la retención documental institucional pendiente ni autoriza eliminar datos.
 
 Detalles pendientes adicionales: hora exacta del cierre y carrera con respuesta; estados cancelables y actores; audiencias heredadas/dinámicas; retención; aprobación por categoría concreta; responsable legal y operacional; RPO/RTO; activos oficiales. No se inventan decisiones institucionales.

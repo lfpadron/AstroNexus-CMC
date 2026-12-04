@@ -1,0 +1,19 @@
+{
+  "name": "django-migrate-check",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "backend/manage.py",
+    "migrate",
+    "--check",
+    "--settings=config.settings.migration"
+  ],
+  "cwd": ".",
+  "timestamp": "2026-12-04T23:40:51.317975+00:00",
+  "exit_code": 0,
+  "expected_exit_code": 0,
+  "status": "PASS",
+  "stdout": "",
+  "stderr": ""
+}
