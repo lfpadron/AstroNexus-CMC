@@ -1,0 +1,9 @@
+{
+  "name": "Capital Medical Center",
+  "productName": "AstroNexus CMC",
+  "developer": "Astrogato Labs",
+  "locale": "es-MX",
+  "timeZone": "America/Mexico_City",
+  "brandStatus": "Identidad provisional · sin logotipo oficial",
+  "privatePortalUrl": "http://127.0.0.1:8000/"
+}

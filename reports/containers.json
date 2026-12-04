@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "before": "2|943042df-ded1-468e-bcd7-78970eba55ff|dcf986b5-5918-493f-b613-ce7e6322c7f9",
+  "after": "2|943042df-ded1-468e-bcd7-78970eba55ff|dcf986b5-5918-493f-b613-ce7e6322c7f9",
+  "containers_after_down": "",
+  "persistent_volume": "astronexus-cmc_postgres-data",
+  "health": [
+    "astronexus-cmc_db_1 Up 14 seconds (healthy)",
+    "astronexus-cmc_public_1 Up 13 seconds (healthy)",
+    "astronexus-cmc_backend_1 Up 12 seconds (healthy)"
+  ],
+  "http": {
+    "http://127.0.0.1:8000/": 200,
+    "http://127.0.0.1:8000/api/v1/health/live/": 200,
+    "http://127.0.0.1:8000/api/v1/health/ready/": 200,
+    "http://127.0.0.1:4321/": 200
+  },
+  "security": [
+    "astronexus-cmc_backend_1 user=10001:10001 privileged=false readonly=true",
+    "astronexus-cmc_public_1 user=10001:10001 privileged=false readonly=true",
+    "astronexus-cmc_db_1 user= privileged=false readonly=false"
+  ],
+  "ports": [
+    "astronexus-cmc_db_1 127.0.0.1:55432->5432/tcp",
+    "astronexus-cmc_public_1 127.0.0.1:4321->4321/tcp",
+    "astronexus-cmc_backend_1 127.0.0.1:8000->8000/tcp"
+  ],
+  "final_state": "stopped_by_compose_down_volume_preserved",
+  "final_containers": [],
+  "postgres_process_user": "postgres",
+  "retained_restore_databases": [
+    "restore_check_876c7054f05249c880af3ab9529e455e",
+    "restore_check_acc779e6feca498e94dfe4bf9dc58f9f",
+    "restore_check_c5b1e7a4e57c4b5494aa3268b52010b9"
+  ],
+  "retained_dump_count": 3
+}

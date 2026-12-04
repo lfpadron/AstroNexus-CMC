@@ -1,0 +1,23 @@
+{
+  "host": "Windows",
+  "python": "3.14.3",
+  "date": "2026-12-04",
+  "timezone": "America/Mexico_City",
+  "versions": {
+    "uv": "uv 0.11.15 (3cffe97c2 2026-05-18 x86_64-pc-windows-msvc)",
+    "node": "v24.14.0",
+    "npm": "11.9.0",
+    "podman": "podman version 6.1.4",
+    "docker_compose": "Docker Compose version v2.40.3-desktop.1",
+    "postgres": "postgres (PostgreSQL) 17.12 (Debian 17.12-1.pgdg12+1)",
+    "Django": "5.2.20",
+    "djangorestframework": "3.18.3",
+    "psycopg": "3.3.9",
+    "ruff": "0.17.6",
+    "mypy": "2.4.1",
+    "pytest": "9.2.0",
+    "pytest-django": "4.14.0",
+    "pytest-cov": "7.1.0",
+    "podman-compose": "1.6.0"
+  }
+}

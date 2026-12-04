@@ -1,0 +1,16 @@
+# Auditoría mínima inspirada en AstroTrace
+
+Implementación original; no se asume biblioteca reutilizable ni se copia otro proyecto. `record_event()` inserta `AuditEvent`: UUID, timestamp UTC del servidor PostgreSQL, evento registrado, actor/institución opcionales, tipo y UUID de entidad, correlación UUID y canal. No tiene endpoint de lectura/escritura público.
+
+Metadatos: objeto de máximo 512 bytes en DB, únicamente `outcome` (`success/failure/denied`) y `reason_code` (`baseline/policy/validation`). Eventos permitidos: `foundation.checked`, `security.access_denied`, `identity.created`; los nombres reservados no implican emisión automática de flujos futuros. Canales web/api/system. Tipos system/user. Extender listas requiere migración/revisión y pruebas.
+
+Se rechaza texto libre para impedir contraseñas, tokens, cookies, secretos, contenido clínico, documentos y datos personales innecesarios. Validación en modelo y trigger de inserción: `bulk_create` no debe saltarla. Correlación HTTP generada por servidor y restablecida al terminar, incluso con excepción; encabezados de cliente no controlan logs.
+
+## Garantías reales
+
+- Modelo bloquea cambios/borrado de instancia; trigger PostgreSQL impide UPDATE, DELETE y TRUNCATE, incluyendo consultas masivas.
+- Rol operativo recibe SELECT/INSERT en auditoría, sin UPDATE/DELETE/DDL; migrador separado. Trigger fija timestamp de servidor, no del cliente.
+- Propietario de tabla puede deshabilitar triggers; superusuario/operador de disco puede alterar datos o copias. No hay firma, blockchain, encadenamiento, WORM ni verificación criptográfica de custodia. La migración de protección es deliberadamente irreversible; no se retira para pruebas.
+- UUID históricos sin FK conservan referencia pero no verifican existencia institucional por sí mismos; F1 deberá hacerlo al emitir eventos de negocio.
+
+Auditoría de negocio preserva operaciones de dominio. Eventos de seguridad registran denegaciones relevantes con clasificación mínima. Logs técnicos JSON contienen solo timestamp, nivel, logger, estado y correlación, sin mensajes/excepciones/request; sacrifican detalle diagnóstico para evitar filtraciones en esta base. Retención y acceso operativo a los tres canales deberán aprobarse antes de operación real.

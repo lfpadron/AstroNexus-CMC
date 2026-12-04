@@ -1,0 +1,71 @@
+name: astronexus-cmc
+services:
+  db:
+    image: docker.io/library/postgres:17.12-bookworm
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Run scripts/init_env.py}
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+      DATABASE_NAME: ${DATABASE_NAME:-astronexus_cmc}
+      DATABASE_USER: ${DATABASE_USER:-astronexus_app}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD:?Required}
+      DATABASE_MIGRATION_USER: ${DATABASE_MIGRATION_USER:-astronexus_owner}
+      DATABASE_MIGRATION_PASSWORD: ${DATABASE_MIGRATION_PASSWORD:?Required}
+    ports: ["127.0.0.1:${DATABASE_PORT:-55432}:5432"]
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./infrastructure/postgres/init.sh:/docker-entrypoint-initdb.d/10-astronexus.sh:ro
+    networks: [database]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d postgres"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    security_opt: ["no-new-privileges:true"]
+  backend:
+    image: localhost/astronexus-cmc_backend:0.1
+    build:
+      context: .
+      dockerfile: infrastructure/containers/backend.Containerfile
+    environment:
+      DJANGO_SETTINGS_MODULE: config.settings.development
+      DJANGO_SECRET_KEY: ${DJANGO_SECRET_KEY:?Required}
+      DJANGO_ALLOWED_HOSTS: localhost,127.0.0.1,backend
+      DATABASE_NAME: ${DATABASE_NAME:-astronexus_cmc}
+      DATABASE_USER: ${DATABASE_USER:-astronexus_app}
+      DATABASE_PASSWORD: ${DATABASE_PASSWORD:?Required}
+      DATABASE_HOST: db
+      DATABASE_PORT: "5432"
+    ports: ["127.0.0.1:${BACKEND_PORT:-8000}:8000"]
+    depends_on:
+      db: {condition: service_healthy}
+    networks: [database, web]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/v1/health/ready/', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  public:
+    image: localhost/astronexus-cmc_public:0.1
+    build:
+      context: .
+      dockerfile: infrastructure/containers/public.Containerfile
+    ports: ["127.0.0.1:${PUBLIC_PORT:-4321}:4321"]
+    networks: [web]
+    read_only: true
+    tmpfs: [/tmp]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:4321/', timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+volumes:
+  postgres-data:
+networks:
+  database: {internal: true}
+  web: {internal: true}

@@ -1,0 +1,15 @@
+.git
+.venv
+.env*
+.cache
+**/node_modules
+**/__pycache__
+**/.astro
+**/dist
+**/test-results
+reports
+backups
+.mypy_cache
+.pytest_cache
+.ruff_cache
+.coverage

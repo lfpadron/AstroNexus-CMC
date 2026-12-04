@@ -1,0 +1,34 @@
+# Modelo conceptual
+
+Solo `User` y `AuditEvent` tienen migraciones en F0.1. El diagrama restante define contratos de evolución, no tablas existentes.
+
+```mermaid
+erDiagram
+  Institution ||--o{ Campus : contains
+  Campus ||--o{ Building : contains
+  Building ||--o{ Floor : contains
+  Floor ||--o{ Office : contains
+  User ||--o{ InstitutionMembership : belongs
+  Institution ||--o{ InstitutionMembership : scopes
+  User ||--o{ Contact : owns
+  User ||--o{ OfficeAssignment : occupies
+  Office ||--o{ OfficeAssignment : receives
+  Office ||--o{ OfficeOwnership : owned
+  User o|--o{ OfficeOwnership : individual_owner
+  LegalEntity o|--o{ OfficeOwnership : corporate_owner
+  LegalEntity ||--o{ LegalEntityRepresentation : represented
+  User ||--o{ LegalEntityRepresentation : representative
+  Institution ||--o{ Ticket : scopes
+  User ||--o{ Ticket : requests
+  Ticket ||--o{ TicketEvent : records
+  Document ||--|{ DocumentVersion : versions
+  DocumentVersion ||--o{ ReadingEvent : records
+  User ||--o{ ReadingEvent : performs
+  DocumentVersion ||--o{ CalendarEvent : originates
+```
+
+Las relaciones temporales usarán `valid_from` incluido y `valid_to` excluido; `NULL` significa vigente sin fin definido. No borrar historial al cerrar relaciones. `OfficeOwnership` requiere exactamente uno entre propietario físico/jurídico; representación sujeta a DEC-009.
+
+Entidades de negocio con UUID, timestamps UTC y pertenencia institucional explícita. Folios y nombres visibles son mutables y no son claves de integración. `User.email` único sin distinguir mayúsculas; el UUID permanece al cambiarlo. Nombre, apellidos, teléfono y perfiles se incorporarán en F1.2 con reglas de completitud antes de activar cuentas operativas.
+
+Actor y entidad en auditoría son referencias UUID históricas, sin borrado en cascada. No existe FK institucional todavía porque el catálogo se implementará en F1.1; deberá validarse en los servicios al existir.

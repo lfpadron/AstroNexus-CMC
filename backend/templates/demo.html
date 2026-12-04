@@ -1,0 +1,10 @@
+{% load i18n static %}
+<!doctype html>
+<html lang="es-MX">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% translate "Demostración técnica" %} · AstroNexus CMC</title><link rel="stylesheet" href="{% static 'foundation.css' %}"></head>
+<body>
+<a class="skip-link" href="#main">{% translate "Saltar al contenido" %}</a>
+<header><p>AstroNexus CMC</p><p>{{ institution_name }}</p></header>
+<main id="main" tabindex="-1"><p>{% translate "Fundamentos F0.1" %}</p><h1>{% translate "Demostración técnica del portal privado" %}</h1><p>{% translate "Esta página no contiene datos personales ni permite iniciar sesión. Las funciones operativas se incorporarán en fases posteriores." %}</p><a href="{% url 'v1:live' %}">{% translate "Consultar disponibilidad técnica" %}</a></main>
+<footer>Astrogato Labs · {% translate "Entorno local de demostración" %}</footer>
+</body></html>

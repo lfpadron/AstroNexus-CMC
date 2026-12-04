@@ -1,0 +1,8 @@
+:root { color-scheme: light; font-family: system-ui, sans-serif; color: #173247; background: #f4f7fa; }
+body { max-width: 60rem; margin: auto; padding: 1.5rem; font-size: 1rem; line-height: 1.65; overflow-wrap: anywhere; }
+main { padding-block: 3rem; }
+a { color: #164e78; display: inline-block; min-height: 44px; padding: .35rem; }
+:focus-visible { outline: 3px solid #8b3d00; outline-offset: 4px; }
+.skip-link { position: absolute; top: -10rem; background: white; }
+.skip-link:focus { top: 1rem; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation: none !important; transition: none !important; } }

@@ -1,0 +1,63 @@
+[project]
+name = "astronexus-cmc"
+version = "0.1.0"
+description = "Fundamentos locales de AstroNexus CMC — Astrogato Labs"
+requires-python = ">=3.14,<3.15"
+dependencies = [
+  "django>=5.2.8,<5.3",
+  "djangorestframework>=3.17,<3.19",
+  "psycopg[binary]>=3.2.10,<4",
+  "python-dotenv>=1.1,<2",
+  "tzdata>=2025.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14",
+    "mypy>=1.19",
+    "django-stubs>=5.2,<5.3",
+    "djangorestframework-stubs>=3.16",
+    "pip-audit>=2.9",
+    "podman-compose>=1.6.0",
+]
+test = ["pytest>=9", "pytest-django>=4.11", "pytest-cov>=7"]
+
+[tool.uv]
+package = false
+default-groups = ["dev", "test"]
+
+[tool.pytest.ini_options]
+DJANGO_SETTINGS_MODULE = "config.settings.test"
+pythonpath = ["backend", "."]
+testpaths = ["tests"]
+addopts = "--strict-markers --cov --cov-report=term-missing --cov-report=xml:reports/coverage.xml --cov-report=json:reports/coverage.json --cov-fail-under=90 --junitxml=reports/pytest.xml"
+markers = ["integration: requires real PostgreSQL"]
+
+[tool.coverage.run]
+source = ["backend/apps", "backend/config", "scripts"]
+omit = [
+    "*/migrations/*", "*/apps.py", "*/__init__.py",
+    "*/config/settings/base.py", "*/config/settings/development.py",
+    "*/config/settings/migration.py", "*/config/urls.py", "*/config/wsgi.py",
+]
+
+[tool.coverage.report]
+exclude_also = ["if __name__ == .__main__.:"]
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+extend-exclude = [".cache", ".venv", "node_modules", "backend/apps/*/migrations"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.14"
+mypy_path = "backend"
+plugins = ["mypy_django_plugin.main", "mypy_drf_plugin.main"]
+strict = true
+exclude = ["^backend/apps/.*/migrations/", "^\\.cache/", "^\\.venv/", "node_modules/"]
+
+[tool.django-stubs]
+django_settings_module = "config.settings.test"

@@ -1,0 +1,20 @@
+{
+  "python": {
+    "command": "uv sync --locked",
+    "environment": {
+      "UV_PROJECT_ENVIRONMENT": ".cache/repro-venv",
+      "UV_CACHE_DIR": ".cache/uv-pristine",
+      "UV_LINK_MODE": "copy"
+    },
+    "initial_state": "absent",
+    "installed_packages": 56,
+    "exit_code": 0,
+    "status": "PASS"
+  },
+  "javascript": {
+    "command": "npm --prefix frontend/public-site ci",
+    "exit_code": 0,
+    "status": "PASS",
+    "audit_evidence": "reports/npm-audit.json"
+  }
+}

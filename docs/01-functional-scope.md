@@ -1,0 +1,21 @@
+# Alcance funcional aprobado
+
+| Módulo | Alcance del proyecto | Estado F0.1 | Documento |
+|---|---|---|---|
+| M00 Fundamentos | Arquitectura, configuración, seguridad, auditoría, infraestructura, pruebas y recuperación | Implementado; validación en informe | 02, 11, 13, 19–21 |
+| M01 Portal público | Astro, identidad CMC, logotipo y fotos autorizadas, información institucional, dirección, contacto, «Médicos y propietarios», acceso administrativo, privacidad | Solo demo técnica; home definitivo F0.2 | 02, 18 |
+| M02 Identidad | Invitación, contactos, roles, perfiles, recuperación, MFA administrativo | Solo usuario UUID/correo | 04 |
+| M03 Inmobiliario | Institución, campus, edificio, pisos, consultorios, ocupación, propiedad e importación Excel | Documentado, sin tablas | 05 |
+| M04 Tickets | Atención por áreas, evidencia, cierre, rebote, supervisión e historial | Documentado | 06 |
+| M05 Documentos | Versiones, vigencia, audiencias, historial y lectura | Documentado | 07–08 |
+| M06 Avisos y calendario | Avisos, eventos y apoyo IA con revisión humana | Documentado; sin IA invocada | 09 |
+| M07 Notificaciones | Centro basado en eventos, internas y correo; otros canales posteriores | Documentado; correo dummy | 10 |
+| M08 Tableros | Indicadores con permisos y datos de origen | Documentado | Este documento |
+| M09 PWA | Portal responsivo e instalable en Android/iOS, políticas de caché segura | Preparación conceptual | 02, 13 |
+| M10 Móvil | Flutter Android/iOS, misma REST | Preparación contractual | 12 |
+
+M01 será estático y disponible aunque el backend esté caído. No se publicará promoción médica adicional sin autorizaciones. No se dispone de logotipo/fotos oficiales, contacto ni aviso de privacidad aprobado; no se inventan.
+
+M08: tickets por estado y área; antigüedad; tiempos de atención/resolución; rebotes; cierres automáticos; consultas y confirmaciones documentales; cumplimiento por piso/consultorio. Evitar totales duplicados por múltiples vinculaciones. Identificar datos de demostración y denominadores, fecha de corte y alcance de permisos. Las métricas todavía no están implementadas.
+
+**Excluido ahora:** home final, catálogo operativo, invitaciones, roles completos, MFA, tickets, documentos y lectura, IA, calendario, notificaciones reales, directorio médico público, PWA completa, Flutter, Telegram, control de acceso, pantallas, facturación, suscripciones, SaaS comercial, necesidades/propuestas de mejora y producción. No incorporar dependencias preventivamente.

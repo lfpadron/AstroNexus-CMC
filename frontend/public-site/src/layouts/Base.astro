@@ -1,0 +1,26 @@
+---
+import institution from '../../../../institution.json';
+import { messages } from '../i18n';
+import '../styles/tokens.css';
+const t = messages['es-MX'];
+const { title } = Astro.props;
+---
+<!doctype html>
+<html lang="es-MX">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="description" content="Demostración local de los fundamentos técnicos de AstroNexus CMC." />
+    <title>{title} · {institution.productName}</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">{t.skip}</a>
+    <header class="site-header wrapper">
+      <a class="wordmark" href="/" aria-label="AstroNexus CMC, inicio">AstroNexus <span>CMC</span></a>
+      <nav aria-label="Navegación principal"><a href="#foundation">Fundamentos</a><a href="#accessibility">Accesibilidad</a></nav>
+    </header>
+    <main id="main" class="wrapper" tabindex="-1"><slot /></main>
+    <footer class="wrapper site-footer"><p>{institution.developer}</p><p>Conecta personas. Organiza espacios. Preserva la historia.</p><p>Demostración local · F0.1</p></footer>
+  </body>
+</html>

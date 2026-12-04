@@ -1,0 +1,111 @@
+[
+  {
+    "command": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "Resolved 57 packages in 2ms\nChecked 56 packages in 3ms\n"
+  },
+  {
+    "command": [
+      "uv",
+      "lock",
+      "--check"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "Resolved 57 packages in 1ms\n"
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "All checks passed!\n"
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "60 files already formatted\n"
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "."
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "Success: no issues found in 32 source files\n"
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "System check identified no issues (0 silenced).\n"
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "No changes detected\n"
+  },
+  {
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check",
+      "--deploy",
+      "--settings=config.settings.production",
+      "--fail-level",
+      "WARNING"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": "System check identified no issues (0 silenced).\n"
+  },
+  {
+    "command": [
+      "docker",
+      "compose",
+      "config",
+      "--quiet"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "output": ""
+  }
+]

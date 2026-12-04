@@ -1,0 +1,22 @@
+# Respaldo y recuperación
+
+Procedimiento local mínimo, exclusivamente datos sintéticos. No es plan productivo completo. Titularidad futura institucional; RPO/RTO y retención pendientes de aprobación. Propuesta inicial a evaluar: RPO 24h y RTO 4h, no compromiso validado.
+
+1. Levantar DB, aplicar migraciones y grants según README.
+2. Insertar evento sintético `foundation.checked` con `outcome=success`, sin datos personales. Las pruebas de operación lo hacen de forma controlada.
+3. Seleccionar proveedor por proceso y ejecutar:
+
+```powershell
+$env:PODMAN_COMPOSE_PROVIDER = Join-Path $PWD '.venv/Scripts/podman-compose.exe'
+uv run python scripts/backup_restore.py --engine podman
+```
+
+Docker equivalente: `uv run python scripts/backup_restore.py --engine docker` con motor Docker y su servicio DB inicializado. No probado implica pendiente.
+
+El script toma snapshot de conteos y SHA-256 de filas ordenadas por tabla, hace `pg_dump -Fc`, guarda en `backups/` ignorado, crea DB nueva `restore_check_<uuid>`, restaura con `pg_restore --exit-on-error --no-owner --no-privileges`, compara tablas contra el origen antes y después. Falla si no hay evento sintético o difieren datos. Nunca acepta nombre de destino del usuario ni restaura sobre el origen; no borra DB ni volúmenes.
+
+`reports/backup.json` registra hora UTC, nombres técnicos, hash del dump, conteos/digests y preservación. No contiene filas, credenciales ni datos personales. La DB restaurada y dump se conservan para revisión; limpieza requiere autorización posterior. La copia contiene datos de aplicación: restringir acceso aunque sean sintéticos aquí.
+
+La verificación exige ventana sin escrituras para comparar snapshots; con actividad concurrente puede fallar aun con dump consistente. No usar el procedimiento de comparación como promesa de backup online coordinado de múltiples recursos. Restore comprueba datos y estructura ejecutable; auditoría adicional de roles/grants, archivos S3 y secretos será necesaria para recuperación completa productiva.
+
+Antes de producción: cifrado y custodia de claves, copias offsite con acceso mínimo, retención por categoría, monitoreo de fallos, simulacros periódicos en entorno aislado y restauración de permisos. Nunca dar por mitigado R20 por la mera existencia del dump.

@@ -1,0 +1,834 @@
+{
+  "project": "AstroNexus CMC",
+  "phases": [
+    "F0.0",
+    "F0.1"
+  ],
+  "date": "2026-12-04",
+  "timezone": "America/Mexico_City",
+  "overall": "WARNING",
+  "automated_tests": {
+    "python_passed": 44,
+    "browser_passed": 4,
+    "failed": 0,
+    "skipped": 0
+  },
+  "coverage_percent": 98.02,
+  "criteria_counts": {
+    "PASS": 56,
+    "FAIL": 0,
+    "BLOCKED": 0,
+    "NOT RUN": 1,
+    "NOT APPLICABLE": 0
+  },
+  "unexecuted_effective_checks": 8,
+  "criteria": [
+    {
+      "id": "ENV-001",
+      "criterion": "Reconstrucción Python con uv",
+      "status": "PASS",
+      "validation_type": "Instalación y revisión de fuentes",
+      "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+      "evidence": [
+        "reports/checks.json",
+        "reports/reconstruction.json",
+        "reports/environment.json"
+      ],
+      "observations": "56 paquetes instalados en .cache/repro-venv inicialmente vacío; uv.lock sin modificación."
+    },
+    {
+      "id": "ENV-002",
+      "criterion": "Lockfile Python consistente",
+      "status": "PASS",
+      "validation_type": "Instalación y revisión de fuentes",
+      "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+      "evidence": [
+        "reports/checks.json",
+        "reports/reconstruction.json",
+        "reports/environment.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "ENV-003",
+      "criterion": "Reconstrucción JavaScript con npm ci",
+      "status": "PASS",
+      "validation_type": "Instalación y revisión de fuentes",
+      "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+      "evidence": [
+        "reports/checks.json",
+        "reports/reconstruction.json",
+        "reports/environment.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "ENV-004",
+      "criterion": "Fuentes sin rutas absolutas del equipo",
+      "status": "PASS",
+      "validation_type": "Instalación y revisión de fuentes",
+      "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+      "evidence": [
+        "reports/checks.json",
+        "reports/reconstruction.json",
+        "reports/environment.json"
+      ],
+      "observations": "Revisión de fuentes del proyecto: sin rutas de usuario/unidad fija; paths de reportes normalizados."
+    },
+    {
+      "id": "ENV-005",
+      "criterion": "Herramientas y versiones documentadas",
+      "status": "PASS",
+      "validation_type": "Instalación y revisión de fuentes",
+      "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+      "evidence": [
+        "reports/checks.json",
+        "reports/reconstruction.json",
+        "reports/environment.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "CTR-001",
+      "criterion": "Configuración Compose válida",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "CTR-002",
+      "criterion": "Construcción de imágenes OCI",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Build explícito Podman mediante wrapper por bug de rutas Windows en proveedor."
+    },
+    {
+      "id": "CTR-003",
+      "criterion": "Inicio de los tres servicios",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "CTR-004",
+      "criterion": "Health checks saludables",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "CTR-005",
+      "criterion": "Persistencia PostgreSQL tras down/up",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Conteo y UUID extremos de eventos iguales tras recrear contenedores; volumen conservado."
+    },
+    {
+      "id": "CTR-006",
+      "criterion": "Detención sin eliminar volumen",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "CTR-007",
+      "criterion": "Sin contenedores privilegiados",
+      "status": "PASS",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Apps UID 10001, readonly, sin capabilities; proceso PostgreSQL corre como postgres."
+    },
+    {
+      "id": "CTR-008",
+      "criterion": "Compatibilidad efectiva Docker",
+      "status": "NOT RUN",
+      "validation_type": "Integración de contenedores",
+      "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+      "evidence": [
+        "reports/containers.json",
+        "reports/checks.json"
+      ],
+      "observations": "Motor Docker ausente. Sintaxis Compose aprobada; build/run Docker explícitamente pendientes, alternativa admitida por el mandato."
+    },
+    {
+      "id": "DB-001",
+      "criterion": "Conexión real PostgreSQL",
+      "status": "PASS",
+      "validation_type": "Integración PostgreSQL",
+      "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DB-002",
+      "criterion": "Migraciones desde base vacía",
+      "status": "PASS",
+      "validation_type": "Integración PostgreSQL",
+      "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json"
+      ],
+      "observations": "Migración inicial de desarrollo y recreación de test_astronexus_cmc en cada suite; sin SQLite."
+    },
+    {
+      "id": "DB-003",
+      "criterion": "Migraciones consistentes",
+      "status": "PASS",
+      "validation_type": "Integración PostgreSQL",
+      "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DB-004",
+      "criterion": "Timestamps con zona y UTC",
+      "status": "PASS",
+      "validation_type": "Integración PostgreSQL",
+      "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DB-005",
+      "criterion": "Separación de bases desarrollo/pruebas",
+      "status": "PASS",
+      "validation_type": "Integración PostgreSQL",
+      "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json"
+      ],
+      "observations": "La prueba BAK usa además desarrollo sintético de manera explícita; restauración siempre en DB nueva."
+    },
+    {
+      "id": "SEC-001",
+      "criterion": "Sin secretos reales en fuentes distribuidas",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Comparación contra secretos .env y revisión de fuentes; sin commits/remotos. No prueba ausencia universal de secretos desconocidos."
+    },
+    {
+      "id": "SEC-002",
+      "criterion": "Producción sin DEBUG",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Check --deploy con valores sintéticos; no constituye despliegue HTTPS."
+    },
+    {
+      "id": "SEC-003",
+      "criterion": "Validación de configuración requerida",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "SEC-004",
+      "criterion": "Salud sin datos sensibles",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "SEC-005",
+      "criterion": "Sin registro público ni admin publicado",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "SEC-006",
+      "criterion": "Usuario personalizado desde migración inicial",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "SEC-007",
+      "criterion": "UUID permanente separado del correo",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "SEC-008",
+      "criterion": "Mínimo privilegio inicial",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "DenyAll y rol runtime sin superuser/createdb/createrole; auditoría sin UPDATE/DELETE."
+    },
+    {
+      "id": "SEC-009",
+      "criterion": "Auditoría de dependencias",
+      "status": "PASS",
+      "validation_type": "Pruebas automáticas y revisión",
+      "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+      "evidence": [
+        "reports/pytest.xml",
+        "reports/checks.json",
+        "reports/python-audit.json",
+        "reports/npm-audit.json"
+      ],
+      "observations": "Cero vulnerabilidades conocidas Python/npm al consultar. SO/imágenes no escaneados."
+    },
+    {
+      "id": "AUD-001",
+      "criterion": "Creación de evento",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "AUD-002",
+      "criterion": "UUID único",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "AUD-003",
+      "criterion": "Timestamp UTC del servidor",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "AUD-004",
+      "criterion": "Correlación de petición/evento",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "AUD-005",
+      "criterion": "Metadatos estructurados y limitados",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "AUD-006",
+      "criterion": "Rechazo de secretos/valores no aprobados",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Listas cerradas en aplicación y trigger, incluyendo inserción masiva."
+    },
+    {
+      "id": "AUD-007",
+      "criterion": "Protección contra cambios y eliminación",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "UPDATE/DELETE/TRUNCATE por SQL y modificaciones de instancia rechazadas; no inviolabilidad frente a propietario."
+    },
+    {
+      "id": "AUD-008",
+      "criterion": "Límites de protección documentados",
+      "status": "PASS",
+      "validation_type": "Pruebas PostgreSQL y revisión documental",
+      "command": "uv run pytest; revisión docs/11-astrotrace.md",
+      "evidence": [
+        "reports/pytest.xml",
+        "docs/11-astrotrace.md"
+      ],
+      "observations": "Revisión documental, no prueba criptográfica. Operador privilegiado puede modificar protección."
+    },
+    {
+      "id": "A11Y-001",
+      "criterion": "HTML semántico",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "A11Y-002",
+      "criterion": "Idioma es-MX",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "A11Y-003",
+      "criterion": "Navegación por teclado",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Secuencia de teclado automatizada; revisión humana integral NOT RUN."
+    },
+    {
+      "id": "A11Y-004",
+      "criterion": "Foco visible",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "A11Y-005",
+      "criterion": "Enlace para saltar contenido",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "A11Y-006",
+      "criterion": "Contraste detectable de componentes",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Axe sin violaciones detectables; todos los estados y criterio humano pendientes."
+    },
+    {
+      "id": "A11Y-007",
+      "criterion": "Reflujo a 320px y texto 200%",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Prueba combinada 320 CSS px y texto al 200%, sin desbordamiento horizontal."
+    },
+    {
+      "id": "A11Y-008",
+      "criterion": "Movimiento reducido",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Media query emulada y CSS reduce animación/transición; demo sin animación."
+    },
+    {
+      "id": "A11Y-009",
+      "criterion": "Ejecución axe-core",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "A11Y-010",
+      "criterion": "Checklist manual disponible",
+      "status": "PASS",
+      "validation_type": "Navegador automatizado; checklist documental",
+      "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+      "evidence": [
+        "reports/playwright.json",
+        "reports/public-desktop.png",
+        "docs/18-accessibility-standard.md"
+      ],
+      "observations": "Se creó checklist; no se afirma ejecución de sus seis comprobaciones humanas."
+    },
+    {
+      "id": "BAK-001",
+      "criterion": "Generación de respaldo PostgreSQL",
+      "status": "PASS",
+      "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+      "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+      "evidence": [
+        "reports/backup.json",
+        "reports/pytest.xml"
+      ],
+      "observations": "El script se ejecuta directamente como función desde la prueba; CLI equivalente documentado."
+    },
+    {
+      "id": "BAK-002",
+      "criterion": "Restauración en base aislada nueva",
+      "status": "PASS",
+      "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+      "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+      "evidence": [
+        "reports/backup.json",
+        "reports/pytest.xml"
+      ],
+      "observations": "Nombre de destino generado internamente, sin posibilidad de sobrescribir origen; copias retenidas."
+    },
+    {
+      "id": "BAK-003",
+      "criterion": "Integridad de datos sintéticos",
+      "status": "PASS",
+      "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+      "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+      "evidence": [
+        "reports/backup.json",
+        "reports/pytest.xml"
+      ],
+      "observations": "Conteos y hashes por tabla coinciden, incluye eventos sintéticos."
+    },
+    {
+      "id": "BAK-004",
+      "criterion": "Preservación del origen",
+      "status": "PASS",
+      "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+      "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+      "evidence": [
+        "reports/backup.json",
+        "reports/pytest.xml"
+      ],
+      "observations": "Snapshot original antes y después coincide; no se borran DB de restauración ni volúmenes."
+    },
+    {
+      "id": "DOC-001",
+      "criterion": "Alcance funcional M00–M10 completo",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Funciones futuras documentadas, no implementadas."
+    },
+    {
+      "id": "DOC-002",
+      "criterion": "Arquitectura y modelo conceptual",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DOC-003",
+      "criterion": "Decisiones aprobadas y propuestas separadas",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DOC-004",
+      "criterion": "Registro de riesgos con responsables/fase/residual",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "R01–R24 más R25; riesgo no cerrado solo por documentación."
+    },
+    {
+      "id": "DOC-005",
+      "criterion": "Criterios e IDs trazables",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DOC-006",
+      "criterion": "Instrucciones reproducibles",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Arranque y validaciones locales ejecutados; Docker/Ubuntu con límites explícitos."
+    },
+    {
+      "id": "DOC-007",
+      "criterion": "Roadmap con gates de aprobación",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    },
+    {
+      "id": "DOC-008",
+      "criterion": "Reglas permanentes en AGENTS.md",
+      "status": "PASS",
+      "validation_type": "Revisión documental",
+      "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+      "evidence": [
+        "docs/00-project-overview.md",
+        "docs/15-acceptance-criteria.md",
+        "docs/17-decision-register.md",
+        "AGENTS.md"
+      ],
+      "observations": "Resultado ejecutado; ver evidencia enlazada."
+    }
+  ],
+  "additional_checks": [
+    {
+      "id": "MANUAL-001",
+      "criterion": "Teclado integral humano",
+      "status": "NOT RUN",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Requiere revisión humana/dispositivo; no sustituida por axe."
+    },
+    {
+      "id": "MANUAL-002",
+      "criterion": "Lector de pantalla",
+      "status": "NOT RUN",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Requiere revisión humana/dispositivo; no sustituida por axe."
+    },
+    {
+      "id": "MANUAL-003",
+      "criterion": "Ampliación de texto humana",
+      "status": "NOT RUN",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Requiere revisión humana/dispositivo; no sustituida por axe."
+    },
+    {
+      "id": "MANUAL-004",
+      "criterion": "Reflujo humano",
+      "status": "NOT RUN",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Requiere revisión humana/dispositivo; no sustituida por axe."
+    },
+    {
+      "id": "MANUAL-005",
+      "criterion": "Contraste manual de estados",
+      "status": "NOT RUN",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Requiere revisión humana/dispositivo; no sustituida por axe."
+    },
+    {
+      "id": "MANUAL-006",
+      "criterion": "Interacción táctil real",
+      "status": "NOT RUN",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Requiere revisión humana/dispositivo; no sustituida por axe."
+    },
+    {
+      "id": "PORT-001",
+      "criterion": "Host Ubuntu independiente",
+      "status": "NOT RUN",
+      "validation_type": "Integración de plataforma",
+      "command": null,
+      "evidence": "docs/19-development-environment.md",
+      "observations": "Linux contenedorizado validado; host nativo no disponible."
+    },
+    {
+      "id": "MANUAL-007",
+      "criterion": "Mensajes de error en formularios",
+      "status": "NOT APPLICABLE",
+      "validation_type": "Manual",
+      "command": null,
+      "evidence": "docs/18-accessibility-standard.md",
+      "observations": "Demo sin formularios operativos."
+    }
+  ]
+}
