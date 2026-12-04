@@ -9,7 +9,7 @@
   "baseline_commit": "648c0763de993373c8483600a490fe2be39d6c72",
   "baseline_tag": "baseline-f0.1",
   "ratification_commit": "b8d3ca8e8d7a2b39c231c9bd7b4b68fee51e9d94",
-  "candidate_commit": null,
+  "candidate_commit": "0bceb5cff56ab7a8f52cc58ad7c2b4d073f6a0c0",
   "automated_tests": {
     "previous_passed": 48,
     "new_python": 5,
@@ -1720,5 +1720,6 @@
       ],
       "reason": "11 requisitos institucionales pendientes; no despliegue autorizado"
     }
-  ]
+  ],
+  "candidate_working_tree": "clean, verified before documentary close"
 }

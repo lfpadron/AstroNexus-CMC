@@ -152,7 +152,7 @@ Publicación depende de recursos, veracidad, derechos y aprobaciones de CMC, pri
 
 ## 33. Commit candidato F0.2
 
-PENDING_CANDIDATE_HASH
+0bceb5cff56ab7a8f52cc58ad7c2b4d073f6a0c0
 
 Mensaje autorizado: `feat: implement accessible institutional website for AstroNexus CMC`. El hash se registra después de crear el commit, en un cierre documental separado, evitando autorreferencia y sin reescribir historial. No se crea etiqueta baseline-f0.2 ni se publica remoto.
 

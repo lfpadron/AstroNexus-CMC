@@ -285,7 +285,7 @@
     {
       "path": "reports/F0.2/accessibility/first-attempt/institutional-HP-A11Y-004--32333--all-controls-without-traps/error-context.md",
       "change": "created",
-      "bytes": 17789
+      "bytes": 17779
     },
     {
       "path": "reports/F0.2/accessibility/first-attempt/institutional-HP-A11Y-004--32333--all-controls-without-traps/test-failed-1.png",
@@ -310,37 +310,37 @@
     {
       "path": "reports/F0.2/baseline-manifest.json",
       "change": "created",
-      "bytes": 16631
+      "bytes": 16172
     },
     {
       "path": "reports/F0.2/change-inventory.json",
       "change": "created",
-      "bytes": 12775
+      "bytes": null
     },
     {
       "path": "reports/F0.2/compose-syntax.json",
       "change": "created",
-      "bytes": 284
+      "bytes": 269
     },
     {
       "path": "reports/F0.2/dist-inspection.json",
       "change": "created",
-      "bytes": 1035
+      "bytes": 1021
     },
     {
       "path": "reports/F0.2/django-check.json",
       "change": "created",
-      "bytes": 347
+      "bytes": 331
     },
     {
       "path": "reports/F0.2/django-migrate-check.json",
       "change": "created",
-      "bytes": 369
+      "bytes": 351
     },
     {
       "path": "reports/F0.2/django-migrations.json",
       "change": "created",
-      "bytes": 367
+      "bytes": 349
     },
     {
       "path": "reports/F0.2/final-services.json",
@@ -350,7 +350,7 @@
     {
       "path": "reports/F0.2/initial-inspection.json",
       "change": "created",
-      "bytes": 19351
+      "bytes": 18792
     },
     {
       "path": "reports/F0.2/integrity-check.json",
@@ -360,7 +360,7 @@
     {
       "path": "reports/F0.2/linux-build.json",
       "change": "created",
-      "bytes": 3602
+      "bytes": 3584
     },
     {
       "path": "reports/F0.2/manual-accessibility-checklist.md",
@@ -370,12 +370,12 @@
     {
       "path": "reports/F0.2/mypy.json",
       "change": "created",
-      "bytes": 303
+      "bytes": 288
     },
     {
       "path": "reports/F0.2/npm-audit-command.json",
       "change": "created",
-      "bytes": 709
+      "bytes": 695
     },
     {
       "path": "reports/F0.2/performance.json",
@@ -390,27 +390,27 @@
     {
       "path": "reports/F0.2/publication-rejection.json",
       "change": "created",
-      "bytes": 1018
+      "bytes": 1004
     },
     {
       "path": "reports/F0.2/python-audit-command.json",
       "change": "created",
-      "bytes": 443
+      "bytes": 425
     },
     {
       "path": "reports/F0.2/python-audit.json",
       "change": "created",
-      "bytes": 3281
+      "bytes": 3280
     },
     {
       "path": "reports/F0.2/regression/backup-baseline.json",
       "change": "created",
-      "bytes": 1532
+      "bytes": 1488
     },
     {
       "path": "reports/F0.2/regression/backup.json",
       "change": "created",
-      "bytes": 1532
+      "bytes": 1488
     },
     {
       "path": "reports/F0.2/regression/baseline-desktop.png",
@@ -420,7 +420,7 @@
     {
       "path": "reports/F0.2/regression/checks-baseline.json",
       "change": "created",
-      "bytes": 1370
+      "bytes": 1294
     },
     {
       "path": "reports/F0.2/regression/coverage-baseline.json",
@@ -430,7 +430,7 @@
     {
       "path": "reports/F0.2/regression/coverage-baseline.xml",
       "change": "created",
-      "bytes": 14486
+      "bytes": 14080
     },
     {
       "path": "reports/F0.2/regression/coverage.json",
@@ -440,7 +440,7 @@
     {
       "path": "reports/F0.2/regression/coverage.xml",
       "change": "created",
-      "bytes": 15879
+      "bytes": 15435
     },
     {
       "path": "reports/F0.2/regression/playwright-baseline.json",
@@ -460,17 +460,17 @@
     {
       "path": "reports/F0.2/retention-inventory.json",
       "change": "created",
-      "bytes": 7313
+      "bytes": 7166
     },
     {
       "path": "reports/F0.2/ruff-format.json",
       "change": "created",
-      "bytes": 324
+      "bytes": 307
     },
     {
       "path": "reports/F0.2/ruff.json",
       "change": "created",
-      "bytes": 292
+      "bytes": 276
     },
     {
       "path": "reports/F0.2/screenshots/access-mobile.png",
@@ -540,12 +540,12 @@
     {
       "path": "reports/F0.2/staging-review.json",
       "change": "created",
-      "bytes": 4250
+      "bytes": 4127
     },
     {
       "path": "reports/F0.2/unit-tests-final.json",
       "change": "created",
-      "bytes": 1513
+      "bytes": 1499
     },
     {
       "path": "reports/F0.2/unit-tests.json",
@@ -555,17 +555,17 @@
     {
       "path": "reports/F0.2/uv-lock.json",
       "change": "created",
-      "bytes": 284
+      "bytes": 270
     },
     {
       "path": "reports/F0.2/uv-sync.json",
       "change": "created",
-      "bytes": 313
+      "bytes": 299
     },
     {
       "path": "reports/F0.2/validations.json",
       "change": "created",
-      "bytes": 75855
+      "bytes": 75965
     },
     {
       "path": "reports/F0.2/visual-review.json",
@@ -580,7 +580,7 @@
     {
       "path": "results-F0.2.md",
       "change": "created",
-      "bytes": 19006
+      "bytes": 19200
     },
     {
       "path": "scripts/backup_restore.py",
@@ -591,7 +591,13 @@
       "path": "tests/test_static_server.py",
       "change": "created",
       "bytes": 2393
+    },
+    {
+      "path": "reports/F0.2/candidate-review.json",
+      "change": "created",
+      "bytes": 5504
     }
   ],
-  "note": "Final exact change list can be reproduced with git diff --name-status baseline-f0.1 HEAD; report metadata sizes change during documentary close."
+  "note": "Final exact change list can be reproduced with git diff --name-status baseline-f0.1 HEAD; report metadata sizes change during documentary close.",
+  "candidate_commit": "0bceb5cff56ab7a8f52cc58ad7c2b4d073f6a0c0"
 }
