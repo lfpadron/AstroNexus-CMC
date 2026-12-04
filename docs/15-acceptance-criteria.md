@@ -34,11 +34,11 @@ Estados de ejecución: PASS, FAIL, BLOCKED, NOT RUN, NOT APPLICABLE. El informe 
 | IDN-002 Máximo tres admins/MFA | M02/F1.2 | cuatro altas concurrentes, reactivación, recuperación, bypass MFA | Aprobado |
 | IDN-003 Contactos/perfiles múltiples | M02/F1.2 | quinto adicional rechazado, flags de aviso, médico/no médico/admin | Aprobado |
 | REA-001 Jerarquía/inactividad efectiva | M03/F1.1 | desactivar/reactivar ancestro sin alterar hijos, impedir asignación | Aprobado |
-| REA-002 Importación/relaciones temporales | M03/F1.1–1.3 | errores por fila, duplicados, replay lote, solapamiento | DEC-009/010 parcial |
+| REA-002 Importación/relaciones temporales | M03/F1.1–1.3 | errores por fila, duplicados, replay lote, solapamiento; varios representantes con cuentas personales y atribución individual | DEC-009 aprobada; DEC-010 aprobada condicionada a integración validada/autorizada |
 | TKT-001 Transiciones y permisos | M04/F2 | cada arco y actor denegado; representación | Aprobado |
 | TKT-002 Cinco días/rebote/concurrencia | M04/F2 | límites zona, job concurrente, idempotencia, nuevo ciclo | DEC-005; detalle hora pendiente |
-| DOCU-001 Inmutabilidad/audiencias | M05/F3 | reemplazo rechazado, histórico BOLA, finanzas sin bypass | DEC-003/006/011 |
-| READ-001 Lectura por versión | M05/F3 | nueva versión, multi-consultorio, deduplicación, evidencia | DEC-007/008 |
+| DOCU-001 Inmutabilidad/audiencias | M05/F3 | reemplazo rechazado, histórico BOLA, finanzas sin bypass; revocados fuera de vista ordinaria, excepciones autorizadas | DEC-003/006/011 aprobadas |
+| READ-001 Lectura por versión | M05/F3 | cuatro eventos diferenciados; versión nueva sin herencia; snapshot de todos los consultorios sin selección obligatoria; deduplicación de personas | DEC-007/008 aprobadas |
 | CAL-001 IA con revisión | M06/F4 | fecha ausente, ambigüedad, caída IA, injection, audiencia | Aprobado |
 | NTF-001 Notificación autorizada | M07/F5 | revocación entre enqueue/send, destinatario incorrecto, replay | Aprobado |
 | KPI-001 Indicadores autorizados | M08/F5 | denominador, permisos y datos demo separados | Aprobado |

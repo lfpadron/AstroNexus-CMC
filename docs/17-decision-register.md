@@ -8,13 +8,13 @@
 | DEC-004 | Administración/comité supervisan globalmente mediante permisos específicos | Aprobado |
 | DEC-005 | Cierre automático tras cinco días naturales | Aprobado |
 | DEC-006 | Aprobación documental configurable por categoría | Aprobado |
-| DEC-007 | Diferenciar consulta y confirmación explícita de lectura | Propuesto, pendiente ratificación |
-| DEC-008 | Registrar todas las vinculaciones vigentes al momento de lectura | Propuesto, pendiente ratificación |
-| DEC-009 | Una o varias personas físicas representan persona moral | Propuesto, pendiente ratificación |
-| DEC-010 | AstroNexus como catálogo inmobiliario maestro futuro | Propuesto, pendiente ratificación/comparación |
-| DEC-011 | Revocados sin sustitución fuera de vista ordinaria, histórico autorizado | Propuesto, pendiente ratificación |
+| DEC-007 | Distinguir visualización de avisos, consulta, descarga y confirmación explícita por versión; versiones nuevas no heredan confirmaciones | Aprobado en mandato F0.2, 2026-12-04 |
+| DEC-008 | Conservar fotografía lógica de todas las vinculaciones vigentes al leer; sin seleccionar consultorio y sin duplicar personas en totales institucionales | Aprobado en mandato F0.2, 2026-12-04 |
+| DEC-009 | Una persona moral admite uno o varios representantes con cuenta personal; atribuir cada acción a la persona física | Aprobado en mandato F0.2, 2026-12-04 |
+| DEC-010 | AstroNexus será maestro una vez completada, validada y autorizada la integración con control de acceso | Aprobado condicionado en mandato F0.2, 2026-12-04 |
+| DEC-011 | Revocados sin sustitución fuera de vista ordinaria; histórico autorizado salvo restricción excepcional de privacidad, seguridad o legal | Aprobado en mandato F0.2, 2026-12-04 |
 
-DEC-007–011 no bloquean fundamentos. No congelar código dependiente de sus propuestas antes de ratificación. Distinción conceptual de eventos impide afirmar lecturas inexistentes, pero la política operativa final no queda resuelta por F0.
+DEC-007–011 se ratifican como línea base funcional por autorización explícita del responsable. No se implementan en F0.2. DEC-010 no autoriza integrar ni inspeccionar/modificar el proyecto de control de acceso. Se mantienen las reservas de aceptación F0.0/F0.1 y las demás decisiones operativas pendientes.
 
 ## Decisiones técnicas adoptadas en el alcance autorizado
 

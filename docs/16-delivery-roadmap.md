@@ -2,9 +2,9 @@
 
 | Fase | Entregable | Estado autorizado |
 |---|---|---|
-| F0.0 | Línea base funcional y arquitectura | Esta ejecución |
-| F0.1 | Fundamentos técnicos | Esta ejecución |
-| F0.2 | Home institucional Astro | Requiere revisión y autorización |
+| F0.0 | Línea base funcional y arquitectura | Aceptada con reservas documentadas |
+| F0.1 | Fundamentos técnicos | Aceptada con reservas; estado histórico WARNING preservado |
+| F0.2A + F0.2B | Línea base Git local y home institucional Astro | Autorizada por mandato F0.2; publicación excluida |
 | F1.1 | Catálogo e importación Excel | Futuro |
 | F1.2 | Identidad, invitaciones y roles | Futuro |
 | F1.3 | Propietarios, representantes, ocupantes | Futuro |
@@ -17,6 +17,6 @@
 
 Cada gate exige alcance explícito, criterios, implementación, validación, regresión acumulativa, actualización documental/riesgos, informe y aprobación. No comenzar fase siguiente automáticamente.
 
-F0.2 requerirá recursos oficiales (logotipo/fotos autorizadas, dirección y contacto confirmados, texto y privacidad aprobados), resolver limitaciones prioritarias del informe y aceptar pendientes humanas. F1.2 debe resolver MFA/recuperación y prueba del máximo administrativo antes de operación real. F3 requiere ratificación DEC-007/008/011; F1.3 DEC-009; integración maestra DEC-010.
+F0.2 permite DEMO con recursos pendientes identificados. Publicación requiere recursos oficiales, dirección/contacto confirmados, contenido/privacidad aprobados y autorización explícita. DEC-007–011 ya fueron ratificadas documentalmente; sus funciones permanecen en fases futuras. F1.2 debe resolver MFA/recuperación y límite administrativo. DEC-010 exige completar, validar y autorizar la integración antes de activar la condición de catálogo maestro. F1.1 requiere nueva autorización.
 
 La urgencia no autoriza reducir validación ni introducir funcionalidades fuera de alcance. Los fundamentos se entregan con limitaciones explícitas cuando una actividad externa esté bloqueada; las actividades independientes continúan.

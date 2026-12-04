@@ -18,7 +18,7 @@ Estados conceptuales, sin código. Una versión publicada es inmutable: no edita
 
 Registrar UUID de documento y versión, categoría, título, original privado, SHA-256, publicador, timestamp, audiencia, eventos y motivos de revocación/restricción. SHA-256 detecta cambios al comparar con una referencia confiable; por sí sola no prueba autoría ni custodia inviolable.
 
-Vista ordinaria: vigente; anteriores mediante control triangular nativo `<details>/<summary>` operable por teclado y solo con permiso histórico verificado en servidor. DEC-011 pendiente: revocados sin sustitución fuera de ordinaria y disponibles en histórico autorizado.
+Vista ordinaria: vigente; anteriores mediante control triangular nativo `<details>/<summary>` operable por teclado y solo con permiso histórico verificado en servidor. DEC-011 ratificada en F0.2: revocados sin sustitución desaparecen de la vista ordinaria y siguen en el histórico autorizado, salvo restricciones excepcionales de privacidad, seguridad u obligaciones legales. Funcionalidad todavía no implementada.
 
 Finanzas según audiencia individual de cada documento (DEC-003), sin acceso automático de administrador de sistemas. Audiencias futuras por institución/campus/torre/piso/consultorio/rol/usuarios; evaluar en lectura, descarga, histórico, exportación, avisos y notificación. Definir precedencia, vigencia y cambios de audiencia antes de implementar.
 

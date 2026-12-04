@@ -27,7 +27,9 @@ erDiagram
   DocumentVersion ||--o{ CalendarEvent : originates
 ```
 
-Las relaciones temporales usarán `valid_from` incluido y `valid_to` excluido; `NULL` significa vigente sin fin definido. No borrar historial al cerrar relaciones. `OfficeOwnership` requiere exactamente uno entre propietario físico/jurídico; representación sujeta a DEC-009.
+Las relaciones temporales usarán `valid_from` incluido y `valid_to` excluido; `NULL` significa vigente sin fin definido. No borrar historial al cerrar relaciones. `OfficeOwnership` requiere exactamente uno entre propietario físico/jurídico. DEC-009 ratificada: una persona moral puede tener varios representantes; cada representante utiliza cuenta personal y las acciones se atribuyen a esa persona física.
+
+DEC-007/008 ratificadas: `ReadingEvent` distingue visualización de aviso, consulta, descarga y confirmación por versión; `ReadingContext` futuro conserva fotografía lógica de todas las vinculaciones vigentes. No seleccionar consultorio para consultar un documento institucional ni duplicar personas en estadísticas. No se crean tablas en F0.2.
 
 Entidades de negocio con UUID, timestamps UTC y pertenencia institucional explícita. Folios y nombres visibles son mutables y no son claves de integración. `User.email` único sin distinguir mayúsculas; el UUID permanece al cambiarlo. Nombre, apellidos, teléfono y perfiles se incorporarán en F1.2 con reglas de completitud antes de activar cuentas operativas.
 

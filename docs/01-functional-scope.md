@@ -3,7 +3,7 @@
 | Módulo | Alcance del proyecto | Estado F0.1 | Documento |
 |---|---|---|---|
 | M00 Fundamentos | Arquitectura, configuración, seguridad, auditoría, infraestructura, pruebas y recuperación | Implementado; validación en informe | 02, 11, 13, 19–21 |
-| M01 Portal público | Astro, identidad CMC, logotipo y fotos autorizadas, información institucional, dirección, contacto, «Médicos y propietarios», acceso administrativo, privacidad | Solo demo técnica; home definitivo F0.2 | 02, 18 |
+| M01 Portal público | Astro, identidad CMC, logotipo y fotos autorizadas, información institucional, dirección, contacto, «Médicos y propietarios», acceso administrativo, privacidad | F0.2 autoriza home estático DEMO y validación de publicación; sin publicar | 02, 18, 22–23 |
 | M02 Identidad | Invitación, contactos, roles, perfiles, recuperación, MFA administrativo | Solo usuario UUID/correo | 04 |
 | M03 Inmobiliario | Institución, campus, edificio, pisos, consultorios, ocupación, propiedad e importación Excel | Documentado, sin tablas | 05 |
 | M04 Tickets | Atención por áreas, evidencia, cierre, rebote, supervisión e historial | Documentado | 06 |
@@ -18,4 +18,6 @@ M01 será estático y disponible aunque el backend esté caído. No se publicar�
 
 M08: tickets por estado y área; antigüedad; tiempos de atención/resolución; rebotes; cierres automáticos; consultas y confirmaciones documentales; cumplimiento por piso/consultorio. Evitar totales duplicados por múltiples vinculaciones. Identificar datos de demostración y denominadores, fecha de corte y alcance de permisos. Las métricas todavía no están implementadas.
 
-**Excluido ahora:** home final, catálogo operativo, invitaciones, roles completos, MFA, tickets, documentos y lectura, IA, calendario, notificaciones reales, directorio médico público, PWA completa, Flutter, Telegram, control de acceso, pantallas, facturación, suscripciones, SaaS comercial, necesidades/propuestas de mejora y producción. No incorporar dependencias preventivamente.
+**Actualización F0.2:** DEC-007 distingue visualización de avisos, consulta, descarga y confirmación de una versión. DEC-008 conserva todas las vinculaciones vigentes sin seleccionar consultorio y sin duplicar personas. DEC-009 admite varios representantes con cuentas personales y atribución individual. DEC-010 condiciona el catálogo maestro a integración validada y autorizada. DEC-011 oculta revocados sin sustitución en vista ordinaria, manteniendo histórico autorizado salvo restricción excepcional. Son especificaciones ratificadas, todavía no implementadas.
+
+**Excluido ahora:** catálogo operativo, invitaciones, roles completos, MFA, tickets, documentos y lectura, IA, calendario, notificaciones reales, directorio médico público, PWA completa, Flutter, Telegram, control de acceso, pantallas, facturación, suscripciones, SaaS comercial, necesidades/propuestas de mejora y producción. No incorporar dependencias preventivamente.

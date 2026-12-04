@@ -6,7 +6,7 @@
 
 | Integración futura | Contrato preliminar | Validación pendiente |
 |---|---|---|
-| Control de acceso | `external_system`, `external_id`, `institution_id`, `office_id`, `person_id`, vigencia y estado efectivo; tabla explícita de correspondencias | Comparar esquemas con autorización; fuente maestra DEC-010 |
+| Control de acceso | `external_system`, `external_id`, `institution_id`, `office_id`, `person_id`, vigencia y estado efectivo; tabla explícita de correspondencias | DEC-010 aprobada: AstroNexus maestro solo tras integración completada, validada y autorizada; comparación pendiente, sin integración inmediata |
 | Flutter | Misma REST, permisos servidor, tokens revocables y almacenamiento seguro; scopes mínimos | Diseño autenticación móvil, expiración y revocación |
 | S3 privado | UUID de objeto, clasificación, tamaño/MIME detectado, checksum, cuarentena; enlaces breves autorizados | Escaneo, antivirus, límites y revocación |
 | Asíncrono | Envelope `event_id`, `event_type`, `occurred_at`, `institution_id`, `aggregate_id`, `schema_version`, `correlation_id`; consumidor idempotente | Outbox, reintento, dead-letter y minimización |

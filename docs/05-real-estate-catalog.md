@@ -10,4 +10,4 @@ Disponibilidad efectiva = estado propio activo Y todos los ancestros activos. In
 
 Importación Excel futura: archivo en cuarentena, límites de tamaño/filas y tipos, normalización sin ejecutar fórmulas, validación completa con errores por fila, vista previa, duplicados por UUID y clave de negocio institucional, confirmación de lote e idempotencia. No implementar ahora ni introducir librerías Excel.
 
-Integración con control de acceso por contrato en 12; no se inspeccionó ningún otro repositorio. La comparación real de esquemas está pendiente; no asumir correspondencia de claves ni catálogo maestro definitivo (DEC-010).
+Integración con control de acceso por contrato en 12; no se inspeccionó ningún otro repositorio. La comparación real de esquemas está pendiente. DEC-010 ratificada: AstroNexus será maestro únicamente cuando la integración esté completada, validada y autorizada. No asumir correspondencia de claves ni efectuar integración inmediata. DEC-009 ratifica varios representantes personales por persona moral, con atribución individual.
