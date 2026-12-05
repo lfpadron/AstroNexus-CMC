@@ -29,3 +29,15 @@ DEC-007–011 se ratifican como línea base funcional por autorización explíci
 La retención de artefactos sintéticos propuesta en `24-test-artifact-retention.md` no resuelve la retención documental institucional pendiente ni autoriza eliminar datos.
 
 Detalles pendientes adicionales: hora exacta del cierre y carrera con respuesta; estados cancelables y actores; audiencias heredadas/dinámicas; retención; aprobación por categoría concreta; responsable legal y operacional; RPO/RTO; activos oficiales. No se inventan decisiones institucionales.
+
+## Ratificación adicional F1.1 — 2026-12-04
+
+| ID | Decisión aprobada por el responsable |
+|---|---|
+| DEC-012 | Identificador visible único por torre, incluido inactivo; UUID permanente |
+| DEC-013 | Excel validado, dry-run revisable, confirmación explícita, aplicación atómica y auditable |
+| DEC-014 | Registros ausentes permanecen sin eliminación ni inactivación automática |
+| DEC-015 | Renombrado y movimiento entre pisos explícitos y auditados por UUID; sin inferencias aproximadas |
+| DEC-016 | Administración real F1.1 por comandos locales; web operativa solo con identidad/autorización definitivas F1.2 |
+
+Se conservan DEC-001–011. No se autorizan movimientos entre torres, autenticación temporal, roles operativos, propiedad/ocupación ni sincronización externa. Las demás decisiones operativas siguen pendientes.

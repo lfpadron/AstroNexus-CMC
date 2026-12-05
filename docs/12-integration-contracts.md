@@ -14,3 +14,7 @@
 | Correo/ICS | Referencias a recursos autorizados; no secretos ni archivos confidenciales | Destinatarios, expiración, retención |
 
 No copiar base de datos ni código de otros sistemas. Cambios incompatibles requieren nueva versión y ventana de migración; UUID no se reasignan. Determinar titularidad institucional de cuentas de integraciones antes de contratar.
+
+## Autorización F1.1
+
+Preparar contrato inmobiliario v1 con UUID/códigos de institución, campus, torre y piso; orden de piso; identificador/descripción de consultorio; estados individual/efectivo y updated_at UTC. DEC-012–016 conservan UUID ante renombrados/movimientos. API `/api/v1/real-estate/` denegada durante F1.1, sin consultas públicas operativas. IDs heredados requieren comparación/autorización futura, sin consultar otro proyecto ni sincronizar. DEC-010 sigue condicionada.

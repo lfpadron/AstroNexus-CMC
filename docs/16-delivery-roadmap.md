@@ -4,8 +4,8 @@
 |---|---|---|
 | F0.0 | Línea base funcional y arquitectura | Aceptada con reservas documentadas |
 | F0.1 | Fundamentos técnicos | Aceptada con reservas; estado histórico WARNING preservado |
-| F0.2A + F0.2B | Línea base Git local y home institucional Astro | Autorizada por mandato F0.2; publicación excluida |
-| F1.1 | Catálogo e importación Excel | Futuro |
+| F0.2A + F0.2B | Línea base Git local y home institucional Astro | Aceptada con reservas en mandato F1.1; publicación excluida |
+| F1.1A–D | Catálogo, comandos locales, Excel, API protegida y demo sintética | Autorizada en mandato F1.1; sin web operativa ni integración externa |
 | F1.2 | Identidad, invitaciones y roles | Futuro |
 | F1.3 | Propietarios, representantes, ocupantes | Futuro |
 | F2 | Tickets | Futuro |
@@ -17,6 +17,6 @@
 
 Cada gate exige alcance explícito, criterios, implementación, validación, regresión acumulativa, actualización documental/riesgos, informe y aprobación. No comenzar fase siguiente automáticamente.
 
-F0.2 permite DEMO con recursos pendientes identificados. Publicación requiere recursos oficiales, dirección/contacto confirmados, contenido/privacidad aprobados y autorización explícita. DEC-007–011 ya fueron ratificadas documentalmente; sus funciones permanecen en fases futuras. F1.2 debe resolver MFA/recuperación y límite administrativo. DEC-010 exige completar, validar y autorizar la integración antes de activar la condición de catálogo maestro. F1.1 requiere nueva autorización.
+F0.2 permite DEMO con recursos pendientes identificados. Publicación requiere recursos oficiales, dirección/contacto confirmados, contenido/privacidad aprobados y autorización explícita. DEC-007–011 ya fueron ratificadas documentalmente; sus funciones permanecen en fases futuras. F1.2 debe resolver MFA/recuperación y límite administrativo. DEC-010 exige completar, validar y autorizar la integración antes de activar la condición de catálogo maestro. F1.1 se rige por DEC-012–016. F1.2 requiere nueva autorización.
 
 La urgencia no autoriza reducir validación ni introducir funcionalidades fuera de alcance. Los fundamentos se entregan con limitaciones explícitas cuando una actividad externa esté bloqueada; las actividades independientes continúan.

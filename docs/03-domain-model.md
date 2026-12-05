@@ -34,3 +34,7 @@ DEC-007/008 ratificadas: `ReadingEvent` distingue visualización de aviso, consu
 Entidades de negocio con UUID, timestamps UTC y pertenencia institucional explícita. Folios y nombres visibles son mutables y no son claves de integración. `User.email` único sin distinguir mayúsculas; el UUID permanece al cambiarlo. Nombre, apellidos, teléfono y perfiles se incorporarán en F1.2 con reglas de completitud antes de activar cuentas operativas.
 
 Actor y entidad en auditoría son referencias UUID históricas, sin borrado en cascada. No existe FK institucional todavía porque el catálogo se implementará en F1.1; deberá validarse en los servicios al existir.
+
+## Autorización F1.1
+
+Se autoriza implementar únicamente la jerarquía inmobiliaria. Office referencia torre y piso con consistencia PostgreSQL, identificador único por torre incluso inactivo y UUID permanente. Disponibilidad efectiva derivada de estados propios/ascendientes sin sobrescribir descendientes. Propiedad, representación, ocupación y membresía siguen futuras. Nuevos eventos inmobiliarios requieren institución existente, conservando intactas referencias opcionales/sintéticas históricas.

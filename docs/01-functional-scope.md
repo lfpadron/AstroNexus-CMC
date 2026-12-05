@@ -21,3 +21,7 @@ M08: tickets por estado y área; antigüedad; tiempos de atención/resolución; 
 **Actualización F0.2:** DEC-007 distingue visualización de avisos, consulta, descarga y confirmación de una versión. DEC-008 conserva todas las vinculaciones vigentes sin seleccionar consultorio y sin duplicar personas. DEC-009 admite varios representantes con cuentas personales y atribución individual. DEC-010 condiciona el catálogo maestro a integración validada y autorizada. DEC-011 oculta revocados sin sustitución en vista ordinaria, manteniendo histórico autorizado salvo restricción excepcional. Son especificaciones ratificadas, todavía no implementadas.
 
 **Excluido ahora:** catálogo operativo, invitaciones, roles completos, MFA, tickets, documentos y lectura, IA, calendario, notificaciones reales, directorio médico público, PWA completa, Flutter, Telegram, control de acceso, pantallas, facturación, suscripciones, SaaS comercial, necesidades/propuestas de mejora y producción. No incorporar dependencias preventivamente.
+
+## Corte autorizado F1.1
+
+F0.0–F0.2 aceptadas con reservas. Se autoriza jerarquía Institution/Campus/Building/Floor/Office, bootstrap idempotente PB/1–11 sin consultorios inventados, servicios auditados, comandos locales con confirmación, Excel validado/dry-run/aplicación atómica, API preparada pero denegada y demo web sintética aislada. DEC-012–016 definen unicidad por torre, importación incremental y cambios explícitos por UUID. Sin administración web real, integración externa ni funciones F1.2.

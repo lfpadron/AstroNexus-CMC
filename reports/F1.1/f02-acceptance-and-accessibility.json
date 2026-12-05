@@ -1,0 +1,54 @@
+{
+  "source": "Mandato F1.1 adjunto por el responsable",
+  "recorded_at_utc": "2026-12-05T03:31:48.389992+00:00",
+  "phase": "F0.2",
+  "acceptance": "with_documented_reservations",
+  "visual_review": "satisfactory_reported_by_owner",
+  "checks": [
+    {
+      "id": "MAN-A11Y-001",
+      "status": "PASS",
+      "evidence_kind": "owner_reported",
+      "performed_by_agent": false
+    },
+    {
+      "id": "MAN-A11Y-002",
+      "status": "PASS",
+      "evidence_kind": "owner_reported",
+      "performed_by_agent": false
+    },
+    {
+      "id": "MAN-A11Y-003",
+      "status": "PASS",
+      "evidence_kind": "owner_reported",
+      "performed_by_agent": false
+    },
+    {
+      "id": "MAN-A11Y-004",
+      "status": "PASS",
+      "evidence_kind": "owner_reported",
+      "performed_by_agent": false
+    },
+    {
+      "id": "MAN-A11Y-005",
+      "status": "PASS",
+      "evidence_kind": "owner_reported",
+      "performed_by_agent": false
+    },
+    {
+      "id": "MAN-A11Y-006",
+      "status": "PASS",
+      "evidence_kind": "owner_reported",
+      "performed_by_agent": false
+    }
+  ],
+  "missing_metadata": [
+    "Fecha/hora de ejecución",
+    "Navegadores/versiones",
+    "Lector de pantalla/versiones",
+    "Dispositivos",
+    "Mediciones de contraste",
+    "Herramientas y observaciones detalladas"
+  ],
+  "limitations": "No se inventan metadatos ni se afirma conformidad integral WCAG. Informe F0.2 original permanece intacto. Interfaces nuevas F1.1 requieren evaluación propia."
+}
