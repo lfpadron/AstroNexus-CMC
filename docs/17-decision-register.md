@@ -41,3 +41,19 @@ Detalles pendientes adicionales: hora exacta del cierre y carrera con respuesta;
 | DEC-016 | Administración real F1.1 por comandos locales; web operativa solo con identidad/autorización definitivas F1.2 |
 
 Se conservan DEC-001–011. No se autorizan movimientos entre torres, autenticación temporal, roles operativos, propiedad/ocupación ni sincronización externa. Las demás decisiones operativas siguen pendientes.
+
+
+## Ratificación DEC-017 a DEC-024 — 2026-12-05
+
+| ID | Decisión aprobada por el responsable |
+|---|---|
+| DEC-017 | Contraseña 12–20 caracteres; mayúscula ASCII, minúscula ASCII, dígito ASCII; cero a dos especiales; sin secuencias prohibidas ni componentes significativos del nombre/apellidos/correo. Argon2id, gestores/pegar, rechazo de contraseñas comunes y sin caducidad periódica arbitraria. |
+| DEC-018 | TOTP obligatorio para administradores habilitados, opcional inicialmente para otros usuarios; secretos protegidos y códigos de recuperación de un solo uso. |
+| DEC-019 | Sesión administrativa: 30 minutos de inactividad y 8 horas absolutas. Ordinaria: 2 horas y 24 horas. |
+| DEC-020 | Invitación 72 horas; recuperación 30 minutos; tokens de un solo uso y reenvío revoca anteriores incompatibles. |
+| DEC-021 | Hasta cuatro personas nombradas y tres habilitadas simultáneamente por institución; vigencia, vacaciones, suplencias, último administrador y emergencia auditada. |
+| DEC-022 | Cambio de correo verifica nuevo destino, requiere reautenticación, conserva UUID y notifica al anterior; recuperación excepcional separada. |
+| DEC-023 | Catálogo inmobiliario web con permisos definitivos y servicios F1.1; altas, cambios, estados, renombrados, movimientos permitidos, importación/exportación. |
+| DEC-024 | Suspensión/baja revocan acceso y sesiones; identidad, relaciones y auditoría permanecen; reactivar no restituye permisos vencidos. |
+
+Las interpretaciones técnicas de la política y de intervalos se documentan en 31; no se atribuyen al responsable decisiones adicionales. No se autoriza F1.3 ni operación productiva.

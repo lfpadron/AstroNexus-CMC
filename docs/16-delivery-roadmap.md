@@ -6,7 +6,7 @@
 | F0.1 | Fundamentos técnicos | Aceptada con reservas; estado histórico WARNING preservado |
 | F0.2A + F0.2B | Línea base Git local y home institucional Astro | Aceptada con reservas en mandato F1.1; publicación excluida |
 | F1.1A–D | Catálogo, comandos locales, Excel, API protegida y demo sintética | Autorizada en mandato F1.1; sin web operativa ni integración externa |
-| F1.2 | Identidad, invitaciones y roles | Futuro |
+| F1.2A-E | Identidad, MFA, permisos, sesiones y portal administrativo | Autorizada por mandato F1.2; sin producción ni F1.3 |
 | F1.3 | Propietarios, representantes, ocupantes | Futuro |
 | F2 | Tickets | Futuro |
 | F3 | Documentos y lectura | Futuro |
@@ -25,3 +25,8 @@ La urgencia no autoriza reducir validación ni introducir funcionalidades fuera 
 ## Cierre de implementación F1.1
 
 F1.1A+B+C+D implementada y preparada para revisión local con reservas explícitas en results-F1.1.md. No equivale a aceptación final ni autoriza F1.2. No se crea baseline-f1.1, no se publica ni se integra control de acceso.
+
+
+## Autorización F1.2 — 2026-12-05
+
+El mandato F1.2 acepta F1.1 con reservas y autoriza F1.2A–E. baseline-f1.1 apunta al cierre documental aceptado; cambios posteriores legítimos del responsable se conservan. F1.3 requiere nueva autorización. El alcance permite correo capturado localmente y administración sintética, sin entrega real ni operación productiva.

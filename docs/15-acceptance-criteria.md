@@ -124,3 +124,8 @@ Trazabilidad: GIT → M00/manifest e integridad; RET → M00/inventario y polít
 La matriz completa por ID, estado, comando y evidencia está en `reports/F1.1/validations.json`; no sustituye los reportes históricos. CAT-001…026 cubre modelo/servicios/bootstrap/concurrencia; XLS-001…030, Excel; RE-AUD-001…014, auditoría; RE-API-001…010, API; INT-001…006, contrato; RE-UI-001…019, demostración. OP-RE-001…022 cubre regresión, evidencia histórica, entornos y operación. RE-MAN-A11Y-001…006 conserva revisión humana nueva pendiente.
 
 REA-001 está implementado en F1.1. REA-002 tiene importación implementada; relaciones personales/temporales pertenecen a fases posteriores y no se declaran realizadas. Las 83 pruebas históricas se cuentan una sola vez.
+
+
+## F1.2 autorizada
+
+Prefijos: IDN, MEM, RBAC, INV, PWD, AUTH, MFA, REC, EMAIL, SES, ADM, DUTY, EMG, ORG, REWEB, XLSWEB, API, AUD, SEC, A11Y, CONC, BAK, REG y OPS. Cada criterio tendrá prueba individual, comando, resultado y evidencia en reports/F1.2/validations.json. Las 140 pruebas anteriores siguen obligatorias. La ratificación documental no acredita ejecución; los controles permanecen NOT RUN hasta verificarse. No se sobrescriben matrices anteriores.

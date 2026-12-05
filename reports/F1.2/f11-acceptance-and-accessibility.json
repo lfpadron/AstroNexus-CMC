@@ -1,0 +1,51 @@
+{
+  "phase": "F1.1",
+  "accepted_with_documented_reservations": true,
+  "source": "Mandato F1.2 del responsable, secciones 4 y 6",
+  "recorded_at_utc": "2026-12-05T21:31:15.037942+00:00",
+  "checks": [
+    {
+      "id": "RE-MAN-A11Y-001",
+      "status": "PASS",
+      "basis": "Reportado por el responsable; no ejecutado por el agente"
+    },
+    {
+      "id": "RE-MAN-A11Y-002",
+      "status": "PASS",
+      "basis": "Reportado por el responsable; no ejecutado por el agente"
+    },
+    {
+      "id": "RE-MAN-A11Y-003",
+      "status": "PASS",
+      "basis": "Reportado por el responsable; no ejecutado por el agente"
+    },
+    {
+      "id": "RE-MAN-A11Y-004",
+      "status": "PASS",
+      "basis": "Reportado por el responsable; no ejecutado por el agente"
+    },
+    {
+      "id": "RE-MAN-A11Y-005",
+      "status": "PASS",
+      "basis": "Reportado por el responsable; no ejecutado por el agente"
+    },
+    {
+      "id": "RE-MAN-A11Y-006",
+      "status": "PASS",
+      "basis": "Reportado por el responsable; no ejecutado por el agente"
+    }
+  ],
+  "execution_date": null,
+  "browser": null,
+  "device": null,
+  "screen_reader": null,
+  "measurements": null,
+  "pending_metadata": [
+    "Fecha exacta de ejecución",
+    "Navegador y versión",
+    "Dispositivo",
+    "Lector de pantalla y versión",
+    "Mediciones"
+  ],
+  "not_transferred_to_f12": true
+}

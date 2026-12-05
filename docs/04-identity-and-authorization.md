@@ -24,3 +24,8 @@ Médicos: especialidad principal, adicionales opcionales y uno o varios consulto
 Máximo tres administradores activos por institución: futuro bloqueo transaccional sobre institución y prueba concurrente, incluyendo reactivación y transferencias. MFA obligatorio antes de operación real. Preparar recuperación, revocación de sesiones, rotación de tokens y procedimiento de emergencia con doble control, registro y posterior revisión. No habilitar cuentas administrativas por CLI en F0.1 (`create_superuser` rechaza explícitamente).
 
 **Implementado:** modelo personalizado desde primera migración, hash de contraseña Django, normalización de correo y unicidad sin distinguir mayúsculas; REST deniega incluso autenticados salvo política explícita. No hay endpoints de registro/login/roles ni panel admin. Invitaciones futuras almacenarán hash del token, expiración UTC, consumo atómico, respuestas sin enumeración y límites de intentos. La limitación de tres administradores y MFA no pueden probarse todavía.
+
+
+## Alcance autorizado F1.2
+
+DEC-017–024 sustituyen las previsiones de implementación futura para identidad: se conserva User y su UUID; membresías, roles y permisos se evalúan por institución y vigencia. El límite de tres corresponde a habilitaciones simultáneas, no a cuentas ni al máximo de cuatro nombramientos. No hay autorización ordinaria por is_staff/is_superuser. Detalles de implementación y matriz se publicarán con la evidencia F1.2; esta ratificación por sí sola no valida controles.
