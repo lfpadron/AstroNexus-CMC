@@ -319,7 +319,7 @@ Sin bloqueos técnicos para revisar el catálogo local. Operación real BLOCKED 
 
 ## 44. Hash del candidato F1.1
 
-`PENDING_LOCAL_CANDIDATE`. Se registra después del commit funcional mediante cierre documental separado; no se crea baseline-f1.1.
+`9b8f295c0f2cd398f8f670c6da26fff946ce6cab`. Se registra después del commit funcional mediante cierre documental separado; no se crea baseline-f1.1.
 
 ## 45. Estado final Git
 

@@ -1,6 +1,6 @@
 {
   "status": "PASS",
-  "candidate_commit": "PENDING_LOCAL_CANDIDATE",
+  "candidate_commit": "9b8f295c0f2cd398f8f670c6da26fff946ce6cab",
   "baseline_commit": "f780d8a12bd4edb410c96d84eb952b57d478dcf9",
   "pre_candidate_head": "ca80796c5899ff85d4b3368911a6a18d8dfb2d81",
   "observed_at_utc": "2026-12-05T04:40:51.136754+00:00",
