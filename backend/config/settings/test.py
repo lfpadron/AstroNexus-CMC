@@ -27,4 +27,5 @@ test_name = os.environ.get("TEST_DATABASE_NAME", "test_astronexus_cmc")
 if not test_name.startswith("test_") or test_name == DATABASES["default"]["NAME"]:
     raise ImproperlyConfigured("Tests require a separate test_ database")
 DATABASES["default"]["TEST"] = {"NAME": test_name}
-PASSWORD_HASHERS = ["django.contrib.auth.hashers.MD5PasswordHasher"]
+# Real Argon2id parameters are retained in security and regression tests.
+IDENTITY_LOCAL_MAIL = True

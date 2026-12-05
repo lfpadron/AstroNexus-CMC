@@ -174,9 +174,12 @@ def verify_backup(engine: str, output: Path, *, report_name: str = "backup.json"
         "retained": True,
     }
     # Earlier phase evidence is protected; new runs belong to the current phase.
-    report_directory = ROOT / "reports" / "F1.1" / "regression"
-    report_directory.mkdir(parents=True, exist_ok=True)
-    (report_directory / report_name).write_text(json.dumps(result, indent=2), encoding="utf-8")
+    run_id = "backup-" + datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:8]
+    destination = ROOT / "reports" / "F1.2" / "runs" / run_id / Path(report_name).name
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    result["report"] = str(destination.relative_to(ROOT)).replace("\\", "/")
+    with destination.open("x", encoding="utf-8") as report_file:
+        report_file.write(json.dumps(result, indent=2))
     if not passed:
         raise RuntimeError("Restoration integrity comparison failed")
     return result

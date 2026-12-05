@@ -1,0 +1,52 @@
+(() => {
+  'use strict';
+  const tokenField = document.querySelector('[data-link-token]');
+  if (tokenField && window.location.hash) {
+    const token = new URLSearchParams(window.location.hash.slice(1)).get('token');
+    if (token && token.length <= 128) tokenField.value = token;
+    history.replaceState(null, '', window.location.pathname);
+  }
+  const recoveryField = document.querySelector('[data-link-recovery]');
+  if (recoveryField && window.location.hash) {
+    const recovery = new URLSearchParams(window.location.hash.slice(1)).get('recovery');
+    if (recovery && recovery.length <= 64) {
+      recoveryField.value = recovery;
+      const checkbox = document.getElementById('id_recovery');
+      if (checkbox) checkbox.checked = true;
+    }
+    history.replaceState(null, '', window.location.pathname);
+  }
+  const error = document.querySelector('.error-summary');
+  if (error) error.focus();
+  const session = document.querySelector('[data-session-expiry]');
+  if (session) {
+    const warning = document.getElementById('session-warning');
+    const expiry = Date.parse(session.dataset.sessionExpiry);
+    let previous = '';
+    const update = () => {
+      const seconds = (expiry - Date.now()) / 1000;
+      const text = seconds <= 0 ? 'La sesión venció. No envíe cambios sin volver a iniciar sesión.' :
+        seconds <= 300 ? 'La sesión vencerá en menos de cinco minutos. Guarde sus cambios o confirme su identidad.' : '';
+      if (text !== previous) { warning.textContent = text; previous = text; }
+    };
+    update();
+    setInterval(update, 15000); // Local countdown only; it never renews server activity.
+  }
+  document.querySelectorAll('input[autocomplete="new-password"]').forEach(input => {
+    const hint = document.createElement('p');
+    hint.className = 'helptext';
+    hint.id = `${input.id}-live-policy`;
+    hint.setAttribute('aria-live', 'polite');
+    input.insertAdjacentElement('afterend', hint);
+    input.setAttribute('aria-describedby', `${input.getAttribute('aria-describedby') || ''} ${hint.id}`.trim());
+    input.addEventListener('input', () => {
+      const value = input.value;
+      if (!value) { hint.textContent = ''; return; }
+      const valid = value.length >= 12 && value.length <= 20 && /^[!-~]+$/.test(value) &&
+        /[A-Z]/.test(value) && /[a-z]/.test(value) && /[0-9]/.test(value) &&
+        (value.match(/[^A-Za-z0-9]/g) || []).length <= 2;
+      hint.textContent = valid ? 'Composición básica completa. El servidor verificará secuencias, identidad y contraseñas comunes.' :
+        'Revise longitud de 12–20, mayúscula, minúscula, dígito y máximo dos signos; sin espacios.';
+    });
+  });
+})();

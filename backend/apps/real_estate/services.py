@@ -13,6 +13,7 @@ from django.db import connection, transaction
 
 from apps.audit.models import AuditEvent
 
+from .access import AuthenticatedContext, verify_context
 from .models import MODEL_TYPES, Building, Campus, Entity, Floor, Institution, Office
 from .queries import effectively_active, institution_for
 from .validators import normalize_code, validate_text
@@ -29,15 +30,21 @@ def digest(value: Any) -> str:
     ).hexdigest()
 
 
-def record(entity: Entity, event: str, context: LocalContext, **metadata: Any) -> None:
+def record(
+    entity: Entity, event: str, context: LocalContext | AuthenticatedContext, **metadata: Any
+) -> None:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "", entity)
     AuditEvent.objects.create(
         event_type=f"real_estate.{event}",
-        actor_id=None,
+        actor_id=context.access.actor_id if isinstance(context, AuthenticatedContext) else None,
         institution_id=institution_for(entity).id,
         entity_type=str(entity._meta.model_name),
         entity_id=entity.id,
         correlation_id=context.correlation_id,
-        channel="local_admin",
+        channel=context.access.channel
+        if isinstance(context, AuthenticatedContext)
+        else "local_admin",
         metadata={"outcome": "success", **metadata},
     )
 
@@ -82,8 +89,14 @@ def require_active(entity: Entity) -> None:
 
 
 def create_entity(
-    kind: str, *, context: LocalContext, parent: Entity | None = None, **values: Any
+    kind: str,
+    *,
+    context: LocalContext | AuthenticatedContext,
+    parent: Entity | None = None,
+    **values: Any,
 ) -> Entity:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "real_estate.create", parent)
     if kind not in MODEL_TYPES:
         raise ValidationError("Tipo de entidad desconocido.")
     model = MODEL_TYPES[kind]
@@ -137,7 +150,11 @@ def create_entity(
         return insert()
 
 
-def update_entity(entity: Entity, *, context: LocalContext, **changes: Any) -> Entity:
+def update_entity(
+    entity: Entity, *, context: LocalContext | AuthenticatedContext, **changes: Any
+) -> Entity:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "real_estate.update", entity)
     allowed = {"description"} if isinstance(entity, Office) else {"name"}
     allowed |= (
         {"address"}
@@ -179,7 +196,11 @@ def update_entity(entity: Entity, *, context: LocalContext, **changes: Any) -> E
         return entity
 
 
-def set_status(entity: Entity, active: bool, *, context: LocalContext) -> Entity:
+def set_status(
+    entity: Entity, active: bool, *, context: LocalContext | AuthenticatedContext
+) -> Entity:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "real_estate.change_status", entity)
     if type(active) is not bool:
         raise ValidationError("El estado debe ser booleano.")
     with locked(entity):
@@ -196,7 +217,11 @@ def set_status(entity: Entity, active: bool, *, context: LocalContext) -> Entity
         return entity
 
 
-def rename_office(office: Office, identifier: str, *, context: LocalContext) -> Office:
+def rename_office(
+    office: Office, identifier: str, *, context: LocalContext | AuthenticatedContext
+) -> Office:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "real_estate.rename_office", office)
     identifier = normalize_code(identifier)
     with locked(office):
         old = office.identifier
@@ -207,7 +232,12 @@ def rename_office(office: Office, identifier: str, *, context: LocalContext) -> 
         return office
 
 
-def move_office(office: Office, floor: Floor, *, context: LocalContext) -> Office:
+def move_office(
+    office: Office, floor: Floor, *, context: LocalContext | AuthenticatedContext
+) -> Office:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "real_estate.move_office", office)
+        verify_context(context, "real_estate.move_office", floor)
     with locked(office):
         floor.refresh_from_db()
         if office.building_id != floor.building_id:

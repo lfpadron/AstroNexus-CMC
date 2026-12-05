@@ -19,6 +19,7 @@ from openpyxl.styles import Alignment, Font, PatternFill
 from openpyxl.utils.exceptions import InvalidFileException
 from openpyxl.worksheet.worksheet import Worksheet
 
+from .access import AuthenticatedContext, verify_context
 from .models import Building, Floor
 from .queries import effectively_active, office_query
 from .services import (
@@ -302,8 +303,15 @@ def dry_run(building: Building, path: Path, *, clear_blank: bool = False) -> dic
 
 
 def apply_import(
-    building: Building, path: Path, reviewed: dict[str, Any], *, clear_blank: bool = False
+    building: Building,
+    path: Path,
+    reviewed: dict[str, Any],
+    *,
+    clear_blank: bool = False,
+    context: LocalContext | AuthenticatedContext | None = None,
 ) -> dict[str, Any]:
+    if isinstance(context, AuthenticatedContext):
+        verify_context(context, "real_estate.import", building)
     with locked(building):
         plan, rows = build_plan(building, path, clear_blank=clear_blank)
         reviewed_hash = digest(
@@ -330,7 +338,7 @@ def apply_import(
             )
         ):
             raise ValidationError("Plan inválido o desactualizado; repita y revise el dry-run.")
-        context = LocalContext()
+        context = context or LocalContext()
         floors = {floor.code: floor for floor in building.floors.all()}
         offices = {office.identifier: office for office in building.offices.all()}
         for entry, row in zip(plan["rows"], rows, strict=True):

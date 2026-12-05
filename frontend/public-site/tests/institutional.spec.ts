@@ -4,7 +4,7 @@ import { createConnection } from 'node:net';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const output = resolve('../../reports/F1.1/regression');
+const output = resolve('../../reports/F1.2/regression/regression');
 mkdirSync(resolve(output, 'screenshots'), { recursive: true });
 mkdirSync(resolve(output, 'accessibility'), { recursive: true });
 const routes = [

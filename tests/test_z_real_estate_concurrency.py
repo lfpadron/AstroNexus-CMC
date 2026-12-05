@@ -21,6 +21,8 @@ from apps.real_estate.services import (
 from django.core.exceptions import ValidationError
 from django.db import DatabaseError, connection, connections
 
+from scripts.evidence import evidence_path
+
 pytestmark = pytest.mark.django_db
 
 
@@ -196,7 +198,7 @@ def test_CAT_026_real_postgresql_concurrency(tmp_path: Path) -> None:
             ).count()
             == 1
         )
-    Path("reports/F1.1/concurrency-results.json").write_text(
+    evidence_path("regression/concurrency-results.json").write_text(
         json.dumps(
             {"status": "PASS", "database": "PostgreSQL real, base test_ aislada", "cases": results},
             indent=2,

@@ -1,0 +1,9 @@
+{% extends 'identity/base.html' %}
+{% block content %}
+{% if links %}<ul class="action-links">{% for route,label in links %}<li><a href="{% url route %}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
+{% if direct_links %}<ul class="action-links">{% for url,label in direct_links %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
+{% if cards %}<div class="cards">{% for card in cards %}<section class="panel"><h2>{{ card.title }}</h2><p>{{ card.value }}</p></section>{% endfor %}</div>{% endif %}
+{% include 'identity/form.html' %}
+{% if columns %}<section class="panel table-panel"><h2>{{ table_title|default:'Registros' }}</h2><div class="table-scroll" role="region" aria-label="{{ table_title|default:'Tabla de registros' }}" tabindex="0"><table><thead><tr>{% for column in columns %}<th scope="col">{{ column }}</th>{% endfor %}<th scope="col">Acciones</th></tr></thead><tbody>{% for row in rows %}<tr>{% for cell in row.cells %}<td>{{ cell }}</td>{% endfor %}<td>{% for url,label in row.actions %}<a class="table-action" href="{{ url }}">{{ label }}</a>{% empty %}—{% endfor %}</td></tr>{% empty %}<tr><td colspan="20">No hay registros disponibles en este ámbito.</td></tr>{% endfor %}</tbody></table></div></section>{% endif %}
+{% if pagination %}<nav aria-label="Paginación">{% if pagination.has_previous %}<a href="?page={{ pagination.previous_page_number }}">Página anterior</a>{% endif %}<span>Página {{ pagination.number }} de {{ pagination.paginator.num_pages }}</span>{% if pagination.has_next %}<a href="?page={{ pagination.next_page_number }}">Página siguiente</a>{% endif %}</nav>{% endif %}
+{% endblock %}

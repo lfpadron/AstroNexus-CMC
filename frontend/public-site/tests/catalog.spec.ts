@@ -3,7 +3,7 @@ import AxeBuilder from '@axe-core/playwright';
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
-const root = resolve('../../reports/F1.1');
+const root = resolve('../../reports/F1.2/regression');
 mkdirSync(resolve(root, 'screenshots'), { recursive: true });
 mkdirSync(resolve(root, 'accessibility'), { recursive: true });
 const viewports = [

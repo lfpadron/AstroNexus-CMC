@@ -20,12 +20,93 @@ REAL_ESTATE_EVENTS = {
     "real_estate.office.renamed",
     "real_estate.office.moved",
     "real_estate.import.applied",
+    "real_estate.export.completed",
+    "real_estate.template.generated",
 }
-ALLOWED_EVENTS = {
-    "foundation.checked",
-    "security.access_denied",
-    "identity.created",
-} | REAL_ESTATE_EVENTS
+IDENTITY_EVENTS = {
+    "identity." + value
+    for value in [
+        "invitation.issued",
+        "invitation.revoked",
+        "invitation.consumed",
+        "account.activated",
+        "account.suspended",
+        "account.reactivated",
+        "account.deactivated",
+        "profile.updated",
+        "contact.created",
+        "contact.updated",
+        "membership.updated",
+        "role.assigned",
+        "role.revoked",
+        "password.changed",
+        "password.recovered",
+        "email.change_requested",
+        "email.changed",
+        "mfa.enabled",
+        "mfa.disabled",
+        "mfa.recovered",
+        "mfa.codes_regenerated",
+        "session.revoked",
+        "admin.appointment_created",
+        "admin.appointment_ended",
+        "admin.duty_scheduled",
+        "admin.duty_changed",
+        "admin.duty_cancelled",
+        "admin.emergency_recovery",
+        "company.created",
+        "company.updated",
+        "service_area.created",
+        "service_area.updated",
+        "specialty.created",
+        "specialty.updated",
+        "staff.assigned",
+        "staff.ended",
+        "policy.seeded",
+    ]
+}
+SECURITY_EVENTS = {
+    "security.login.failed",
+    "security.login.succeeded",
+    "security.login.throttled",
+    "security.mfa.failed",
+    "security.recovery.requested",
+    "security.token.rejected",
+}
+ENTITY_TYPES = [
+    "system",
+    "user",
+    "institution",
+    "campus",
+    "building",
+    "floor",
+    "office",
+    "personprofile",
+    "contactmethod",
+    "institutionmembership",
+    "roleassignment",
+    "company",
+    "servicearea",
+    "specialty",
+    "staffassignment",
+    "professionalprofile",
+    "invitation",
+    "accounttoken",
+    "mfacredential",
+    "portalsession",
+    "administratorappointment",
+    "administratordutyperiod",
+]
+ALLOWED_EVENTS = (
+    {
+        "foundation.checked",
+        "security.access_denied",
+        "identity.created",
+    }
+    | REAL_ESTATE_EVENTS
+    | IDENTITY_EVENTS
+    | SECURITY_EVENTS
+)
 ALLOWED_METADATA = {
     "outcome": {"success", "failure", "denied"},
     "reason_code": {"baseline", "policy", "validation"},
@@ -74,10 +155,7 @@ class AuditEvent(models.Model):
     institution_id = models.UUIDField(null=True, blank=True)
     entity_type = models.CharField(
         max_length=32,
-        choices=[
-            (kind, kind)
-            for kind in ["system", "user", "institution", "campus", "building", "floor", "office"]
-        ],
+        choices=[(kind, kind) for kind in ENTITY_TYPES],
     )
     entity_id = models.UUIDField(null=True, blank=True)
     correlation_id = models.UUIDField(default=uuid.uuid4)
@@ -105,17 +183,7 @@ class AuditEvent(models.Model):
                 name="audit_channel_allowed",
             ),
             models.CheckConstraint(
-                condition=models.Q(
-                    entity_type__in=[
-                        "system",
-                        "user",
-                        "institution",
-                        "campus",
-                        "building",
-                        "floor",
-                        "office",
-                    ]
-                ),
+                condition=models.Q(entity_type__in=ENTITY_TYPES),
                 name="audit_entity_type_allowed",
             ),
         ]

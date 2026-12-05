@@ -1,0 +1,14 @@
+{% load static %}<!doctype html>
+<html lang="es-MX">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="referrer" content="no-referrer"><title>{{ title }} · AstroNexus CMC</title><link rel="stylesheet" href="{% static 'portal.css' %}"><script src="{% static 'portal.js' %}" defer></script></head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido principal</a>
+<header class="portal-header"><a class="brand" href="{% url 'portal:home' %}"><strong>AstroNexus <span>CMC</span></strong><small>Portal institucional privado</small></a><a href="{{ public_url }}">Sitio público</a></header>
+<div class="portal-layout {% if not navigation %}without-navigation{% endif %}">
+{% if navigation %}<aside class="sidebar"><nav aria-label="Navegación del portal"><ul>{% for route,label in navigation %}<li><a href="{% url route %}">{{ label }}</a></li>{% endfor %}</ul></nav><a href="{% url 'portal:reauthenticate' %}">Confirmar identidad</a><form method="post" action="{% url 'portal:logout' %}">{% csrf_token %}<button class="secondary" type="submit">Cerrar sesión</button></form></aside>{% endif %}
+<main id="main" tabindex="-1"><div class="page-heading"><p class="eyebrow">CMC · ASTROGATO LABS</p><h1>{{ title }}</h1>{% if intro %}<p class="intro">{{ intro }}</p>{% endif %}</div>
+{% if expires_at %}<div class="session-status" data-session-expiry="{{ expires_at|date:'c' }}"><span>Sesión protegida</span><p id="session-warning" role="status" aria-live="polite"></p><a href="{% url 'portal:reauthenticate' %}">Confirmar identidad o guardar antes de salir</a></div>{% endif %}
+{% if notice %}<div class="notice" role="status">{{ notice }}</div>{% endif %}
+{% block content %}{% endblock %}
+</main></div><footer>AstroNexus CMC · Producto de Astrogato Labs. Este sistema no es un expediente clínico.</footer>
+</body></html>

@@ -35,12 +35,19 @@ services:
       DATABASE_PASSWORD: ${DATABASE_PASSWORD:?Required}
       DATABASE_HOST: db
       DATABASE_PORT: "5432"
+      IDENTITY_PRIVATE_ROOT: /app/private
+      IDENTITY_KEY_FILE: /run/secrets/identity.key
+      PORTAL_ORIGIN: http://127.0.0.1:${BACKEND_PORT:-8000}
+      PORTAL_PUBLIC_URL: http://127.0.0.1:${PUBLIC_PORT:-4321}/
     ports: ["127.0.0.1:${BACKEND_PORT:-8000}:8000"]
     depends_on:
       db: {condition: service_healthy}
     networks: [database, web]
     read_only: true
     tmpfs: [/tmp]
+    volumes:
+      - identity-private:/app/private
+      - ./.cache/identity-keys/primary.key:/run/secrets/identity.key:ro
     cap_drop: [ALL]
     security_opt: ["no-new-privileges:true"]
     healthcheck:
@@ -66,6 +73,7 @@ services:
       retries: 6
 volumes:
   postgres-data:
+  identity-private:
 networks:
   database: {internal: true}
   web: {internal: true}

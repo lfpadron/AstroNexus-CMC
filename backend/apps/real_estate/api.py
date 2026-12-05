@@ -2,12 +2,15 @@ from typing import Any
 
 from django.db.models import Q, QuerySet
 from rest_framework import serializers, viewsets
+from rest_framework.authentication import SessionAuthentication
 from rest_framework.pagination import PageNumberPagination
 from rest_framework.routers import SimpleRouter
 
-from apps.core.permissions import DenyAll
+from apps.identity.api_permissions import CatalogPermission
+from apps.identity.authorization import request_context
+from apps.identity.real_estate import scoped_query
 
-from .models import MODEL_TYPES, Building, Campus, Entity, Floor, Institution, Office
+from .models import Building, Campus, Entity, Floor, Institution, Office
 from .queries import effectively_active, office_query
 
 
@@ -66,19 +69,23 @@ class CatalogPagination(PageNumberPagination):
 
 
 class CatalogViewSet(viewsets.ReadOnlyModelViewSet[Any]):
-    permission_classes = [DenyAll]
-    authentication_classes: list[Any] = []
+    permission_classes = [CatalogPermission]
+    authentication_classes = [SessionAuthentication]
     serializer_class = EntitySerializer
     pagination_class = CatalogPagination
     lookup_value_regex = "[0-9a-fA-F-]{36}"
     kind = "institution"
 
     def get_queryset(self) -> QuerySet[Any]:
+        scope_query = scoped_query(request_context(self.request._request), self.kind)
+        for field in ["institution", "campus", "building", "floor"]:
+            if value := self.request.query_params.get(field):
+                serializers.UUIDField().run_validation(value)
         if self.kind == "office":
             return office_query(
                 filters={key: str(value) for key, value in self.request.query_params.items()}
-            )
-        query = MODEL_TYPES[self.kind].objects.all()
+            ).filter(id__in=scope_query.values("id"))
+        query = scope_query
         relation = {
             "institution": None,
             "campus": "institution",

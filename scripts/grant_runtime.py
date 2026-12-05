@@ -19,13 +19,29 @@ def grant() -> None:
     ) as connection:
         role = sql.Identifier(os.environ["DATABASE_USER"])
         connection.execute(sql.SQL("GRANT USAGE ON SCHEMA public TO {}").format(role))
-        for table in ("core_user", "django_session"):
+        for table in ("django_session",):
             connection.execute(
                 sql.SQL("GRANT SELECT, INSERT, UPDATE, DELETE ON {} TO {}").format(
                     sql.Identifier(table), role
                 )
             )
         connection.execute(sql.SQL("GRANT SELECT, INSERT ON audit_auditevent TO {}").format(role))
+        connection.execute(sql.SQL("REVOKE DELETE ON core_user FROM {}").format(role))
+        connection.execute(sql.SQL("GRANT SELECT, INSERT, UPDATE ON core_user TO {}").format(role))
+        identity_tables = connection.execute(
+            "SELECT tablename FROM pg_tables WHERE schemaname='public' "
+            "AND tablename LIKE 'identity\\_%' ESCAPE '\\'"
+        ).fetchall()
+        for (name,) in identity_tables:
+            identity_table = sql.Identifier(name)
+            connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(identity_table, role))
+            if name == "identity_emergencyrecovery":
+                continue
+            connection.execute(
+                sql.SQL("GRANT SELECT, INSERT, UPDATE ON {} TO {}").format(identity_table, role)
+            )
+        if identity_tables:
+            connection.execute(sql.SQL("GRANT DELETE ON identity_attemptbucket TO {}").format(role))
         for kind in ("institution", "campus", "building", "floor", "office"):
             catalog_table = sql.Identifier(f"real_estate_{kind}")
             connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(catalog_table, role))

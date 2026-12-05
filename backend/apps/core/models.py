@@ -1,4 +1,4 @@
-"""Identity only. Institutional memberships and roles belong to future phases."""
+"""Permanent account identity; institutional authorization lives in apps.identity."""
 
 import uuid
 from typing import Any, ClassVar
@@ -18,6 +18,7 @@ class UserManager(BaseUserManager["User"]):
             raise ValueError("Email is required")
         email = self.normalize_email(email.strip()).lower()
         validate_email(email)
+        extra.setdefault("account_state", "ACTIVE" if extra.get("is_active", True) else "SUSPENDED")
         user = self.model(email=email, **extra)
         user.set_password(password)
         user.save(using=self._db)
@@ -31,6 +32,15 @@ class User(AbstractBaseUser):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
     email = models.EmailField(_("correo electrónico"), unique=True)
     is_active = models.BooleanField(default=True)
+    account_state = models.CharField(
+        max_length=24,
+        default="ACTIVE",
+        choices=[
+            (value, value) for value in ["PENDING_ACTIVATION", "ACTIVE", "SUSPENDED", "DEACTIVATED"]
+        ],
+    )
+    auth_version = models.PositiveBigIntegerField(default=0)
+    email_verified_at = models.DateTimeField(null=True, blank=True)
     created_at = models.DateTimeField(default=timezone.now, editable=False)
     objects = UserManager()
 

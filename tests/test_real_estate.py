@@ -39,6 +39,8 @@ from django.test.utils import CaptureQueriesContext
 from rest_framework.request import Request
 from rest_framework.test import APIClient, APIRequestFactory
 
+from scripts.evidence import evidence_path
+
 pytestmark = pytest.mark.django_db
 
 
@@ -370,6 +372,7 @@ def test_RE_API_deny_all(catalog: Any, debug: bool) -> None:
 
 
 def test_RE_API_query_serializers(catalog: Any) -> None:
+    from tests.identity_helpers import authorize_catalog_request
     institution, campus, building, floor = catalog
     office_at(floor)
     factory = APIRequestFactory()
@@ -390,6 +393,7 @@ def test_RE_API_query_serializers(catalog: Any) -> None:
                 },
             )
         )
+        authorize_catalog_request(view.request._request, institution.id)
         query = view.get_queryset()
         assert query.count() == 1
         page = CatalogPagination().paginate_queryset(query, view.request)
@@ -487,7 +491,7 @@ def test_CLI_confirmations_and_operations(
 
 def test_XLS_030_performance_250(catalog: Any, tmp_path: Path) -> None:
     institution, _, building, floor = catalog
-    destination_dir = Path("outputs/F1.1")
+    destination_dir = evidence_path("regression", output=True)
     destination_dir.mkdir(parents=True, exist_ok=True)
     path = destination_dir / "ejemplo-sintetico-consultorios-v1.xlsx"
     for number in range(1, 12):
@@ -520,10 +524,10 @@ def test_XLS_030_performance_250(catalog: Any, tmp_path: Path) -> None:
     plan = dry_run(building, path)
     timing["dry_run_seconds"] = time.perf_counter() - started
     assert plan["counts"]["CREATE"] == 250
-    save_report(plan, Path("reports/F1.1/import-dry-run-example.json"))
+    save_report(plan, evidence_path("regression/import-dry-run-example.json"))
     started = time.perf_counter()
     applied = apply_import(building, path, plan)
-    save_report(applied, Path("reports/F1.1/import-apply-example.json"))
+    save_report(applied, evidence_path("regression/import-apply-example.json"))
     timing["apply_seconds"] = time.perf_counter() - started
     started = time.perf_counter()
     assert export_offices(destination_dir / "exportacion-sintetica-consulta.xlsx") == 250
@@ -550,7 +554,7 @@ def test_XLS_030_performance_250(catalog: Any, tmp_path: Path) -> None:
         timing["search_filter_seconds"] = time.perf_counter() - started
     timing["search_filter_query_count"] = len(queries)
     assert len(queries) == 1
-    destination = Path("reports/F1.1/performance.json")
+    destination = evidence_path("regression/performance.json")
     destination.write_text(
         json.dumps(
             {

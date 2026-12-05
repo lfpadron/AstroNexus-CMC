@@ -4,12 +4,16 @@ version = "0.1.0"
 description = "Fundamentos locales de AstroNexus CMC — Astrogato Labs"
 requires-python = ">=3.14,<3.15"
 dependencies = [
+  "argon2-cffi>=25.1,<26",
+  "cryptography>=46,<52",
   "defusedxml>=0.7.1,<0.8",
   "django>=5.2.8,<5.3",
   "djangorestframework>=3.17,<3.19",
   "openpyxl>=3.1.5,<3.2",
   "psycopg[binary]>=3.2.10,<4",
+  "pyotp>=2.9,<3",
   "python-dotenv>=1.1,<2",
+  "qrcode[pil]>=8,<9",
   "tzdata>=2025.2",
 ]
 
@@ -23,6 +27,9 @@ dev = [
     "podman-compose>=1.6.0",
     "types-openpyxl>=3.1.5,<3.2",
     "types-defusedxml>=0.7,<0.8",
+    "types-qrcode>=8.2.0.20261205",
+    "psutil>=7,<9",
+    "types-psutil>=7.2.2.20261122",
 ]
 test = [
     "pytest>=9",
@@ -40,7 +47,7 @@ default-groups = ["dev", "test"]
 DJANGO_SETTINGS_MODULE = "config.settings.test"
 pythonpath = ["backend", "."]
 testpaths = ["tests"]
-addopts = "--strict-markers --cov --cov-report=term-missing --cov-report=xml:reports/F1.1/regression/coverage.xml --cov-report=json:reports/F1.1/regression/coverage.json --cov-fail-under=90 --junitxml=reports/F1.1/regression/pytest.xml"
+addopts = "--strict-markers --tb=short --cov=backend/apps --cov=backend/config --cov=scripts --cov=infrastructure --cov-config=pyproject.toml --cov-report=term-missing --cov-fail-under=90"
 markers = ["integration: requires real PostgreSQL"]
 
 [tool.coverage.run]

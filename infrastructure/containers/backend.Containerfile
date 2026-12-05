@@ -6,7 +6,7 @@ COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-default-groups --no-install-project
 COPY backend ./backend
 COPY institution.json ./institution.json
-RUN useradd --uid 10001 --create-home app
+RUN useradd --uid 10001 --create-home app && mkdir /app/private && chown 10001:10001 /app/private && chmod 700 /app/private
 USER 10001:10001
 ENV PATH="/app/.venv/bin:$PATH"
 EXPOSE 8000

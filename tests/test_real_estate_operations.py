@@ -5,6 +5,8 @@ import psycopg
 import pytest
 from dotenv import dotenv_values
 
+from scripts.evidence import evidence_path
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -43,7 +45,7 @@ def test_OP_RE_010_runtime_catalog_privileges() -> None:
         assert database.execute(
             "SELECT has_schema_privilege(current_user, 'public', 'CREATE')"
         ).fetchone() == (False,)
-    (ROOT / "reports/F1.1/runtime-privileges.json").write_text(
+    evidence_path("regression/runtime-privileges.json").write_text(
         json.dumps(
             {
                 "status": "PASS",

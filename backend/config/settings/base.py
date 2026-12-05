@@ -21,6 +21,7 @@ INSTALLED_APPS = [
     "apps.core",
     "apps.audit",
     "apps.real_estate",
+    "apps.identity",
 ]
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",
@@ -30,6 +31,7 @@ MIDDLEWARE = [
     "django.middleware.common.CommonMiddleware",
     "django.middleware.csrf.CsrfViewMiddleware",
     "django.contrib.auth.middleware.AuthenticationMiddleware",
+    "apps.identity.middleware.PortalMiddleware",
     "django.middleware.clickjacking.XFrameOptionsMiddleware",
 ]
 ROOT_URLCONF = "config.urls"
@@ -62,14 +64,33 @@ DATABASES = {
 }
 AUTH_USER_MODEL = "core.User"
 AUTH_PASSWORD_VALIDATORS = [
-    {"NAME": "django.contrib.auth.password_validation.UserAttributeSimilarityValidator"},
-    {
-        "NAME": "django.contrib.auth.password_validation.MinimumLengthValidator",
-        "OPTIONS": {"min_length": 12},
-    },
+    {"NAME": "apps.identity.passwords.InstitutionPasswordValidator"},
     {"NAME": "django.contrib.auth.password_validation.CommonPasswordValidator"},
-    {"NAME": "django.contrib.auth.password_validation.NumericPasswordValidator"},
 ]
+PASSWORD_HASHERS = [
+    "django.contrib.auth.hashers.Argon2PasswordHasher",
+    "django.contrib.auth.hashers.PBKDF2PasswordHasher",
+    "django.contrib.auth.hashers.PBKDF2SHA1PasswordHasher",
+    "django.contrib.auth.hashers.ScryptPasswordHasher",
+]
+IDENTITY_PRIVATE_ROOT = Path(os.environ.get("IDENTITY_PRIVATE_ROOT", BASE_DIR.parent / ".cache" / "identity-private"))
+IDENTITY_KEY_FILE = Path(os.environ.get("IDENTITY_KEY_FILE", BASE_DIR.parent / ".cache" / "identity-keys" / "primary.key"))
+IDENTITY_ENCRYPTION_KEYS = os.environ.get("IDENTITY_ENCRYPTION_KEYS", "")
+IDENTITY_LOCAL_MAIL = False
+PORTAL_PUBLIC_URL = os.environ.get("PORTAL_PUBLIC_URL", "http://127.0.0.1:4321/")
+PORTAL_ORIGIN = os.environ.get("PORTAL_ORIGIN", "http://127.0.0.1:8000")
+IDENTITY_PASSWORD_MIN = 12
+IDENTITY_PASSWORD_MAX = 20
+IDENTITY_REAUTH_SECONDS = 300
+IDENTITY_TOTP_WINDOW = 1
+IDENTITY_UPLOAD_TTL = 1800
+IDENTITY_RATE_LIMITS = {
+    "login": (5, 900),
+    "mfa": (5, 300),
+    "recovery": (3, 900),
+    "resend": (5, 3600),
+    "activation": (5, 900),
+}
 LANGUAGE_CODE = "es-mx"
 LANGUAGES = [("es-mx", "Español (México)")]
 TIME_ZONE = "America/Mexico_City"
@@ -94,6 +115,7 @@ CSRF_COOKIE_SAMESITE = "Lax"
 X_FRAME_OPTIONS = "DENY"
 SECURE_CONTENT_TYPE_NOSNIFF = True
 DATA_UPLOAD_MAX_MEMORY_SIZE = 1024 * 1024
+FILE_UPLOAD_HANDLERS = ["apps.identity.uploads.BoundedMemoryUploadHandler"]
 LOGGING = {
     "version": 1,
     "disable_existing_loggers": False,

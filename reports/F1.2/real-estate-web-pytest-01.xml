@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="7.647" timestamp="2026-12-05T16:30:57.555099-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_identity_real_estate" name="test_REWEB_primitives_require_authorized_capability_and_audit_actor" time="3.391" /><testcase classname="tests.test_identity_real_estate" name="test_REWEB_excel_server_binding_full_apply_idempotency_and_export" time="1.793" /><testcase classname="tests.test_identity_real_estate" name="test_REWEB_excel_malformed_expired_tampered_and_stale_plans" time="1.897"><failure message="django.core.exceptions.PermissionDenied: Sesión no autorizada.">tests\test_identity_real_estate.py:161: in test_REWEB_excel_malformed_expired_tampered_and_stale_plans
+    real_estate.reviewed_import(context, stale.id)
+backend\apps\identity\real_estate.py:152: in reviewed_import
+    require_permission(context, "real_estate.import", building_id=review.building_id, recent=False)
+backend\apps\identity\authorization.py:146: in require_permission
+    raise PermissionDenied("Sesión no autorizada.")
+E   django.core.exceptions.PermissionDenied: Sesión no autorizada.</failure></testcase></testsuite></testsuites>

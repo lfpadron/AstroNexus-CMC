@@ -1,0 +1,1 @@
+{% extends 'identity/base.html' %}{% block content %}<div role="alert" class="error-summary">{{ message }}</div><ul class="action-links"><li><a href="{% url 'portal:reauthenticate' %}">Confirmar identidad</a></li><li><a href="{% url 'portal:login' %}">Volver a iniciar sesión</a></li></ul>{% endblock %}
