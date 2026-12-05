@@ -18,6 +18,7 @@ from .base import *  # noqa: E402,F403
 from .base import DATABASES
 
 DEBUG = False
+CATALOG_DEMO_ENABLED = True
 DATABASES["default"]["USER"] = os.environ.get("DATABASE_MIGRATION_USER", "astronexus_owner")
 DATABASES["default"]["PASSWORD"] = os.environ.get(
     "DATABASE_MIGRATION_PASSWORD", "synthetic-tests-only"

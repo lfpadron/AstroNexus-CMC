@@ -1,0 +1,28 @@
+{% load static %}
+<!doctype html>
+<html lang="es-MX">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Catálogo de espacios · Demostración · AstroNexus CMC</title><link rel="stylesheet" href="{% static 'catalog.css' %}"></head>
+<body>
+<a class="skip-link" href="#main">Saltar al contenido</a>
+<header class="topbar"><a href="/">AstroNexus <strong>CMC</strong></a><span>Astrogato Labs</span></header>
+<div class="demo-banner"><strong>Demostración local</strong> · Datos sintéticos. Sin acceso al catálogo operativo.</div>
+<main id="main" tabindex="-1">
+<nav aria-label="Ubicación"><span>Institución de ejemplo</span> / <span>Sede de ejemplo</span> / <span>Edificio de ejemplo</span></nav>
+<div class="intro"><div><p class="eyebrow">ESPACIOS E INFRAESTRUCTURA</p><h1>Catálogo de consultorios</h1><p>Explora la distribución y disponibilidad de los espacios de demostración.</p></div><span class="version">Vista de consulta · F1.1</span></div>
+<section aria-label="Resumen del edificio" class="summary">
+<div><strong>12</strong><span>Pisos</span></div><div><strong>{{ total }}</strong><span>Consultorios</span></div><div><strong>{{ active }}</strong><span>Activos individuales</span></div><div><strong>{{ inactive }}</strong><span>Inactivos individuales</span></div><div><strong>{{ unavailable }}</strong><span>No disponibles por ancestro</span></div>
+</section>
+<section aria-labelledby="filter-title" class="filter-panel"><h2 id="filter-title">Buscar un espacio</h2>
+<form method="get" action="{% url 'catalog-demo' %}">
+<div class="search-field"><label for="q">Identificador o descripción</label><input id="q" name="q" type="search" maxlength="100" value="{{ q }}" placeholder="Por ejemplo: N908" /></div>
+<div><label for="floor">Piso</label><select id="floor" name="floor"><option value="">Todos los pisos</option>{% for code,name in floors %}<option value="{{ code }}" {% if code == floor %}selected{% endif %}>{{ name }}{% if code == '10' %} · inactivo{% endif %}</option>{% endfor %}</select></div>
+<div><label for="state">Disponibilidad</label><select id="state" name="state"><option value="">Todos los estados</option><option value="active" {% if state == 'active' %}selected{% endif %}>Disponible</option><option value="inactive" {% if state == 'inactive' %}selected{% endif %}>Inactivo individual</option><option value="ancestor" {% if state == 'ancestor' %}selected{% endif %}>Ancestro inactivo</option></select></div>
+<button type="submit">Buscar</button><a class="clear" href="{% url 'catalog-demo' %}">Limpiar filtros</a>
+</form></section>
+<section aria-labelledby="results-title"><div class="results-heading"><h2 id="results-title">Espacios del edificio</h2><p role="status">{{ offices|length }} resultado{{ offices|length|pluralize }}</p></div>
+{% if floor == '10' %}<p class="notice">El piso 10 está inactivo. Sus consultorios conservan su estado individual y no están disponibles de forma efectiva.</p>{% endif %}
+{% if offices %}<ul class="office-grid">{% for office in offices %}<li><article aria-labelledby="office-{{ office.id }}"><div class="card-top"><span class="floor">{% if office.floor == 'PB' %}Planta baja{% else %}Piso {{ office.floor }}{% endif %}</span><span class="status {% if office.is_effectively_active %}available{% endif %}">{% if office.is_effectively_active %}Disponible{% elif not office.is_active %}Inactivo individual{% else %}Ancestro inactivo{% endif %}</span></div><h3 id="office-{{ office.id }}">{{ office.identifier }}</h3><p>{{ office.description }}</p><dl><div><dt>Estado individual</dt><dd>{% if office.is_active %}Activo{% else %}Inactivo{% endif %}</dd></div><div><dt>Estado efectivo</dt><dd>{% if office.is_effectively_active %}Activo{% else %}Inactivo{% endif %}</dd></div></dl></article></li>{% endfor %}</ul>
+{% else %}<div class="empty"><h3>No encontramos espacios</h3><p>Prueba otro identificador o elimina un filtro para ampliar la búsqueda.</p><a href="{% url 'catalog-demo' %}">Ver todos los espacios</a></div>{% endif %}</section>
+<p class="footnote">Los UUID y las descripciones de esta demostración son ficticios. Esta vista no modifica datos ni ofrece autenticación. Este sistema no es un expediente clínico.</p>
+</main><footer>AstroNexus CMC · Producto de Astrogato Labs <span>Memoria institucional, espacios y continuidad.</span></footer>
+</body></html>

@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 import subprocess
 import uuid
 from datetime import UTC, datetime
@@ -65,25 +66,76 @@ def snapshot(engine: str, database: str) -> dict[str, dict[str, Any]]:
         database,
         "SELECT tablename FROM pg_tables WHERE schemaname='public' ORDER BY tablename",
     ).splitlines()
-    result = {}
+    statements = []
     for table in tables:
         identifier = '"' + table.replace('"', '""') + '"'
-        rows = query(
-            engine,
-            database,
-            f"SELECT row_to_json(t)::text FROM {identifier} t ORDER BY row_to_json(t)::text",
+        literal = "'" + table.replace("'", "''") + "'"
+        statements.append(
+            "SELECT json_build_object('table', " + literal + ", 'rows', "
+            "coalesce(json_agg(rowdata ORDER BY rowdata), '[]'::json))::text "
+            f"FROM (SELECT row_to_json(t)::text AS rowdata FROM {identifier} t) rows"
         )
-        count = int(query(engine, database, f"SELECT count(*) FROM {identifier}"))
-        result[table] = {"count": count, "sha256": hashlib.sha256(rows.encode()).hexdigest()}
+    if not statements:
+        return {}
+    result = {}
+    for line in query(engine, database, " UNION ALL ".join(statements)).splitlines():
+        value = json.loads(line)
+        rows = "\n".join(value["rows"])
+        result[value["table"]] = {
+            "count": len(value["rows"]),
+            "sha256": hashlib.sha256(rows.encode()).hexdigest(),
+        }
     return result
 
 
-def verify_backup(engine: str, output: Path) -> dict[str, Any]:
+def schema_snapshot(engine: str, database: str) -> dict[str, str]:
+    statements = {
+        "constraints": (
+            "SELECT conrelid::regclass::text || ':' || conname || ':' || "
+            "pg_get_constraintdef(oid) FROM pg_constraint "
+            "WHERE connamespace='public'::regnamespace ORDER BY 1"
+        ),
+        "triggers": (
+            "SELECT pg_get_triggerdef(oid) FROM pg_trigger WHERE NOT tgisinternal ORDER BY 1"
+        ),
+        "functions": (
+            "SELECT pg_get_functiondef(p.oid) FROM pg_proc p JOIN pg_namespace n "
+            "ON p.pronamespace=n.oid WHERE n.nspname='public' ORDER BY p.proname"
+        ),
+        "runtime_grants": (
+            "SELECT tablename || ':' || "
+            "has_table_privilege('astronexus_app', quote_ident(tablename), 'SELECT') || ':' || "
+            "has_table_privilege('astronexus_app', quote_ident(tablename), 'INSERT') || ':' || "
+            "has_table_privilege('astronexus_app', quote_ident(tablename), 'UPDATE') || ':' || "
+            "has_table_privilege('astronexus_app', quote_ident(tablename), 'DELETE') || ':' || "
+            "has_table_privilege('astronexus_app', quote_ident(tablename), 'TRUNCATE') "
+            "FROM pg_tables WHERE schemaname='public' ORDER BY tablename"
+        ),
+    }
+    result = {}
+    for name, sql in statements.items():
+        definition = query(engine, database, sql)
+        if name == "constraints":
+            # pg_dump/pg_restore redistributes varchar->text array casts. Normalize
+            # only these redundant text casts and literal/ARRAY parentheses, never
+            # boolean grouping, operators, constraint names or reference columns.
+            definition = re.sub(r"::(?:character varying|text)(?:\[\])?", "", definition)
+            definition = re.sub(r"\('((?:[^']|'')*)'\)", r"'\1'", definition)
+            previous = ""
+            while previous != definition:
+                previous = definition
+                definition = re.sub(r"\(ARRAY(\[[^\]]*\])\)", r"ARRAY\1", definition)
+        result[name] = hashlib.sha256(definition.encode()).hexdigest()
+    return result
+
+
+def verify_backup(engine: str, output: Path, *, report_name: str = "backup.json") -> dict[str, Any]:
     load_dotenv(ROOT / ".env")
     source = os.environ["DATABASE_NAME"]
     target = "restore_check_" + uuid.uuid4().hex
     output.mkdir(parents=True, exist_ok=True)
     before = snapshot(engine, source)
+    schema_before = schema_snapshot(engine, source)
     if not before or before.get("audit_auditevent", {}).get("count", 0) < 1:
         raise RuntimeError("Seed a synthetic audit event before backup verification")
     dump = execute(engine, ["pg_dump", "-U", "postgres", "-Fc", "--dbname", source])
@@ -98,15 +150,15 @@ def verify_backup(engine: str, output: Path) -> dict[str, Any]:
             "postgres",
             "--exit-on-error",
             "--no-owner",
-            "--no-privileges",
             "--dbname",
             target,
         ],
         dump,
     )
     restored = snapshot(engine, target)
+    schema_restored = schema_snapshot(engine, target)
     after = snapshot(engine, source)
-    passed = before == restored == after
+    passed = before == restored == after and schema_before == schema_restored
     result = {
         "status": "PASS" if passed else "FAIL",
         "timestamp": datetime.now(UTC).isoformat(),
@@ -117,12 +169,14 @@ def verify_backup(engine: str, output: Path) -> dict[str, Any]:
         "tables": restored,
         "source_unchanged": before == after,
         "restored_matches": before == restored,
+        "schema_matches": schema_before == schema_restored,
+        "schema_sha256": schema_restored,
         "retained": True,
     }
-    # F0.1 evidence is protected; only the report destination changes in F0.2.
-    report_directory = ROOT / "reports" / "F0.2" / "regression"
+    # Earlier phase evidence is protected; new runs belong to the current phase.
+    report_directory = ROOT / "reports" / "F1.1" / "regression"
     report_directory.mkdir(parents=True, exist_ok=True)
-    (report_directory / "backup.json").write_text(json.dumps(result, indent=2), encoding="utf-8")
+    (report_directory / report_name).write_text(json.dumps(result, indent=2), encoding="utf-8")
     if not passed:
         raise RuntimeError("Restoration integrity comparison failed")
     return result

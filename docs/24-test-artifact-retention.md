@@ -16,3 +16,7 @@ Inventario efectivo: `reports/F0.2/retention-inventory.json`. Identifica dumps, 
 Los tres dumps y bases originales son pruebas sintéticas de F0.1 protegidas en este corte, aunque no son respaldos operativos. Las dos nuevas parejas pertenecen a regresión F0.2. No se reclasifican como respaldo de producción. Se inventariaron sin leer ni reportar contenido de documentos o datos personales.
 
 Procedimiento futuro de simulación: comparar inventario contra la lista exacta del proyecto; proponer candidatos por clase/fecha; mostrar nombre, tamaño, motivo, dependencias y evidencia retenida; revisión del responsable. La ejecución destructiva debe ser una tarea separada autorizada. No existe cron ni limpieza automática. No se ejecutaron drop database, volume rm, prune, down -v ni restauración sobre origen.
+
+## Conservación F1.1
+
+Se conservan los cinco dumps y cinco restore_check anteriores. Cada nuevo dump/restore y la base fuente sintética adicional figuran en `reports/F1.1/retention-inventory.json`. También se conservó bajo .cache la instalación npm bloqueada por una vista previa antigua; no se distribuye. No se ejecutaron limpiezas de volúmenes, bases, caches ni respaldos. Los intentos de comparación de esquema fallidos permanecen como evidencia, con origen intacto. La custodia/plazos requieren decisión posterior; no confundir conservación local con respaldo externo.

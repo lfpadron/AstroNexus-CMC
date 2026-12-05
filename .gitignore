@@ -30,4 +30,5 @@ frontend/public-site/playwright-report/
 .DS_Store
 Thumbs.db
 reports/F0.2/candidate-commit.json
+reports/F1.1/candidate-commit.json
 frontend/public-site/reports/

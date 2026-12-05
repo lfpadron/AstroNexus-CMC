@@ -1,0 +1,27 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-12-05T04:40:50.561997+00:00",
+  "running_project_containers": [],
+  "volume_preserved": "astronexus-cmc_postgres-data",
+  "podman_machine_stopped": false,
+  "shared_machine_unchanged": true,
+  "ports": [
+    {
+      "port": 8000,
+      "listening": false,
+      "method": "Get-NetTCPConnection -State Listen; todas las interfaces"
+    },
+    {
+      "port": 4321,
+      "listening": false,
+      "method": "Get-NetTCPConnection -State Listen; todas las interfaces"
+    },
+    {
+      "port": 55432,
+      "listening": false,
+      "method": "Get-NetTCPConnection -State Listen; todas las interfaces"
+    }
+  ],
+  "final_backend_image_matches_smoke": true,
+  "destructive_operations": []
+}

@@ -1,0 +1,689 @@
+{
+  "status": "PASS",
+  "candidate_commit": "PENDING_LOCAL_CANDIDATE",
+  "baseline_commit": "f780d8a12bd4edb410c96d84eb952b57d478dcf9",
+  "pre_candidate_head": "ca80796c5899ff85d4b3368911a6a18d8dfb2d81",
+  "observed_at_utc": "2026-12-05T04:40:51.136754+00:00",
+  "historical_migrations_unchanged": [
+    "backend/apps/audit/migrations/0001_initial.py",
+    "backend/apps/audit/migrations/0002_append_only.py",
+    "backend/apps/audit/migrations/0003_alter_auditevent_metadata.py",
+    "backend/apps/audit/migrations/__init__.py",
+    "backend/apps/core/migrations/0001_initial.py",
+    "backend/apps/core/migrations/__init__.py"
+  ],
+  "changes": [
+    {
+      "path": ".gitignore",
+      "sha256": "c8ca37906280bd415b92eb5f4d16bb4f0f07874cbadf9c6d48536a3e7c00f11c"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "88ec1ecd73c193365297a15337ff28fedf493526f29e3d8478a9486ea7a2044d"
+    },
+    {
+      "path": "README.md",
+      "sha256": "7d29c753fddb80fa6a4b2e6dd8f23582b30119e05e16989dae2945341ab2e0bc"
+    },
+    {
+      "path": "backend/apps/audit/migrations/0004_remove_auditevent_audit_event_type_allowed_and_more.py",
+      "sha256": "2fcfbe858b644c8d4fb42a152fbff121a193d56d523981984d9de3dfe952ccdb"
+    },
+    {
+      "path": "backend/apps/audit/migrations/0005_real_estate_guard.py",
+      "sha256": "82aedde34b2196ec4b6e2c03561a980dbf32c6b31ac9d89c2eb77f8f4e8c7f12"
+    },
+    {
+      "path": "backend/apps/audit/models.py",
+      "sha256": "dc08139bab78e15da804b5fc14517fa8b2be96bb2ca65a7af5ca4b58a0ad5480"
+    },
+    {
+      "path": "backend/apps/real_estate/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/apps/real_estate/api.py",
+      "sha256": "9b1c5284de5973d18da5ace83236803e67de8dc56917a03f794a95e3f40d2f38"
+    },
+    {
+      "path": "backend/apps/real_estate/apps.py",
+      "sha256": "193dc5a9bbea8071a182c4bb4717051eeb330fffc78b85d122c5f17b16ca4952"
+    },
+    {
+      "path": "backend/apps/real_estate/bootstrap.py",
+      "sha256": "f319724eb63b9c0f7a71842ea8105c184577b2fa65ca90e483e647aed2e8b4e4"
+    },
+    {
+      "path": "backend/apps/real_estate/cli.py",
+      "sha256": "0e8157e98854609d545bdca89b4d56073e274546ea24013ef8036c3f69ecbe8b"
+    },
+    {
+      "path": "backend/apps/real_estate/demo.py",
+      "sha256": "289fdac5cd88833b6ea3e857ce1ad04b5f315772e1514ed6c1a81e4c159adf9b"
+    },
+    {
+      "path": "backend/apps/real_estate/excel.py",
+      "sha256": "6d31901ffee6577aa5a5298b4041ca6a07f9bf23580d7f7bd00a4d79784f9367"
+    },
+    {
+      "path": "backend/apps/real_estate/management/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/bootstrap_cmc_catalog.py",
+      "sha256": "ef8cdf6301164c3b407306fbd760432f37b1b3e8e8504e05e1f60cc80c3d7cf4"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/create_real_estate.py",
+      "sha256": "271e3544c86f3a5c13261c2e55cce6e5fe70ffe11ff2393f7503bbb20ef92100"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/export_offices.py",
+      "sha256": "f489b00d586a7f0834b9caf193c7a3537ef09e28fa2f6db295891458cc70b60f"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/import_offices.py",
+      "sha256": "f762fb8eefeba502f8684e8b82e1f8a0d3942f82014f25c20841de5f9fbf8359"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/list_real_estate.py",
+      "sha256": "a04f25bef4d18f44fc6db96cf6231f15ce67d468380c102ca41736140884ebbd"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/move_office.py",
+      "sha256": "24c4f3f4032d3f8eb73f714fe31d84250706ef3128a7bacb3f36562b99df89c5"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/office_template.py",
+      "sha256": "5f9fffba3796e2742bad0657bd39b8653f6e7934c8b2322e32584027f1a9da6c"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/rename_office.py",
+      "sha256": "90380b5d5429741e0100a9b8dc031bfb6452c50e8a6dc6109aebb182851b6b1c"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/run_catalog_demo.py",
+      "sha256": "ff95515afda7135fcb19561950750057fba8a288e7825dc9d7b43d574e53dccf"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/set_real_estate_status.py",
+      "sha256": "923956aa8472a71c2b2a45c35b466b953d5268dec1a541a0c45e7a7ea2164fbc"
+    },
+    {
+      "path": "backend/apps/real_estate/management/commands/update_real_estate.py",
+      "sha256": "064add1edea21dee565cb2489b44cbd5798606fdc13dc753833bdd2650213004"
+    },
+    {
+      "path": "backend/apps/real_estate/migrations/0001_initial.py",
+      "sha256": "b047d024be7bb99ad368c7d28987c36fd4ca48f900e6a799cbd6fa99301477d4"
+    },
+    {
+      "path": "backend/apps/real_estate/migrations/0002_database_guards.py",
+      "sha256": "9f05fd466d68a249dffa0a0ef03ff2fe64ea14b3806cab2637710a266cbba52a"
+    },
+    {
+      "path": "backend/apps/real_estate/migrations/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/apps/real_estate/models.py",
+      "sha256": "46121b241aaba4b824bfe2b2ba711b06ccbcc4667fb425bf15d9115c2ac1a0bc"
+    },
+    {
+      "path": "backend/apps/real_estate/queries.py",
+      "sha256": "c170bd473952a08f01d9c0f817bdc7aae4a252c0c1c5b816874d516ccc67cc30"
+    },
+    {
+      "path": "backend/apps/real_estate/services.py",
+      "sha256": "5fa6e96099881ecc25f5ab8e5efd7d3cb215d9b4a42b3c02faf73724d825874e"
+    },
+    {
+      "path": "backend/apps/real_estate/validators.py",
+      "sha256": "687a2609cd02bc40fea7dc2c39958e33487b69bbd592c160ad24a529abddbee6"
+    },
+    {
+      "path": "backend/config/settings/base.py",
+      "sha256": "b088ba626549da17e3c0d79ecad9b1e89fbfd88d6738bfca15e2b70f72646bd9"
+    },
+    {
+      "path": "backend/config/settings/development.py",
+      "sha256": "aa569607b90c71c32c5cc94eae8e3c9d1a9b779c18116c8f24ae84898b9451ce"
+    },
+    {
+      "path": "backend/config/settings/test.py",
+      "sha256": "d40ee2acf0b960907bc38de0f72e979b4877cf3553f6f2ac548552ac0df2db3c"
+    },
+    {
+      "path": "backend/config/urls.py",
+      "sha256": "3dba2ab1d0cb8b40e17ac4283537ec94a4e3641a14105d98dc6976b404c243e5"
+    },
+    {
+      "path": "backend/static/catalog.css",
+      "sha256": "fc885a055a32fec352903ee8b5148d6608c0717b705dbe581f05a93ce6cecdb7"
+    },
+    {
+      "path": "backend/templates/real_estate/catalog.html",
+      "sha256": "246b63e71408be196de38d03aa3a89d349e57d413def5c1a340d27a228e9e83d"
+    },
+    {
+      "path": "contracts/real-estate-v1.example.json",
+      "sha256": "4c8fa1d6039beb5ee2f96c270d66d3f116ac68c469845c28a6839331a19fd17a"
+    },
+    {
+      "path": "contracts/real-estate-v1.schema.json",
+      "sha256": "cf5155dba88956001c8dc3debf52b840754fae3468adaefe3e315aa479cf381d"
+    },
+    {
+      "path": "docs/00-project-overview.md",
+      "sha256": "52ef349d5ac4bccc51e99ee4d457ef6b92268e7aea57facf48ed97cafed65934"
+    },
+    {
+      "path": "docs/01-functional-scope.md",
+      "sha256": "a0e01c16e413cf1f7331cfc7b9e3ce294008fb8d83555611e6c3f8f531905289"
+    },
+    {
+      "path": "docs/02-architecture.md",
+      "sha256": "39bdcb80c12f36bf912334f2279d394c88291c36f89dcb81fa4cc080a88de97b"
+    },
+    {
+      "path": "docs/03-domain-model.md",
+      "sha256": "1b5a9891d11707ff9f6ca1d739564004795013ef4945b355051acb5bc0c3fcdb"
+    },
+    {
+      "path": "docs/05-real-estate-catalog.md",
+      "sha256": "246cd777c2a46b7c73372c46cc9dfa425413ec01b2026f5477389744c47f5213"
+    },
+    {
+      "path": "docs/11-astrotrace.md",
+      "sha256": "01b0b6e295506b6e85663f9c712fcbc61288ccb1e5c8c19e590273e7e1fd638d"
+    },
+    {
+      "path": "docs/12-integration-contracts.md",
+      "sha256": "581fcc346f58a79bd168429ee23911912246419b421dd9adbbc9d81da844c687"
+    },
+    {
+      "path": "docs/13-security-and-privacy.md",
+      "sha256": "83cdaf781072b0bd0a03a5f322fd1c138a15e267b994ddde65e2822fc359f026"
+    },
+    {
+      "path": "docs/14-risk-register.md",
+      "sha256": "41818619636b7fad8b3cd115b500a055282bef77d20971b94d2fec701965d93d"
+    },
+    {
+      "path": "docs/15-acceptance-criteria.md",
+      "sha256": "bd4f131d355852af647aad14730e294118258880afc9d3f15fa5fcee281c8072"
+    },
+    {
+      "path": "docs/16-delivery-roadmap.md",
+      "sha256": "a7a50e794ed6e107fee5407dc7e887194875bdb9548c8dffb2273be64ad1280e"
+    },
+    {
+      "path": "docs/17-decision-register.md",
+      "sha256": "4ac1703cfffb8a145b023a5553ec5fcefc5644c13673039ea8affb43a33534d1"
+    },
+    {
+      "path": "docs/18-accessibility-standard.md",
+      "sha256": "3c8c7faa1db7c0f43bdeda3e62ef14dd06f8a68774c0e4e5167d7e7cfb499fbe"
+    },
+    {
+      "path": "docs/20-backup-and-recovery.md",
+      "sha256": "635d230fce4a804e2b7c7dc4f0e604a6aa6cc1fe1959be3e685d6bd32974619b"
+    },
+    {
+      "path": "docs/24-test-artifact-retention.md",
+      "sha256": "0cf41fced11060268d3e0081a43af611a81360a1a4d8372deaa9e2cfafcc8a0c"
+    },
+    {
+      "path": "docs/25-real-estate-implementation.md",
+      "sha256": "5593dd945a0d83fcb9b47014db673fde289f88284dd99eaec9ddc652ddde1681"
+    },
+    {
+      "path": "docs/26-local-catalog-operations.md",
+      "sha256": "6c618c7d24c0148952a08dbb7ea24e763bbf01155352fb77ed3446f937fdf5f7"
+    },
+    {
+      "path": "docs/27-office-excel-interchange.md",
+      "sha256": "65693681f6668124637427db164660c5c45109a5e6648f0d1283857e78978aa6"
+    },
+    {
+      "path": "docs/28-real-estate-integration-contract.md",
+      "sha256": "60ba5a65fefac1eef259eacc77bc734fbe2639f6ad1fcc7c7a9f5293710a44a3"
+    },
+    {
+      "path": "docs/29-real-estate-security-and-concurrency.md",
+      "sha256": "276f4a86de5ccae825864aca2a54b51ba2648d73fc65473bd831f6b8338aecf8"
+    },
+    {
+      "path": "docs/30-catalog-demo-and-accessibility.md",
+      "sha256": "065f9deb25db91d6c9ef259b0858ae92cfd342a0bcb780f064c763b836e9050a"
+    },
+    {
+      "path": "docs/adr/006-real-estate-identity-and-availability.md",
+      "sha256": "e0eda7eaee2ffd1c33e6335ad45e4b6947b543eab69362afadb6440f23797f4c"
+    },
+    {
+      "path": "docs/adr/007-verifiable-office-import.md",
+      "sha256": "d7c93699a12490af6ed586a1355a1c1c78de1b7ff40605716774802574145cb6"
+    },
+    {
+      "path": "docs/adr/008-institutional-audit-extension.md",
+      "sha256": "42b46eb0700d8af7f7fee89e1b95e16afa4cbbc83d8f24dca28cba5435dd4b73"
+    },
+    {
+      "path": "docs/adr/009-isolated-synthetic-catalog-demo.md",
+      "sha256": "954760c7ebe3288096bdfcd7e69efc42fae949579253bea877b53774db24dcdc"
+    },
+    {
+      "path": "frontend/public-site/playwright.catalog.config.ts",
+      "sha256": "5bf79958f222887553ae84d97d2d57e40bbf4cdb8bb378baf1f22177e1638ae7"
+    },
+    {
+      "path": "frontend/public-site/playwright.config.ts",
+      "sha256": "d5efe394ad456f1328a640c2b58e16fc5c822b9dc6e5995b8657589d197b4f3b"
+    },
+    {
+      "path": "frontend/public-site/tests/catalog.spec.ts",
+      "sha256": "8f725df1e79078053e075265698e644074637447668cceaa02139091bb559540"
+    },
+    {
+      "path": "frontend/public-site/tests/foundation.spec.ts",
+      "sha256": "aed3758582e2789f487c1c552b66b0fcab7e6113ea23b4c77ae9520cd407948e"
+    },
+    {
+      "path": "frontend/public-site/tests/institutional.spec.ts",
+      "sha256": "b9b3e2ce94dc7c18d7ecde5592986e288994f30ba0d1360f79dc093dc6ff3fdf"
+    },
+    {
+      "path": "iniciar_sistema.bat",
+      "sha256": "28e79c038d7309ae15a3868bf4743cc5cf397dba35d081804a022793f6788443"
+    },
+    {
+      "path": "outputs/F1.1/ejemplo-sintetico-consultorios-v1.xlsx",
+      "sha256": "59b9f281927bb06d14ffe95e09afa8d619d757a3d9e970b109d52b548e77af7e"
+    },
+    {
+      "path": "outputs/F1.1/exportacion-sintetica-consulta.xlsx",
+      "sha256": "a22ab6ed3d68d2327a7c8ffb67b46b97d587c951eab478ff59f0924c6ab73ea4"
+    },
+    {
+      "path": "outputs/F1.1/exportacion-sintetica-importable.xlsx",
+      "sha256": "9083a5fb796b043657e23c3afd9e966ca645d3b2dccc8a5c6ebe054f89483d61"
+    },
+    {
+      "path": "outputs/F1.1/plantilla-consultorios-v1.xlsx",
+      "sha256": "06f3932ddb4eb640f10b6bc8c3b38cc262903d9c5f526f01e04024c6f37a67ee"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "2db0a3f68edbff4b9d71f4e7edd770d19b9e544e6fd93d520d6aa1e0fb0f4243"
+    },
+    {
+      "path": "reports/F0.2/git-upload-validation.json",
+      "sha256": "de6219a321efa0508f76fe21738245bbad5c137ed31102a1bdb918712e1c4543"
+    },
+    {
+      "path": "reports/F0.2/git-upload-validation.md",
+      "sha256": "a13588e837ac190234e458b43c735847e4356c6d3d8cb8bc1d2182d2c8c9136f"
+    },
+    {
+      "path": "reports/F0.2/local-launcher-validation.json",
+      "sha256": "890e7d24a416f50816ca9046f9fb9cf0a947f1381ac038621f2500589cd419a5"
+    },
+    {
+      "path": "reports/F0.2/local-launcher-validation.md",
+      "sha256": "cc96340d8bac36037879cbad3d382359d1138445595369c7c7ae24a3f99e0ca5"
+    },
+    {
+      "path": "reports/F1.1/accessibility/axe-catalog-desktop.json",
+      "sha256": "6fa1a686da6fb98fe63e1c6fdfee7aec383f9af3e119a9e159debdc0a4329acb"
+    },
+    {
+      "path": "reports/F1.1/accessibility/axe-catalog-mobile.json",
+      "sha256": "6fa1a686da6fb98fe63e1c6fdfee7aec383f9af3e119a9e159debdc0a4329acb"
+    },
+    {
+      "path": "reports/F1.1/accessibility/axe-catalog-tablet.json",
+      "sha256": "6fa1a686da6fb98fe63e1c6fdfee7aec383f9af3e119a9e159debdc0a4329acb"
+    },
+    {
+      "path": "reports/F1.1/accessibility/playwright.json",
+      "sha256": "12432d9911f4905998aae01faf92a7b76c21a5939c6e481be7cb8ee5a2bd85af"
+    },
+    {
+      "path": "reports/F1.1/accessibility/test-results/.last-run.json",
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "reports/F1.1/baseline-manifest.json",
+      "sha256": "135925b7567afdcd8d90a4fc5f930e7c041263caf3aa64d388974667b95e129f"
+    },
+    {
+      "path": "reports/F1.1/baseline-migration-and-bootstrap.json",
+      "sha256": "7fce1192ac6323eaf8bfea1475324d25f179aef13e7c0406344d008773f816bb"
+    },
+    {
+      "path": "reports/F1.1/concurrency-results.json",
+      "sha256": "60e7ba9620311649d2453ac4d8d742df3e3149db862b152763d42f12b78aceda"
+    },
+    {
+      "path": "reports/F1.1/excel-deliverables.json",
+      "sha256": "e6e7cb0380c558db072f509f9aadfe3114706806bf61c776f88894602fee3a7d"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/ejemplo-sintetico-consultorios-v1-0.png",
+      "sha256": "21e2badba3127a3d07debc3cc18ba04ffa9b63216fe2338f269ab5b4d115904c"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/ejemplo-sintetico-consultorios-v1-1.png",
+      "sha256": "726667932e2ebd9aca326c24c65273b779f5bf3d39280be51f5d18c8c318c10e"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/ejemplo-sintetico-consultorios-v1-2.png",
+      "sha256": "b142f72e7fce0f30a96290af10ecdfd982b46408b72864d96ed1bb149d2b3701"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/exportacion-sintetica-consulta-0.png",
+      "sha256": "78f33db45d01a4a5a335b64762bfc5aeef68f094373a9e79baebdef664502a67"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/exportacion-sintetica-importable-0.png",
+      "sha256": "21e2badba3127a3d07debc3cc18ba04ffa9b63216fe2338f269ab5b4d115904c"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/exportacion-sintetica-importable-1.png",
+      "sha256": "532e4d79c17277cd733ce00bd0002d16ac9fa95f0caf892ab5c6594a183bf159"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/exportacion-sintetica-importable-2.png",
+      "sha256": "b142f72e7fce0f30a96290af10ecdfd982b46408b72864d96ed1bb149d2b3701"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/plantilla-consultorios-v1-0.png",
+      "sha256": "21e2badba3127a3d07debc3cc18ba04ffa9b63216fe2338f269ab5b4d115904c"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/plantilla-consultorios-v1-1.png",
+      "sha256": "60fbffb059f0c80981fc9097829bea10bb494cf5913ce286bf470cbde8e4bdf1"
+    },
+    {
+      "path": "reports/F1.1/excel-previews/plantilla-consultorios-v1-2.png",
+      "sha256": "b142f72e7fce0f30a96290af10ecdfd982b46408b72864d96ed1bb149d2b3701"
+    },
+    {
+      "path": "reports/F1.1/f02-acceptance-and-accessibility.json",
+      "sha256": "a795ccff293e7e2e068151c3db4780c685f0e13b21e12ec79bfda82eeff161d3"
+    },
+    {
+      "path": "reports/F1.1/final-services.json",
+      "sha256": "218980a12a204c7deb2a16009ae7b24907b57ceacda3d174d94e262556d861eb"
+    },
+    {
+      "path": "reports/F1.1/import-apply-example.json",
+      "sha256": "fc88c0488607507efb9e5027f221a370ba87bb36c075390c490097a1e347851f"
+    },
+    {
+      "path": "reports/F1.1/import-apply-example.md",
+      "sha256": "0df14fede25b0b40e8ebd57a3bdebb207cda202a23632c0ee0e2db50237f8b32"
+    },
+    {
+      "path": "reports/F1.1/import-dry-run-example.json",
+      "sha256": "30e4c04fe19ad75ed9bf432986ba3a6faea9a3f23b63ce0f01fdee1f6001fc66"
+    },
+    {
+      "path": "reports/F1.1/import-dry-run-example.md",
+      "sha256": "0df14fede25b0b40e8ebd57a3bdebb207cda202a23632c0ee0e2db50237f8b32"
+    },
+    {
+      "path": "reports/F1.1/initial-inspection.json",
+      "sha256": "edac9f0ea9cc7be2182caf234dcaefc2155973e9476d61df352caac6aa026fa4"
+    },
+    {
+      "path": "reports/F1.1/manual-accessibility-checklist.md",
+      "sha256": "54982bc9df4ecc4639b4a544f42d7efdd60b6f39ac4da8e63a534e132f0607d1"
+    },
+    {
+      "path": "reports/F1.1/performance.json",
+      "sha256": "10d21af697560921e59f01291c4b294e03d9f0bd6765763d508a5b14966d4c8c"
+    },
+    {
+      "path": "reports/F1.1/regression/accessibility/axe-access.json",
+      "sha256": "649126ae13146fa3dfff6d3b92f88303bd76b383267176db2cbf6e6396ffb5e7"
+    },
+    {
+      "path": "reports/F1.1/regression/accessibility/axe-home.json",
+      "sha256": "952daaea7d6f8753e9f3acfa10a65a766a42d22992f8b9d952b3930c1365d36e"
+    },
+    {
+      "path": "reports/F1.1/regression/accessibility/axe-not-found.json",
+      "sha256": "d0db52f7f8e52b17d4fedb5b3de843d2a80fb828ecd2842714e34e943905264f"
+    },
+    {
+      "path": "reports/F1.1/regression/accessibility/axe-privacy.json",
+      "sha256": "5345fb9b288d399a2dd039d7687750f80e3bc97b691b162f31c8d4430479831c"
+    },
+    {
+      "path": "reports/F1.1/regression/accessibility/playwright.json",
+      "sha256": "bd319a288ff2de0cca5c49bbf715539e55d50a9da954ef9ff04b51e71461c63f"
+    },
+    {
+      "path": "reports/F1.1/regression/accessibility/test-results/.last-run.json",
+      "sha256": "91d1c43004802cd49950d78eb11c8fa7d05da8ffffe219a8b13b2f561bc00903"
+    },
+    {
+      "path": "reports/F1.1/regression/audit-scope-pytest.xml",
+      "sha256": "d281d1c53cfc454c1f2e8b12177e986b30824a5f58e607f31880e57a4595c9a3"
+    },
+    {
+      "path": "reports/F1.1/regression/backup-first-attempt.json",
+      "sha256": "9c65161ad3f35c305e219bae410251996682ebfc26f7a9ddbfbf8f05014155de"
+    },
+    {
+      "path": "reports/F1.1/regression/backup-second-attempt.json",
+      "sha256": "fc6cbdf1f4a5067b378b0b484a94dc8c7cc85ac26347d6382acf18692f20f08d"
+    },
+    {
+      "path": "reports/F1.1/regression/backup.json",
+      "sha256": "93b746680caff45bd65ad6a89eebc92a26185e366211f96a50f5fc3ba0f58761"
+    },
+    {
+      "path": "reports/F1.1/regression/checks.json",
+      "sha256": "360c68b2e160f29ad77700b4261c2f78d714d585a53ab72b61c8bb603e9f08eb"
+    },
+    {
+      "path": "reports/F1.1/regression/containers.json",
+      "sha256": "261407d37ccb9ec80bc168604739cbb3afc16d6dc32c73afd514ea310437d03c"
+    },
+    {
+      "path": "reports/F1.1/regression/coverage.json",
+      "sha256": "f84987ae8036c48164b710ad92eb4c777633527c4a5469a30de305ffafe0fcea"
+    },
+    {
+      "path": "reports/F1.1/regression/coverage.xml",
+      "sha256": "62f94c46d5ee5f5a68f4673c98955066b6f3c9bc3e3d378f4142bcd2314cc935"
+    },
+    {
+      "path": "reports/F1.1/regression/node-validation.json",
+      "sha256": "8a93415af9614feb129f242ea58b7d880f0b92f090cdf56d204ad4af8f3d9c8f"
+    },
+    {
+      "path": "reports/F1.1/regression/npm-audit.json",
+      "sha256": "4213c4303990c970973fb144ba8fa382d81bd6e2727c278356a740b86ae3d755"
+    },
+    {
+      "path": "reports/F1.1/regression/performance.json",
+      "sha256": "5150db260dfc1de5fb94b3178816d447283aef2a8b8b373676cf7611bc0d8699"
+    },
+    {
+      "path": "reports/F1.1/regression/persistence.json",
+      "sha256": "23556aec86f861767cd5275ac6cde5de56e664d5e9daa30ebaf1bec8467672f3"
+    },
+    {
+      "path": "reports/F1.1/regression/pip-audit.json",
+      "sha256": "e974c013e2ff8d2b1a009321619c1aa4e36a9cf8505b9c7f47fb404c7e1d8fd0"
+    },
+    {
+      "path": "reports/F1.1/regression/pre-migration-backup.json",
+      "sha256": "c4a8621315f7f77d4e0558f468909877a626cc15403d83ebf7579729305e6457"
+    },
+    {
+      "path": "reports/F1.1/regression/pytest.xml",
+      "sha256": "8bdcdf6239a425dd8c04c0da97506137644deebc83af43db57b700e583d247f8"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/access-mobile.png",
+      "sha256": "30449428a0518d4883b940c730e555e6d7283f18a8819bb087f0c8a7d9ba779e"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/foundation-regression.png",
+      "sha256": "9b6ea2d18142eba6c9bf457f669bc1093881e68b64788dd365cb70d0443031cb"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-desktop.png",
+      "sha256": "322ac69216e91ee106ce48b29d7b489975c31cb49b34d4143db3cdbe46ff1e1b"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-high-contrast.png",
+      "sha256": "23cf4b3217358def30547c3074d0b62a4cd6e0d1d3349304ca27dca722c3a390"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-laptop.png",
+      "sha256": "fb59d71a9849725691642cf4c924d3827f6083c84d192a8578546e88e3b67446"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-mobile-375.png",
+      "sha256": "eab134cfe9012a62c39e0df65f9361e3a6c0a094e11a2b39496880f2760fbd40"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-mobile-small.png",
+      "sha256": "2a699e235cb4d481da6fbbc33f7c945af454e6df222f88f895da56cae925ca24"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-mobile.png",
+      "sha256": "1527976b92f046582fe5ad525b1875798ecb424c39db479c00de18a9cbbf9b62"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-tablet.png",
+      "sha256": "54da0cf411c32fef115e514fa1b40922599f48140998ca2993439cb98b298453"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/home-zoom-200.png",
+      "sha256": "7cc8d2bc86a89354263c46f8ae80800f5281feb7cda24d2c9e58598b010e640a"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/not-found.png",
+      "sha256": "5c3ab2a4659a19f4368499806d1364e2c6803040a500c5445f749ad3317ce2db"
+    },
+    {
+      "path": "reports/F1.1/regression/screenshots/privacy-desktop.png",
+      "sha256": "52ad59245b99b5d8c136b1b209d2e797134e3dd9e3e0e2957ce940c0ca7a856e"
+    },
+    {
+      "path": "reports/F1.1/regression/synthetic-domain-backup-first-attempt.json",
+      "sha256": "376886cbd6359913a1134bc8ff363f2508d1ed2cecedce484ecd87fc90c6dd55"
+    },
+    {
+      "path": "reports/F1.1/regression/synthetic-domain-backup.json",
+      "sha256": "af5c043fbcad6cb97d8fa77605400cc0808b9a0db510c08b98a08e1542b2ebd1"
+    },
+    {
+      "path": "reports/F1.1/retention-inventory.json",
+      "sha256": "367d6134357cb9588fc7f0c31c3741e188d9e609ea6d9035700f60dd73ed2adb"
+    },
+    {
+      "path": "reports/F1.1/runtime-privileges.json",
+      "sha256": "b376036e5de9f5758ea2e6682531d64dbda0f1b675236a4564cd538f755bbd7a"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-desktop.png",
+      "sha256": "0bdb1973520271f65a9da949fad466a7040938dcdffe9667cf2ba52c0ae06d12"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-empty-results.png",
+      "sha256": "13de7acbc73df55f4c26918e68dd45665a15c05529414a99c0bfde87afbfad20"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-filtered.png",
+      "sha256": "d0c2f21648fcf43da33c602b6233deede6dd90892d8cf76d51e517344549a4f1"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-inactive-floor.png",
+      "sha256": "23f774ea4bf68368ea31bcf87be4ecec43b4133910947b73b67e315db20cd66d"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-mobile.png",
+      "sha256": "8d2b839291564d63acf23a2ba99a8bc15b65c512f300cd15e9eba73cf2ddac0e"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-tablet.png",
+      "sha256": "93047c615de7db00678f6aca369961c497d9b05b04d221914712f51463ed59c4"
+    },
+    {
+      "path": "reports/F1.1/screenshots/catalog-zoom-200.png",
+      "sha256": "9bc3dedca03c7fe6ba5a68893b56715c74a07011070d2b96d55703647027d5f7"
+    },
+    {
+      "path": "scripts/backup_restore.py",
+      "sha256": "c719ff4b8ff10e0907202ed31edfafa674bd69f3d05b1a5b9815371b361147ef"
+    },
+    {
+      "path": "scripts/grant_runtime.py",
+      "sha256": "9179b4f6fb72ca3e45e265862ef3a299947577b1c6539d93baa9b2e50add06a5"
+    },
+    {
+      "path": "subir_repo.bat",
+      "sha256": "e3944294086a028257327954659f5a39e1aea7027fe9f037241c903d71c1cf74"
+    },
+    {
+      "path": "tests/test_audit_catalog_scope.py",
+      "sha256": "7017b6edfa248b3d65f02a2ad17deb6aec438083a7018563988b07edc5085c43"
+    },
+    {
+      "path": "tests/test_catalog_demo_server.py",
+      "sha256": "95f662f2a70d3c880dbcf1dd25f36df944495949900a2e07f98c6b9330c198de"
+    },
+    {
+      "path": "tests/test_excel_security.py",
+      "sha256": "ef0d3008a3546899fbc5a5fa5f60a3ab5245449d1db3679946eb5818dd173ba6"
+    },
+    {
+      "path": "tests/test_real_estate.py",
+      "sha256": "5fafb6ef7d0cef3bd7292662ca8c3061b6d6bab6880c4e684ff48560824d4abb"
+    },
+    {
+      "path": "tests/test_real_estate_contract.py",
+      "sha256": "cd4b3f969d079cdac69e2ff82462395b357abc33f1c74e6de63e7328446a63b5"
+    },
+    {
+      "path": "tests/test_real_estate_operations.py",
+      "sha256": "a5ecc6d14b3dd535e3427a121ade5d70de818f448c45a689c46ab73e53b1d702"
+    },
+    {
+      "path": "tests/test_restore_schema.py",
+      "sha256": "4e57a6b9cc820636d80e6d6b67a29d404f1cdaa421ec3cdcee9ff5dfc72f465b"
+    },
+    {
+      "path": "tests/test_z_real_estate_concurrency.py",
+      "sha256": "06dcb0cafd63ae52934077a8e7eb8ee402e6fceccc60ed473570da9dfdcbad20"
+    },
+    {
+      "path": "uv.lock",
+      "sha256": "c35499d4ef7b4e73e9f82cab8f2f8285989676897f04b15f03de781cde2d811c"
+    }
+  ],
+  "hash_exclusions": "Informe, matriz e inventario cambian solo para registrar el candidato; integrity-check se ejecuta después de este inventario. Git conserva el contenido exacto de todos.",
+  "reviewed_scope": {
+    "historical_browser_tests": "Solo rutas de evidencia y separación del catálogo en otra configuración; las 21 pruebas previas siguen ejecutadas.",
+    "backup_restore": "Conserva hashes de datos previos; añade comparación de esquema y grants. Sin restaurar sobre origen.",
+    "audit": "Nuevas migraciones y eventos; controles append-only e historia preservados.",
+    "dependencies": "openpyxl/defusedxml; validación de JSON Schema y tipos para desarrollo. Sin librerías de fases futuras.",
+    "excel_delivery": "Formato final revisado; valores/tipos idénticos y lectura compatible revalidada. Historial de hashes en excel-deliverables.json.",
+    "other": "Catálogo, CLI, contrato protegido, demo sintética, pruebas y documentación F1.1."
+  },
+  "no_remote": true,
+  "no_baseline_f11": true,
+  "new_text_line_endings": "LF; normalizados solo archivos nuevos, sin cambios semánticos. Archivos históricos conservan sus bytes."
+}

@@ -54,3 +54,14 @@ Se conservan R01–R25. Esta actualización añade evidencia; no cierra riesgos 
 | R27 | Acumulación de dumps/bases sintéticos y pérdida de control de retención; M/M; DevOps/responsable | Abierto: inventario y política preliminar, sin limpieza; requiere custodia/plazos y autorización específica |
 
 R26 se refiere a veracidad/identidad pública, diferente de confidencialidad R01; R27 se refiere a conservación excesiva/clasificación, diferente de restaurabilidad R20. No se duplican como riesgos nuevos las limitaciones de accesibilidad, motores o backups.
+
+## Actualización F1.1 — 2026-12-04
+
+R01–R27 conservan su historial. R14: F0.2 humano reportado PASS; F1.1 manual pendiente. R19: carreras PostgreSQL ejecutadas, bloqueo acotado por edificio; falta carga productiva. R20: respaldo previo y restauraciones con dominio/ACL verificados; cifrado/offsite siguen pendientes. R23: openpyxl/defusedxml y validación JSON Schema añadidos con lock; auditorías actuales en F1.1, sin certificación de imágenes base. R27: inventario ampliado sin limpieza. R15/R16: Podman Linux y Windows ejecutados; Docker daemon/Ubuntu independientes pendientes. R06/DEC-010: contrato sin integración real.
+
+| ID | Riesgo / P/I | Mitigación ejecutada | Responsable propuesto | Residual |
+|---|---|---|---|---|
+| R28 | Archivo Excel hostil o pérdida de significado al interpretar tipos / M/A | Límites ZIP/XML, validación estricta, texto literal, pruebas adversariales y ceros iniciales | Backend/seguridad | Parser de terceros y archivos nuevos; no certificación absoluta |
+| R29 | Plan revisado aplicado sobre archivo/contexto distinto / M/A | Huellas, reconstrucción bajo bloqueo, transacción y pruebas de planes obsoletos | Backend/operador local | Operador puede confirmar datos semánticamente equivocados; hash no es firma ni autenticación |
+
+R28 se refiere al parser/intercambio, no duplica R23 de dependencias. R29 se refiere a vigencia/revisión del lote; R19 mantiene las carreras generales y R17 la custodia de credenciales. Ambos abiertos con mitigación verificada, no cerrados por documentación.

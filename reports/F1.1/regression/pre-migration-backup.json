@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-05T03:34:17.446655+00:00",
+  "source": "astronexus_cmc",
+  "isolated_target": "restore_check_a0a869993b85476c96284360fb9024e5",
+  "backup": "restore_check_a0a869993b85476c96284360fb9024e5.dump",
+  "dump_sha256": "baf45bb3e644eee6a743d413f0b25c76174f4d739852925800a287ade5479c17",
+  "tables": {
+    "audit_auditevent": {
+      "count": 5,
+      "sha256": "e126b8fa7da7857c3eef8a573b1a7190eaf9eb3894e62649a658130cf2f0ff3d"
+    },
+    "auth_group": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_group_permissions": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_permission": {
+      "count": 22,
+      "sha256": "fce780ac46bc49a0e8e001bf83489f9854fbd2c2af1ae2060e43bd7212a2bea3"
+    },
+    "core_user": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "django_content_type": {
+      "count": 6,
+      "sha256": "9ababa483cc1b5ed2cbae9ee7e66922ab59de4281755d167958ddd06249b6a05"
+    },
+    "django_migrations": {
+      "count": 19,
+      "sha256": "c4ea18841ca839bd83db81873c519619a0a489b3294073b0a9fdba78b9693a96"
+    },
+    "django_session": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "source_unchanged": true,
+  "restored_matches": true,
+  "retained": true
+}

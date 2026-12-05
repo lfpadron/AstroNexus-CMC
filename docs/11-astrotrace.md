@@ -14,3 +14,7 @@ Se rechaza texto libre para impedir contraseñas, tokens, cookies, secretos, con
 - UUID históricos sin FK conservan referencia pero no verifican existencia institucional por sí mismos; F1 deberá hacerlo al emitir eventos de negocio.
 
 Auditoría de negocio preserva operaciones de dominio. Eventos de seguridad registran denegaciones relevantes con clasificación mínima. Logs técnicos JSON contienen solo timestamp, nivel, logger, estado y correlación, sin mensajes/excepciones/request; sacrifican detalle diagnóstico para evitar filtraciones en esta base. Retención y acceso operativo a los tres canales deberán aprobarse antes de operación real.
+
+## Extensión F1.1
+
+Migraciones audit 0004/0005 amplían eventos inmobiliarios y canal local_admin preservando migraciones e historia previas. Institución existente y pertenencia de entidad se validan en PostgreSQL solo para eventos nuevos del dominio. Actor humano local no verificado: actor_id nulo; ningún usuario ficticio. Auditoría atómica, append-only, metadatos cerrados de 512 bytes; detalles en documento 29 y ADR-008.

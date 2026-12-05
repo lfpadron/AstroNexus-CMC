@@ -23,3 +23,7 @@ La revisión mexicana futura debe identificar responsable/encargados, aviso de p
 Cuentas de dominio, hosting, repositorios, correo, certificados, backups y proveedores deben estar bajo titularidad/control institucional con custodios de reemplazo; nunca depender exclusivamente de una persona/proveedor. Sesiones y caches privadas deberán limpiarse/revocarse al cambiar permisos o cerrar sesión. Sin caché PWA en F0.1.
 
 Fuentes primarias de ingeniería: [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/), [Django deployment checklist](https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/). Referencias de diseño; no validación exhaustiva ASVS.
+
+## Frontera local F1.1
+
+Administración mediante CLI con confirmación explícita, credenciales operativas y contexto development/test. API denegada incluso con autenticación o DEBUG. Excel limitado, sin fórmulas/macros/enlaces externos; planes revalidados bajo bloqueo. El acceso a credenciales locales implica confianza administrativa del host, no autentica a la persona. No hay datos clínicos ni integración externa.

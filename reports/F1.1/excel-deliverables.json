@@ -1,0 +1,253 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-12-05T04:39:01.620969+00:00",
+  "python": "Python 3.14.3",
+  "openpyxl": "3.1.5",
+  "defusedxml": "0.7.1",
+  "jsonschema_test_only": "4.26.0",
+  "files": [
+    {
+      "path": "outputs/F1.1/ejemplo-sintetico-consultorios-v1.xlsx",
+      "sha256": "59b9f281927bb06d14ffe95e09afa8d619d757a3d9e970b109d52b548e77af7e",
+      "data_rows": {
+        "Instrucciones": 9,
+        "Consultorios": 250,
+        "Pisos permitidos": 12
+      },
+      "formulas": 0,
+      "visual_review": "PASS",
+      "preview_scope": "Todas las hojas; muestras iniciales y validación completa de valores/tipos",
+      "pre_delivery_format_sha256": "8fe207aac503f57a55148d4ad0f76fa42411ffa655a55346bfed89a99c05df5d",
+      "values_and_types_unchanged": true
+    },
+    {
+      "path": "outputs/F1.1/exportacion-sintetica-consulta.xlsx",
+      "sha256": "a22ab6ed3d68d2327a7c8ffb67b46b97d587c951eab478ff59f0924c6ab73ea4",
+      "data_rows": {
+        "Consulta": 250
+      },
+      "formulas": 0,
+      "visual_review": "PASS",
+      "preview_scope": "Todas las hojas; muestras iniciales y validación completa de valores/tipos",
+      "pre_delivery_format_sha256": "eeb0855493bc71559827cc4b9a29e173d22d19a6e0703c3496330f3132e1425c",
+      "values_and_types_unchanged": true
+    },
+    {
+      "path": "outputs/F1.1/exportacion-sintetica-importable.xlsx",
+      "sha256": "9083a5fb796b043657e23c3afd9e966ca645d3b2dccc8a5c6ebe054f89483d61",
+      "data_rows": {
+        "Instrucciones": 9,
+        "Consultorios": 250,
+        "Pisos permitidos": 12
+      },
+      "formulas": 0,
+      "visual_review": "PASS",
+      "preview_scope": "Todas las hojas; muestras iniciales y validación completa de valores/tipos",
+      "pre_delivery_format_sha256": "3c61efdd1da51929eb0838b9f074b7e1f1b61a3ab832ca223b403c00c433012b",
+      "values_and_types_unchanged": true
+    },
+    {
+      "path": "outputs/F1.1/plantilla-consultorios-v1.xlsx",
+      "sha256": "06f3932ddb4eb640f10b6bc8c3b38cc262903d9c5f526f01e04024c6f37a67ee",
+      "data_rows": {
+        "Instrucciones": 9,
+        "Consultorios": 0,
+        "Pisos permitidos": 12
+      },
+      "formulas": 0,
+      "visual_review": "PASS",
+      "preview_scope": "Todas las hojas; muestras iniciales y validación completa de valores/tipos",
+      "pre_delivery_format_sha256": "8a00750bbbb288d58b46312682e9b7a4ac03aa073dc11d4892d21da9140c9862",
+      "values_and_types_unchanged": true
+    }
+  ],
+  "authoring": "openpyxl expresamente solicitado por el mandato; render con herramientas incluidas de Codex",
+  "formula_model_checks": "NOT APPLICABLE: formato tabular sin cálculos; fórmulas prohibidas por el contrato",
+  "saved_workbook_checks": [
+    {
+      "path": "outputs\\F1.1\\ejemplo-sintetico-consultorios-v1.xlsx",
+      "status": "PASS",
+      "runs": [
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\windows_xlsx_formatter.py",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\set_default_font.py",
+            "outputs\\F1.1\\ejemplo-sintetico-consultorios-v1.xlsx",
+            "--middle",
+            "--print-output",
+            "Instrucciones",
+            "--print-output",
+            "Consultorios",
+            "--print-output",
+            "Pisos permitidos"
+          ],
+          "exit_code": 0,
+          "output": "Defaults already match"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_style.py",
+            "outputs\\F1.1\\ejemplo-sintetico-consultorios-v1.xlsx",
+            "--middle",
+            "--print-output",
+            "Instrucciones",
+            "--print-output",
+            "Consultorios",
+            "--print-output",
+            "Pisos permitidos"
+          ],
+          "exit_code": 0,
+          "output": "{\n  \"workbook\": \"outputs\\\\F1.1\\\\ejemplo-sintetico-consultorios-v1.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 3,\n    \"cells\": 1050\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Instrucciones\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    },\n    \"Consultorios\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    },\n    \"Pisos permitidos\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_formulas.py",
+            "outputs\\F1.1\\ejemplo-sintetico-consultorios-v1.xlsx"
+          ],
+          "exit_code": 0,
+          "output": "Formula checks passed (0 declared Active Selection ranges)."
+        }
+      ]
+    },
+    {
+      "path": "outputs\\F1.1\\exportacion-sintetica-consulta.xlsx",
+      "status": "PASS",
+      "runs": [
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\windows_xlsx_formatter.py",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\set_default_font.py",
+            "outputs\\F1.1\\exportacion-sintetica-consulta.xlsx",
+            "--middle",
+            "--print-output",
+            "Consulta"
+          ],
+          "exit_code": 0,
+          "output": "Defaults already match"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_style.py",
+            "outputs\\F1.1\\exportacion-sintetica-consulta.xlsx",
+            "--middle",
+            "--print-output",
+            "Consulta"
+          ],
+          "exit_code": 0,
+          "output": "{\n  \"workbook\": \"outputs\\\\F1.1\\\\exportacion-sintetica-consulta.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 1,\n    \"cells\": 2008\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Consulta\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_formulas.py",
+            "outputs\\F1.1\\exportacion-sintetica-consulta.xlsx"
+          ],
+          "exit_code": 0,
+          "output": "Formula checks passed (0 declared Active Selection ranges)."
+        }
+      ]
+    },
+    {
+      "path": "outputs\\F1.1\\exportacion-sintetica-importable.xlsx",
+      "status": "PASS",
+      "runs": [
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\windows_xlsx_formatter.py",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\set_default_font.py",
+            "outputs\\F1.1\\exportacion-sintetica-importable.xlsx",
+            "--middle",
+            "--print-output",
+            "Instrucciones",
+            "--print-output",
+            "Consultorios",
+            "--print-output",
+            "Pisos permitidos"
+          ],
+          "exit_code": 0,
+          "output": "Defaults already match"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_style.py",
+            "outputs\\F1.1\\exportacion-sintetica-importable.xlsx",
+            "--middle",
+            "--print-output",
+            "Instrucciones",
+            "--print-output",
+            "Consultorios",
+            "--print-output",
+            "Pisos permitidos"
+          ],
+          "exit_code": 0,
+          "output": "{\n  \"workbook\": \"outputs\\\\F1.1\\\\exportacion-sintetica-importable.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 3,\n    \"cells\": 1050\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Instrucciones\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    },\n    \"Consultorios\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    },\n    \"Pisos permitidos\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_formulas.py",
+            "outputs\\F1.1\\exportacion-sintetica-importable.xlsx"
+          ],
+          "exit_code": 0,
+          "output": "Formula checks passed (0 declared Active Selection ranges)."
+        }
+      ]
+    },
+    {
+      "path": "outputs\\F1.1\\plantilla-consultorios-v1.xlsx",
+      "status": "PASS",
+      "runs": [
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\windows_xlsx_formatter.py",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\set_default_font.py",
+            "outputs\\F1.1\\plantilla-consultorios-v1.xlsx",
+            "--middle",
+            "--print-output",
+            "Instrucciones",
+            "--print-output",
+            "Consultorios",
+            "--print-output",
+            "Pisos permitidos"
+          ],
+          "exit_code": 0,
+          "output": "Defaults already match"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_style.py",
+            "outputs\\F1.1\\plantilla-consultorios-v1.xlsx",
+            "--middle",
+            "--print-output",
+            "Instrucciones",
+            "--print-output",
+            "Consultorios",
+            "--print-output",
+            "Pisos permitidos"
+          ],
+          "exit_code": 0,
+          "output": "{\n  \"workbook\": \"outputs\\\\F1.1\\\\plantilla-consultorios-v1.xlsx\",\n  \"expected\": \"Helvetica Neue\",\n  \"pass\": true,\n  \"checked\": {\n    \"titleRanges\": 0,\n    \"theme\": 2,\n    \"normal\": 1,\n    \"worksheets\": 3,\n    \"cells\": 50\n  },\n  \"titleRanges\": {},\n  \"gutters\": {},\n  \"resultBodies\": {},\n  \"periodHeaders\": {},\n  \"supportingLabels\": {},\n  \"neutralHeaders\": [],\n  \"centerValues\": {},\n  \"authoredProse\": {},\n  \"stackedText\": {},\n  \"decisionFontSizes\": {\n    \"Instrucciones\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    },\n    \"Consultorios\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    },\n    \"Pisos permitidos\": {\n      \"bodySizePt\": 10,\n      \"checkedCells\": 0\n    }\n  },\n  \"violations\": {},\n  \"examples\": {},\n  \"coverGeometry\": {},\n  \"scope\": \"Saved Latin typography on worksheet cells and standard charts. Title spans are caller-specified; immediate neighbors are checked. Rendering, installed fonts, external templates and non-Latin fallback are outside this check.\",\n  \"printLayout\": {\n    \"pass\": true,\n    \"mismatchedParts\": []\n  }\n}"
+        },
+        {
+          "command": [
+            "C:\\Program Files\\WindowsApps\\OpenAI.CodexPrimaryRuntime.v26-1204-27-0_26.1204.27.0_x64__3k8sg7r9htsxt\\dependencies\\python\\python.exe",
+            "C:\\Users\\lfpad\\.codex\\plugins\\cache\\openai-primary-runtime\\spreadsheets\\26.1204.10027\\skills\\spreadsheets\\container_tools\\check_formulas.py",
+            "outputs\\F1.1\\plantilla-consultorios-v1.xlsx"
+          ],
+          "exit_code": 0,
+          "output": "Formula checks passed (0 declared Active Selection ranges)."
+        }
+      ]
+    }
+  ],
+  "formatting_note": "Revisión final de formato, cálculo e impresión aplicada después de pruebas; valores y tipos idénticos. Los planes de ejemplo conservan el SHA de su ejecución anterior; cualquier aplicación requiere un dry-run nuevo del archivo actual."
+}

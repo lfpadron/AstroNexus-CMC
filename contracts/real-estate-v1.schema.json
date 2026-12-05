@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://astronexus.invalid/contracts/real-estate-v1.schema.json",
+  "title": "Consultorio inmobiliario v1 · AstroNexus CMC",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "institution_id", "institution_code", "campus_id", "campus_code", "building_id", "building_code", "floor_id", "floor_code", "sort_order", "office_id", "identifier", "description", "is_active", "is_effectively_active", "updated_at"],
+  "properties": {
+    "id": {"type": "string", "format": "uuid"},
+    "institution_id": {"type": "string", "format": "uuid"},
+    "institution_code": {"$ref": "#/$defs/code"},
+    "campus_id": {"type": "string", "format": "uuid"},
+    "campus_code": {"$ref": "#/$defs/code"},
+    "building_id": {"type": "string", "format": "uuid"},
+    "building_code": {"$ref": "#/$defs/code"},
+    "floor_id": {"type": "string", "format": "uuid"},
+    "floor_code": {"$ref": "#/$defs/code"},
+    "sort_order": {"type": "integer", "minimum": -1000, "maximum": 1000},
+    "office_id": {"type": "string", "format": "uuid"},
+    "identifier": {"$ref": "#/$defs/code"},
+    "description": {"type": "string", "maxLength": 500},
+    "is_active": {"type": "boolean"},
+    "is_effectively_active": {"type": "boolean"},
+    "updated_at": {"type": "string", "format": "date-time", "pattern": "Z$"}
+  },
+  "$defs": {"code": {"type": "string", "minLength": 1, "maxLength": 32}}
+}

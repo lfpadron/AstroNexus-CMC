@@ -1,8 +1,11 @@
 from apps.core import views
+from apps.real_estate.demo import catalog_demo
 from django.urls import include, path
 
 urlpatterns = [
     path("", views.demo, name="demo"),
+    path("demo/real-estate/", catalog_demo, name="catalog-demo"),
+    path("api/v1/real-estate/", include("apps.real_estate.api")),
     path(
         "api/v1/",
         include(

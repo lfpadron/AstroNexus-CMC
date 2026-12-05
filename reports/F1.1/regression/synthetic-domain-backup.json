@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-05T04:03:29.277172+00:00",
+  "source": "f11_synthetic_fda23a51973745d2",
+  "isolated_target": "restore_check_0530eed711054e1aaf19ce990819322b",
+  "backup": "restore_check_0530eed711054e1aaf19ce990819322b.dump",
+  "dump_sha256": "27dead25945d4a2bfca40cb9eee97e758795b7607dcfcc45072fa4497999f442",
+  "tables": {
+    "audit_auditevent": {
+      "count": 267,
+      "sha256": "293819281adcbc72ebe90d32b6657985d33aaac09c3857ee0db916deee9b47ef"
+    },
+    "auth_group": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_group_permissions": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_permission": {
+      "count": 27,
+      "sha256": "1d3e9f116994db26415ba542ac6fbee01cf219ac9cf6f70528051edec5c5f186"
+    },
+    "core_user": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "django_content_type": {
+      "count": 11,
+      "sha256": "d2320cb3620aaaac6ed465acfd8a12bcd16437d139908cc62e71589a8415169f"
+    },
+    "django_migrations": {
+      "count": 23,
+      "sha256": "329023fe869127ed316a87cce540f38406cea31eecb1f02f3e363c0f4b418fdc"
+    },
+    "django_session": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "real_estate_building": {
+      "count": 1,
+      "sha256": "d540cfd7cb423bd16d764b43491c63e5c1c7eab7efb28be7553a02e07b8b4e87"
+    },
+    "real_estate_campus": {
+      "count": 1,
+      "sha256": "b576e2dc47df3834ed1a17022a628f2b7b2531dcc99c9181c62faf2bf13a1bb5"
+    },
+    "real_estate_floor": {
+      "count": 12,
+      "sha256": "6fc7095868ddac1cbfb6e62477b2d9d149cbd015cbd9bafc321a0d270e08664e"
+    },
+    "real_estate_institution": {
+      "count": 1,
+      "sha256": "166e6b36719d455ee19af529c4311f28602e275dbb46ba4f49a78ac5f593dba4"
+    },
+    "real_estate_office": {
+      "count": 250,
+      "sha256": "7ae0a93088222d6fa9c4c5d5c592014d4afe1bdebbdd35801c331721b152f7c6"
+    }
+  },
+  "source_unchanged": true,
+  "restored_matches": true,
+  "schema_matches": true,
+  "schema_sha256": {
+    "constraints": "442014a53bf1df21e63a8c5037d5adc13ee136d0ca118f94017149eb9596aad8",
+    "triggers": "111b530538ab622764da6dc8dd3fa777d353f2b0e467f3fd16955c4033b55275",
+    "functions": "d156c4442402b5f5b54d305cff3f43e54743d48fc71498775e54f5cf49ebcc0a",
+    "runtime_grants": "a0db4821941a14944808da5891c0c38800c0194a8b128421e9e647f38f29eebd"
+  },
+  "retained": true,
+  "direct_controls": {
+    "audit_update": "PASS",
+    "audit_delete": "PASS",
+    "audit_truncate": "PASS",
+    "restored_uniqueness": "PASS"
+  },
+  "synthetic_source_retained": "f11_synthetic_fda23a51973745d2",
+  "offices": 250,
+  "inactive_floor_preserved": true
+}

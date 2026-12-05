@@ -1,0 +1,238 @@
+{
+  "status": "PASS",
+  "observed_at_utc": "2026-12-05T04:21:55.347810+00:00",
+  "old_five_dumps_unchanged": true,
+  "old_five_restores_retained": true,
+  "dump_count": 12,
+  "restore_count": 12,
+  "synthetic_source_count": 1,
+  "artifacts": [
+    {
+      "identifier": "restore_check_0530eed711054e1aaf19ce990819322b",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_0530eed711054e1aaf19ce990819322b.dump",
+      "size_bytes": 74929,
+      "sha256": "27dead25945d4a2bfca40cb9eee97e758795b7607dcfcc45072fa4497999f442",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.329091+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_08c672e8f02848358dee36970a82217e",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_08c672e8f02848358dee36970a82217e.dump",
+      "size_bytes": 50577,
+      "sha256": "ecb78e276f106facfe9d38ea93527bb3dda5821dea19f0275cd1e89bcd401c04",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.330069+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_2335b0a6a5334a8286d78b3b38aa4f7b",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_2335b0a6a5334a8286d78b3b38aa4f7b.dump",
+      "size_bytes": 24220,
+      "sha256": "3366e1c8714789f9a13e387709cd795391130f9020d84aed7efd10ebf28b2807",
+      "origin_phase": "historical",
+      "observed_at_utc": "2026-12-05T04:21:53.331417+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_2915da6f0c644b6588fce1a762f6b62f",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_2915da6f0c644b6588fce1a762f6b62f.dump",
+      "size_bytes": 50695,
+      "sha256": "eeea966691e555a9666a22de449f5980c4d3f35bf06a0ab49a82cf2c33d2c823",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.332217+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_2a89f525f1124a2ebdb82eaa5e4d3a0f",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_2a89f525f1124a2ebdb82eaa5e4d3a0f.dump",
+      "size_bytes": 50640,
+      "sha256": "59e492af394539abe5c80e8c9fc708301e1e3d3df10e335bc0041a0524efde73",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.332844+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_3f1ae2cbe98f47e99a6a2905421dd5bd",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_3f1ae2cbe98f47e99a6a2905421dd5bd.dump",
+      "size_bytes": 50814,
+      "sha256": "8822039a9286f8b460be34c8b9b562ba961f33e97d2cf9b3603dc2a539b8b1b1",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.333228+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_83c12e1ed3884e17846f01a5f4240f57",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_83c12e1ed3884e17846f01a5f4240f57.dump",
+      "size_bytes": 24164,
+      "sha256": "030bcf7feae39c2898f5a5f5cf062944f9cec7a298601a98a8b1996b1b4158e4",
+      "origin_phase": "historical",
+      "observed_at_utc": "2026-12-05T04:21:53.334009+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_876c7054f05249c880af3ab9529e455e",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_876c7054f05249c880af3ab9529e455e.dump",
+      "size_bytes": 24104,
+      "sha256": "e134f240468781e5438b0070c6bd67067aa71f1de46f0dea80cc77f704b6f2e3",
+      "origin_phase": "historical",
+      "observed_at_utc": "2026-12-05T04:21:53.334902+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_a0a869993b85476c96284360fb9024e5",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_a0a869993b85476c96284360fb9024e5.dump",
+      "size_bytes": 24220,
+      "sha256": "baf45bb3e644eee6a743d413f0b25c76174f4d739852925800a287ade5479c17",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.335880+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_acc779e6feca498e94dfe4bf9dc58f9f",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_acc779e6feca498e94dfe4bf9dc58f9f.dump",
+      "size_bytes": 24047,
+      "sha256": "9b90410b86cde819071a8d2b5f81820a8d651e1633ff7b97f769ff886e9ff28b",
+      "origin_phase": "historical",
+      "observed_at_utc": "2026-12-05T04:21:53.337229+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_c5b1e7a4e57c4b5494aa3268b52010b9",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_c5b1e7a4e57c4b5494aa3268b52010b9.dump",
+      "size_bytes": 23986,
+      "sha256": "a3f7051fbf7e046131cf79c5cd9dce413948e9591880940fbe211252fa815e43",
+      "origin_phase": "historical",
+      "observed_at_utc": "2026-12-05T04:21:53.338055+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_cfb8ea570daa474d87a7cb57e41a08b1",
+      "kind": "synthetic_test_dump",
+      "location": "backups/restore_check_cfb8ea570daa474d87a7cb57e41a08b1.dump",
+      "size_bytes": 50755,
+      "sha256": "cd79c7380f11c6c06aba6cb6c8fc14324e0c52e08081638e8a90e6fa58d2686d",
+      "origin_phase": "F1.1",
+      "observed_at_utc": "2026-12-05T04:21:53.338296+00:00",
+      "retained": true
+    },
+    {
+      "identifier": "f11_synthetic_fda23a51973745d2",
+      "kind": "synthetic_source_database",
+      "size_bytes": 8536591,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_0530eed711054e1aaf19ce990819322b",
+      "kind": "isolated_restore_database",
+      "size_bytes": 8512015,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_08c672e8f02848358dee36970a82217e",
+      "kind": "isolated_restore_database",
+      "size_bytes": 8290831,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_2335b0a6a5334a8286d78b3b38aa4f7b",
+      "kind": "isolated_restore_database",
+      "size_bytes": 7946767,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_2915da6f0c644b6588fce1a762f6b62f",
+      "kind": "isolated_restore_database",
+      "size_bytes": 8299023,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_2a89f525f1124a2ebdb82eaa5e4d3a0f",
+      "kind": "isolated_restore_database",
+      "size_bytes": 8290831,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_3f1ae2cbe98f47e99a6a2905421dd5bd",
+      "kind": "isolated_restore_database",
+      "size_bytes": 8451763,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_83c12e1ed3884e17846f01a5f4240f57",
+      "kind": "isolated_restore_database",
+      "size_bytes": 7946767,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_876c7054f05249c880af3ab9529e455e",
+      "kind": "isolated_restore_database",
+      "size_bytes": 7946767,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_a0a869993b85476c96284360fb9024e5",
+      "kind": "isolated_restore_database",
+      "size_bytes": 7946767,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_acc779e6feca498e94dfe4bf9dc58f9f",
+      "kind": "isolated_restore_database",
+      "size_bytes": 7946767,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_c5b1e7a4e57c4b5494aa3268b52010b9",
+      "kind": "isolated_restore_database",
+      "size_bytes": 7946767,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    },
+    {
+      "identifier": "restore_check_cfb8ea570daa474d87a7cb57e41a08b1",
+      "kind": "isolated_restore_database",
+      "size_bytes": 8290831,
+      "created_at": null,
+      "date_basis": "PostgreSQL no expone fecha de creación; no se infiere",
+      "retained": true
+    }
+  ],
+  "historical_audit_five_unchanged": true,
+  "historical_audit_sha256": "e126b8fa7da7857c3eef8a573b1a7190eaf9eb3894e62649a658130cf2f0ff3d",
+  "destructive_operations": []
+}

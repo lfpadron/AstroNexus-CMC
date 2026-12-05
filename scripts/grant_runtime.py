@@ -26,6 +26,12 @@ def grant() -> None:
                 )
             )
         connection.execute(sql.SQL("GRANT SELECT, INSERT ON audit_auditevent TO {}").format(role))
+        for kind in ("institution", "campus", "building", "floor", "office"):
+            catalog_table = sql.Identifier(f"real_estate_{kind}")
+            connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(catalog_table, role))
+            connection.execute(
+                sql.SQL("GRANT SELECT, INSERT, UPDATE ON {} TO {}").format(catalog_table, role)
+            )
         # Django's local runserver checks migration state on startup; this is read-only.
         connection.execute(sql.SQL("GRANT SELECT ON django_migrations TO {}").format(role))
 

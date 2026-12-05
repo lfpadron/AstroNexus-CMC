@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="2.382" timestamp="2026-12-04T22:25:12.642741-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_audit_catalog_scope" name="test_RE_AUD_014_existing_wrong_institution_and_context" time="1.439" /></testsuite></testsuites>

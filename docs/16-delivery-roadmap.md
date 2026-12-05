@@ -20,3 +20,8 @@ Cada gate exige alcance explícito, criterios, implementación, validación, reg
 F0.2 permite DEMO con recursos pendientes identificados. Publicación requiere recursos oficiales, dirección/contacto confirmados, contenido/privacidad aprobados y autorización explícita. DEC-007–011 ya fueron ratificadas documentalmente; sus funciones permanecen en fases futuras. F1.2 debe resolver MFA/recuperación y límite administrativo. DEC-010 exige completar, validar y autorizar la integración antes de activar la condición de catálogo maestro. F1.1 se rige por DEC-012–016. F1.2 requiere nueva autorización.
 
 La urgencia no autoriza reducir validación ni introducir funcionalidades fuera de alcance. Los fundamentos se entregan con limitaciones explícitas cuando una actividad externa esté bloqueada; las actividades independientes continúan.
+
+
+## Cierre de implementación F1.1
+
+F1.1A+B+C+D implementada y preparada para revisión local con reservas explícitas en results-F1.1.md. No equivale a aceptación final ni autoriza F1.2. No se crea baseline-f1.1, no se publica ni se integra control de acceso.

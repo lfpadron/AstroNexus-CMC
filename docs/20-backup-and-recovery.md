@@ -20,3 +20,7 @@ El script toma snapshot de conteos y SHA-256 de filas ordenadas por tabla, hace 
 La verificación exige ventana sin escrituras para comparar snapshots; con actividad concurrente puede fallar aun con dump consistente. No usar el procedimiento de comparación como promesa de backup online coordinado de múltiples recursos. Restore comprueba datos y estructura ejecutable; auditoría adicional de roles/grants, archivos S3 y secretos será necesaria para recuperación completa productiva.
 
 Antes de producción: cifrado y custodia de claves, copias offsite con acceso mínimo, retención por categoría, monitoreo de fallos, simulacros periódicos en entorno aislado y restauración de permisos. Nunca dar por mitigado R20 por la mera existencia del dump.
+
+## Extensión F1.1
+
+La verificación actual compara datos de todas las tablas, incluidos UUID/estados, y esquema normalizado de restricciones, triggers, funciones y permisos operativos. pg_restore conserva ACL y usa --no-owner; no se restaura sobre el origen. Se conserva el respaldo previo a migración, intentos intermedios, restauración final y una base sintética de 250 consultorios con restauración independiente. Inventario nuevo en `reports/F1.1/retention-inventory.json`. No ejecutar limpiezas automáticas.

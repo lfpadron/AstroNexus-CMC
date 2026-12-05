@@ -1,0 +1,65 @@
+{
+  "timestamp_utc": "2026-12-05T04:37:42.113386+00:00",
+  "status": "PASS",
+  "http": {
+    "http://127.0.0.1:4321/": 200,
+    "http://127.0.0.1:4321/missing/": 404,
+    "http://127.0.0.1:8000/api/v1/health/live/": 200,
+    "http://127.0.0.1:8000/api/v1/health/ready/": 200,
+    "http://127.0.0.1:8000/api/v1/real-estate/offices/": 403
+  },
+  "containers": [
+    {
+      "service": "db",
+      "running": true,
+      "user": "",
+      "privileged": false,
+      "readonly_rootfs": false,
+      "ports": {
+        "5432/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "55432"
+          }
+        ]
+      },
+      "image_id": "850a2f036953dbe09006295666ee46737e4a15f9ede370bf3bf5718ec0a9e087"
+    },
+    {
+      "service": "backend",
+      "running": true,
+      "user": "10001:10001",
+      "privileged": false,
+      "readonly_rootfs": true,
+      "ports": {
+        "8000/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8000"
+          }
+        ]
+      },
+      "image_id": "cb915118431beb07d3a9a5a3b3fa0ddedebb5a8d5a25c8395bf37e2b48f0572e"
+    },
+    {
+      "service": "public",
+      "running": true,
+      "user": "10001:10001",
+      "privileged": false,
+      "readonly_rootfs": true,
+      "ports": {
+        "4321/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "4321"
+          }
+        ]
+      },
+      "image_id": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae"
+    }
+  ],
+  "docker_engine": "BLOCKED",
+  "docker_reason": "No hay daemon Docker accesible en el contexto local",
+  "ubuntu_host": "NOT RUN",
+  "linux_scope": "Contenedores Linux bajo Podman; no host Ubuntu independiente"
+}

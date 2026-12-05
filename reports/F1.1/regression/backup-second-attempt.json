@@ -1,0 +1,72 @@
+{
+  "status": "FAIL",
+  "timestamp": "2026-12-05T04:02:09.531214+00:00",
+  "source": "astronexus_cmc",
+  "isolated_target": "restore_check_2a89f525f1124a2ebdb82eaa5e4d3a0f",
+  "backup": "restore_check_2a89f525f1124a2ebdb82eaa5e4d3a0f.dump",
+  "dump_sha256": "59e492af394539abe5c80e8c9fc708301e1e3d3df10e335bc0041a0524efde73",
+  "tables": {
+    "audit_auditevent": {
+      "count": 22,
+      "sha256": "a5caca6b9fb68e84d6ba77d332bdc323734f72e7b59550233344ca1edef8c909"
+    },
+    "auth_group": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_group_permissions": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_permission": {
+      "count": 27,
+      "sha256": "1d3e9f116994db26415ba542ac6fbee01cf219ac9cf6f70528051edec5c5f186"
+    },
+    "core_user": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "django_content_type": {
+      "count": 11,
+      "sha256": "d2320cb3620aaaac6ed465acfd8a12bcd16437d139908cc62e71589a8415169f"
+    },
+    "django_migrations": {
+      "count": 23,
+      "sha256": "4b690b7f02bda968a535502fdb0855a39ea1d2e26a06aec52b97b6d240a82b23"
+    },
+    "django_session": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "real_estate_building": {
+      "count": 1,
+      "sha256": "3a1c09e80f2e498a05eb3670cfab5a9c3f2cb1d3f6c35dc359abc046d54a6b0e"
+    },
+    "real_estate_campus": {
+      "count": 1,
+      "sha256": "011a1b07ff2a89d77061c56720c300f14eb0f5ef3d4ea1d4c7ec981cde1221c0"
+    },
+    "real_estate_floor": {
+      "count": 12,
+      "sha256": "6174fca4c3f93e691eb937b075bf0ee302e69baff33968530c2e17d1fd794bb9"
+    },
+    "real_estate_institution": {
+      "count": 1,
+      "sha256": "d5731eb4cc3a7aa069d1c79e2fdc292eef871f211395efd09e60ad6ac1a11327"
+    },
+    "real_estate_office": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "source_unchanged": true,
+  "restored_matches": true,
+  "schema_matches": false,
+  "schema_sha256": {
+    "constraints": "442014a53bf1df21e63a8c5037d5adc13ee136d0ca118f94017149eb9596aad8",
+    "triggers": "111b530538ab622764da6dc8dd3fa777d353f2b0e467f3fd16955c4033b55275",
+    "functions": "d156c4442402b5f5b54d305cff3f43e54743d48fc71498775e54f5cf49ebcc0a",
+    "runtime_grants": "a0db4821941a14944808da5891c0c38800c0194a8b128421e9e647f38f29eebd"
+  },
+  "retained": true
+}

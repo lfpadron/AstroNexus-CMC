@@ -108,3 +108,13 @@ Validación y límites: [informe del lanzador](reports/F0.2/git-upload-validatio
 - `docs/`, `reports/`: línea base, decisiones y evidencia.
 
 F0.0/F0.1 aceptadas con reservas; etiqueta local `baseline-f0.1`. DEC-007 a DEC-011 ratificadas documentalmente. No iniciar F1.1 ni publicar sin revisión y autorización explícita. No existe etiqueta de aprobación de F0.2 ni remoto Git.
+
+## Catálogo inmobiliario F1.1
+
+Catálogo local PostgreSQL, administración CLI, importación/exportación Excel y demostración sintética. F1.2 no está iniciada. Consultar [operación](docs/26-local-catalog-operations.md), [Excel](docs/27-office-excel-interchange.md) y [resultado](results-F1.1.md).
+
+```powershell
+uv run python backend/manage.py run_catalog_demo
+```
+
+Demostración: http://127.0.0.1:8000/demo/real-estate/ . La API de negocio permanece denegada y la demostración no consulta datos operativos. Los lanzadores locales anteriores se conservan.

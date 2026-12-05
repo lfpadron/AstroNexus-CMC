@@ -1,0 +1,135 @@
+{
+  "timestamp_utc": "2026-12-05T04:19:24.198509+00:00",
+  "checks": [
+    {
+      "name": "uv_locked",
+      "command": [
+        "uv",
+        "sync",
+        "--locked"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "Resolved 67 packages in 2ms\nChecked 66 packages in 5ms"
+    },
+    {
+      "name": "ruff",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "backend",
+        "scripts",
+        "infrastructure",
+        "tests"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "All checks passed!"
+    },
+    {
+      "name": "ruff_format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "backend",
+        "scripts",
+        "infrastructure",
+        "tests"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "67 files already formatted"
+    },
+    {
+      "name": "mypy",
+      "command": [
+        "uv",
+        "run",
+        "mypy",
+        "backend",
+        "scripts",
+        "infrastructure"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "Success: no issues found in 56 source files"
+    },
+    {
+      "name": "django_check",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "check"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "System check identified no issues (0 silenced)."
+    },
+    {
+      "name": "migration_drift",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "makemigrations",
+        "--check",
+        "--dry-run",
+        "--settings=config.settings.migration"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "No changes detected"
+    },
+    {
+      "name": "migrations_applied",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "migrate",
+        "--check",
+        "--settings=config.settings.migration"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "name": "compose_syntax",
+      "command": [
+        "docker",
+        "compose",
+        "config",
+        "--quiet"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "name": "production_configuration_only",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "check",
+        "--deploy",
+        "--settings=config.settings.production"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "output": "System check identified no issues (0 silenced).",
+      "scope": "Configuración sintética; no certifica conexión TLS ni preparación productiva"
+    }
+  ]
+}

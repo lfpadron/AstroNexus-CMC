@@ -1,6 +1,7 @@
 """Append-only audit foundation with a PostgreSQL enforcement trigger."""
 
 import json
+import re
 import uuid
 from typing import Any
 
@@ -8,7 +9,23 @@ from django.core.exceptions import ValidationError
 from django.db import models
 from django.utils import timezone
 
-ALLOWED_EVENTS = {"foundation.checked", "security.access_denied", "identity.created"}
+REAL_ESTATE_EVENTS = {
+    *(
+        f"real_estate.{kind}.created"
+        for kind in ["institution", "campus", "building", "floor", "office"]
+    ),
+    "real_estate.entity.updated",
+    "real_estate.entity.activated",
+    "real_estate.entity.deactivated",
+    "real_estate.office.renamed",
+    "real_estate.office.moved",
+    "real_estate.import.applied",
+}
+ALLOWED_EVENTS = {
+    "foundation.checked",
+    "security.access_denied",
+    "identity.created",
+} | REAL_ESTATE_EVENTS
 ALLOWED_METADATA = {
     "outcome": {"success", "failure", "denied"},
     "reason_code": {"baseline", "policy", "validation"},
@@ -16,14 +33,36 @@ ALLOWED_METADATA = {
 
 
 def validate_metadata(value: Any) -> None:
-    if not isinstance(value, dict) or len(json.dumps(value, default=str)) > 512:
+    if (
+        not isinstance(value, dict)
+        or len(json.dumps(value, ensure_ascii=False, default=str).encode()) > 512
+    ):
         raise ValidationError("Audit metadata must be a bounded object")
     for key, item in value.items():
-        if (
-            key not in ALLOWED_METADATA
-            or not isinstance(item, str)
-            or item not in ALLOWED_METADATA[key]
-        ):
+        valid = key in ALLOWED_METADATA and isinstance(item, str) and item in ALLOWED_METADATA[key]
+        if key in {"before_hash", "after_hash", "file_hash", "plan_hash"}:
+            valid = isinstance(item, str) and bool(re.fullmatch("[0-9a-f]{64}", item))
+        elif key in {"old_code", "new_code"}:
+            valid = isinstance(item, str) and 1 <= len(item) <= 32 and item.isprintable()
+        elif key in {"old_floor", "new_floor"}:
+            valid = isinstance(item, str) and bool(
+                re.fullmatch("[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}", item)
+            )
+        elif key in {"old_active", "new_active"}:
+            valid = type(item) is bool
+        elif key in {"created", "updated", "unchanged"}:
+            valid = type(item) is int and 0 <= item <= 5000
+        elif key == "fields":
+            valid = (
+                isinstance(item, list)
+                and 1 <= len(item) <= 4
+                and all(
+                    isinstance(field, str)
+                    and field in {"name", "address", "sort_order", "description"}
+                    for field in item
+                )
+            )
+        if not valid:
             raise ValidationError("Audit metadata contains an unapproved key or value")
 
 
@@ -33,11 +72,23 @@ class AuditEvent(models.Model):
     event_type = models.CharField(max_length=64)
     actor_id = models.UUIDField(null=True, blank=True)
     institution_id = models.UUIDField(null=True, blank=True)
-    entity_type = models.CharField(max_length=32, choices=[("system", "System"), ("user", "User")])
+    entity_type = models.CharField(
+        max_length=32,
+        choices=[
+            (kind, kind)
+            for kind in ["system", "user", "institution", "campus", "building", "floor", "office"]
+        ],
+    )
     entity_id = models.UUIDField(null=True, blank=True)
     correlation_id = models.UUIDField(default=uuid.uuid4)
     channel = models.CharField(
-        max_length=16, choices=[("web", "Web"), ("api", "API"), ("system", "System")]
+        max_length=16,
+        choices=[
+            ("web", "Web"),
+            ("api", "API"),
+            ("system", "System"),
+            ("local_admin", "Administración local"),
+        ],
     )
     metadata = models.JSONField(default=dict, blank=True, validators=[validate_metadata])
 
@@ -50,11 +101,21 @@ class AuditEvent(models.Model):
                 name="audit_event_type_allowed",
             ),
             models.CheckConstraint(
-                condition=models.Q(channel__in=["web", "api", "system"]),
+                condition=models.Q(channel__in=["web", "api", "system", "local_admin"]),
                 name="audit_channel_allowed",
             ),
             models.CheckConstraint(
-                condition=models.Q(entity_type__in=["system", "user"]),
+                condition=models.Q(
+                    entity_type__in=[
+                        "system",
+                        "user",
+                        "institution",
+                        "campus",
+                        "building",
+                        "floor",
+                        "office",
+                    ]
+                ),
                 name="audit_entity_type_allowed",
             ),
         ]

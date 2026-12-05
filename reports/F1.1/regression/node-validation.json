@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "npm_ci": "PASS después de retener la instalación bloqueada y liberar la vista previa antigua",
+  "build": "PASS",
+  "unit_tests": {
+    "passed": 13,
+    "failed": 0,
+    "command": "npm run test:unit"
+  },
+  "static_inspection": "PASS",
+  "node": "v24.14.0",
+  "npm": "11.9.0",
+  "package_lock_unchanged": true
+}

@@ -31,3 +31,7 @@ Producción futura: Ubuntu, Nginx, HTTPS y servidor WSGI apropiado; no usar `run
 ## Portal institucional F0.2
 
 Astro genera cuatro páginas estáticas y `robots.txt` desde una sola configuración raíz, `institution.json`, validada con `institution.schema.json`. Componentes comunes Header, Footer, InstitutionalImage y Contact; layout con semántica, tokens, metadatos y aviso DEMO. El navegador no recibe JavaScript propio ni llama a Django/PostgreSQL. La validación PUBLICATION exige recursos, datos y autorización completos; no despliega. Las opciones de composición no implementan un CMS ni multitenencia. Detalles y encabezados futuros: [22-institutional-website.md](22-institutional-website.md), ADR-005.
+
+## Implementación F1.1
+
+`apps.real_estate` concentra modelos, consultas, servicios transaccionales, Excel y adaptadores CLI/API. AstroTrace se extiende por migraciones nuevas. El proveedor de demostración no depende del ORM. La API usa DenyAll explícito. No se añadieron Celery, Redis, S3, HTMX, IA ni Flutter.

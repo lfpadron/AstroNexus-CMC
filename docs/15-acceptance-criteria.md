@@ -118,3 +118,9 @@ Resultados actuales, comandos y evidencias por ID en `reports/F0.2/validations.j
 | MAN-A11Y-006 | Interacción táctil en dispositivo real. | NOT RUN |
 
 Trazabilidad: GIT → M00/manifest e integridad; RET → M00/inventario y política; HP → M01/componentes, Node y Playwright; HP-A11Y → M01/axe, teclado y capturas; MAN-A11Y → evaluación humana pendiente. DEC-007–011 siguen en módulos/fases futuras, sin implementación.
+
+## Criterios ejecutados F1.1
+
+La matriz completa por ID, estado, comando y evidencia está en `reports/F1.1/validations.json`; no sustituye los reportes históricos. CAT-001…026 cubre modelo/servicios/bootstrap/concurrencia; XLS-001…030, Excel; RE-AUD-001…014, auditoría; RE-API-001…010, API; INT-001…006, contrato; RE-UI-001…019, demostración. OP-RE-001…022 cubre regresión, evidencia histórica, entornos y operación. RE-MAN-A11Y-001…006 conserva revisión humana nueva pendiente.
+
+REA-001 está implementado en F1.1. REA-002 tiene importación implementada; relaciones personales/temporales pertenecen a fases posteriores y no se declaran realizadas. Las 83 pruebas históricas se cuentan una sola vez.

@@ -20,3 +20,7 @@ Usuarios: médicos propietarios y ocupantes, propietarios no médicos, personas 
 El estado efectivo actual se consulta en `results-F0.2.md` y `reports/F0.2/validations.json`; `reports/validations.json` sigue siendo evidencia histórica F0.1. Los documentos de módulos futuros son especificaciones, no funcionalidades disponibles.
 
 Entrega por cortes utilizables y verificables; evitar microservicios, arquitectura distribuida innecesaria y deuda deliberada. Fecha de esta línea base: 4 de diciembre de 2026, México.
+
+## Entrega F1.1
+
+La fase autorizada amplía el catálogo inmobiliario, Excel y preparación de contrato/API. No incorpora identidad F1.2 ni operación productiva. Documentación 25–30, ADR-006…009 y `results-F1.1.md`.

@@ -1,0 +1,3324 @@
+{
+  "project": "AstroNexus CMC",
+  "phase": "F1.1A+B+C+D",
+  "timestamp_utc": "2026-12-05T04:32:23.197486+00:00",
+  "display_timezone": "America/Mexico_City",
+  "overall": "WARNING",
+  "dimensions": {
+    "local_catalog": "PASS",
+    "model_integrity": "PASS",
+    "operation_security_in_authorized_local_scope": "PASS",
+    "excel_interoperability": "PASS",
+    "audit": "PASS",
+    "api_preparation_with_deny_all": "PASS",
+    "visual_demo_automated": "PASS",
+    "visual_demo_human": "NOT RUN",
+    "real_operation_readiness": "BLOCKED",
+    "external_integration_readiness": "BLOCKED"
+  },
+  "baseline_commit": "f780d8a12bd4edb410c96d84eb952b57d478dcf9",
+  "baseline_tag": "baseline-f0.2",
+  "candidate_commit": "PENDING_LOCAL_CANDIDATE",
+  "automated_tests": {
+    "previous_passed": 83,
+    "new_python": 51,
+    "new_browser": 6,
+    "new_passed": 57,
+    "python_total": 100,
+    "node_total": 13,
+    "browser_total": 27,
+    "total_passed": 140,
+    "final_failed": 0,
+    "python_execution": "99 pruebas en ejecución acumulativa + 1 prueba nueva institucional, sin duplicados; cobertura combinada sobre el mismo código Python"
+  },
+  "coverage_percent": 98.55,
+  "coverage_lines": {
+    "covered": 1153,
+    "statements": 1170
+  },
+  "criteria_counts": {
+    "PASS": 125,
+    "BLOCKED": 1,
+    "NOT RUN": 7
+  },
+  "criteria": [
+    {
+      "id": "CAT-001",
+      "criterion": "Modelo Institution operativo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-002",
+      "criterion": "Modelo Campus operativo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-003",
+      "criterion": "Modelo Building operativo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-004",
+      "criterion": "Modelo Floor operativo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-005",
+      "criterion": "Modelo Office operativo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-006",
+      "criterion": "UUID permanentes.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-007",
+      "criterion": "Unicidad por ámbito protegida en PostgreSQL.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-008",
+      "criterion": "Unicidad de consultorio por torre.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-009",
+      "criterion": "Consistencia torre-piso-consultorio protegida.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-010",
+      "criterion": "Rechazo de relaciones huérfanas.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-011",
+      "criterion": "Descripción opcional.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-012",
+      "criterion": "Ordenamiento explícito de pisos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-013",
+      "criterion": "Códigos de piso no limitados a enteros.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-014",
+      "criterion": "Estado individual.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-015",
+      "criterion": "Disponibilidad efectiva.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-016",
+      "criterion": "Inactivación sin modificar estados descendientes.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-017",
+      "criterion": "Reactivación sin activar descendientes previamente inactivos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-018",
+      "criterion": "Conservación de UUID al renombrar.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-019",
+      "criterion": "Conservación de UUID al mover entre pisos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-020",
+      "criterion": "Rechazo de movimientos entre torres.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-021",
+      "criterion": "Protección frente a eliminación accidental.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-022",
+      "criterion": "Bootstrap idempotente.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-023",
+      "criterion": "Doce pisos iniciales correctos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-024",
+      "criterion": "Ausencia de consultorios oficiales inventados.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-025",
+      "criterion": "Consultas eficientes de jerarquía.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "CAT-026",
+      "criterion": "Operaciones concurrentes consistentes.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_z_real_estate_concurrency.py",
+        "reports/F1.1/baseline-migration-and-bootstrap.json",
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "XLS-001",
+      "criterion": "Plantilla Excel generada.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-002",
+      "criterion": "Instrucciones incluidas.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-003",
+      "criterion": "Plantilla sin datos ficticios importables.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-004",
+      "criterion": "Archivo de ejemplo sintético separado.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-005",
+      "criterion": "Validación de encabezados.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-006",
+      "criterion": "Validación de tipos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-007",
+      "criterion": "Validación de campos obligatorios.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-008",
+      "criterion": "Validación de pisos existentes.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-009",
+      "criterion": "Detección de duplicados internos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-010",
+      "criterion": "Detección de duplicados normalizados.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-011",
+      "criterion": "Rechazo de fórmulas.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-012",
+      "criterion": "Rechazo de formatos no autorizados.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-013",
+      "criterion": "Límites de procesamiento.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-014",
+      "criterion": "Rechazo de archivos corruptos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-015",
+      "criterion": "Dry-run sin cambios de negocio.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-016",
+      "criterion": "Reporte de altas, cambios, sin cambios y errores.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-017",
+      "criterion": "Hash del archivo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-018",
+      "criterion": "Confirmación explícita.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-019",
+      "criterion": "Revalidación del plan.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-020",
+      "criterion": "Rechazo de plan obsoleto.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-021",
+      "criterion": "Importación atómica.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-022",
+      "criterion": "Rollback completo ante error.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-023",
+      "criterion": "Conservación de UUID.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-024",
+      "criterion": "Conservación de registros ausentes.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-025",
+      "criterion": "Rechazo de movimientos implícitos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-026",
+      "criterion": "Ausencia de renombrados inferidos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-027",
+      "criterion": "Reimportación idempotente en datos de negocio.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-028",
+      "criterion": "Exportación Excel.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-029",
+      "criterion": "Protección contra inyección de fórmulas.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "XLS-030",
+      "criterion": "Escenario sintético de 250 consultorios.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_excel_security.py",
+        "reports/F1.1/excel-deliverables.json",
+        "reports/F1.1/import-dry-run-example.json",
+        "reports/F1.1/import-apply-example.json",
+        "reports/F1.1/performance.json"
+      ]
+    },
+    {
+      "id": "RE-AUD-001",
+      "criterion": "Auditoría de creación.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-002",
+      "criterion": "Auditoría de actualización.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-003",
+      "criterion": "Auditoría de inactivación.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-004",
+      "criterion": "Auditoría de reactivación.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-005",
+      "criterion": "Auditoría de renombrado.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-006",
+      "criterion": "Auditoría de movimiento.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-007",
+      "criterion": "Auditoría de importación aplicada.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-008",
+      "criterion": "Correlación de operaciones.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-009",
+      "criterion": "Atomicidad entre negocio y auditoría.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-010",
+      "criterion": "Actor local diferenciado de usuario autenticado.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-011",
+      "criterion": "Metadatos limitados.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-012",
+      "criterion": "Eventos históricos preservados.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-013",
+      "criterion": "Protección PostgreSQL preservada.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-AUD-014",
+      "criterion": "Integridad institucional de nuevos eventos conforme a la estrategia documentada.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "tests/test_audit_catalog_scope.py",
+        "tests/test_foundation.py",
+        "reports/F1.1/retention-inventory.json",
+        "docs/29-real-estate-security-and-concurrency.md"
+      ]
+    },
+    {
+      "id": "RE-API-001",
+      "criterion": "API versionada.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-002",
+      "criterion": "Serializadores de catálogo.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-003",
+      "criterion": "Consultas y filtros.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-004",
+      "criterion": "Paginación.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-005",
+      "criterion": "UUID expuestos según contrato.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-006",
+      "criterion": "Disponibilidad efectiva.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-007",
+      "criterion": "Acceso anónimo denegado.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-008",
+      "criterion": "Acceso sin permisos denegado.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-009",
+      "criterion": "Ausencia de autenticación provisional.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "RE-API-010",
+      "criterion": "Ausencia de bypass por DEBUG.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "tests/test_real_estate.py",
+        "backend/apps/real_estate/api.py",
+        "reports/F1.1/regression/pytest.xml"
+      ]
+    },
+    {
+      "id": "INT-001",
+      "criterion": "Contrato inmobiliario versionado.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "contracts/real-estate-v1.schema.json",
+        "contracts/real-estate-v1.example.json",
+        "tests/test_real_estate_contract.py",
+        "docs/28-real-estate-integration-contract.md"
+      ]
+    },
+    {
+      "id": "INT-002",
+      "criterion": "Esquema JSON validable.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "contracts/real-estate-v1.schema.json",
+        "contracts/real-estate-v1.example.json",
+        "tests/test_real_estate_contract.py",
+        "docs/28-real-estate-integration-contract.md"
+      ]
+    },
+    {
+      "id": "INT-003",
+      "criterion": "Ejemplos sintéticos.",
+      "status": "PASS",
+      "command": "uv run pytest; prueba adicional institucional: uv run pytest tests/test_audit_catalog_scope.py --cov-append",
+      "evidence": [
+        "contracts/real-estate-v1.schema.json",
+        "contracts/real-estate-v1.example.json",
+        "tests/test_real_estate_contract.py",
+        "docs/28-real-estate-integration-contract.md"
+      ]
+    },
+    {
+      "id": "INT-004",
+      "criterion": "Estrategia de correspondencia documentada.",
+      "status": "PASS",
+      "command": "Revisión del contrato, diff de este repositorio y ausencia de sincronización",
+      "evidence": [
+        "contracts/real-estate-v1.schema.json",
+        "contracts/real-estate-v1.example.json",
+        "tests/test_real_estate_contract.py",
+        "docs/28-real-estate-integration-contract.md"
+      ]
+    },
+    {
+      "id": "INT-005",
+      "criterion": "Ausencia de modificaciones a control de acceso.",
+      "status": "PASS",
+      "command": "Revisión del contrato, diff de este repositorio y ausencia de sincronización",
+      "evidence": [
+        "contracts/real-estate-v1.schema.json",
+        "contracts/real-estate-v1.example.json",
+        "tests/test_real_estate_contract.py",
+        "docs/28-real-estate-integration-contract.md"
+      ]
+    },
+    {
+      "id": "INT-006",
+      "criterion": "Ausencia de sincronización externa.",
+      "status": "PASS",
+      "command": "Revisión del contrato, diff de este repositorio y ausencia de sincronización",
+      "evidence": [
+        "contracts/real-estate-v1.schema.json",
+        "contracts/real-estate-v1.example.json",
+        "tests/test_real_estate_contract.py",
+        "docs/28-real-estate-integration-contract.md"
+      ]
+    },
+    {
+      "id": "RE-UI-001",
+      "criterion": "Interfaz de demostración.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-002",
+      "criterion": "Datos exclusivamente sintéticos.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-003",
+      "criterion": "Aislamiento del catálogo operativo.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-004",
+      "criterion": "Resumen de entidades.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-005",
+      "criterion": "Búsqueda por identificador.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-006",
+      "criterion": "Búsqueda por descripción.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-007",
+      "criterion": "Filtro por piso.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-008",
+      "criterion": "Filtro por estado.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-009",
+      "criterion": "Estado individual visible.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-010",
+      "criterion": "Disponibilidad efectiva visible.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-011",
+      "criterion": "Estados no dependientes del color.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-012",
+      "criterion": "Resultados vacíos accesibles.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-013",
+      "criterion": "Navegación mediante teclado.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-014",
+      "criterion": "Diseño responsivo.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-015",
+      "criterion": "Texto ampliado al 200%.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-016",
+      "criterion": "Axe-core ejecutado.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-017",
+      "criterion": "Ausencia de administración web operativa.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-018",
+      "criterion": "Checklist humano específico.",
+      "status": "PASS",
+      "command": "Revisión documental del checklist; no equivale a ejecución humana",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-UI-019",
+      "criterion": "Capturas representativas.",
+      "status": "PASS",
+      "command": "cd frontend/public-site; npm exec -- playwright test --config=playwright.catalog.config.ts",
+      "evidence": [
+        "frontend/public-site/tests/catalog.spec.ts",
+        "reports/F1.1/accessibility/playwright.json",
+        "reports/F1.1/screenshots",
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "OP-RE-001",
+      "criterion": "Línea base F0.2 establecida",
+      "status": "PASS",
+      "command": "git cat-file -t baseline-f0.2; git rev-parse baseline-f0.2^{}",
+      "evidence": [
+        "reports/F1.1/baseline-manifest.json"
+      ]
+    },
+    {
+      "id": "OP-RE-002",
+      "criterion": "DEC-012 a DEC-016 ratificadas",
+      "status": "PASS",
+      "command": "Revisión del mandato y commit ca80796",
+      "evidence": [
+        "docs/17-decision-register.md"
+      ]
+    },
+    {
+      "id": "OP-RE-003",
+      "criterion": "Integridad de informes y evidencias históricas",
+      "status": "PASS",
+      "command": "SHA-256 contra inventario inicial",
+      "evidence": [
+        "reports/F1.1/integrity-check.json"
+      ]
+    },
+    {
+      "id": "OP-RE-004",
+      "criterion": "Regresión de 83 pruebas anteriores",
+      "status": "PASS",
+      "command": "uv run pytest; npm run test:unit; npm exec -- playwright test",
+      "evidence": [
+        "reports/F1.1/regression/pytest.xml",
+        "reports/F1.1/regression/node-validation.json",
+        "reports/F1.1/regression/accessibility/playwright.json"
+      ]
+    },
+    {
+      "id": "OP-RE-005",
+      "criterion": "Cobertura Python >=90%",
+      "status": "PASS",
+      "command": "uv run pytest --cov; suplemento --cov-append sin cambios de código propio",
+      "evidence": [
+        "reports/F1.1/regression/coverage.json"
+      ]
+    },
+    {
+      "id": "OP-RE-006",
+      "criterion": "Ruff y formato",
+      "status": "PASS",
+      "command": "uv run ruff check backend scripts infrastructure tests; uv run ruff format --check backend scripts infrastructure tests",
+      "evidence": [
+        "reports/F1.1/regression/checks.json"
+      ]
+    },
+    {
+      "id": "OP-RE-007",
+      "criterion": "mypy estricto",
+      "status": "PASS",
+      "command": "uv run mypy backend scripts infrastructure",
+      "evidence": [
+        "reports/F1.1/regression/checks.json"
+      ]
+    },
+    {
+      "id": "OP-RE-008",
+      "criterion": "Migraciones desde base vacía",
+      "status": "PASS",
+      "command": "pytest crea test_astronexus_cmc; migrate sobre fuente sintética nueva",
+      "evidence": [
+        "reports/F1.1/regression/pytest.xml",
+        "reports/F1.1/regression/synthetic-domain-backup.json"
+      ]
+    },
+    {
+      "id": "OP-RE-009",
+      "criterion": "Migración desde baseline anterior",
+      "status": "PASS",
+      "command": "Respaldo previo; manage.py migrate --settings=config.settings.migration",
+      "evidence": [
+        "reports/F1.1/regression/pre-migration-backup.json",
+        "reports/F1.1/baseline-migration-and-bootstrap.json"
+      ]
+    },
+    {
+      "id": "OP-RE-010",
+      "criterion": "Grants y rechazo de DDL/DELETE/TRUNCATE",
+      "status": "PASS",
+      "command": "uv run pytest tests/test_real_estate_operations.py",
+      "evidence": [
+        "reports/F1.1/runtime-privileges.json"
+      ]
+    },
+    {
+      "id": "OP-RE-011",
+      "criterion": "Integración PostgreSQL real",
+      "status": "PASS",
+      "command": "uv run pytest",
+      "evidence": [
+        "reports/F1.1/regression/pytest.xml",
+        "reports/F1.1/regression/audit-scope-pytest.xml"
+      ]
+    },
+    {
+      "id": "OP-RE-012",
+      "criterion": "Concurrencia ejecutada",
+      "status": "PASS",
+      "command": "uv run pytest tests/test_z_real_estate_concurrency.py",
+      "evidence": [
+        "reports/F1.1/concurrency-results.json"
+      ]
+    },
+    {
+      "id": "OP-RE-013",
+      "criterion": "Restauración aislada del dominio, datos y controles",
+      "status": "PASS",
+      "command": "pg_dump -Fc; createdb destino único; pg_restore --no-owner; comparación y pruebas SQL",
+      "evidence": [
+        "reports/F1.1/regression/backup.json",
+        "reports/F1.1/regression/synthetic-domain-backup.json"
+      ]
+    },
+    {
+      "id": "OP-RE-014",
+      "criterion": "Astro independiente de Django y PostgreSQL",
+      "status": "PASS",
+      "command": "Playwright con backend/base detenidos",
+      "evidence": [
+        "reports/F1.1/regression/accessibility/playwright.json"
+      ]
+    },
+    {
+      "id": "OP-RE-015",
+      "criterion": "Build Astro y lockfiles",
+      "status": "PASS",
+      "command": "uv sync --locked; npm ci; npm run build",
+      "evidence": [
+        "reports/F1.1/regression/checks.json",
+        "reports/F1.1/regression/node-validation.json"
+      ]
+    },
+    {
+      "id": "OP-RE-016",
+      "criterion": "Podman local y persistencia",
+      "status": "PASS",
+      "command": "uv run python scripts/compose.py build/up/stop; HTTP y snapshot tras reinicio",
+      "evidence": [
+        "reports/F1.1/regression/containers.json",
+        "reports/F1.1/regression/persistence.json"
+      ]
+    },
+    {
+      "id": "OP-RE-017",
+      "criterion": "Sintaxis Docker Compose",
+      "status": "PASS",
+      "command": "docker compose config --quiet",
+      "evidence": [
+        "reports/F1.1/regression/checks.json"
+      ]
+    },
+    {
+      "id": "OP-RE-018",
+      "criterion": "Ausencia de operaciones destructivas",
+      "status": "PASS",
+      "command": "Revisión de operaciones y retención",
+      "evidence": [
+        "reports/F1.1/retention-inventory.json",
+        "reports/F1.1/final-services.json"
+      ]
+    },
+    {
+      "id": "OP-RE-019",
+      "criterion": "Ausencia de publicación remota",
+      "status": "PASS",
+      "command": "git remote; revisión de operaciones locales",
+      "evidence": [
+        "reports/F1.1/initial-inspection.json",
+        "reports/F1.1/change-inventory.json"
+      ]
+    },
+    {
+      "id": "OP-RE-020",
+      "criterion": "Datos exclusivamente sintéticos y secretos excluidos",
+      "status": "PASS",
+      "command": "Escaneo de valores secretos locales y conteos sintéticos",
+      "evidence": [
+        "reports/F1.1/integrity-check.json",
+        "reports/F1.1/regression/persistence.json"
+      ]
+    },
+    {
+      "id": "OP-RE-021",
+      "criterion": "Docker con daemon independiente",
+      "status": "BLOCKED",
+      "command": "docker version --format {{json .Server}}",
+      "evidence": [
+        "reports/F1.1/regression/containers.json"
+      ]
+    },
+    {
+      "id": "OP-RE-022",
+      "criterion": "Host Ubuntu independiente",
+      "status": "NOT RUN",
+      "command": "No ejecutado; no hay entorno autorizado",
+      "evidence": [
+        "reports/F1.1/regression/containers.json"
+      ]
+    },
+    {
+      "id": "RE-MAN-A11Y-001",
+      "criterion": "Teclado humano",
+      "status": "NOT RUN",
+      "command": "Pendiente de revisión humana específica F1.1",
+      "evidence": [
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-MAN-A11Y-002",
+      "criterion": "Lector NVDA",
+      "status": "NOT RUN",
+      "command": "Pendiente de revisión humana específica F1.1",
+      "evidence": [
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-MAN-A11Y-003",
+      "criterion": "Zoom humano 200%",
+      "status": "NOT RUN",
+      "command": "Pendiente de revisión humana específica F1.1",
+      "evidence": [
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-MAN-A11Y-004",
+      "criterion": "Contraste/percepción humana",
+      "status": "NOT RUN",
+      "command": "Pendiente de revisión humana específica F1.1",
+      "evidence": [
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-MAN-A11Y-005",
+      "criterion": "Dispositivo táctil físico",
+      "status": "NOT RUN",
+      "command": "Pendiente de revisión humana específica F1.1",
+      "evidence": [
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "RE-MAN-A11Y-006",
+      "criterion": "Comprensión de estados y mensajes",
+      "status": "NOT RUN",
+      "command": "Pendiente de revisión humana específica F1.1",
+      "evidence": [
+        "reports/F1.1/manual-accessibility-checklist.md"
+      ]
+    }
+  ],
+  "historical_criteria": [
+    {
+      "phase": "F0.0/F0.1",
+      "evidence_file": "reports/validations.json",
+      "sha256": "14fc066e1eda6e14dc37e37034281e85ae93c9008d05a4da9660978bc61c24be",
+      "original_criteria": [
+        {
+          "id": "ENV-001",
+          "criterion": "Reconstrucción Python con uv",
+          "status": "PASS",
+          "validation_type": "Instalación y revisión de fuentes",
+          "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+          "evidence": [
+            "reports/checks.json",
+            "reports/reconstruction.json",
+            "reports/environment.json"
+          ],
+          "observations": "56 paquetes instalados en .cache/repro-venv inicialmente vacío; uv.lock sin modificación."
+        },
+        {
+          "id": "ENV-002",
+          "criterion": "Lockfile Python consistente",
+          "status": "PASS",
+          "validation_type": "Instalación y revisión de fuentes",
+          "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+          "evidence": [
+            "reports/checks.json",
+            "reports/reconstruction.json",
+            "reports/environment.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "ENV-003",
+          "criterion": "Reconstrucción JavaScript con npm ci",
+          "status": "PASS",
+          "validation_type": "Instalación y revisión de fuentes",
+          "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+          "evidence": [
+            "reports/checks.json",
+            "reports/reconstruction.json",
+            "reports/environment.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "ENV-004",
+          "criterion": "Fuentes sin rutas absolutas del equipo",
+          "status": "PASS",
+          "validation_type": "Instalación y revisión de fuentes",
+          "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+          "evidence": [
+            "reports/checks.json",
+            "reports/reconstruction.json",
+            "reports/environment.json"
+          ],
+          "observations": "Revisión de fuentes del proyecto: sin rutas de usuario/unidad fija; paths de reportes normalizados."
+        },
+        {
+          "id": "ENV-005",
+          "criterion": "Herramientas y versiones documentadas",
+          "status": "PASS",
+          "validation_type": "Instalación y revisión de fuentes",
+          "command": "uv sync --locked; uv lock --check; npm --prefix frontend/public-site ci; revisión rg",
+          "evidence": [
+            "reports/checks.json",
+            "reports/reconstruction.json",
+            "reports/environment.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "CTR-001",
+          "criterion": "Configuración Compose válida",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "CTR-002",
+          "criterion": "Construcción de imágenes OCI",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Build explícito Podman mediante wrapper por bug de rutas Windows en proveedor."
+        },
+        {
+          "id": "CTR-003",
+          "criterion": "Inicio de los tres servicios",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "CTR-004",
+          "criterion": "Health checks saludables",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "CTR-005",
+          "criterion": "Persistencia PostgreSQL tras down/up",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Conteo y UUID extremos de eventos iguales tras recrear contenedores; volumen conservado."
+        },
+        {
+          "id": "CTR-006",
+          "criterion": "Detención sin eliminar volumen",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "CTR-007",
+          "criterion": "Sin contenedores privilegiados",
+          "status": "PASS",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Apps UID 10001, readonly, sin capabilities; proceso PostgreSQL corre como postgres."
+        },
+        {
+          "id": "CTR-008",
+          "criterion": "Compatibilidad efectiva Docker",
+          "status": "NOT RUN",
+          "validation_type": "Integración de contenedores",
+          "command": "docker compose config --quiet; uv run python scripts/compose.py build/up/down; podman inspect/ps",
+          "evidence": [
+            "reports/containers.json",
+            "reports/checks.json"
+          ],
+          "observations": "Motor Docker ausente. Sintaxis Compose aprobada; build/run Docker explícitamente pendientes, alternativa admitida por el mandato."
+        },
+        {
+          "id": "DB-001",
+          "criterion": "Conexión real PostgreSQL",
+          "status": "PASS",
+          "validation_type": "Integración PostgreSQL",
+          "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DB-002",
+          "criterion": "Migraciones desde base vacía",
+          "status": "PASS",
+          "validation_type": "Integración PostgreSQL",
+          "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json"
+          ],
+          "observations": "Migración inicial de desarrollo y recreación de test_astronexus_cmc en cada suite; sin SQLite."
+        },
+        {
+          "id": "DB-003",
+          "criterion": "Migraciones consistentes",
+          "status": "PASS",
+          "validation_type": "Integración PostgreSQL",
+          "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DB-004",
+          "criterion": "Timestamps con zona y UTC",
+          "status": "PASS",
+          "validation_type": "Integración PostgreSQL",
+          "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DB-005",
+          "criterion": "Separación de bases desarrollo/pruebas",
+          "status": "PASS",
+          "validation_type": "Integración PostgreSQL",
+          "command": "uv run python backend/manage.py migrate --settings=config.settings.migration; uv run pytest; makemigrations --check --dry-run",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json"
+          ],
+          "observations": "La prueba BAK usa además desarrollo sintético de manera explícita; restauración siempre en DB nueva."
+        },
+        {
+          "id": "SEC-001",
+          "criterion": "Sin secretos reales en fuentes distribuidas",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Comparación contra secretos .env y revisión de fuentes; sin commits/remotos. No prueba ausencia universal de secretos desconocidos."
+        },
+        {
+          "id": "SEC-002",
+          "criterion": "Producción sin DEBUG",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Check --deploy con valores sintéticos; no constituye despliegue HTTPS."
+        },
+        {
+          "id": "SEC-003",
+          "criterion": "Validación de configuración requerida",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "SEC-004",
+          "criterion": "Salud sin datos sensibles",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "SEC-005",
+          "criterion": "Sin registro público ni admin publicado",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "SEC-006",
+          "criterion": "Usuario personalizado desde migración inicial",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "SEC-007",
+          "criterion": "UUID permanente separado del correo",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "SEC-008",
+          "criterion": "Mínimo privilegio inicial",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "DenyAll y rol runtime sin superuser/createdb/createrole; auditoría sin UPDATE/DELETE."
+        },
+        {
+          "id": "SEC-009",
+          "criterion": "Auditoría de dependencias",
+          "status": "PASS",
+          "validation_type": "Pruebas automáticas y revisión",
+          "command": "uv run pytest; check --deploy --settings=config.settings.production; git check-ignore; pip-audit; npm audit",
+          "evidence": [
+            "reports/pytest.xml",
+            "reports/checks.json",
+            "reports/python-audit.json",
+            "reports/npm-audit.json"
+          ],
+          "observations": "Cero vulnerabilidades conocidas Python/npm al consultar. SO/imágenes no escaneados."
+        },
+        {
+          "id": "AUD-001",
+          "criterion": "Creación de evento",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "AUD-002",
+          "criterion": "UUID único",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "AUD-003",
+          "criterion": "Timestamp UTC del servidor",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "AUD-004",
+          "criterion": "Correlación de petición/evento",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "AUD-005",
+          "criterion": "Metadatos estructurados y limitados",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "AUD-006",
+          "criterion": "Rechazo de secretos/valores no aprobados",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Listas cerradas en aplicación y trigger, incluyendo inserción masiva."
+        },
+        {
+          "id": "AUD-007",
+          "criterion": "Protección contra cambios y eliminación",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "UPDATE/DELETE/TRUNCATE por SQL y modificaciones de instancia rechazadas; no inviolabilidad frente a propietario."
+        },
+        {
+          "id": "AUD-008",
+          "criterion": "Límites de protección documentados",
+          "status": "PASS",
+          "validation_type": "Pruebas PostgreSQL y revisión documental",
+          "command": "uv run pytest; revisión docs/11-astrotrace.md",
+          "evidence": [
+            "reports/pytest.xml",
+            "docs/11-astrotrace.md"
+          ],
+          "observations": "Revisión documental, no prueba criptográfica. Operador privilegiado puede modificar protección."
+        },
+        {
+          "id": "A11Y-001",
+          "criterion": "HTML semántico",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "A11Y-002",
+          "criterion": "Idioma es-MX",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "A11Y-003",
+          "criterion": "Navegación por teclado",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Secuencia de teclado automatizada; revisión humana integral NOT RUN."
+        },
+        {
+          "id": "A11Y-004",
+          "criterion": "Foco visible",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "A11Y-005",
+          "criterion": "Enlace para saltar contenido",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "A11Y-006",
+          "criterion": "Contraste detectable de componentes",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Axe sin violaciones detectables; todos los estados y criterio humano pendientes."
+        },
+        {
+          "id": "A11Y-007",
+          "criterion": "Reflujo a 320px y texto 200%",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Prueba combinada 320 CSS px y texto al 200%, sin desbordamiento horizontal."
+        },
+        {
+          "id": "A11Y-008",
+          "criterion": "Movimiento reducido",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Media query emulada y CSS reduce animación/transición; demo sin animación."
+        },
+        {
+          "id": "A11Y-009",
+          "criterion": "Ejecución axe-core",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "A11Y-010",
+          "criterion": "Checklist manual disponible",
+          "status": "PASS",
+          "validation_type": "Navegador automatizado; checklist documental",
+          "command": "npm run test:e2e (frontend/public-site); revisión docs/18-accessibility-standard.md",
+          "evidence": [
+            "reports/playwright.json",
+            "reports/public-desktop.png",
+            "docs/18-accessibility-standard.md"
+          ],
+          "observations": "Se creó checklist; no se afirma ejecución de sus seis comprobaciones humanas."
+        },
+        {
+          "id": "BAK-001",
+          "criterion": "Generación de respaldo PostgreSQL",
+          "status": "PASS",
+          "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+          "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+          "evidence": [
+            "reports/backup.json",
+            "reports/pytest.xml"
+          ],
+          "observations": "El script se ejecuta directamente como función desde la prueba; CLI equivalente documentado."
+        },
+        {
+          "id": "BAK-002",
+          "criterion": "Restauración en base aislada nueva",
+          "status": "PASS",
+          "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+          "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+          "evidence": [
+            "reports/backup.json",
+            "reports/pytest.xml"
+          ],
+          "observations": "Nombre de destino generado internamente, sin posibilidad de sobrescribir origen; copias retenidas."
+        },
+        {
+          "id": "BAK-003",
+          "criterion": "Integridad de datos sintéticos",
+          "status": "PASS",
+          "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+          "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+          "evidence": [
+            "reports/backup.json",
+            "reports/pytest.xml"
+          ],
+          "observations": "Conteos y hashes por tabla coinciden, incluye eventos sintéticos."
+        },
+        {
+          "id": "BAK-004",
+          "criterion": "Preservación del origen",
+          "status": "PASS",
+          "validation_type": "Integración real PostgreSQL/pg_dump/pg_restore",
+          "command": "uv run pytest (test_operations); uv run python scripts/backup_restore.py --engine podman",
+          "evidence": [
+            "reports/backup.json",
+            "reports/pytest.xml"
+          ],
+          "observations": "Snapshot original antes y después coincide; no se borran DB de restauración ni volúmenes."
+        },
+        {
+          "id": "DOC-001",
+          "criterion": "Alcance funcional M00–M10 completo",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Funciones futuras documentadas, no implementadas."
+        },
+        {
+          "id": "DOC-002",
+          "criterion": "Arquitectura y modelo conceptual",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DOC-003",
+          "criterion": "Decisiones aprobadas y propuestas separadas",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DOC-004",
+          "criterion": "Registro de riesgos con responsables/fase/residual",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "R01–R24 más R25; riesgo no cerrado solo por documentación."
+        },
+        {
+          "id": "DOC-005",
+          "criterion": "Criterios e IDs trazables",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DOC-006",
+          "criterion": "Instrucciones reproducibles",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Arranque y validaciones locales ejecutados; Docker/Ubuntu con límites explícitos."
+        },
+        {
+          "id": "DOC-007",
+          "criterion": "Roadmap con gates de aprobación",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        },
+        {
+          "id": "DOC-008",
+          "criterion": "Reglas permanentes en AGENTS.md",
+          "status": "PASS",
+          "validation_type": "Revisión documental",
+          "command": "Revisión de docs/00–21, docs/adr, README y AGENTS",
+          "evidence": [
+            "docs/00-project-overview.md",
+            "docs/15-acceptance-criteria.md",
+            "docs/17-decision-register.md",
+            "AGENTS.md"
+          ],
+          "observations": "Resultado ejecutado; ver evidencia enlazada."
+        }
+      ]
+    },
+    {
+      "phase": "F0.2",
+      "evidence_file": "reports/F0.2/validations.json",
+      "sha256": "a9e7d389e99228c76fcdde53b9d5f279b7e07d9cec513174e263e6181c723727",
+      "original_criteria": [
+        {
+          "id": "GIT-001",
+          "criterion": "Estado inicial del repositorio inspeccionado.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-002",
+          "criterion": "Archivos versionables identificados.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-003",
+          "criterion": "Secretos y artefactos privados excluidos.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-004",
+          "criterion": "Línea base F0.1 establecida mediante commit local verificable.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-005",
+          "criterion": "Etiqueta anotada `baseline-f0.1` creada o situación excepcional documentada.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-006",
+          "criterion": "Informe histórico preservado.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-007",
+          "criterion": "Evidencias históricas preservadas.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-008",
+          "criterion": "Manifiesto de integridad generado.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-009",
+          "criterion": "Ausencia de publicación remota.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-010",
+          "criterion": "DEC-007 a DEC-011 ratificadas documentalmente.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-011",
+          "criterion": "Cambios de ratificación separados de la línea base histórica.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "GIT-012",
+          "criterion": "Estado Git reproducible y documentado.",
+          "status": "PASS",
+          "command": "git status; git log; git cat-file -t baseline-f0.1; git remote -v; SHA-256 versus historical manifest",
+          "evidence": [
+            "reports/F0.2/baseline-manifest.json",
+            "reports/F0.2/initial-inspection.json",
+            "reports/F0.2/integrity-check.json",
+            "reports/F0.2/security-review.json"
+          ],
+          "observations": "Inspección y commits locales reales. Candidato y estado final en results-F0.2.md; sin remoto ni etiqueta F0.2."
+        },
+        {
+          "id": "RET-001",
+          "criterion": "Inventario de dumps y restauraciones generado.",
+          "status": "PASS",
+          "command": "Inspección Path.stat/SHA-256 de backups; pg_database filtrada restore_check_%; podman volume inspect; revisión de política",
+          "evidence": [
+            "reports/F0.2/retention-inventory.json",
+            "docs/24-test-artifact-retention.md",
+            "reports/F0.2/final-services.json"
+          ],
+          "observations": "Cinco dumps, cinco bases aisladas y volumen conservados; no operaciones destructivas."
+        },
+        {
+          "id": "RET-002",
+          "criterion": "Política preliminar de retención documentada.",
+          "status": "PASS",
+          "command": "Inspección Path.stat/SHA-256 de backups; pg_database filtrada restore_check_%; podman volume inspect; revisión de política",
+          "evidence": [
+            "reports/F0.2/retention-inventory.json",
+            "docs/24-test-artifact-retention.md",
+            "reports/F0.2/final-services.json"
+          ],
+          "observations": "Cinco dumps, cinco bases aisladas y volumen conservados; no operaciones destructivas."
+        },
+        {
+          "id": "RET-003",
+          "criterion": "Ausencia de operaciones destructivas.",
+          "status": "PASS",
+          "command": "Inspección Path.stat/SHA-256 de backups; pg_database filtrada restore_check_%; podman volume inspect; revisión de política",
+          "evidence": [
+            "reports/F0.2/retention-inventory.json",
+            "docs/24-test-artifact-retention.md",
+            "reports/F0.2/final-services.json"
+          ],
+          "observations": "Cinco dumps, cinco bases aisladas y volumen conservados; no operaciones destructivas."
+        },
+        {
+          "id": "HP-001",
+          "criterion": "Home page institucional construido con Astro.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-002",
+          "criterion": "Identidad institucional configurable.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-003",
+          "criterion": "Soporte para logotipo y fotografías autorizadas.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-004",
+          "criterion": "Información institucional y contacto configurables.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-005",
+          "criterion": "Botón «Médicos y propietarios» funcional.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-006",
+          "criterion": "Enlace «Acceso administrativo» funcional.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-007",
+          "criterion": "Ruta de aviso de privacidad disponible.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-008",
+          "criterion": "Diseño responsivo.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-009",
+          "criterion": "Portal independiente de Django y PostgreSQL.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/podman-runtime.json",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-010",
+          "criterion": "Pruebas automatizadas de navegación y accesibilidad.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-011",
+          "criterion": "Componentes preparados para evolución hacia AstroNexus.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-012",
+          "criterion": "Guía de sustitución de contenido institucional.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-013",
+          "criterion": "Página 404 accesible.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/regression/pytest.xml",
+            "reports/F0.2/podman-runtime.json",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-014",
+          "criterion": "Ausencia de información institucional inventada.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-015",
+          "criterion": "Marcadores provisionales identificados.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-016",
+          "criterion": "Configuración institucional validable.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-017",
+          "criterion": "Modalidad DEMO funcional.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-018",
+          "criterion": "Validación de preparación para publicación.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/publication-rejection.json",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-019",
+          "criterion": "Ausencia de formularios de captura de datos personales.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-020",
+          "criterion": "Ausencia de publicidad médica no autorizada.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-021",
+          "criterion": "Ausencia de dependencias externas durante navegación ordinaria.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-022",
+          "criterion": "Metadatos y directivas de no indexación en DEMO.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-023",
+          "criterion": "Capturas representativas generadas.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/visual-review.json",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-024",
+          "criterion": "Ausencia de despliegue remoto.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run build; run test:unit; run test:e2e; run check:dist; revisión de fuentes y contenido",
+          "evidence": [
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/unit-tests.json",
+            "reports/F0.2/dist-inspection.json",
+            "reports/F0.2/security-review.json",
+            "docs/22-institutional-website.md",
+            "docs/23-institutional-content-guide.md",
+            "reports/F0.2/unit-tests-final.json"
+          ],
+          "observations": "Resultado del alcance DEMO. HP-018 valida rechazo real con código 1 y aceptación/build de fixture sintético, sin publicar."
+        },
+        {
+          "id": "HP-A11Y-001",
+          "criterion": "HTML semántico y landmarks.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-002",
+          "criterion": "Idioma y títulos correctos.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-003",
+          "criterion": "Jerarquía de encabezados.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-004",
+          "criterion": "Navegación automatizada mediante teclado.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-005",
+          "criterion": "Indicadores de foco.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-006",
+          "criterion": "Enlace para saltar contenido.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-007",
+          "criterion": "Nombres accesibles.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-008",
+          "criterion": "Textos alternativos.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-009",
+          "criterion": "Contraste automatizado.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-010",
+          "criterion": "Ampliación de texto.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-011",
+          "criterion": "Reflujo a 320 píxeles CSS.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-012",
+          "criterion": "Tamaño de controles.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-013",
+          "criterion": "Movimiento reducido.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-014",
+          "criterion": "Axe-core en todas las rutas implementadas.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-015",
+          "criterion": "Navegación responsiva.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-016",
+          "criterion": "Ausencia de trampas de teclado detectables.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "HP-A11Y-017",
+          "criterion": "Checklist humano específico del portal.",
+          "status": "PASS",
+          "command": "npm.cmd --prefix frontend/public-site run test:e2e; revisión asistida de capturas y checklist",
+          "evidence": [
+            "frontend/public-site/tests/institutional.spec.ts",
+            "reports/F0.2/accessibility/playwright.json",
+            "reports/F0.2/accessibility/axe-home.json",
+            "reports/F0.2/accessibility/axe-access.json",
+            "reports/F0.2/accessibility/axe-privacy.json",
+            "reports/F0.2/accessibility/axe-not-found.json",
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "Alcance automatizado o disponibilidad de checklist; no certifica validación humana. Alt: configuración y build sintético, marcador HTML en DEMO."
+        },
+        {
+          "id": "MAN-A11Y-001",
+          "criterion": "Navegación integral exclusivamente con teclado.",
+          "status": "NOT RUN",
+          "command": "Evaluación por una persona según pasos de la guía",
+          "evidence": [
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "No realizada por una persona en esta ejecución"
+        },
+        {
+          "id": "MAN-A11Y-002",
+          "criterion": "Lectura mediante NVDA u otro lector de pantalla.",
+          "status": "NOT RUN",
+          "command": "Evaluación por una persona según pasos de la guía",
+          "evidence": [
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "No realizada por una persona en esta ejecución"
+        },
+        {
+          "id": "MAN-A11Y-003",
+          "criterion": "Ampliación de texto y zoom.",
+          "status": "NOT RUN",
+          "command": "Evaluación por una persona según pasos de la guía",
+          "evidence": [
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "No realizada por una persona en esta ejecución"
+        },
+        {
+          "id": "MAN-A11Y-004",
+          "criterion": "Reflujo y orientación.",
+          "status": "NOT RUN",
+          "command": "Evaluación por una persona según pasos de la guía",
+          "evidence": [
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "No realizada por una persona en esta ejecución"
+        },
+        {
+          "id": "MAN-A11Y-005",
+          "criterion": "Contraste y estados de interacción.",
+          "status": "NOT RUN",
+          "command": "Evaluación por una persona según pasos de la guía",
+          "evidence": [
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "No realizada por una persona en esta ejecución"
+        },
+        {
+          "id": "MAN-A11Y-006",
+          "criterion": "Interacción táctil en dispositivo real.",
+          "status": "NOT RUN",
+          "command": "Evaluación por una persona según pasos de la guía",
+          "evidence": [
+            "reports/F0.2/manual-accessibility-checklist.md"
+          ],
+          "observations": "No realizada por una persona en esta ejecución"
+        }
+      ]
+    }
+  ],
+  "f02_human_acceptance": "reports/F1.1/f02-acceptance-and-accessibility.json",
+  "source_catalog": {
+    "institution": 1,
+    "campus": 1,
+    "building": 1,
+    "floor": 12,
+    "office": 0
+  },
+  "known_limitations": [
+    "Revisión humana específica F1.1 pendiente",
+    "Docker sin daemon accesible",
+    "Host Ubuntu independiente no ejecutado",
+    "Sin identidad/autorización productiva ni integración externa",
+    "Memoria de proceso no medida; rendimiento local no representa escala productiva",
+    "Custodia, cifrado/offsite y plazos de retención pendientes"
+  ],
+  "resolved_findings": [
+    "Comparación de CHECK restaurados: casts redundantes normalizados con prueba que conserva diferencias semánticas",
+    "npm ci bloqueado por vista previa antigua: instalación previa retenida y proceso del proyecto detenido; instalación limpia aprobada",
+    "Runserver requiere base para preflight: adaptador WSGI local de demostración sin cambiar controles operativos",
+    "Reflujo 200% corregido sin ocultar contenido ni relajar la prueba",
+    "Descripción numérica cero rechazada; rollback tardío y atribución institucional incorrecta probados"
+  ],
+  "dependency_audits": {
+    "pip_audit": "PASS",
+    "npm_audit": "PASS",
+    "known_vulnerabilities_reported": 0,
+    "container_base_scan": "NOT RUN"
+  }
+}

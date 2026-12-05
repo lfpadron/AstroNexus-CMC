@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "role": "runtime",
+  "order": [
+    "select",
+    "insert",
+    "update",
+    "delete",
+    "truncate"
+  ],
+  "tables": {
+    "real_estate_institution": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "real_estate_campus": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "real_estate_building": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "real_estate_floor": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "real_estate_office": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ]
+  },
+  "ddl_rejected": true
+}
