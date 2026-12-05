@@ -1,0 +1,54 @@
+{
+  "recorded_at_utc": "2026-12-05T05:38:13.5249177Z",
+  "result": "PASS",
+  "build": "npm.cmd --prefix frontend/public-site run build; SITE_MODE=DEMO; SITE_OUTPUT_DIR aislado",
+  "preview_command": "npm.cmd --prefix frontend/public-site run preview:lan -- --port 14321 --ignore-lock",
+  "actual_bind": "0.0.0.0:14321",
+  "network_url_displayed": true,
+  "expected_user_url": "http://192.168.1.80:4321/",
+  "http_checks": [
+    {
+      "id": "LAN-HTTP-1",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://127.0.0.1:14321/",
+      "status_code": 200
+    },
+    {
+      "id": "LAN-HTTP-2",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://127.0.0.1:14321/acceso/",
+      "status_code": 200
+    },
+    {
+      "id": "LAN-HTTP-3",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://127.0.0.1:14321/aviso-de-privacidad/",
+      "status_code": 200
+    },
+    {
+      "id": "LAN-HTTP-4",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://192.168.1.80:14321/",
+      "status_code": 200
+    },
+    {
+      "id": "LAN-HTTP-5",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://192.168.1.80:14321/acceso/",
+      "status_code": 200
+    },
+    {
+      "id": "LAN-HTTP-6",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://192.168.1.80:14321/aviso-de-privacidad/",
+      "status_code": 200
+    }
+  ],
+  "existing_preview_preserved": true,
+  "test_server_stopped": true,
+  "isolation": "Puerto alterno y --ignore-lock solo en la prueba; el lanzador usa 4321",
+  "initial_attempt": "FAIL al recopilar stdout: archivo abierto por el proceso; HTTP ya respondia. Se repitio leyendo stdout tras detener solo la prueba.",
+  "physical_phone": "NOT RUN: requiere abrir la URL desde el celular en la misma red",
+  "automatic_browser_open": "NOT RUN: se conserva --open en el lanzador",
+  "firewall_changes": false
+}

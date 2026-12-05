@@ -65,3 +65,14 @@ R01–R27 conservan su historial. R14: F0.2 humano reportado PASS; F1.1 manual p
 | R29 | Plan revisado aplicado sobre archivo/contexto distinto / M/A | Huellas, reconstrucción bajo bloqueo, transacción y pruebas de planes obsoletos | Backend/operador local | Operador puede confirmar datos semánticamente equivocados; hash no es firma ni autenticación |
 
 R28 se refiere al parser/intercambio, no duplica R23 de dependencias. R29 se refiere a vigencia/revisión del lote; R19 mantiene las carreras generales y R17 la custodia de credenciales. Ambos abiertos con mitigación verificada, no cerrados por documentación.
+
+### Acceso al portal desde la red local — 2026-12-04
+
+R17: a petición del responsable, `iniciar_sistema.bat` sirve la DEMO estática en
+las interfaces IPv4 de la computadora (`0.0.0.0:4321`) para acceso desde el
+celular. Usar una red de confianza y permitir Node.js únicamente en el perfil
+privado del firewall. El script no cambia reglas del firewall ni inicia Django
+o PostgreSQL. El comando npm `preview` conserva su escucha en loopback. Residual:
+otros equipos con conectividad al puerto pueden consultar el portal mientras
+esté activo; no hay autenticación en esta vista previa estática. No constituye
+publicación institucional. Evidencia: `reports/F1.1/lan-launcher-validation.md`.

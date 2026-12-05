@@ -1,0 +1,143 @@
+{
+  "format": "astronexus-offices/1",
+  "generated_at": "2026-12-05T05:31:00.982838+00:00",
+  "building_id": "9476dc2e-de16-4b1a-9411-7d7a0e186773",
+  "clear_blank": false,
+  "file_hash": "2cd2764a21db3a07d3bdead26afb31f1cb7e79aaddff2e2b8d8f5f7ce1482667",
+  "context_hash": "155b7a42279284beda7da92f99dd34d55c3f0b551d7358c2daa6205a0a86e8ee",
+  "rows": [
+    {
+      "row": 2,
+      "identifier": "N2C1",
+      "floor": "2",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 3,
+      "identifier": "N2C2",
+      "floor": "2",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 4,
+      "identifier": "N3C1",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 5,
+      "identifier": "N3C2",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 6,
+      "identifier": "N3C3",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 7,
+      "identifier": "N3C4",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 8,
+      "identifier": "N3C5",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 9,
+      "identifier": "N3C6",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 10,
+      "identifier": "N3C7",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 11,
+      "identifier": "N3C8",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 12,
+      "identifier": "N3C9",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 13,
+      "identifier": "N3C10",
+      "floor": "3",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 14,
+      "identifier": "N4C1",
+      "floor": "4",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 15,
+      "identifier": "N4C2",
+      "floor": "4",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 16,
+      "identifier": "N4C3",
+      "floor": "4",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 17,
+      "identifier": "N4C4",
+      "floor": "4",
+      "action": "CREATE",
+      "changes": {}
+    },
+    {
+      "row": 18,
+      "identifier": "N4C5",
+      "floor": "4",
+      "action": "CREATE",
+      "changes": {}
+    }
+  ],
+  "warnings": [
+    "Las filas ausentes se conservan sin cambios.",
+    "Descripción vacía conserva el valor existente."
+  ],
+  "applicable": true,
+  "counts": {
+    "CREATE": 17,
+    "UPDATE": 0,
+    "UNCHANGED": 0,
+    "ERROR": 0
+  },
+  "plan_hash": "7821f83c59bbbdf0b1c92f9acea8b0673471b1ebb0ad82905d91f7e1b60b04c0",
+  "applied": true,
+  "correlation_id": "3f18685c-ba06-4cae-9e8f-bf816a8741c1"
+}

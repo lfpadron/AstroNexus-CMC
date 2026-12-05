@@ -10,6 +10,14 @@ En Windows, abrir **`iniciar_sistema.bat`** con doble clic. Instala las
 dependencias locales si falta Astro, construye la versión DEMO y abre el
 navegador cuando inicia el servidor en `http://127.0.0.1:4321/`. Mantener la
 ventana abierta y detener con **Ctrl+C**. Requiere Node 24 y npm 11.
+Para acceder desde el celular, conectarlo a la misma red Wi-Fi y abrir la URL
+**Network** que muestra Astro (por ejemplo, `http://192.168.1.105:4321/`; la IP
+depende de la computadora y de la red). El lanzador usa `preview:lan`, que escucha
+en `0.0.0.0`. Si Windows solicita permiso para Node.js, permitir redes privadas.
+Si no conecta, revisar que la red sea privada y que el firewall permita TCP 4321
+en ese perfil; el lanzador no modifica el firewall. Las redes de invitados pueden
+impedir la comunicación entre dispositivos. Este acceso sirve el portal estático;
+Django, PostgreSQL y el catálogo operativo conservan su configuración.
 También se puede ejecutar `.\iniciar_sistema.bat` desde PowerShell;
 usar `--no-open` para iniciar sin abrir el navegador o `--help` para ver la ayuda.
 
@@ -23,8 +31,10 @@ npm.cmd --prefix frontend/public-site run preview -- --port 4321
 
 Abrir <http://127.0.0.1:4321/>. No requiere Django, PostgreSQL ni `.env`. Detener con Ctrl+C. Rutas: `/`, `/acceso/`, `/aviso-de-privacidad/` y 404 personalizada. Ambos accesos conducen a una página de preparación sin formularios.
 
-El script `preview` ya fija `--host 127.0.0.1` en `package.json`; no repetir esa
-opción. Validación del lanzador: [informe local](reports/F0.2/local-launcher-validation.md).
+El comando manual `preview` conserva `--host 127.0.0.1`; `preview:lan` fija
+`--host 0.0.0.0`. No repetir la opción `--host`. Validación histórica:
+[informe local F0.2](reports/F0.2/local-launcher-validation.md). Acceso desde la red:
+[validación LAN F1.1](reports/F1.1/lan-launcher-validation.md).
 
 Personalización: [guía de contenido](docs/23-institutional-content-guide.md). Arquitectura, seguridad y pruebas: [portal institucional](docs/22-institutional-website.md). La modalidad PUBLICATION falla mientras no se satisfagan sus requisitos; ningún comando de este proyecto despliega el sitio.
 

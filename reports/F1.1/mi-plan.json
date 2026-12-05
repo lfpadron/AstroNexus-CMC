@@ -1,0 +1,24 @@
+{
+  "format": "astronexus-offices/1",
+  "generated_at": "2026-12-05T05:26:40.911861+00:00",
+  "building_id": "9476dc2e-de16-4b1a-9411-7d7a0e186773",
+  "clear_blank": false,
+  "file_hash": "",
+  "context_hash": "155b7a42279284beda7da92f99dd34d55c3f0b551d7358c2daa6205a0a86e8ee",
+  "rows": [],
+  "warnings": [
+    "Las filas ausentes se conservan sin cambios.",
+    "Descripción vacía conserva el valor existente."
+  ],
+  "applicable": false,
+  "errors": [
+    "Fila 2: Se requiere texto."
+  ],
+  "counts": {
+    "CREATE": 0,
+    "UPDATE": 0,
+    "UNCHANGED": 0,
+    "ERROR": 1
+  },
+  "plan_hash": "6792877936cede728f30015dfdb6b0b29f3348c8486fb01387a7ac57d6830728"
+}
