@@ -1,0 +1,74 @@
+{
+  "recorded_at_utc": "2026-12-05T00:29:09.8014912Z",
+  "scope": "Adaptacion local de subir_repo.bat; pruebas sinteticas no equivalen a publicacion",
+  "target_repository": "https://github.com/lfpadron/AstroNexus-CMC.git",
+  "script_sha256": "E3944294086A028257327954659F5A39E1AEA7027FE9F037241C903D71C1CF74",
+  "initial_attempt": {
+    "id": "BAT-001",
+    "status": "FAIL",
+    "evidence": "Git rechazo exclusiones con prefijo literal de rutas ignoradas. Se corrigieron a glob recursivo y se repitio la prueba."
+  },
+  "checks": [
+    {
+      "id": "BAT-001",
+      "status": "PASS",
+      "command": ".\\subir_repo.bat check (GIT_INDEX_FILE y objetos aislados)",
+      "evidence": "Codigo 0; revision real del proyecto sin red."
+    },
+    {
+      "id": "BAT-002",
+      "status": "PASS",
+      "command": "git ls-files --cached (indice aislado)",
+      "evidence": "Plantilla y lanzador incluidos; .env excluido."
+    },
+    {
+      "id": "BAT-003",
+      "status": "PASS",
+      "command": "subir_repo.bat check (fixture sintetico con espacios)",
+      "evidence": "Solo cinco archivos publicables en el indice; 15 rutas privadas o generadas excluidas."
+    },
+    {
+      "id": "BAT-004",
+      "status": "PASS",
+      "command": "subir_repo.bat diff-only (fixture sintetico)",
+      "evidence": "Parche generado fuera del proyecto, con identificador AstroNexus CMC y fecha UTC; sin commit."
+    },
+    {
+      "id": "BAT-005",
+      "status": "PASS",
+      "command": "git add -f .env; subir_repo.bat check (fixture sintetico)",
+      "evidence": "Rechazo de .env previamente preparado; codigo 1."
+    },
+    {
+      "id": "BAT-006",
+      "status": "PASS",
+      "command": "subir_repo.bat check (marcador de clave invalida sintetica)",
+      "evidence": "Marcador de clave privada detectado sin mostrar contenido; codigo 1."
+    },
+    {
+      "id": "BAT-007",
+      "status": "PASS",
+      "command": "subir_repo.bat check (historia sintetica con .env agregado y eliminado)",
+      "evidence": "Rechazo del archivo privado en historia anterior; codigo 1."
+    },
+    {
+      "id": "BAT-008",
+      "status": "PASS",
+      "command": "subir_repo.bat push (fixture con origin incorrecto, rechazo antes de red)",
+      "evidence": "Destino incorrecto rechazado antes de fetch/commit/push, sin reproducir URL."
+    },
+    {
+      "id": "BAT-009",
+      "status": "PASS",
+      "command": "subir_repo.bat invalid-mode (fixture sintetico)",
+      "evidence": "Modo desconocido rechazado; codigo 1."
+    },
+    {
+      "id": "BAT-010",
+      "status": "PASS",
+      "command": "SHA-256 del indice/original/historicos; git rev-parse HEAD; git remote",
+      "evidence": "Indice, HEAD, original y archivos historicos intactos; sin remoto real."
+    }
+  ],
+  "real_network_or_push_executed": false
+}

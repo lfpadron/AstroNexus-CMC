@@ -6,15 +6,25 @@ Demostración **local**, sin registro, correos reales, archivos clínicos, IA ni
 
 ## Visualizar solamente el portal público
 
+En Windows, abrir **`iniciar_sistema.bat`** con doble clic. Instala las
+dependencias locales si falta Astro, construye la versión DEMO y abre el
+navegador cuando inicia el servidor en `http://127.0.0.1:4321/`. Mantener la
+ventana abierta y detener con **Ctrl+C**. Requiere Node 24 y npm 11.
+También se puede ejecutar `.\iniciar_sistema.bat` desde PowerShell;
+usar `--no-open` para iniciar sin abrir el navegador o `--help` para ver la ayuda.
+
 Desde la raíz del repositorio, con Node 24 y npm 11:
 
 ```powershell
 npm.cmd --prefix frontend/public-site ci
 npm.cmd --prefix frontend/public-site run build
-npm.cmd --prefix frontend/public-site run preview -- --host 127.0.0.1 --port 4321
+npm.cmd --prefix frontend/public-site run preview -- --port 4321
 ```
 
 Abrir <http://127.0.0.1:4321/>. No requiere Django, PostgreSQL ni `.env`. Detener con Ctrl+C. Rutas: `/`, `/acceso/`, `/aviso-de-privacidad/` y 404 personalizada. Ambos accesos conducen a una página de preparación sin formularios.
+
+El script `preview` ya fija `--host 127.0.0.1` en `package.json`; no repetir esa
+opción. Validación del lanzador: [informe local](reports/F0.2/local-launcher-validation.md).
 
 Personalización: [guía de contenido](docs/23-institutional-content-guide.md). Arquitectura, seguridad y pruebas: [portal institucional](docs/22-institutional-website.md). La modalidad PUBLICATION falla mientras no se satisfagan sus requisitos; ningún comando de este proyecto despliega el sitio.
 
@@ -58,6 +68,35 @@ uv run python scripts/compose.py down
 ```
 
 La detención conserva el volumen. Nunca agregar `-v`. Respaldos y restauración aislada: [docs/20-backup-and-recovery.md](docs/20-backup-and-recovery.md). Las verificaciones de red requieren permiso local del entorno de ejecución.
+
+## Preparar el código para GitHub
+
+`subir_repo.bat`, en la raíz, adapta el lanzador proporcionado para
+`https://github.com/lfpadron/AstroNexus-CMC.git`. Requiere Git y Windows PowerShell;
+sin argumentos muestra un menú. Desde PowerShell:
+
+```powershell
+.\subir_repo.bat help
+.\subir_repo.bat check
+.\subir_repo.bat diff-only
+```
+
+`check` y `diff-only` preparan los cambios en el índice local, sin red, commit ni
+push. El segundo guarda un parche en la carpeta temporal del sistema, con fecha
+UTC. Revisar ese parche antes de compartirlo: puede contener todo el código
+preparado. Se conserva `.env.example`; se bloquean archivos de entorno privados,
+respaldos, dependencias, cachés y artefactos locales, incluso si están rastreados.
+Los controles de nombres, tamaño y claves privadas no detectan todos los secretos
+ni certifican que el contenido sea apto para publicación.
+
+Solo con autorización explícita para subir el código, ejecutar
+`.\subir_repo.bat push` o `.\subir_repo.bat diff` (guarda también el parche).
+Estos modos configuran `origin` si falta, rechazan otro destino, consultan el
+remoto, solicitan el mensaje de commit cuando hay cambios y suben la rama actual.
+No fuerzan ni fusionan historia, no envían etiquetas y no despliegan el portal.
+Conservan los requisitos de publicación institucional de F0.2. La adaptación del
+archivo no configura un remoto ni autoriza su ejecución en modo de subida.
+Validación y límites: [informe del lanzador](reports/F0.2/git-upload-validation.md).
 
 ## Mapa
 

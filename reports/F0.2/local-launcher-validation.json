@@ -1,0 +1,35 @@
+{
+  "recorded_at_utc": "2026-12-05T00:45:52.5595813Z",
+  "command": ".\\iniciar_sistema.bat --no-open",
+  "result": "PASS",
+  "build": "DEMO: 4 paginas construidas",
+  "http_checks": [
+    {
+      "id": "LOCAL-HTTP-1",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://127.0.0.1:4321/",
+      "status_code": 200
+    },
+    {
+      "id": "LOCAL-HTTP-2",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://127.0.0.1:4321/acceso/",
+      "status_code": 200
+    },
+    {
+      "id": "LOCAL-HTTP-3",
+      "status": "PASS",
+      "command": "Invoke-WebRequest http://127.0.0.1:4321/aviso-de-privacidad/",
+      "status_code": 200
+    }
+  ],
+  "listen_address": "127.0.0.1",
+  "port": 4321,
+  "initial_attempts": [
+    "BLOCKED: socket denegado al consultar desde el sandbox",
+    "FAIL: conexion rechazada con --host repetido; se elimino el argumento duplicado",
+    "BLOCKED: timeout al consultar un servidor iniciado dentro del sandbox; prueba repetida fuera del sandbox"
+  ],
+  "automatic_browser_open": "NOT RUN: prueba con --no-open; --open confirmado en la ayuda de Astro instalada",
+  "dependency_installation": "NOT RUN: dependencias locales ya presentes"
+}
