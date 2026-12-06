@@ -1,0 +1,113 @@
+{
+  "recorded_at_utc": "2026-12-06T22:43:20.451125+00:00",
+  "phase_accepted": "F1.2",
+  "acceptance": "Aceptada con reservas por mandato F1.3",
+  "human_report": {
+    "screen_reader": "PASS",
+    "high_contrast": "PASS",
+    "other_twelve_checks": "Pendientes"
+  },
+  "performed_at": null,
+  "browser": null,
+  "device": null,
+  "screen_reader_version": null,
+  "measurements": null,
+  "mapping": "Catorce IDs históricos: 002 corresponde a lector; 005 incluye alto contraste y mediciones adicionales. Se conserva esta diferencia de alcance.",
+  "checks": [
+    {
+      "id": "F12-MAN-A11Y-001",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-002",
+      "status": "PASS",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false,
+      "reported_by": "responsable",
+      "evidence": "Mandato F1.3: lector de pantalla PASS",
+      "scope": "Criterio lector de pantalla reportado; sin mediciones ni datos de entorno aportados."
+    },
+    {
+      "id": "F12-MAN-A11Y-003",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-004",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-005",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false,
+      "reported_subcheck": {
+        "name": "Alto contraste",
+        "status": "PASS",
+        "reported_by": "responsable"
+      },
+      "scope": "La fila histórica también exige mediciones numéricas de texto, controles y foco; el PASS reportado de alto contraste no demuestra la fila completa."
+    },
+    {
+      "id": "F12-MAN-A11Y-006",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-007",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-008",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-009",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-010",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-011",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-012",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-013",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    },
+    {
+      "id": "F12-MAN-A11Y-014",
+      "status": "NOT RUN",
+      "source": "reports/F1.2/manual-accessibility-checklist.md",
+      "executed_by_agent": false
+    }
+  ],
+  "historical_files_modified": false,
+  "transferred_to_f13": false
+}

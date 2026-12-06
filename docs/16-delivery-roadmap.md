@@ -6,8 +6,8 @@
 | F0.1 | Fundamentos técnicos | Aceptada con reservas; estado histórico WARNING preservado |
 | F0.2A + F0.2B | Línea base Git local y home institucional Astro | Aceptada con reservas en mandato F1.1; publicación excluida |
 | F1.1A–D | Catálogo, comandos locales, Excel, API protegida y demo sintética | Autorizada en mandato F1.1; sin web operativa ni integración externa |
-| F1.2A-E | Identidad, MFA, permisos, sesiones y portal administrativo | Autorizada por mandato F1.2; sin producción ni F1.3 |
-| F1.3 | Propietarios, representantes, ocupantes | Futuro |
+| F1.2A-E | Identidad, MFA, permisos, sesiones y portal administrativo | Aceptada con reservas por mandato F1.3 |
+| F1.3A-E | Padrón, titularidad, representación, ocupación, comité y Excel | Autorizada por mandato F1.3; sin producción ni F2 |
 | F2 | Tickets | Futuro |
 | F3 | Documentos y lectura | Futuro |
 | F4 | Avisos, calendario e IA | Futuro |
@@ -35,3 +35,7 @@ El mandato F1.2 acepta F1.1 con reservas y autoriza F1.2A–E. baseline-f1.1 apu
 ## Avance F1.2 — 6 de diciembre de 2026
 
 F1.2A–E implementada para revisión local; su informe es results-F1.2.md. Este estado no constituye aceptación ni autoriza F1.3, publicación o baseline-f1.2.
+
+## Autorización F1.3 — 6 de diciembre de 2026
+
+El nuevo mandato acepta F1.2 con reservas y autoriza F1.3A–E. `baseline-f1.2` apunta al cierre documental fea85df6eff18dbf8e3b410cea62a0bbbd282643; el candidato funcional es 193b3f42ca2ee579cdc59e0228ba82d706420a24. Los apartados anteriores conservan su contexto histórico. Los cambios posteriores y las evidencias existentes permanecen intactos. DEC-025–032 quedan ratificadas. Lector de pantalla y alto contraste F1.2 se registran como resultados reportados por el responsable, con el alcance preciso de cada criterio. La operación real, publicación, F2 y baseline-f1.3 requieren autorización posterior.

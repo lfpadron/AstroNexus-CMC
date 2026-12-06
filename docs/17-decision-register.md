@@ -57,3 +57,20 @@ Se conservan DEC-001–011. No se autorizan movimientos entre torres, autenticac
 | DEC-024 | Suspensión/baja revocan acceso y sesiones; identidad, relaciones y auditoría permanecen; reactivar no restituye permisos vencidos. |
 
 Las interpretaciones técnicas de la política y de intervalos se documentan en 31; no se atribuyen al responsable decisiones adicionales. No se autoriza F1.3 ni operación productiva.
+
+## Ratificación DEC-025 a DEC-032 — 2026-12-06
+
+El mandato F1.3 ratifica las siguientes decisiones y autoriza su implementación local en F1.3A–E. Se conservan DEC-001–024 y todas sus reservas; las restricciones de fase anteriores se leen en su contexto histórico.
+
+| ID | Decisión aprobada por el responsable |
+|---|---|
+| DEC-025 | Un consultorio admite varios propietarios y una persona puede tener varios consultorios. El porcentaje de titularidad es opcional e informativo; no determina cuotas, votos ni indivisos. |
+| DEC-026 | El padrón admite propietarios sin cuenta. Personas, cuentas y relaciones se mantienen separadas; registrar o importar no crea credenciales ni activa acceso automáticamente. |
+| DEC-027 | Titularidad, ocupación y representación tienen inicio, fin opcional e historial conservado. La vigencia se comprueba en cada operación protegida. |
+| DEC-028 | Una persona moral admite varios representantes físicos, con facultades, ámbito y vigencia explícitos. La representación no concede automáticamente todas las facultades del propietario. |
+| DEC-029 | Solo personal expresamente autorizado modifica relaciones. Propietarios y médicos consultan las propias; no existe autoasignación de titularidad, ocupación o representación. |
+| DEC-030 | Excel exige validación, simulación revisable, confirmación, aplicación atómica y auditoría. No se crean invitaciones automáticamente ni se eliminan relaciones por ausencia en un archivo. |
+| DEC-031 | Los nombramientos del comité tienen inicio y fin. Sus permisos derivados requieren nombramiento vigente y cesan al vencer; los permisos independientes de otros roles se conservan. |
+| DEC-032 | Las preferencias de visibilidad deniegan por defecto. No se publican contactos personales automáticamente ni se crea un directorio público en esta fase. |
+
+El control de acceso físico, QR, servicios externos, F2 y producción quedan fuera de alcance. Los límites administrativos de DEC-021 no se aplican al comité. Las interpretaciones técnicas adicionales se documentarán como ADR, sin atribuir nuevas decisiones institucionales al responsable.
