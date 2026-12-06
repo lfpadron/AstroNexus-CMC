@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "files_checked": 769,
+  "known_secret_matches": [],
+  "forbidden_distribution_paths": [],
+  "historical_mismatches": [],
+  "source_diff_check_exit": 0,
+  "scope": "Código propio y archivos distribuibles; comparación de secretos locales conocidos, sin certificar ausencia universal.",
+  "generated_artifacts": "Evidencias excluidas del chequeo de espacios de código; CRLF original de Windows conservado byte a byte."
+}

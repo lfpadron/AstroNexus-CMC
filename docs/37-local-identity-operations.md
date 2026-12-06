@@ -32,6 +32,7 @@ Omitir esa variable conserva la página pública de acceso en preparación y las
 ## Demostración aislada y reproducible
 
 ```powershell
+$env:PORTAL_ORIGIN = 'http://127.0.0.1:8001'
 uv run python tests/prepare_identity_demo.py
 uv run python tests/run_identity_demo.py
 ```
@@ -51,6 +52,20 @@ Las pruebas anteriores del sitio público y del catálogo de demostración requi
 
 ## Bootstrap y buzón local
 
+La preparación anterior crea un administrador sintético inicial mediante bootstrap, activación y MFA. PORTAL_ORIGIN debe estar definido antes de preparar la demostración para que los enlaces capturados apunten al servidor 8001. Para recorrer manualmente el bootstrap en otra institución de esa misma base sintética, abrir una segunda consola y seleccionar explícitamente su contexto:
+
+```powershell
+$env:UV_CACHE_DIR = Join-Path $PWD '.cache/uv-pristine'
+$demo = Get-Content .cache/f12-active-demo.json -Raw | ConvertFrom-Json
+$env:DATABASE_NAME = $demo.database
+$env:IDENTITY_PRIVATE_ROOT = Join-Path $demo.directory 'private'
+$env:IDENTITY_KEY_FILE = Join-Path $demo.directory 'key/primary.key'
+$env:PORTAL_ORIGIN = 'http://127.0.0.1:8001'
+uv run python backend/manage.py create_real_estate --kind institution --code SYN-MANUAL --name 'Institución sintética manual' --confirm
+```
+
+Usar el UUID institucional devuelto para el bootstrap descrito abajo, nunca el del catálogo original. Este procedimiento manual queda disponible para revisión; no se ejecutó contra personas reales.
+
 En una institución sintética sin nombramientos, el comando `bootstrap_administrator --institution UUID --email persona@example.test --confirm` emite la primera invitación. Se usa mediante `uv run python backend/manage.py ...` con la base y rutas privadas de esa demostración. --resend reenvía únicamente ese primer bootstrap todavía pendiente. No se ejecutó contra personas reales.
 
 `local_mailbox` lista UUID, fecha, tipo y estado sin contenido. `local_mailbox --open UUID` abre una vista local privada sin imprimir el token. Los UUID de invitación y de entrega son distintos. Con Compose, las capturas están en el volumen identity-private: para revisión interactiva se recomienda la demostración con servidor host, cuyas rutas privadas son accesibles al responsable. El comando no envía correos reales.
@@ -60,6 +75,8 @@ Activar mediante el enlace, elegir contraseña DEC-017, completar perfil y confi
 La emergencia técnica utiliza `recover_administrator --institution UUID --user UUID --reason "Motivo institucional sin datos sensibles" --confirm --settings=config.settings.migration`. Solo admite escenarios sintéticos vigentes, no prolonga periodos, queda auditada y exige restablecer contraseña y MFA. No es un acceso alternativo al portal ni una solución automática para una institución sin cobertura válida.
 
 ## Validación y detención
+
+Para consultar el buzón en la segunda consola anterior: `uv run python backend/manage.py local_mailbox`; elegir el UUID de entrega y ejecutar `uv run python backend/manage.py local_mailbox --open UUID`. Mantener esa consola limitada a la demostración y cerrarla al finalizar para no reutilizar sus variables contra otro destino.
 
 Ejecutar `uv run pytest`, `uv run ruff check backend scripts infrastructure tests`, `uv run ruff format --check backend scripts infrastructure tests`, `uv run mypy backend scripts infrastructure`, checks Django y migraciones, build/test Node, Playwright, `tests/measure_identity_demo.py` y `tests/restore_identity_demo.py`. Las mediciones y restauraciones operan únicamente sobre la referencia sintética. Los informes conservan fallos previos.
 
