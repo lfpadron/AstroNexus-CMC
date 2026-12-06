@@ -2,7 +2,25 @@
 
 Ejecutar desde la raíz con PowerShell. No publicar ni iniciar F1.3. La base normal conserva el catálogo del responsable; la demostración de identidad usa una base distinta. No compartir contraseñas, QR, enlaces de activación ni archivos privados.
 
-## Preparación y servicios
+## Arranque cotidiano después de cerrar o reiniciar la laptop
+
+Si Compose muestra «Cannot connect to Podman» y «connection refused» en 127.0.0.1, comprobar primero la máquina existente:
+
+```powershell
+podman machine inspect astrogatolabs --format '{{.State}}'
+```
+
+Si responde stopped, ejecutar `podman machine start astrogatolabs` y esperar a que termine. Si responde running, no repetir el arranque. Después, desde la raíz del proyecto:
+
+```powershell
+$env:UV_CACHE_DIR = Join-Path $PWD '.cache/uv-pristine'
+uv sync --locked
+uv run python scripts/compose.py up -d --no-build
+```
+
+Abrir http://127.0.0.1:8000/portal/login/ . Este arranque reutiliza la configuración y los volúmenes existentes. Un rechazo de conexión al socket de Podman sucede antes de que Compose pueda iniciar el portal; no requiere recrear la máquina, inicializar otra base ni repetir migraciones.
+
+## Preparación inicial y servicios
 
 ```powershell
 $env:UV_CACHE_DIR = Join-Path $PWD '.cache/uv-pristine'

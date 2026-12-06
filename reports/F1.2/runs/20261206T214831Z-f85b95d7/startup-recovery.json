@@ -1,0 +1,49 @@
+{
+  "id": "OPS-STARTUP-001",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-06T21:48:32.043031+00:00",
+  "cause": "La máquina Podman astrogatolabs estaba stopped; el socket SSH rechazaba la conexión.",
+  "machine_before": "stopped",
+  "commands": [
+    "podman machine inspect astrogatolabs --format {{.State}}",
+    "podman machine start astrogatolabs",
+    "uv run python scripts/compose.py up -d --no-build"
+  ],
+  "services": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "running": true,
+      "health": "healthy"
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "running": true,
+      "health": "healthy"
+    }
+  ],
+  "http": [
+    {
+      "url": "http://127.0.0.1:8000/portal/login/",
+      "status_code": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/health/ready/",
+      "status_code": 200
+    },
+    {
+      "url": "http://127.0.0.1:4321/",
+      "status_code": 200
+    }
+  ],
+  "services_left_running_for_user": true,
+  "new_machine_created": false,
+  "migrations_executed": false,
+  "historical_evidence_modified": false,
+  "volumes_deleted": false,
+  "note": "El reenvío Docker API de win-sshproxy continúa sin funcionar; el cliente Podman y Compose iniciaron correctamente. Solo verificación de arranque, no repetición de la suite F1.2."
+}
