@@ -90,3 +90,8 @@ Las 49 pruebas Python incluyen las 44 originales con PostgreSQL real y cinco del
 | M01 smoke | Sustituir texto de demo técnica por foto pendiente y CTA funcional; nueva ruta de captura | Astro visible independiente del backend | foundation.spec.ts; foundation-regression.png |
 
 Los 44 tests Python originales no se alteraron. El script de backup solo cambió la ruta del reporte a F0.2; no el dump, restauración, comprobaciones ni privilegios. La regresión previa al primer commit se ejecutó sobre las expectativas antiguas con salidas separadas. Evidencias históricas permanecen en su ubicación original.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+El sitio público conserva su independencia. F1.2 agrega una opción de enlace local explícita solo para build DEMO, documentada en 36 y 37. PUBLICATION sigue bloqueada por contenido/recursos/autorización pendientes.

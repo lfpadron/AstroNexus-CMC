@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="3.723" timestamp="2026-12-06T00:56:03.152735-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_identity_audit_security" name="test_LOG_django_handlers_use_only_metadata_formatter" time="2.003"><failure message="AssertionError: assert 'synthetic-sensitive-marker' not in 'ERROR    dj...itive-marker'&#10;  &#10;  'synthetic-sensitive-marker' is contained here:&#10;    urity.py:1 synthetic-sensitive-marker">tests\test_identity_audit_security.py:29: in test_LOG_django_handlers_use_only_metadata_formatter
+    assert "synthetic-sensitive-marker" not in rendered
+E   AssertionError: assert 'synthetic-sensitive-marker' not in 'ERROR    dj...itive-marker'
+E     
+E     'synthetic-sensitive-marker' is contained here:
+E       urity.py:1 synthetic-sensitive-marker</failure></testcase><testcase classname="tests.test_identity_audit_security" name="test_AUDIT_security_actor_entity_institution_are_bound_in_direct_postgresql" time="1.213" /></testsuite></testsuites>

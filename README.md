@@ -121,10 +121,17 @@ F0.0/F0.1 aceptadas con reservas; etiqueta local `baseline-f0.1`. DEC-007 a DEC-
 
 ## Catálogo inmobiliario F1.1
 
-Catálogo local PostgreSQL, administración CLI, importación/exportación Excel y demostración sintética. F1.2 no está iniciada. Consultar [operación](docs/26-local-catalog-operations.md), [Excel](docs/27-office-excel-interchange.md) y [resultado](results-F1.1.md).
+Catálogo local PostgreSQL, administración CLI, importación/exportación Excel y demostración sintética. F1.2 agrega identidad y administración web; consultar la sección siguiente. Consultar [operación](docs/26-local-catalog-operations.md), [Excel](docs/27-office-excel-interchange.md) y [resultado](results-F1.1.md).
 
 ```powershell
 uv run python backend/manage.py run_catalog_demo
 ```
 
 Demostración: http://127.0.0.1:8000/demo/real-estate/ . La API de negocio permanece denegada y la demostración no consulta datos operativos. Los lanzadores locales anteriores se conservan.
+
+
+## Portal privado F1.2
+
+Identidad, invitaciones, MFA, permisos, sesiones y administración temporal implementados para revisión local. [Operación y reproducción](docs/37-local-identity-operations.md), [arquitectura](docs/32-identity-architecture.md), [catálogo web y Excel](docs/36-private-portal-and-excel.md) e [informe](results-F1.2.md). No hay registro público ni usuarios reales nuevos. El portal local está en `http://127.0.0.1:8000/portal/login/`; la demostración aislada usa el puerto 8001. La configuración de clave separada es obligatoria. No se publica ni inicia F1.3.
+
+Las evidencias nuevas van a `reports/F1.2/runs/` y `outputs/F1.2/runs/` con identificadores únicos. Para las pruebas del sitio público use `uv run python scripts/compose.py stop`, conservando los volúmenes. Los resultados y ubicaciones anteriores se conservan como historia.

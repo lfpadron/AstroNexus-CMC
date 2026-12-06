@@ -76,3 +76,8 @@ Calidad desde raíz: `uv run pytest`, `uv run ruff check .`, `uv run ruff format
 Frontend: `npm --prefix frontend/public-site ci`, `npm --prefix frontend/public-site run build`; entrar en `frontend/public-site`, establecer `PLAYWRIGHT_BROWSERS_PATH` a `../../.cache/ms-playwright`, `npx playwright install chromium`, `npm run test:e2e`. En F0.2 detener antes Compose y cualquier preview: la suite comprueba independencia con 8000/55432 cerrados e inicia su propio servidor 4321. Desactivar telemetría con `ASTRO_TELEMETRY_DISABLED=1`. No instalación global. Guía actual: `22-institutional-website.md`.
 
 Auditorías actuales: `uv run pip-audit --format json --output reports/F0.2/python-audit.json` y `npm --prefix frontend/public-site audit --json` (guardar nuevas salidas únicamente bajo `reports/F0.2/`). No sobrescribir reportes históricos de la raíz de reports. Solo dependencias de Python/JS, no auditoría legal ni escaneo de imágenes.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+La operación de identidad, claves separadas, buzón y demostración aislada se documenta en 37-local-identity-operations.md. Los servicios se detienen con scripts/compose.py stop conservando datos y claves.

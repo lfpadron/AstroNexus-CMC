@@ -1,5 +1,72 @@
 (() => {
   'use strict';
+  // CORS-mode fetch preserves Origin while no-referrer suppresses Referer. Native
+  // navigation POSTs serialize Origin as null under this mandatory privacy policy.
+  // Keep Django's Origin and CSRF checks intact; only same-origin actions are allowed.
+  document.querySelectorAll('form[method="post"]').forEach(form => {
+    form.addEventListener('submit', async event => {
+      event.preventDefault();
+      if (form.dataset.submitting) return;
+      const action = new URL(form.action || location.href, location.href);
+      if (action.origin !== location.origin) return;
+      form.dataset.submitting = 'true';
+      form.setAttribute('aria-busy', 'true');
+      try {
+        const response = await fetch(action, {
+          method: 'POST', mode: 'cors', credentials: 'same-origin',
+          referrerPolicy: 'no-referrer', cache: 'no-store', body: new FormData(form),
+        });
+        if (new URL(response.url).origin !== location.origin) throw new Error('Invalid response origin');
+        const disposition = response.headers.get('Content-Disposition') || '';
+        if (disposition.startsWith('attachment;')) {
+          if (!response.ok) throw new Error('Download unavailable');
+          const objectUrl = URL.createObjectURL(await response.blob());
+          const link = document.createElement('a');
+          link.href = objectUrl;
+          link.download = disposition.match(/filename="([A-Za-z0-9_.-]+)"/)?.[1] || 'descarga';
+          link.click();
+          setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
+        } else {
+          if (!(response.headers.get('Content-Type') || '').startsWith('text/html')) throw new Error('Invalid response type');
+          const html = await response.text();
+          history.replaceState(null, '', new URL(response.url).pathname + new URL(response.url).search);
+          // Render the server-owned full response, including fresh CSRF state. Sensitive
+          // values remain in memory and are never persisted in browser storage or logs.
+          document.open();
+          document.write(html);
+          document.close();
+        }
+      } catch {
+        let message = form.querySelector('[data-submit-error]');
+        if (!message) {
+          message = document.createElement('p');
+          message.dataset.submitError = 'true';
+          message.setAttribute('role', 'alert');
+          form.append(message);
+        }
+        message.textContent = 'No pudimos confirmar el resultado. Sus datos siguen en pantalla; revise el estado antes de repetir la operación.';
+      } finally {
+        delete form.dataset.submitting;
+        form.removeAttribute('aria-busy');
+      }
+    });
+  });
+  document.querySelectorAll('input[type="password"]').forEach(input => {
+    const button = document.createElement('button');
+    const label = document.querySelector(`label[for="${input.id}"]`)?.textContent.replace(/:$/, '') || 'dato protegido';
+    button.type = 'button';
+    button.className = 'secondary reveal-secret';
+    button.setAttribute('aria-controls', input.id);
+    button.setAttribute('aria-pressed', 'false');
+    button.textContent = `Mostrar ${label.toLowerCase()}`;
+    button.addEventListener('click', () => {
+      const revealed = input.type === 'password';
+      input.type = revealed ? 'text' : 'password';
+      button.setAttribute('aria-pressed', String(revealed));
+      button.textContent = `${revealed ? 'Ocultar' : 'Mostrar'} ${label.toLowerCase()}`;
+    });
+    input.insertAdjacentElement('afterend', button);
+  });
   const tokenField = document.querySelector('[data-link-token]');
   if (tokenField && window.location.hash) {
     const token = new URLSearchParams(window.location.hash.slice(1)).get('token');

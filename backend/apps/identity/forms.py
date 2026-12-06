@@ -1,5 +1,7 @@
 """Explicit portal inputs; every mutation still passes through the domain services."""
 
+from uuid import UUID
+
 from django import forms
 
 from .passwords import InstitutionPasswordValidator
@@ -190,10 +192,15 @@ class RoleForm(ConfirmForm):
             ("service_area", "Área"),
         ],
     )
-    scope_id = forms.UUIDField(
-        label="UUID del edificio o área",
+    scope_id = forms.TypedChoiceField(
+        label="Edificio o área",
         required=False,
-        help_text="Déjelo vacío para el ámbito institucional.",
+        coerce=UUID,
+        empty_value=None,
+        help_text=(
+            "Seleccione un registro del tipo de ámbito indicado; "
+            "para institución, use toda la institución."
+        ),
     )
     starts_at = date_field("Inicio (vacío: ahora)")
     ends_at = date_field("Término (vacío: abierto)")

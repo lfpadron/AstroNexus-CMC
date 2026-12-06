@@ -1,0 +1,20 @@
+{
+  "known_secrets": {
+    "status": "PASS",
+    "matched_files": [],
+    "forbidden_distribution_paths": [],
+    "files_checked": 717,
+    "scope": "Valores locales conocidos de entorno, claves y fixtures; no certifica ausencia universal de secretos."
+  },
+  "oci_scanner": {
+    "status": "BLOCKED",
+    "available": {
+      "trivy": false,
+      "grype": false
+    }
+  },
+  "effective_docker_ubuntu": "NOT RUN",
+  "public_deployment": "NOT APPLICABLE",
+  "independent_custody": "NOT RUN",
+  "human_accessibility": "NOT RUN"
+}

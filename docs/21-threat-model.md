@@ -27,3 +27,8 @@ flowchart TD
 | Pérdida | Backup corrupto o credenciales cautivas | Restore aislado y titularidad institucional | BAK-001–004 |
 
 Confianza: cliente nunca autoriza; metadatos de documentos no dan instrucciones al sistema; red interna no sustituye autenticación DB; operador DB privilegiado puede alterar auditoría. Producción requiere revisión independiente, pruebas de penetración proporcional y revisión de privacidad; no se declara completada.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+Las amenazas específicas de credenciales, sesiones, vigencias, Excel privado y usuarios institucionales están ampliadas en 39-identity-validation-and-threats.md. TOTP no es resistente al phishing y los operadores privilegiados requieren controles institucionales independientes.

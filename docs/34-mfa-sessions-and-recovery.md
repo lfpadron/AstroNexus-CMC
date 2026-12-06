@@ -1,0 +1,15 @@
+# MFA, sesiones y recuperación
+
+TOTP es obligatorio para administradores habilitados y opcional para roles ordinarios. PyOTP valida una ventana de ±1 periodo de 30 segundos. PostgreSQL conserva el último contador aceptado: el mismo código no puede usarse de nuevo, incluso con dos conexiones concurrentes. El enrolamiento presenta QR y alternativa textual y requiere confirmar un código. El sobre pendiente está cifrado, ligado a usuario y versión, y vence a los diez minutos.
+
+Los secretos TOTP usan cifrado autenticado Fernet/MultiFernet mediante cryptography. La clave se guarda separada de PostgreSQL y de sus dumps. En desarrollo se inicializa un archivo privado con ACL del usuario y SYSTEM; Compose lo monta de solo lectura y usa un volumen privado para el buzón y las cargas. El rol de migración nunca se proporciona al servidor web.
+
+Se generan diez códigos de recuperación aleatorios; solo se guardan sus digests. Cada código se consume una vez bajo bloqueo. Regenerarlos invalida los anteriores y revoca sesiones. Recuperar MFA abre únicamente el paso para configurar un nuevo factor: no habilita navegación ordinaria ni desactiva silenciosamente el factor previo. El factor existente se conserva hasta su sustitución; esto evita dejar sin cobertura al último administrador. Las sesiones anteriores quedan revocadas. No se permite desactivar MFA si existe una asignación administrativa actual o futura sin vencer.
+
+Sesiones Django almacenadas en PostgreSQL, cookies HttpOnly y SameSite=Lax; Secure es obligatorio en la configuración futura HTTPS. PortalSession guarda digest de la clave de sesión, versión, autenticación, MFA, actividad, vencimiento y revocación. No expone cookies en el panel. Se rota la clave al iniciar sesión, completar MFA y reautenticar. La sesión administrativa conserva el límite estricto aun después de dejar de ejercer el rol.
+
+Límites: administración 30 minutos de inactividad y 8 horas absolutas; ordinarios 2 horas y 24 horas. Operaciones sensibles requieren reautenticación dentro de cinco minutos. Navegación explícita y POST cuentan como actividad; recursos estáticos y consultas de estado no la renuevan. El aviso local accesible anticipa el vencimiento cinco minutos; no realiza polling. Ante un error de red, el formulario conserva los datos y solicita revisar el resultado antes de repetir.
+
+Suspensión, baja, contraseña, correo y recuperación revocan sesiones mediante versión y registro. Reactivar no restaura roles vencidos. La siguiente petición vuelve a consultar permisos y vigencias; no se espera a una tarea programada. Revocación frente a escritura se serializa en el mismo orden de bloqueos y se revalida tras esperar.
+
+Para rotar claves se puede configurar una lista separada por comas en IDENTITY_ENCRYPTION_KEYS: la primera cifra y todas descifran. Retirar una clave exige antes recifrar y verificar todos los secretos y artefactos pendientes; F1.2 no automatiza esa ceremonia ni la ha ejecutado. Perder todas las claves impide recuperar MFA desde un dump. El respaldo probado conserva cifrado y usa la clave independiente disponible; no demuestra custodia fuera del equipo.

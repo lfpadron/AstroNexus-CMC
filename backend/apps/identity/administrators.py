@@ -1,19 +1,90 @@
 """Administrative appointments and duty scheduling, serialized per institution."""
 
-from datetime import datetime
+from datetime import datetime, timedelta
+from typing import Any, cast
 from uuid import UUID
 
 from django.core.exceptions import ValidationError
 from django.utils import timezone
 
 from .audit import identity_event
-from .authorization import AccessContext, authorized
+from .authorization import AccessContext, authorized, current_period, require_permission
 from .models import (
     AdministratorAppointment,
     AdministratorDutyPeriod,
     InstitutionMembership,
     MfaCredential,
+    RoleAssignment,
 )
+
+
+def administrative_status(context: AccessContext) -> dict[str, Any]:
+    """Present appointment/schedule/effective counts independently of open sessions."""
+    require_permission(context, "system_admin.manage_appointments", recent=False)
+    now = timezone.now()
+    appointments = AdministratorAppointment.objects.filter(
+        membership__institution_id=context.institution_id
+    ).select_related("membership__user__profile")
+    duties = AdministratorDutyPeriod.objects.filter(
+        appointment__membership__institution_id=context.institution_id
+    ).select_related("appointment__membership__user__profile")
+    appointed = appointments.filter(current_period(at=now))
+    scheduled = duties.filter(current_period(at=now), current_period("appointment__", at=now))
+    roles = RoleAssignment.objects.filter(
+        current_period(at=now),
+        current_period("membership__", at=now),
+        membership__institution_id=context.institution_id,
+        role__code="SYSTEM_ADMIN",
+        role__rolepermission__permission__code="system_admin.manage_appointments",
+        role__rolepermission__is_active=True,
+    ).values("membership__user_id")
+    effective = (
+        scheduled.filter(
+            current_period("appointment__membership__", at=now),
+            appointment__membership__institution__is_active=True,
+            appointment__membership__user_id__in=roles,
+            appointment__membership__user__is_active=True,
+            appointment__membership__user__account_state="ACTIVE",
+            appointment__membership__user__email_verified_at__isnull=False,
+            appointment__membership__user__mfa_credential__enabled_at__isnull=False,
+            appointment__membership__user__mfa_credential__recovery_required=False,
+        )
+        .exclude(appointment__membership__user__profile__first_name="")
+        .exclude(appointment__membership__user__profile__last_name="")
+        .filter(appointment__membership__user__profile__isnull=False)
+    )
+    alerts = []
+    for records, label in [(appointments, "Nombramiento"), (duties, "Habilitación")]:
+        for record in records.filter(
+            is_active=True, ends_at__gt=now, ends_at__lte=now + timedelta(days=7)
+        ).order_by("ends_at"):
+            member = (
+                record.membership
+                if isinstance(record, AdministratorAppointment)
+                else cast(AdministratorDutyPeriod, record).appointment.membership
+            )
+            profile = getattr(member.user, "profile", None)
+            name = f"{profile.first_name} {profile.last_name}" if profile else "Persona pendiente"
+            end = timezone.localtime(record.ends_at).strftime("%d/%m/%Y %H:%M")
+            alerts.append(f"{label} de {name}: vence el {end} (Ciudad de México).")
+    scheduled_count = scheduled.values("appointment__membership__user_id").distinct().count()
+    return {
+        "cards": [
+            {
+                "title": "Personas nombradas ahora",
+                "value": f"{appointed.values('membership__user_id').distinct().count()} de 4",
+            },
+            {
+                "title": "Habilitaciones programadas ahora",
+                "value": f"{scheduled_count} de 3",
+            },
+            {
+                "title": "Administradores efectivos ahora",
+                "value": effective.values("appointment__membership__user_id").distinct().count(),
+            },
+        ],
+        "alerts": alerts,
+    }
 
 
 def interval(start: datetime, end: datetime | None, *, future: bool = True) -> None:

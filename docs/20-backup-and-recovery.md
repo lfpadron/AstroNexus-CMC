@@ -24,3 +24,8 @@ Antes de producción: cifrado y custodia de claves, copias offsite con acceso m�
 ## Extensión F1.1
 
 La verificación actual compara datos de todas las tablas, incluidos UUID/estados, y esquema normalizado de restricciones, triggers, funciones y permisos operativos. pg_restore conserva ACL y usa --no-owner; no se restaura sobre el origen. Se conserva el respaldo previo a migración, intentos intermedios, restauración final y una base sintética de 250 consultorios con restauración independiente. Inventario nuevo en `reports/F1.1/retention-inventory.json`. No ejecutar limpiezas automáticas.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+F1.2 verifica una restauración aislada con usuarios, roles, cifrado MFA y clave separada. La política propuesta e inventario están en 38-retention-and-independent-custody.md y reports/F1.2/retention-inventory.json. No se ejecutó limpieza ni se validó custodia externa.

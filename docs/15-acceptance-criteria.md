@@ -129,3 +129,8 @@ REA-001 está implementado en F1.1. REA-002 tiene importación implementada; rel
 ## F1.2 autorizada
 
 Prefijos: IDN, MEM, RBAC, INV, PWD, AUTH, MFA, REC, EMAIL, SES, ADM, DUTY, EMG, ORG, REWEB, XLSWEB, API, AUD, SEC, A11Y, CONC, BAK, REG y OPS. Cada criterio tendrá prueba individual, comando, resultado y evidencia en reports/F1.2/validations.json. Las 140 pruebas anteriores siguen obligatorias. La ratificación documental no acredita ejecución; los controles permanecen NOT RUN hasta verificarse. No se sobrescriben matrices anteriores.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+La matriz acumulativa F1.2 con IDs estables, pruebas individuales, comandos y evidencia está en reports/F1.2/validations.json. La lista humana F1.2 permanece NOT RUN en manual-accessibility-checklist.md. Los resultados previos no se transfieren automáticamente.

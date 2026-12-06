@@ -1,3 +1,4 @@
+import { evidenceDirectory } from './evidence';
 import { test, expect } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 
@@ -41,5 +42,5 @@ test('M01 smoke: static demo independent of the backend', async ({ page }) => {
   await page.goto('/');
   await expect(page.getByText('Fotografía institucional pendiente de autorización')).toBeVisible();
   await expect(page.getByRole('link', { name: 'Médicos y propietarios', exact: true })).toHaveAttribute('href', '/acceso/');
-  await page.screenshot({ path: '../../reports/F1.2/regression/regression/screenshots/foundation-regression.png', fullPage: true });
+  await page.screenshot({ path: `${evidenceDirectory}/screenshots/foundation-regression.png`, fullPage: true });
 });

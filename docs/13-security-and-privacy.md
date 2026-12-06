@@ -27,3 +27,8 @@ Fuentes primarias de ingeniería: [OWASP ASVS](https://owasp.org/www-project-app
 ## Frontera local F1.1
 
 Administración mediante CLI con confirmación explícita, credenciales operativas y contexto development/test. API denegada incluso con autenticación o DEBUG. Excel limitado, sin fórmulas/macros/enlaces externos; planes revalidados bajo bloqueo. El acceso a credenciales locales implica confianza administrativa del host, no autentica a la persona. No hay datos clínicos ni integración externa.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+F1.2 incorpora Argon2id, TOTP cifrado, sesiones revocables, permisos por servidor, límites PostgreSQL y transporte de formularios sin Referer. Ver documentos 33, 34 y 39; no se habilitaron correo real ni producción.

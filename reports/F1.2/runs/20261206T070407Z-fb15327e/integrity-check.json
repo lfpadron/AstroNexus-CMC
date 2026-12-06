@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-06T07:04:11.474612+00:00",
+  "protected_files": 175,
+  "historical_migrations": 11,
+  "mismatches": [],
+  "initial_dumps_verified": 12,
+  "initial_databases_retained": true,
+  "source_catalog_unchanged": true,
+  "source_users": 0,
+  "source_offices": 17
+}

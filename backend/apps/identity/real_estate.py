@@ -19,7 +19,7 @@ from apps.real_estate import excel, services
 from apps.real_estate.access import access_transaction, building_for
 from apps.real_estate.models import MODEL_TYPES, Building, Entity, Floor, Office
 
-from .authorization import AccessContext, require_permission
+from .authorization import AccessContext, identity_transaction, require_permission
 from .crypto import decrypt, encrypt
 from .local_files import private_directory, private_write
 from .models import ImportReview
@@ -170,7 +170,19 @@ def upload_data(review: ImportReview) -> bytes:
 def readable_review(
     context: AccessContext, identifier: UUID
 ) -> tuple[ImportReview, list[dict[str, Any]]]:
-    review = reviewed_import(context, identifier)
+    with identity_transaction(
+        user_ids=[context.actor_id], institution_ids=[context.institution_id]
+    ):
+        review = reviewed_import(context, identifier)
+        with services.locked(review.building):
+            if review.plan.get("context_hash") != services.digest(excel.snapshot(review.building)):
+                raise ValidationError(
+                    "El catálogo cambió desde el dry-run; repita la carga y revisión."
+                )
+            return review, review_differences(review)
+
+
+def review_differences(review: ImportReview) -> list[dict[str, Any]]:
     data = upload_data(review)
     with private_workbook(data) as path:
         try:
@@ -205,7 +217,7 @@ def readable_review(
                 "after_active": row.active,
             }
         )
-    return review, differences
+    return differences
 
 
 def apply_review(context: AccessContext, identifier: UUID) -> dict[str, Any]:

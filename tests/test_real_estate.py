@@ -373,6 +373,7 @@ def test_RE_API_deny_all(catalog: Any, debug: bool) -> None:
 
 def test_RE_API_query_serializers(catalog: Any) -> None:
     from tests.identity_helpers import authorize_catalog_request
+
     institution, campus, building, floor = catalog
     office_at(floor)
     factory = APIRequestFactory()

@@ -25,3 +25,8 @@ Playwright usa Chromium real y axe-core WCAG2/2.1/2.2 AA, teclado y viewport/tex
 ## Evidencia F1.1 y complemento F0.2
 
 Las seis revisiones humanas F0.2 se registran como PASS reportado por el propietario en `reports/F1.1/f02-acceptance-and-accessibility.json`, sin inventar detalles faltantes ni modificar el informe anterior. La interfaz nueva tiene Playwright/axe propios y checklist humano independiente NOT RUN; ver documento 30.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+El portal F1.2 añade autenticación, MFA y formularios administrativos. Playwright/axe y revisión visual asistida se reportan por separado de las comprobaciones humanas pendientes; véase reports/F1.2/manual-accessibility-checklist.md.

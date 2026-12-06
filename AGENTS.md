@@ -17,3 +17,5 @@ Producto de Astrogato Labs. Preservar la memoria institucional de CMC. Este sist
 - Pruebas acumulativas. Cada criterio conserva ID, estado PASS/FAIL/BLOCKED/NOT RUN/NOT APPLICABLE, comando y evidencia. Una preparación, revisión documental o simulación no es una validación ejecutada.
 - Mantener documentación, riesgos, ADR, trazabilidad e informe. Reportar limitaciones y no iniciar automáticamente la siguiente fase.
 - DEC-001–024 ratificadas. DEC-017–024 rigen F1.2; titularidad, ocupación, representación y control de acceso físico siguen fuera de alcance. Evidencias nuevas en `reports/F1.2/`; proteger todos los resultados, reports y outputs anteriores. API habilitada únicamente por permisos definitivos probados; sin registro público, correos reales ni usuarios reales nuevos. Contraseñas 12–20 ASCII según DEC-017; máximo cuatro nombramientos y tres habilitaciones por institución, con vigencia y MFA.
+
+- Reproducción F1.2: docs/37-local-identity-operations.md. Cada ejecución usa reports/F1.2/runs/ y outputs/F1.2/runs/ únicos. No sobrescribir evidencias fallidas; la revisión humana F1.2 se registra por separado.

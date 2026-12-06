@@ -1,0 +1,166 @@
+{
+  "status": "PASS",
+  "database": "PostgreSQL real, conexiones independientes",
+  "command": "uv run pytest tests/test_zz_identity_concurrency.py",
+  "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+  "identity_cases": [
+    {
+      "case": "appointments",
+      "sessions": [
+        877,
+        876
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/appointments.json"
+    },
+    {
+      "case": "duties",
+      "sessions": [
+        894,
+        893
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/duties.json"
+    },
+    {
+      "case": "four_contacts",
+      "sessions": [
+        856,
+        857
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/four_contacts.json"
+    },
+    {
+      "case": "invitation",
+      "sessions": [
+        822,
+        823
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/invitation.json"
+    },
+    {
+      "case": "password_reset",
+      "sessions": [
+        831,
+        830
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/password_reset.json"
+    },
+    {
+      "case": "recovery_code",
+      "sessions": [
+        847,
+        846
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/recovery_code.json"
+    },
+    {
+      "case": "revocation_before_business_write",
+      "outcome": "rejected",
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/revocation_write.json"
+    },
+    {
+      "case": "totp",
+      "sessions": [
+        840,
+        841
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "status": "PASS",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/concurrency/totp.json"
+    }
+  ],
+  "historical_real_estate": {
+    "status": "PASS",
+    "database": "PostgreSQL real, base test_ aislada",
+    "cases": [
+      {
+        "case": "normalized_duplicate",
+        "sessions": [
+          806,
+          807
+        ],
+        "outcomes": [
+          "rejected",
+          "committed"
+        ]
+      },
+      {
+        "case": "rename_collision",
+        "sessions": [
+          809,
+          810
+        ],
+        "outcomes": [
+          "committed",
+          "rejected"
+        ]
+      },
+      {
+        "case": "simultaneous_imports",
+        "sessions": [
+          813,
+          812
+        ],
+        "outcomes": [
+          "committed",
+          "rejected"
+        ]
+      },
+      {
+        "case": "ancestor_inactivation_vs_create",
+        "outcomes": [
+          "committed",
+          "rejected"
+        ]
+      },
+      {
+        "case": "move_vs_import_stale_plan",
+        "outcomes": [
+          "committed",
+          "rejected"
+        ]
+      }
+    ]
+  }
+}

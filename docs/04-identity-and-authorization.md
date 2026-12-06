@@ -29,3 +29,8 @@ Máximo tres administradores activos por institución: futuro bloqueo transaccio
 ## Alcance autorizado F1.2
 
 DEC-017–024 sustituyen las previsiones de implementación futura para identidad: se conserva User y su UUID; membresías, roles y permisos se evalúan por institución y vigencia. El límite de tres corresponde a habilitaciones simultáneas, no a cuentas ni al máximo de cuatro nombramientos. No hay autorización ordinaria por is_staff/is_superuser. Detalles de implementación y matriz se publicarán con la evidencia F1.2; esta ratificación por sí sola no valida controles.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+La identidad, autorización por sesión y ámbitos F1.2 están implementadas. Véanse 32-identity-architecture.md y la matriz reports/F1.2/permission-matrix.json. Las descripciones de fases anteriores conservan su contexto histórico.

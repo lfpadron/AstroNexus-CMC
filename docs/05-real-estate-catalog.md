@@ -13,3 +13,8 @@ Importación Excel autorizada en F1.1: límites ZIP/XML/filas y tipos, sin fórm
 Integración con control de acceso por contrato en 12; no se inspeccionó ningún otro repositorio. La comparación real de esquemas está pendiente. DEC-010 ratificada: AstroNexus será maestro únicamente cuando la integración esté completada, validada y autorizada. No asumir correspondencia de claves ni efectuar integración inmediata. DEC-009 ratifica varios representantes personales por persona moral, con atribución individual.
 
 Bootstrap controlado de CMC, campus Revolución 1225, torre CMC y doce pisos PB/1–11. No interpreta campus como dirección postal ni crea consultorios. Repetición verifica discrepancias, conserva UUID, cambios legítimos e inactividad. Administración real solo local hasta F1.2.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+F1.2 agrega administración web autorizada e intercambio Excel privado sobre las mismas primitivas F1.1. Véase 36-private-portal-and-excel.md; no se agregaron relaciones de titularidad ni integración física.

@@ -76,3 +76,17 @@ o PostgreSQL. El comando npm `preview` conserva su escucha en loopback. Residual
 otros equipos con conectividad al puerto pueden consultar el portal mientras
 esté activo; no hay autenticación en esta vista previa estática. No constituye
 publicación institucional. Evidencia: `reports/F1.1/lan-launcher-validation.md`.
+
+
+## F1.2 — riesgos específicos y estado residual
+
+| ID | Riesgo | Mitigación ejecutada | Residual / responsable propuesto |
+|---|---|---|---|
+| R30 | Phishing o pérdida de MFA | TOTP cifrado, códigos de un solo uso, recuperación restringida y prueba con clave separada | Custodia independiente y phishing pendientes; seguridad institucional |
+| R31 | Sesiones obsoletas y escalamiento | Versiones, rotación, permisos por servidor y bloqueos de revocación | Operador privilegiado y carga real; backend/seguridad |
+| R32 | Conflictos temporales o falta de cobertura | 4/3, fronteras futuras, último administrador y suplencia atómica | Recuperación institucional sin vigencias fuera de operación autorizada; comité |
+| R33 | Exposición en formularios/temporales | no-referrer, transporte CSRF, cifrado y UUID/TTL, logs de metadatos | Necesidad de JavaScript y protección del dispositivo; backend/operador |
+| R34 | Autenticación inaccesible | Axe, teclado/reflujo automatizados, gestores, alternativas QR y errores | Lector de pantalla/táctil/comprensión humanos F1.2 NOT RUN; responsable |
+| R35 | Capacidad de memoria y demora de importación | Medición local, concurrencia de hashes máxima dos, importación atómica | 250 filas ~10 s, sin certificación productiva; infraestructura |
+
+R14 conserva la aceptación humana F1.1 reportada por el responsable; no cubre F1.2. R17 incluye clave MFA fuera del dump, aún en el mismo equipo. R20/R27 conservan todos los dumps/restauraciones y propuesta de retención sin aprobación. R23 requiere scanner OCI efectivo; no confundir auditoría de paquetes de aplicación con imagen base. R15/R16 mantienen Docker/Ubuntu independientes pendientes.

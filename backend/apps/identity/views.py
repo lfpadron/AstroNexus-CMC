@@ -13,8 +13,9 @@ from django.utils import timezone
 from django.views.decorators.http import require_http_methods
 
 from apps.core.models import User
+from apps.real_estate.models import Building
 
-from . import accounts, directory, forms
+from . import accounts, administrators, directory, forms
 from .authorization import AccessContext, request_context, require_permission
 from .models import (
     ContactMethod,
@@ -26,6 +27,7 @@ from .models import (
     ProfessionalProfile,
     ProfessionalSpecialty,
     RoleAssignment,
+    ServiceArea,
     Specialty,
 )
 from .policy import ROLE_GRANTS, ROLE_LABELS
@@ -54,8 +56,10 @@ def memberships(context: AccessContext) -> QuerySet[InstitutionMembership]:
 
 
 def member_choices(context: AccessContext) -> list[tuple[str, str]]:
+    include_email = can(context, "identity.view_users")
     return [
-        (str(item.id), person(item.user) + " · " + item.user.email) for item in memberships(context)
+        (str(item.id), person(item.user) + (" · " + item.user.email if include_email else ""))
+        for item in memberships(context)
     ]
 
 
@@ -77,6 +81,11 @@ def home(request: HttpRequest) -> HttpResponse:
     require_permission(context, "profile.view_self")
     user = User.objects.select_related("profile").get(id=context.actor_id)
     missing = directory.profile_readiness(user, context.institution_id)
+    status = (
+        administrators.administrative_status(context)
+        if can(context, "system_admin.manage_appointments")
+        else {"cards": [], "alerts": []}
+    )
     return page(
         request,
         f"Bienvenido, {user.profile.first_name}",
@@ -99,7 +108,9 @@ def home(request: HttpRequest) -> HttpResponse:
                 "title": "Institución",
                 "value": accounts.active_membership(user, context.institution_id).institution.name,
             },
-        ],
+        ]
+        + status["cards"],
+        alerts=status["alerts"],
     )
 
 
@@ -486,6 +497,25 @@ def roles(request: HttpRequest) -> HttpResponse:
     require_permission(context, "identity.assign_role", recent=False)
     form = forms.RoleForm(request.POST or None)
     choices(form, "membership_id", member_choices(context))
+    choices(
+        form,
+        "scope_id",
+        [
+            ("", "Toda la institución"),
+            *[
+                (str(item.id), "Edificio · " + item.name)
+                for item in Building.objects.filter(
+                    campus__institution_id=context.institution_id, is_active=True
+                )
+            ],
+            *[
+                (str(item.id), "Área · " + item.name)
+                for item in ServiceArea.objects.filter(
+                    institution_id=context.institution_id, is_active=True
+                )
+            ],
+        ],
+    )
     if request.method == "POST" and form.is_valid():
         success, _ = operation(form, lambda: directory.assign_role(context, **clean(form)))
         if success:

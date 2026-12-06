@@ -1,5 +1,6 @@
 {% extends 'identity/base.html' %}
 {% block content %}
+{% if alerts %}<section class="panel" aria-labelledby="expiry-title"><h2 id="expiry-title">Vencimientos en los próximos siete días</h2><ul>{% for alert in alerts %}<li>{{ alert }}</li>{% endfor %}</ul><p>Programe la continuidad con otro administrador antes del vencimiento.</p></section>{% endif %}
 {% if links %}<ul class="action-links">{% for route,label in links %}<li><a href="{% url route %}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
 {% if direct_links %}<ul class="action-links">{% for url,label in direct_links %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
 {% if cards %}<div class="cards">{% for card in cards %}<section class="panel"><h2>{{ card.title }}</h2><p>{{ card.value }}</p></section>{% endfor %}</div>{% endif %}

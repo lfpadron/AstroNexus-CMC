@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "before_stop": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "running": true,
+      "health": "healthy",
+      "image": "850a2f036953dbe09006295666ee46737e4a15f9ede370bf3bf5718ec0a9e087",
+      "read_only": false,
+      "privileged": false
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "running": true,
+      "health": "healthy",
+      "image": "1bc6f4dcfff3b465b59c90c41d69de19393cda8ed91279e3de0988d777edd9d4",
+      "read_only": true,
+      "privileged": false
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "running": true,
+      "health": "healthy",
+      "image": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae",
+      "read_only": true,
+      "privileged": false
+    }
+  ],
+  "backend_probe": {
+    "uid": 10001,
+    "key_readable": true,
+    "key_writable": false,
+    "private_writable": true,
+    "root_writable": false
+  },
+  "http_smoke": [
+    {
+      "url": "http://127.0.0.1:4321/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/portal/login/",
+      "status": 200,
+      "expected": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/health/ready/",
+      "status": 200,
+      "expected": 200
+    }
+  ],
+  "public_local_link_build": "PASS",
+  "stop_command": "uv run python scripts/compose.py stop",
+  "after_stop": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "running": false,
+      "status": "exited"
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "running": false,
+      "status": "exited"
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "running": false,
+      "status": "exited"
+    }
+  ],
+  "volumes_retained": [
+    "astronexus-cmc_postgres-data",
+    "astronexus-cmc_identity-private"
+  ],
+  "shared_podman_machine_stopped": false,
+  "other_projects_modified": false
+}

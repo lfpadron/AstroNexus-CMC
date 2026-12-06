@@ -3,10 +3,12 @@ import Base from '../layouts/Base.astro';
 import { loadInstitution } from '../lib/institution.mjs';
 import InstitutionalImage from '../components/InstitutionalImage.astro';
 import Contact from '../components/Contact.astro';
+import { portalLinks } from '../lib/portal.mjs';
 const institution = loadInstitution();
+const portal = portalLinks(institution);
 ---
 <Base title="Información institucional">
-  <section class="hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">{institution.content.eyebrow}</p><h1 id="page-title">{institution.name}</h1><p class="lead">{institution.content.introduction}</p><div class="hero-actions"><a class="button" href={institution.privatePortalUrl}>Médicos y propietarios</a><a class="administrative-link" href={institution.administrativePortalUrl}>Acceso administrativo</a></div><p class="access-note">El portal privado se encuentra en preparación.</p></div><InstitutionalImage resource={institution.photos[0]} primary /></section>
+  <section class="hero" aria-labelledby="page-title"><div class="hero-copy"><p class="eyebrow">{institution.content.eyebrow}</p><h1 id="page-title">{institution.name}</h1><p class="lead">{institution.content.introduction}</p><div class="hero-actions"><a class="button" href={portal.privatePortalUrl}>Médicos y propietarios</a><a class="administrative-link" href={portal.administrativePortalUrl}>Acceso administrativo</a></div><p class="access-note">{portal.available ? 'Acceso privado mediante invitación institucional.' : 'El portal privado se encuentra en preparación.'}</p></div><InstitutionalImage resource={institution.photos[0]} primary /></section>
   {institution.sections.about && <section class="about-section" id="institucion" aria-labelledby="about-title"><div><p class="eyebrow">La institución</p><h2 id="about-title">Un espacio compartido</h2></div><div><p class="about-copy">{institution.content.about}</p><p class="place-label">{institution.location.campus.value} <span aria-hidden="true">·</span> {institution.location.city.value}</p></div>{institution.photos[1] && <InstitutionalImage resource={institution.photos[1]} />}</section>}
   {(institution.sections.location || institution.sections.contact) && <Contact institution={institution} />}
 </Base>

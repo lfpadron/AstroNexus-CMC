@@ -1,0 +1,3070 @@
+{
+  "phase": "F1.2",
+  "recorded_at_utc": "2026-12-06T07:13:19.219765+00:00",
+  "state": "Lista para revisión local; aceptación humana pendiente",
+  "summary": {
+    "historical_pass": 140,
+    "new_pass": 89,
+    "unique_tests_pass": 229,
+    "python_pass": 181,
+    "node_pass": 17,
+    "playwright_pass": 31,
+    "final_test_failures": 0,
+    "line_coverage_percent": 95.84,
+    "criterion_states": {
+      "PASS": 53,
+      "NOT RUN": 4,
+      "BLOCKED": 2,
+      "NOT APPLICABLE": 1
+    },
+    "critical_failures": 0
+  },
+  "criteria": [
+    {
+      "id": "IDN-001",
+      "description": "UUID estable, perfil y contactos informativos con máximo cuatro activos",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "tests.test_identity_directory::test_IDN_profiles_contacts_and_informational_contact_rules",
+        "tests.test_identity_directory::test_IDN_suspension_reactivation_preserves_uuid_and_expired_roles",
+        "tests.test_identity_foundation::test_IDN_contact_capacity_and_account_history"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "MEM-001",
+      "description": "Membresía vigente y revocación inmediata",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_RBAC_self_assignment_revocation_and_membership_are_immediate"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "RBAC-001",
+      "description": "Rechazo de autoasignación y permiso revocado",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_RBAC_self_assignment_revocation_and_membership_are_immediate"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "RBAC-002",
+      "description": "Ámbito institucional obligatorio incluso mediante SQL",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_foundation::test_RBAC_reject_cross_institution_scope_sql",
+        "tests.test_identity_real_estate::test_API_final_scope_ordinary_denial_and_invalid_filters"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "INV-001",
+      "description": "Activación local única, resumen criptográfico y perfil requerido",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_INV_activation_digest_consumption_argon2_and_audit",
+        "tests.test_identity_authentication::test_INV_expiry_incomplete_profile_and_password_validation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "INV-002",
+      "description": "Reenvío revoca enlace anterior; revocación impide activar",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_INV_resend_revokes_previous_and_revoke_denies_activation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "INV-003",
+      "description": "GET no consume tokens; POST requiere CSRF; no registro público",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_portal::test_WEB_public_auth_gets_never_consume_and_csrf_enforced"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "PWD-001",
+      "description": "DEC-017: 12–20 ASCII, composición, secuencias, identidad y límites",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_PWD_change_validates_and_revokes",
+        "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[0-12]",
+        "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[0-20]",
+        "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[1-12]",
+        "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[1-20]",
+        "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[2-12]",
+        "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[2-20]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[short]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[long]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[no_upper]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[no_lower]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[no_digit]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[three_specials]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[control]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[space]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[non_ascii]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[ascending_letters]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[descending_letters]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[ascending_digits]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[descending_digits]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[keyboard]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[reverse_keyboard]",
+        "tests.test_identity_foundation::test_PWD_invalid_policy[mixed_keyboard]",
+        "tests.test_identity_foundation::test_PWD_identity_components[first_name-\\xc1lvaro]",
+        "tests.test_identity_foundation::test_PWD_identity_components[last_name-G\\xf3mez]",
+        "tests.test_identity_foundation::test_PWD_identity_components[email-alvaro.gomez@example.test]",
+        "tests.test_identity_foundation::test_PWD_no_circular_digits_and_connectors"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "PWD-002",
+      "description": "Hash Argon2id y cambio con revocación",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_INV_activation_digest_consumption_argon2_and_audit",
+        "tests.test_identity_authentication::test_PWD_change_validates_and_revokes"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "AUTH-001",
+      "description": "Acceso real por correo principal, fallos y limitación de intentos",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_AUTH_login_failures_rate_limit_and_additional_contact_not_identity"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "AUTH-002",
+      "description": "Captura local transaccional; rechazo de destinatarios reales",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_commands::test_MAIL_real_recipient_blocked_capture_after_commit_failure_and_rollback"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "MFA-001",
+      "description": "MFA administrativo obligatorio y cifrado, rechazo de repetición TOTP",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_INV_bootstrap_requires_mfa_and_enables_coverage",
+        "tests.test_identity_authentication::test_MFA_cipher_replay_recovery_single_use_and_regeneration",
+        "tests.test_identity_portal::test_WEB_mfa_challenge_replay_and_no_polling_activity"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "MFA-002",
+      "description": "Alta de factor: propietario y vencimiento; QR inválido rechazado",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_MFA_enrollment_expired_or_wrong_owner_denied",
+        "tests.test_identity_portal::test_WEB_mfa_enrollment_and_admin_pages"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REC-001",
+      "description": "Recuperación de un solo uso y regeneración de códigos",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_MFA_cipher_replay_recovery_single_use_and_regeneration",
+        "tests.test_zz_identity_concurrency::test_RACE_single_consumption[recovery_code]"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REC-002",
+      "description": "Restablecimiento de contraseña revoca sesiones y conserva MFA",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_RESET_single_use_revocation_and_mfa_preserved"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REC-003",
+      "description": "Sesión de recuperación restringida hasta reemplazar factor",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_portal_mutations::test_WEB_recovery_restricts_access_until_factor_replacement_and_optional_disable"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "EMAIL-001",
+      "description": "Cambio verificado conserva UUID y notifica al correo anterior",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_EMAIL_change_preserves_uuid_requires_verification_and_notifies_old",
+        "tests.test_identity_portal_mutations::test_WEB_password_email_reauthentication_and_session_revocation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SES-001",
+      "description": "Rotación, inactividad, duración absoluta y reautenticación",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_SES_rotation_idle_absolute_reauth_and_revocation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SES-002",
+      "description": "Versión de credenciales evita revocaciones obsoletas concurrentes",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_SES_pending_version_denies_concurrent_revocation",
+        "tests.test_zz_identity_concurrency::test_RACE_revocation_precedes_business_write"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SES-003",
+      "description": "Polling no prolonga sesión y logout invalida acceso",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_portal::test_WEB_mfa_challenge_replay_and_no_polling_activity",
+        "F12-WEB-004 ordinary scopes, zoom, reduced motion and server logout"
+      ],
+      "commands": [
+        "npx.cmd playwright test --config playwright.identity.config.ts",
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+      ]
+    },
+    {
+      "id": "ADM-001",
+      "description": "Máximo cuatro nombramientos; conservar historial y vigencias",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_foundation::test_ADM_four_appointments_three_duties_and_future_boundaries",
+        "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[appointments]"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "DUTY-001",
+      "description": "Máximo tres habilitados y detección de conflictos futuros",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_foundation::test_ADM_four_appointments_three_duties_and_future_boundaries",
+        "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[duties]"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "DUTY-002",
+      "description": "Vacaciones con suplencia y retorno sin perder otros roles",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_ADM_vacation_substitute_and_return_without_losing_other_roles",
+        "tests.test_identity_portal_mutations::test_WEB_administrative_calendar_edit_cancel_alert_and_vacation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "DUTY-003",
+      "description": "Última cobertura, sin autoextensión ni cambios retroactivos",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_ADM_no_own_extension_retroactive_change_or_last_admin_loss"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "EMG-001",
+      "description": "Bootstrap confirmado, reenvío acotado y buzón sin tokens en consola",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_commands::test_CMD_bootstrap_resend_and_mailbox_never_print_tokens"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "EMG-002",
+      "description": "Emergencia técnica sintética, factor nuevo y vigencias conservadas",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_commands::test_EMG_synthetic_recovery_requires_new_factor_and_preserves_limits",
+        "tests.test_identity_commands::test_EMG_recovery_cannot_restore_expired_privileges"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "ORG-001",
+      "description": "Médico, propietario, personal, especialidades, empresas y áreas",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "tests.test_identity_directory::test_ORG_doctor_owner_staff_and_catalog_scope",
+        "tests.test_identity_portal_mutations::test_WEB_organization_staff_and_professional_profile"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REWEB-001",
+      "description": "Primitivas exigen capacidad autorizada y actor auditado",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_real_estate::test_REWEB_primitives_require_authorized_capability_and_audit_actor"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REWEB-002",
+      "description": "Administración de catálogo conserva UUID y exporta auditoría autorizada",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "tests.test_identity_portal_mutations::test_WEB_catalog_mutations_keep_uuid_and_authorized_audit_export"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "XLSWEB-001",
+      "description": "Plan vinculado a usuario, edificio, archivo y catálogo; aplicación única",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_real_estate::test_REWEB_excel_server_binding_full_apply_idempotency_and_export",
+        "tests.test_identity_real_estate::test_REWEB_import_review_is_owned_and_descriptions_are_ui_only"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "XLSWEB-002",
+      "description": "Rechazo de archivo malformado, vencido, alterado o desactualizado",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_portal_mutations::test_EXCEL_preview_rejects_changed_catalog_before_showing_differences",
+        "tests.test_identity_real_estate::test_REWEB_excel_malformed_expired_tampered_and_stale_plans"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "XLSWEB-003",
+      "description": "Atomicidad y concurrencia de la importación heredada",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_commands::test_MAIL_real_recipient_blocked_capture_after_commit_failure_and_rollback",
+        "tests.test_z_real_estate_concurrency::test_CAT_026_real_postgresql_concurrency"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "XLSWEB-004",
+      "description": "Carga, diferencias, aplicación y descarga mediante navegador",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "tests.test_identity_real_estate::test_REWEB_upload_review_and_export_endpoints",
+        "F12-WEB-003 administrative screens, temporal conflict and Excel review/apply/export"
+      ],
+      "commands": [
+        "npx.cmd playwright test --config playwright.identity.config.ts",
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+      ]
+    },
+    {
+      "id": "XLSWEB-005",
+      "description": "Limpieza explícita y confinada conserva recibos y evidencia",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "tests.test_identity_portal_mutations::test_EXCEL_expired_cleanup_is_confined_confirmed_and_preserves_receipts"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "API-001",
+      "description": "Permisos definitivos, aislamiento institucional y denegación ordinaria",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_real_estate::test_API_final_scope_ordinary_denial_and_invalid_filters"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "AUD-001",
+      "description": "Contexto de actor, entidad e institución ligados en PostgreSQL",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_audit_security::test_AUDIT_security_actor_entity_institution_are_bound_in_direct_postgresql",
+        "tests.test_identity_real_estate::test_REWEB_primitives_require_authorized_capability_and_audit_actor"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SEC-001",
+      "description": "Logs Django sin secretos, mensajes arbitrarios ni trazas de excepción",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_audit_security::test_LOG_django_handlers_use_only_metadata_formatter"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SEC-002",
+      "description": "Clave privada requerida, generación segura sin reemplazo implícito",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_commands::test_CMD_key_generation_preservation_and_missing_or_invalid_configuration"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SEC-003",
+      "description": "POST conserva CSRF y Origin con política no-referrer",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "F12-WEB-001 login desktop/mobile, keyboard, password toggle and CSRF"
+      ],
+      "commands": [
+        "npx.cmd playwright test --config playwright.identity.config.ts"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+      ]
+    },
+    {
+      "id": "A11Y-001",
+      "description": "Teclado, etiquetas, contraseña visible y móvil automatizados",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "F12-WEB-001 login desktop/mobile, keyboard, password toggle and CSRF",
+        "F12-WEB-002 activation, policy errors, MFA setup/challenge and protected mobile profile"
+      ],
+      "commands": [
+        "npx.cmd playwright test --config playwright.identity.config.ts"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+      ]
+    },
+    {
+      "id": "A11Y-002",
+      "description": "Texto 200%, reflujo y movimiento reducido automatizados",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "F12-WEB-004 ordinary scopes, zoom, reduced motion and server logout"
+      ],
+      "commands": [
+        "npx.cmd playwright test --config playwright.identity.config.ts"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+      ]
+    },
+    {
+      "id": "CONC-001",
+      "description": "Ocho escenarios concurrentes reales de identidad en PostgreSQL",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_zz_identity_concurrency::test_RACE_single_consumption[invitation]",
+        "tests.test_zz_identity_concurrency::test_RACE_single_consumption[password_reset]",
+        "tests.test_zz_identity_concurrency::test_RACE_single_consumption[totp]",
+        "tests.test_zz_identity_concurrency::test_RACE_single_consumption[recovery_code]",
+        "tests.test_zz_identity_concurrency::test_RACE_four_contacts_serialized",
+        "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[appointments]",
+        "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[duties]",
+        "tests.test_zz_identity_concurrency::test_RACE_revocation_precedes_business_write"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REG-001",
+      "description": "100 pruebas Python históricas",
+      "status": "PASS",
+      "critical": false,
+      "tests": [
+        "tests.test_audit_catalog_scope::test_RE_AUD_014_existing_wrong_institution_and_context",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[formula]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[headers]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_id]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_floor]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_description_zero]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[empty_id]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[active]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[control]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[long]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_row]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_column]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_sheet]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[merge]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[extra_column]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[extra_sheet]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[row_limit]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[macro]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[external]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[dtd]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[duplicate_zip]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[zip_entries]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[corrupt]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[format]",
+        "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[file_limit]",
+        "tests.test_excel_security::test_XLS_literal_text_and_leading_zero",
+        "tests.test_foundation::test_DB_001_readiness_real_postgresql",
+        "tests.test_foundation::test_SEC_004_readiness_database_failure",
+        "tests.test_foundation::test_SEC_006_007_identity_is_permanent",
+        "tests.test_foundation::test_SEC_006_email_unique_case_insensitive",
+        "tests.test_foundation::test_AUD_001_005_create_event_utc_correlation",
+        "tests.test_foundation::test_AUD_006_reject_unregistered_event",
+        "tests.test_foundation::test_AUD_007_model_changes_rejected",
+        "tests.test_foundation::test_AUD_007_database_rejects_mutations[UPDATE audit_auditevent SET channel='web']",
+        "tests.test_foundation::test_AUD_007_database_rejects_mutations[DELETE FROM audit_auditevent]",
+        "tests.test_foundation::test_AUD_007_database_rejects_mutations[TRUNCATE audit_auditevent]",
+        "tests.test_foundation::test_AUD_006_bulk_insert_cannot_bypass_metadata_guard",
+        "tests.test_real_estate::test_CAT_001_026_services_and_state",
+        "tests.test_real_estate::test_CAT_007_010_database_guards",
+        "tests.test_real_estate::test_CAT_identifier_validation[None]",
+        "tests.test_real_estate::test_CAT_identifier_validation[1]",
+        "tests.test_real_estate::test_CAT_identifier_validation[]",
+        "tests.test_real_estate::test_CAT_identifier_validation[ ]",
+        "tests.test_real_estate::test_CAT_identifier_validation[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+        "tests.test_real_estate::test_CAT_identifier_validation[A\\nB]",
+        "tests.test_real_estate::test_CAT_identifier_validation[A\\u200bB]",
+        "tests.test_real_estate::test_CAT_service_rejects_invalid_changes",
+        "tests.test_real_estate::test_CAT_022_024_bootstrap",
+        "tests.test_real_estate::test_XLS_atomic_plan_update_export",
+        "tests.test_real_estate::test_XLS_errors_and_staleness",
+        "tests.test_real_estate::test_RE_AUD_atomic_failure",
+        "tests.test_real_estate::test_RE_API_deny_all[False]",
+        "tests.test_real_estate::test_RE_API_deny_all[True]",
+        "tests.test_real_estate::test_RE_API_query_serializers",
+        "tests.test_real_estate::test_RE_UI_database_isolation",
+        "tests.test_real_estate::test_CLI_confirmations_and_operations",
+        "tests.test_real_estate::test_XLS_030_performance_250",
+        "tests.test_real_estate_contract::test_INT_001_003_json_schema_and_actual_serializer",
+        "tests.test_z_real_estate_concurrency::test_CAT_026_real_postgresql_concurrency",
+        "tests.test_catalog_demo_server::test_RE_UI_demo_server_local_adapter",
+        "tests.test_configuration::test_SEC_001_no_local_secrets_in_sources",
+        "tests.test_configuration::test_SEC_002_production_security_flags",
+        "tests.test_configuration::test_SEC_003_production_rejects_insecure_origins",
+        "tests.test_foundation::test_ENV_001_env_generation_preserves_existing",
+        "tests.test_foundation::test_SEC_003_missing_configuration",
+        "tests.test_foundation::test_SEC_003_reject_wildcard_hosts[*]",
+        "tests.test_foundation::test_SEC_003_reject_wildcard_hosts[localhost,]",
+        "tests.test_foundation::test_SEC_003_reject_wildcard_hosts[,localhost]",
+        "tests.test_foundation::test_SEC_003_reject_weak_secrets[short]",
+        "tests.test_foundation::test_SEC_003_reject_weak_secrets[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+        "tests.test_foundation::test_SEC_003_reject_weak_secrets[django-insecure-abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123]",
+        "tests.test_foundation::test_SEC_003_valid_configuration",
+        "tests.test_foundation::test_SEC_004_liveness_no_database",
+        "tests.test_foundation::test_SEC_005_no_registration_or_admin",
+        "tests.test_foundation::test_SEC_008_default_deny",
+        "tests.test_foundation::test_SEC_006_invalid_user_and_superuser",
+        "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata0]",
+        "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[secret]",
+        "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata2]",
+        "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata3]",
+        "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata4]",
+        "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata5]",
+        "tests.test_foundation::test_SEC_004_logging_never_serializes_secrets",
+        "tests.test_foundation::test_AUD_004_correlation_cleanup_on_failure",
+        "tests.test_foundation::test_A11Y_backend_template",
+        "tests.test_foundation::test_SEC_004_error_handlers[bad_request-400]",
+        "tests.test_foundation::test_SEC_004_error_handlers[forbidden-403]",
+        "tests.test_foundation::test_SEC_004_error_handlers[not_found-404]",
+        "tests.test_foundation::test_SEC_004_server_error",
+        "tests.test_operations::test_SEC_008_runtime_privileges_and_BAK_001_004_restore",
+        "tests.test_operations::test_BAK_failed_command_does_not_leak_secrets",
+        "tests.test_operations::test_CTR_compose_redacts_output",
+        "tests.test_operations::test_CTR_failed_build_stops_launch",
+        "tests.test_real_estate_operations::test_OP_RE_010_runtime_catalog_privileges",
+        "tests.test_restore_schema::test_OP_RE_013_restore_text_cast_equivalence",
+        "tests.test_static_server::test_HP_static_success_and_headers",
+        "tests.test_static_server::test_HP_013_custom_404[GET]",
+        "tests.test_static_server::test_HP_013_custom_404[HEAD]",
+        "tests.test_static_server::test_HP_no_directory_listing",
+        "tests.test_static_server::test_HP_server_rejects_unsupported_method"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REG-002",
+      "description": "13 Node y 27 Playwright históricos",
+      "status": "PASS",
+      "critical": false,
+      "command": "npm run test:unit; npx playwright test (configuraciones pública y catálogo)",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt",
+        "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json",
+        "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+      ]
+    },
+    {
+      "id": "REG-003",
+      "description": "175 archivos, 11 migraciones y 12 dumps históricos sin alteración",
+      "status": "PASS",
+      "critical": true,
+      "command": "uv run python tests/verify_identity_artifacts.py",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070407Z-fb15327e/integrity-check.json"
+      ]
+    },
+    {
+      "id": "BAK-001",
+      "description": "Restauración aislada con datos, esquema, MFA y privilegios",
+      "status": "PASS",
+      "critical": true,
+      "command": "uv run python tests/restore_identity_demo.py",
+      "evidence": [
+        "reports/F1.2/runs/20261206T065158Z-1c441982/identity-restore.json"
+      ]
+    },
+    {
+      "id": "BAK-002",
+      "description": "Inventario conservado sin limpieza: 19 dumps y 25 bases",
+      "status": "PASS",
+      "critical": false,
+      "command": "uv run python tests/verify_identity_artifacts.py",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070407Z-fb15327e/retention-inventory.json"
+      ]
+    },
+    {
+      "id": "BAK-003",
+      "description": "Custodia independiente y recuperación fuera del equipo",
+      "status": "NOT RUN",
+      "critical": false,
+      "command": "Pendiente de responsable y destino autorizado",
+      "evidence": [
+        "docs/38-retention-and-independent-custody.md"
+      ]
+    },
+    {
+      "id": "SEC-004",
+      "description": "Auditorías Python y npm: cero vulnerabilidades conocidas reportadas",
+      "status": "PASS",
+      "critical": false,
+      "command": "pip-audit sobre uv export --locked; npm audit --json",
+      "evidence": [
+        "reports/F1.2/runs/audit-20261206T064548Z-a01a4e2e/python-dependencies.json",
+        "reports/F1.2/runs/audit-20261206T064548Z-a01a4e2e/npm-audit.json"
+      ]
+    },
+    {
+      "id": "SEC-005",
+      "description": "Escaneo de imágenes OCI",
+      "status": "BLOCKED",
+      "critical": false,
+      "command": "Trivy o Grype no disponibles",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070407Z-fb15327e/security-inventory.json"
+      ]
+    },
+    {
+      "id": "SEC-006",
+      "description": "Coincidencias de secretos locales conocidos fuera de distribución",
+      "status": "PASS",
+      "critical": false,
+      "command": "uv run python tests/verify_identity_artifacts.py",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070407Z-fb15327e/security-inventory.json"
+      ],
+      "note": "Escaneo acotado; no acredita ausencia universal de secretos."
+    },
+    {
+      "id": "SEC-007",
+      "description": "Controles de despliegue productivo",
+      "status": "NOT RUN",
+      "critical": false,
+      "command": "uv run python backend/manage.py check --deploy (entorno local)",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070458Z-a5f731fc/django-deploy-local.txt"
+      ],
+      "note": "El comando salió 0 con cinco advertencias W004/W008/W012/W016/W018. No es aprobación de producción."
+    },
+    {
+      "id": "A11Y-003",
+      "description": "18 páginas/estados F1.2 evaluados con axe",
+      "status": "PASS",
+      "critical": false,
+      "command": "npx.cmd playwright test --config playwright.identity.config.ts",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/accessibility"
+      ],
+      "note": "Cero violaciones detectadas; no sustituye la revisión humana."
+    },
+    {
+      "id": "A11Y-004",
+      "description": "14 comprobaciones humanas F1.2",
+      "status": "NOT RUN",
+      "critical": false,
+      "command": "Seguir checklist con persona y dispositivo",
+      "evidence": [
+        "reports/F1.2/manual-accessibility-checklist.md"
+      ]
+    },
+    {
+      "id": "OPS-001",
+      "description": "Lockfile, estilo, tipos, Django, migraciones, Astro y Compose",
+      "status": "PASS",
+      "critical": false,
+      "command": "Ver comandos individuales",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070458Z-a5f731fc/quality-commands.json"
+      ]
+    },
+    {
+      "id": "OPS-002",
+      "description": "Rendimiento y memoria medidos con datos sintéticos",
+      "status": "PASS",
+      "critical": false,
+      "command": "uv run python tests/measure_identity_demo.py",
+      "evidence": [
+        "reports/F1.2/runs/20261206T065035Z-08502dbe/performance.json"
+      ],
+      "note": "Muestras pequeñas, sin certificación de capacidad."
+    },
+    {
+      "id": "OPS-003",
+      "description": "Contenedores saludables, sin privilegios, clave privada y detención segura",
+      "status": "PASS",
+      "critical": false,
+      "command": "podman inspect; podman exec; uv run python scripts/compose.py stop",
+      "evidence": [
+        "reports/F1.2/runs/20261206T071033Z-05e92e3d/operations-close.json"
+      ]
+    },
+    {
+      "id": "OPS-004",
+      "description": "Docker efectivo y Ubuntu independiente",
+      "status": "NOT RUN",
+      "critical": false,
+      "command": "Requiere entorno autorizado distinto",
+      "evidence": [
+        "reports/F1.2/runs/20261206T070407Z-fb15327e/security-inventory.json"
+      ]
+    },
+    {
+      "id": "OPS-005",
+      "description": "Publicación o despliegue remoto",
+      "status": "NOT APPLICABLE",
+      "critical": false,
+      "command": "Fuera del alcance autorizado",
+      "evidence": [
+        "docs/16-delivery-roadmap.md"
+      ]
+    },
+    {
+      "id": "OPS-006",
+      "description": "Operación con personas reales",
+      "status": "BLOCKED",
+      "critical": false,
+      "command": "Requiere aprobación de controles productivos, privacidad, custodia e infraestructura",
+      "evidence": [
+        "docs/14-risk-register.md"
+      ]
+    }
+  ],
+  "tests": [
+    {
+      "id": "tests.test_audit_catalog_scope::test_RE_AUD_014_existing_wrong_institution_and_context",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.93
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[formula]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.052
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[headers]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.048
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_id]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.042
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_floor]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_description_zero]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[empty_id]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[active]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.042
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[control]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[long]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_row]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_column]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.044
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_sheet]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[merge]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.043
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[extra_column]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[extra_sheet]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.043
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[row_limit]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.036
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[macro]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.024
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[external]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.024
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[dtd]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.024
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[duplicate_zip]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.022
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[zip_entries]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.024
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[corrupt]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.02
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[format]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.02
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[file_limit]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.023
+    },
+    {
+      "id": "tests.test_excel_security::test_XLS_literal_text_and_leading_zero",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.035
+    },
+    {
+      "id": "tests.test_foundation::test_DB_001_readiness_real_postgresql",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.102
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_readiness_database_failure",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.018
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_006_007_identity_is_permanent",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.257
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_006_email_unique_case_insensitive",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.01
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_001_005_create_event_utc_correlation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.041
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unregistered_event",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.014
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_007_model_changes_rejected",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.016
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_007_database_rejects_mutations[UPDATE audit_auditevent SET channel='web']",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.02
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_007_database_rejects_mutations[DELETE FROM audit_auditevent]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.019
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_007_database_rejects_mutations[TRUNCATE audit_auditevent]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.019
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_bulk_insert_cannot_bypass_metadata_guard",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.008
+    },
+    {
+      "id": "tests.test_identity_audit_security::test_LOG_django_handlers_use_only_metadata_formatter",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.562
+    },
+    {
+      "id": "tests.test_identity_audit_security::test_AUDIT_security_actor_entity_institution_are_bound_in_direct_postgresql",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.878
+    },
+    {
+      "id": "tests.test_identity_authentication::test_INV_activation_digest_consumption_argon2_and_audit",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.677
+    },
+    {
+      "id": "tests.test_identity_authentication::test_INV_bootstrap_requires_mfa_and_enables_coverage",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.82
+    },
+    {
+      "id": "tests.test_identity_authentication::test_INV_resend_revokes_previous_and_revoke_denies_activation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.993
+    },
+    {
+      "id": "tests.test_identity_authentication::test_INV_expiry_incomplete_profile_and_password_validation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.521
+    },
+    {
+      "id": "tests.test_identity_authentication::test_AUTH_login_failures_rate_limit_and_additional_contact_not_identity",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.077
+    },
+    {
+      "id": "tests.test_identity_authentication::test_RESET_single_use_revocation_and_mfa_preserved",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.907
+    },
+    {
+      "id": "tests.test_identity_authentication::test_EMAIL_change_preserves_uuid_requires_verification_and_notifies_old",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.79
+    },
+    {
+      "id": "tests.test_identity_authentication::test_MFA_cipher_replay_recovery_single_use_and_regeneration",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.777
+    },
+    {
+      "id": "tests.test_identity_authentication::test_MFA_enrollment_expired_or_wrong_owner_denied",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.594
+    },
+    {
+      "id": "tests.test_identity_authentication::test_SES_rotation_idle_absolute_reauth_and_revocation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.783
+    },
+    {
+      "id": "tests.test_identity_authentication::test_SES_pending_version_denies_concurrent_revocation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.593
+    },
+    {
+      "id": "tests.test_identity_authentication::test_PWD_change_validates_and_revokes",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.916
+    },
+    {
+      "id": "tests.test_identity_commands::test_CMD_key_generation_preservation_and_missing_or_invalid_configuration",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.051
+    },
+    {
+      "id": "tests.test_identity_commands::test_CMD_bootstrap_resend_and_mailbox_never_print_tokens",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.678
+    },
+    {
+      "id": "tests.test_identity_commands::test_MAIL_real_recipient_blocked_capture_after_commit_failure_and_rollback",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.058
+    },
+    {
+      "id": "tests.test_identity_commands::test_EMG_synthetic_recovery_requires_new_factor_and_preserves_limits",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.111
+    },
+    {
+      "id": "tests.test_identity_commands::test_EMG_recovery_cannot_restore_expired_privileges",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.342
+    },
+    {
+      "id": "tests.test_identity_directory::test_IDN_profiles_contacts_and_informational_contact_rules",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.205
+    },
+    {
+      "id": "tests.test_identity_directory::test_ORG_doctor_owner_staff_and_catalog_scope",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.726
+    },
+    {
+      "id": "tests.test_identity_directory::test_RBAC_self_assignment_revocation_and_membership_are_immediate",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.245
+    },
+    {
+      "id": "tests.test_identity_directory::test_IDN_suspension_reactivation_preserves_uuid_and_expired_roles",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.228
+    },
+    {
+      "id": "tests.test_identity_directory::test_ADM_vacation_substitute_and_return_without_losing_other_roles",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.457
+    },
+    {
+      "id": "tests.test_identity_directory::test_ADM_no_own_extension_retroactive_change_or_last_admin_loss",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.229
+    },
+    {
+      "id": "tests.test_identity_foundation::test_IDN_contact_capacity_and_account_history",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.055
+    },
+    {
+      "id": "tests.test_identity_foundation::test_ADM_four_appointments_three_duties_and_future_boundaries",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.091
+    },
+    {
+      "id": "tests.test_identity_foundation::test_RBAC_reject_cross_institution_scope_sql",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.117
+    },
+    {
+      "id": "tests.test_identity_portal::test_WEB_public_auth_gets_never_consume_and_csrf_enforced",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.776
+    },
+    {
+      "id": "tests.test_identity_portal::test_WEB_activation_login_profile_contact_and_logout",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.69
+    },
+    {
+      "id": "tests.test_identity_portal::test_WEB_bootstrap_activation_mfa_and_all_admin_screens",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.813
+    },
+    {
+      "id": "tests.test_identity_portal::test_WEB_mfa_enrollment_and_admin_pages",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 5.56
+    },
+    {
+      "id": "tests.test_identity_portal::test_WEB_mfa_challenge_replay_and_no_polling_activity",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.99
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_WEB_admin_invitation_role_profile_and_lifecycle_mutations",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 3.226
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_WEB_organization_staff_and_professional_profile",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.778
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_WEB_administrative_calendar_edit_cancel_alert_and_vacation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.42
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_WEB_password_email_reauthentication_and_session_revocation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.502
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_WEB_recovery_restricts_access_until_factor_replacement_and_optional_disable",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.19
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_WEB_catalog_mutations_keep_uuid_and_authorized_audit_export",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.758
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_EXCEL_preview_rejects_changed_catalog_before_showing_differences",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.101
+    },
+    {
+      "id": "tests.test_identity_portal_mutations::test_EXCEL_expired_cleanup_is_confined_confirmed_and_preserves_receipts",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.144
+    },
+    {
+      "id": "tests.test_identity_real_estate::test_REWEB_primitives_require_authorized_capability_and_audit_actor",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.369
+    },
+    {
+      "id": "tests.test_identity_real_estate::test_REWEB_excel_server_binding_full_apply_idempotency_and_export",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.73
+    },
+    {
+      "id": "tests.test_identity_real_estate::test_REWEB_excel_malformed_expired_tampered_and_stale_plans",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.642
+    },
+    {
+      "id": "tests.test_identity_real_estate::test_REWEB_import_review_is_owned_and_descriptions_are_ui_only",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.588
+    },
+    {
+      "id": "tests.test_identity_real_estate::test_API_final_scope_ordinary_denial_and_invalid_filters",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.369
+    },
+    {
+      "id": "tests.test_identity_real_estate::test_REWEB_upload_review_and_export_endpoints",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.191
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_001_026_services_and_state",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.78
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_007_010_database_guards",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.252
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[None]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[1]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[ ]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[A\\nB]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_identifier_validation[A\\u200bB]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_service_rejects_invalid_changes",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.122
+    },
+    {
+      "id": "tests.test_real_estate::test_CAT_022_024_bootstrap",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.535
+    },
+    {
+      "id": "tests.test_real_estate::test_XLS_atomic_plan_update_export",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.643
+    },
+    {
+      "id": "tests.test_real_estate::test_XLS_errors_and_staleness",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.498
+    },
+    {
+      "id": "tests.test_real_estate::test_RE_AUD_atomic_failure",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.36
+    },
+    {
+      "id": "tests.test_real_estate::test_RE_API_deny_all[False]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.177
+    },
+    {
+      "id": "tests.test_real_estate::test_RE_API_deny_all[True]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.168
+    },
+    {
+      "id": "tests.test_real_estate::test_RE_API_query_serializers",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.614
+    },
+    {
+      "id": "tests.test_real_estate::test_RE_UI_database_isolation",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.06
+    },
+    {
+      "id": "tests.test_real_estate::test_CLI_confirmations_and_operations",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.453
+    },
+    {
+      "id": "tests.test_real_estate::test_XLS_030_performance_250",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 10.853
+    },
+    {
+      "id": "tests.test_real_estate_contract::test_INT_001_003_json_schema_and_actual_serializer",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.026
+    },
+    {
+      "id": "tests.test_z_real_estate_concurrency::test_CAT_026_real_postgresql_concurrency",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.112
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_single_consumption[invitation]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.387
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_single_consumption[password_reset]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.446
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_single_consumption[totp]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.402
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_single_consumption[recovery_code]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.345
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_four_contacts_serialized",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.534
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[appointments]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 3.191
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[duties]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 2.86
+    },
+    {
+      "id": "tests.test_zz_identity_concurrency::test_RACE_revocation_precedes_business_write",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.68
+    },
+    {
+      "id": "tests.test_catalog_demo_server::test_RE_UI_demo_server_local_adapter",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.009
+    },
+    {
+      "id": "tests.test_configuration::test_SEC_001_no_local_secrets_in_sources",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.04
+    },
+    {
+      "id": "tests.test_configuration::test_SEC_002_production_security_flags",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.003
+    },
+    {
+      "id": "tests.test_configuration::test_SEC_003_production_rejects_insecure_origins",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.002
+    },
+    {
+      "id": "tests.test_foundation::test_ENV_001_env_generation_preserves_existing",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.006
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_missing_configuration",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_reject_wildcard_hosts[*]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_reject_wildcard_hosts[localhost,]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_reject_wildcard_hosts[,localhost]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_reject_weak_secrets[short]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_reject_weak_secrets[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_reject_weak_secrets[django-insecure-abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_003_valid_configuration",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_liveness_no_database",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.003
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_005_no_registration_or_admin",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.003
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_008_default_deny",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_006_invalid_user_and_superuser",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata0]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[secret]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata2]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata3]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata4]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_006_reject_unapproved_metadata[metadata5]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_logging_never_serializes_secrets",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_AUD_004_correlation_cleanup_on_failure",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_A11Y_backend_template",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.004
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_error_handlers[bad_request-400]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_error_handlers[forbidden-403]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_error_handlers[not_found-404]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_foundation::test_SEC_004_server_error",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[0-12]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.002
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[0-20]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[1-12]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[1-20]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[2-12]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_valid_boundaries_and_optional_specials[2-20]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[short]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[long]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[no_upper]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[no_lower]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.002
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[no_digit]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[three_specials]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[control]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[space]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[non_ascii]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[ascending_letters]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[descending_letters]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[ascending_digits]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[descending_digits]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[keyboard]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[reverse_keyboard]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_invalid_policy[mixed_keyboard]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_identity_components[first_name-\\xc1lvaro]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_identity_components[last_name-G\\xf3mez]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_identity_components[email-alvaro.gomez@example.test]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_identity_foundation::test_PWD_no_circular_digits_and_connectors",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "F1.2",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_operations::test_SEC_008_runtime_privileges_and_BAK_001_004_restore",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 30.942
+    },
+    {
+      "id": "tests.test_operations::test_BAK_failed_command_does_not_leak_secrets",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.002
+    },
+    {
+      "id": "tests.test_operations::test_CTR_compose_redacts_output",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.002
+    },
+    {
+      "id": "tests.test_operations::test_CTR_failed_build_stops_launch",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.001
+    },
+    {
+      "id": "tests.test_real_estate_operations::test_OP_RE_010_runtime_catalog_privileges",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.113
+    },
+    {
+      "id": "tests.test_restore_schema::test_OP_RE_013_restore_text_cast_equivalence",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.002
+    },
+    {
+      "id": "tests.test_static_server::test_HP_static_success_and_headers",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.516
+    },
+    {
+      "id": "tests.test_static_server::test_HP_013_custom_404[GET]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.52
+    },
+    {
+      "id": "tests.test_static_server::test_HP_013_custom_404[HEAD]",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.52
+    },
+    {
+      "id": "tests.test_static_server::test_HP_no_directory_listing",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 0.517
+    },
+    {
+      "id": "tests.test_static_server::test_HP_server_rejects_unsupported_method",
+      "status": "PASS",
+      "suite": "Python",
+      "phase": "historical",
+      "command": "uv run pytest",
+      "evidence": "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+      "duration_seconds": 1.606
+    },
+    {
+      "id": "NODE-001",
+      "name": "HP-016/017 DEMO accepts identified pending institutional data",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-002",
+      "name": "HP-018 PUBLICATION rejects actual incomplete content and missing authorization",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-003",
+      "name": "HP-018 complete synthetic configuration passes without deployment",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-004",
+      "name": "HP-002/003 alternate institution resources and identity need no component edits",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-005",
+      "name": "HP-004 invalid confirmed phone and email are rejected",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-006",
+      "name": "HP-016 unknown fields, missing names and malformed theme are rejected",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-007",
+      "name": "HP-021 external assets and path traversal are rejected",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-008",
+      "name": "HP-003 confirmed resource requires real local file and descriptive alternative",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-009",
+      "name": "HP-005/006 unsafe or empty access links are rejected",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-010",
+      "name": "HP-022 invalid canonical domain is rejected",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-011",
+      "name": "HP-016 schema implementation fails closed on unsupported keywords",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-012",
+      "name": "HP-019/021 static build contains only public assets and no active scripts/forms",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-013",
+      "name": "HP-003/018 synthetic PUBLICATION builds in isolation with substituted assets and identity",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "historical",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-014",
+      "name": "NAV-001 default public page remains independent of backend",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "F1.2",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-015",
+      "name": "NAV-002 explicit loopback portal enables local review",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "F1.2",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-016",
+      "name": "NAV-003 malformed external or credential-bearing local overrides fail",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "F1.2",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "NODE-017",
+      "name": "NAV-004 local review option cannot pass publication gate",
+      "status": "PASS",
+      "suite": "Node",
+      "phase": "F1.2",
+      "command": "npm.cmd --prefix frontend/public-site run test:unit",
+      "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+    },
+    {
+      "id": "A11Y-001/002/006/009: semantics, locale and axe WCAG AA",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "A11Y-003/004/005: keyboard skip link and disclosure",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "A11Y-007/008: reflow, enlarged text and reduced motion",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "M01 smoke: static demo independent of the backend",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y-001/002/003/007/009/014: home",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y-001/002/003/007/009/014: access",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y-001/002/003/007/009/014: privacy",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y-001/002/003/007/009/014: not-found",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-008/023 responsive 320x568",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-008/023 responsive 375x812",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-008/023 responsive 390x844",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-008/023 responsive 768x1024",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-008/023 responsive 1366x768",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-008/023 responsive 1920x1080",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-005/006 access routes work without requesting credentials",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-019/021/022 no external requests, tracking, data capture or fake contacts",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y-004/005/006/016 keyboard reaches all controls without traps",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y-010/011/013/015 orientation, enlarged text and reduced motion",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-A11Y high contrast retains content and visible controls",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP-009 static portal with Django and PostgreSQL stopped",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "HP performance: local laboratory LCP and CLS, no field INP claim",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064316468Z-bddc83ea/accessibility/playwright-public.json"
+    },
+    {
+      "id": "RE-UI-001/009/010/014/016/019 desktop",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.catalog.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+    },
+    {
+      "id": "RE-UI-001/009/010/014/016/019 tablet",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.catalog.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+    },
+    {
+      "id": "RE-UI-001/009/010/014/016/019 mobile",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.catalog.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+    },
+    {
+      "id": "RE-UI-005/006/007/008/012 filters and empty result",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.catalog.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+    },
+    {
+      "id": "RE-UI-013/015 keyboard and text at 200%",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.catalog.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+    },
+    {
+      "id": "RE-UI-002/003/017 demo works while database stopped",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "historical",
+      "command": "npx.cmd playwright test --config playwright.catalog.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T064406118Z-bb46aeb7/accessibility/playwright-catalog.json"
+    },
+    {
+      "id": "F12-WEB-001 login desktop/mobile, keyboard, password toggle and CSRF",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "F1.2",
+      "command": "npx.cmd playwright test --config playwright.identity.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+    },
+    {
+      "id": "F12-WEB-002 activation, policy errors, MFA setup/challenge and protected mobile profile",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "F1.2",
+      "command": "npx.cmd playwright test --config playwright.identity.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+    },
+    {
+      "id": "F12-WEB-003 administrative screens, temporal conflict and Excel review/apply/export",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "F1.2",
+      "command": "npx.cmd playwright test --config playwright.identity.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+    },
+    {
+      "id": "F12-WEB-004 ordinary scopes, zoom, reduced motion and server logout",
+      "status": "PASS",
+      "suite": "Playwright",
+      "phase": "F1.2",
+      "command": "npx.cmd playwright test --config playwright.identity.config.ts",
+      "working_directory": "frontend/public-site",
+      "evidence": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+    }
+  ],
+  "prior_failures_preserved": true,
+  "counting": "229 pruebas únicas finales; repeticiones, mediciones y checks no se suman al total."
+}

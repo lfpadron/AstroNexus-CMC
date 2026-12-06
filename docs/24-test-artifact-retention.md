@@ -20,3 +20,8 @@ Procedimiento futuro de simulación: comparar inventario contra la lista exacta 
 ## Conservación F1.1
 
 Se conservan los cinco dumps y cinco restore_check anteriores. Cada nuevo dump/restore y la base fuente sintética adicional figuran en `reports/F1.1/retention-inventory.json`. También se conservó bajo .cache la instalación npm bloqueada por una vista previa antigua; no se distribuye. No se ejecutaron limpiezas de volúmenes, bases, caches ni respaldos. Los intentos de comparación de esquema fallidos permanecen como evidencia, con origen intacto. La custodia/plazos requieren decisión posterior; no confundir conservación local con respaldo externo.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+Se conserva la evidencia anterior y cada ejecución F1.2 en una carpeta única. Ver la propuesta no aprobada en 38-retention-and-independent-custody.md; no se borraron dumps ni restauraciones.

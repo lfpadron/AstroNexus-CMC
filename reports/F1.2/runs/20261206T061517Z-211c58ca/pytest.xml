@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="8" time="24.103" timestamp="2026-12-06T00:15:17.915518-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_identity_portal_mutations" name="test_WEB_admin_invitation_role_profile_and_lifecycle_mutations" time="5.895" /><testcase classname="tests.test_identity_portal_mutations" name="test_WEB_organization_staff_and_professional_profile" time="2.709"><failure message="django.core.exceptions.FieldError: Cannot resolve keyword 'user' into field. Choices are: additional_specialties, created_at, id, is_doctor, is_owner, membership, membership_id, primary_specialty, primary_specialty_id, professionalspecialty, updated_at">tests\test_identity_portal_mutations.py:170: in test_WEB_organization_staff_and_professional_profile
+    assert ProfessionalProfile.objects.get(user=doctor).primary_specialty_id == specialty.id
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:621: in get
+    clone = self._chain() if self.query.combinator else self.filter(*args, **kwargs)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1495: in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1513: in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+.venv\Lib\site-packages\django\db\models\query.py:1523: in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+.venv\Lib\site-packages\django\db\models\sql\query.py:1648: in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\query.py:1680: in _add_q
+    child_clause, needed_inner = self.build_filter(
+.venv\Lib\site-packages\django\db\models\sql\query.py:1528: in build_filter
+    lookups, parts, reffed_expression = self.solve_lookup_type(arg, summarize)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\query.py:1335: in solve_lookup_type
+    _, field, _, lookup_parts = self.names_to_path(lookup_splitted, self.get_meta())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\query.py:1813: in names_to_path
+    raise FieldError(
+E   django.core.exceptions.FieldError: Cannot resolve keyword 'user' into field. Choices are: additional_specialties, created_at, id, is_doctor, is_owner, membership, membership_id, primary_specialty, primary_specialty_id, professionalspecialty, updated_at</failure></testcase><testcase classname="tests.test_identity_portal_mutations" name="test_WEB_administrative_calendar_edit_cancel_alert_and_vacation" time="3.178" /><testcase classname="tests.test_identity_portal_mutations" name="test_WEB_password_email_reauthentication_and_session_revocation" time="3.036" /><testcase classname="tests.test_identity_portal_mutations" name="test_WEB_recovery_restricts_access_until_factor_replacement_and_optional_disable" time="2.492" /><testcase classname="tests.test_identity_portal_mutations" name="test_WEB_catalog_mutations_keep_uuid_and_authorized_audit_export" time="3.326" /><testcase classname="tests.test_identity_portal_mutations" name="test_EXCEL_preview_rejects_changed_catalog_before_showing_differences" time="1.298" /><testcase classname="tests.test_identity_portal_mutations" name="test_EXCEL_expired_cleanup_is_confined_confirmed_and_preserves_receipts" time="1.422" /></testsuite></testsuites>

@@ -57,6 +57,7 @@ def administrator_list(request: HttpRequest) -> HttpResponse:
     return page(
         request,
         "Nombramientos administrativos",
+        **administrators.administrative_status(context),
         form=form,
         submit="Registrar nombramiento",
         columns=["Persona", "Inicio", "Término", "Estado", "Motivo"],
@@ -123,6 +124,7 @@ def duties(request: HttpRequest) -> HttpResponse:
     return page(
         request,
         "Calendario de habilitaciones",
+        **administrators.administrative_status(context),
         form=form,
         submit="Programar habilitación",
         table_title="Calendario accesible por inicio y término",

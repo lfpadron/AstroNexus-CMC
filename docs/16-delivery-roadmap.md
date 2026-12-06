@@ -30,3 +30,8 @@ F1.1A+B+C+D implementada y preparada para revisión local con reservas explícit
 ## Autorización F1.2 — 2026-12-05
 
 El mandato F1.2 acepta F1.1 con reservas y autoriza F1.2A–E. baseline-f1.1 apunta al cierre documental aceptado; cambios posteriores legítimos del responsable se conservan. F1.3 requiere nueva autorización. El alcance permite correo capturado localmente y administración sintética, sin entrega real ni operación productiva.
+
+
+## Avance F1.2 — 6 de diciembre de 2026
+
+F1.2A–E implementada para revisión local; su informe es results-F1.2.md. Este estado no constituye aceptación ni autoriza F1.3, publicación o baseline-f1.2.

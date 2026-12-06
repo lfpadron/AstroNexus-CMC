@@ -122,7 +122,11 @@ def test_MAIL_real_recipient_blocked_capture_after_commit_failure_and_rollback(
 ) -> None:
     with pytest.raises(ValidationError):
         development_recipient("synthetic@unauthorized-domain.com")
-    with django_capture_on_commit_callbacks(execute=True), pytest.raises(ValidationError), transaction.atomic():
+    with (
+        django_capture_on_commit_callbacks(execute=True),
+        pytest.raises(ValidationError),
+        transaction.atomic(),
+    ):
         capture_after_commit("rollback_test", "synthetic@example.test")
         raise ValidationError("Reversión de prueba")
     assert not MailDelivery.objects.filter(kind="rollback_test").exists()

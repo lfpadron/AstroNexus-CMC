@@ -73,8 +73,14 @@ PASSWORD_HASHERS = [
     "django.contrib.auth.hashers.PBKDF2SHA1PasswordHasher",
     "django.contrib.auth.hashers.ScryptPasswordHasher",
 ]
-IDENTITY_PRIVATE_ROOT = Path(os.environ.get("IDENTITY_PRIVATE_ROOT", BASE_DIR.parent / ".cache" / "identity-private"))
-IDENTITY_KEY_FILE = Path(os.environ.get("IDENTITY_KEY_FILE", BASE_DIR.parent / ".cache" / "identity-keys" / "primary.key"))
+IDENTITY_PRIVATE_ROOT = Path(
+    os.environ.get("IDENTITY_PRIVATE_ROOT", BASE_DIR.parent / ".cache" / "identity-private")
+)
+IDENTITY_KEY_FILE = Path(
+    os.environ.get(
+        "IDENTITY_KEY_FILE", BASE_DIR.parent / ".cache" / "identity-keys" / "primary.key"
+    )
+)
 IDENTITY_ENCRYPTION_KEYS = os.environ.get("IDENTITY_ENCRYPTION_KEYS", "")
 IDENTITY_LOCAL_MAIL = False
 PORTAL_PUBLIC_URL = os.environ.get("PORTAL_PUBLIC_URL", "http://127.0.0.1:4321/")
@@ -122,5 +128,8 @@ LOGGING = {
     "formatters": {"json": {"()": "apps.core.logging.SafeJSONFormatter"}},
     "handlers": {"console": {"class": "logging.StreamHandler", "formatter": "json"}},
     "root": {"handlers": ["console"], "level": "INFO"},
-    "loggers": {"django.server": {"handlers": ["console"], "level": "WARNING", "propagate": False}},
+    "loggers": {
+        "django": {"handlers": ["console"], "level": "WARNING", "propagate": False},
+        "django.server": {"handlers": ["console"], "level": "WARNING", "propagate": False},
+    },
 }

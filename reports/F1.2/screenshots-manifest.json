@@ -1,0 +1,112 @@
+{
+  "synthetic_only": true,
+  "sensitive_inputs_masked": true,
+  "human_review": "NOT RUN",
+  "files": [
+    {
+      "path": "reports/F1.2/screenshots/activation.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/activation.png",
+      "sha256": "cf687262b6878024dd7b213b452a90b798c8a11c07fe7e7e41444d589780546f"
+    },
+    {
+      "path": "reports/F1.2/screenshots/administrator-duty-calendar.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/administrator-duty-calendar.png",
+      "sha256": "3800b7295029ab7a75a7608e7c1c5a0f1cb0a625d86c0ce4cd88d6e6eb5570ff"
+    },
+    {
+      "path": "reports/F1.2/screenshots/administrator-conflict.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/administrator-duty-conflict.png",
+      "sha256": "5f8f53f2bb066bf3d521dd762bc0e59bcaed469818b424c0ab7278a89875360b"
+    },
+    {
+      "path": "reports/F1.2/screenshots/administrators.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/administrators.png",
+      "sha256": "b2154ae45fb4e7422e54841a6dc9320c776cea016b69ea60e1f285cfeb9704aa"
+    },
+    {
+      "path": "reports/F1.2/screenshots/companies.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/companies.png",
+      "sha256": "2a103c1552c6b96082ad4c381354c97883476e03387f9e51e937223b42461e48"
+    },
+    {
+      "path": "reports/F1.2/screenshots/excel-differences.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/excel-differences.png",
+      "sha256": "8869f402c3dca1ed46815872f4389776310bbc795d229eb7094fd081807ec853"
+    },
+    {
+      "path": "reports/F1.2/screenshots/excel-dry-run.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/excel-dry-run.png",
+      "sha256": "8869f402c3dca1ed46815872f4389776310bbc795d229eb7094fd081807ec853"
+    },
+    {
+      "path": "reports/F1.2/screenshots/excel-validation-errors.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/excel-validation-errors.png",
+      "sha256": "bac0e7b67661331ec3effeacea584a42d6ab7843fef2a6e9bad46a39ce384952"
+    },
+    {
+      "path": "reports/F1.2/screenshots/invitations.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/invitations.png",
+      "sha256": "ef2b73a2541c63414540d73ee71144344af4ef80c6f1f0d284caccd88ad8d63b"
+    },
+    {
+      "path": "reports/F1.2/screenshots/login-desktop.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/login-desktop.png",
+      "sha256": "22ec0de7eb3d965d8169bcff58d0f11d1815abb1f6d1398b47cfbcc4a72b139d"
+    },
+    {
+      "path": "reports/F1.2/screenshots/login-mobile.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/login-mobile.png",
+      "sha256": "b971621b34977e9bd48ceca789011606d4e63fc4b1b5fae29daedbf8f041a333"
+    },
+    {
+      "path": "reports/F1.2/screenshots/mfa-challenge.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/mfa-challenge.png",
+      "sha256": "2bca58ecd09eb1c8a3eda629e4dc3917b7084116d7d1efca98f51a7485096258"
+    },
+    {
+      "path": "reports/F1.2/screenshots/mfa-setup.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/mfa-setup.png",
+      "sha256": "5c9582cb1ecd2e81d5df80e3f164ee7a4b88a30aa004a77b2e0d770ece8edb87"
+    },
+    {
+      "path": "reports/F1.2/screenshots/password-validation.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/password-validation.png",
+      "sha256": "25eba258a010de37da0c54f6238e5de223742b34341bb1d412e0125541254828"
+    },
+    {
+      "path": "reports/F1.2/screenshots/private-home.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/private-home.png",
+      "sha256": "96dc991c4876a557dcba94248b823bf15d210d787fc2e557d368a9c4b0ce770d"
+    },
+    {
+      "path": "reports/F1.2/screenshots/profile-mobile.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/profile-mobile.png",
+      "sha256": "444036f14469dc7a698a150b50657fdc5662e64a4194d595db851f450fd4f64b"
+    },
+    {
+      "path": "reports/F1.2/screenshots/profile-zoom-200.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/profile-zoom-200.png",
+      "sha256": "5322c0c18ed7081c397c57ea7559ef4e3ea5869c9003a5a93854548035050181"
+    },
+    {
+      "path": "reports/F1.2/screenshots/real-estate-admin.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/real-estate-admin.png",
+      "sha256": "3330662e492037406839af5e785030386cc76a4627badc91b7c509c748c3e268"
+    },
+    {
+      "path": "reports/F1.2/screenshots/roles.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/roles.png",
+      "sha256": "4133031aeaccef62ef7f2650f2a928c0dbd05993576f59b97ec234abc1687a49"
+    },
+    {
+      "path": "reports/F1.2/screenshots/service-areas.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/service-areas.png",
+      "sha256": "27a7bf7232688da1041a5d2f33dda1e3d66d4392ae56a05036a02a3110d356bb"
+    },
+    {
+      "path": "reports/F1.2/screenshots/users-list.png",
+      "source": "reports/F1.2/runs/20261206T070242675Z-b14ca89d/screenshots/users-list.png",
+      "sha256": "049cd0301eecb3c4fecc88aab6856df5c46df06579de8d60f3f44eb16447317e"
+    }
+  ]
+}

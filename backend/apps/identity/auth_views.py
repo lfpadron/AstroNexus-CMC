@@ -245,8 +245,13 @@ def mfa_setup(request: HttpRequest) -> HttpResponse:
 
 @require_http_methods(["GET"])
 def mfa_qr(request: HttpRequest) -> HttpResponse:
-    user = enrollment_user(request)
-    secret = mfa.enrollment_secret(request.session.get("mfa_enrollment", ""), user)
+    try:
+        user = enrollment_user(request)
+        secret = mfa.enrollment_secret(request.session.get("mfa_enrollment", ""), user)
+    except ValidationError:
+        return HttpResponse(
+            "Reinicie la configuración de MFA.", status=400, content_type="text/plain"
+        )
     uri = pyotp.TOTP(secret).provisioning_uri(name=user.email, issuer_name="AstroNexus CMC")
     stream = io.BytesIO()
     qrcode.make(uri).save(stream)

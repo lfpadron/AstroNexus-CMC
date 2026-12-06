@@ -1,0 +1,6 @@
+astronexus-cmc_public_1
+astronexus-cmc_db_1
+astronexus-cmc_backend_1
+[4m>>>> Executing external compose provider "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\podman-compose.exe". Please see podman-compose(1) for how to disable this message. <<<<
+
+[0m

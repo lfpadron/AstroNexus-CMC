@@ -1,0 +1,181 @@
+[
+  {
+    "id": "uv-locked",
+    "command": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/uv-locked.txt"
+  },
+  {
+    "id": "ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "tests"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/ruff.txt"
+  },
+  {
+    "id": "format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "tests"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/format.txt"
+  },
+  {
+    "id": "mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/mypy.txt"
+  },
+  {
+    "id": "django-check",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/django-check.txt"
+  },
+  {
+    "id": "migration-drift",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run",
+      "--settings=config.settings.migration"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/migration-drift.txt"
+  },
+  {
+    "id": "migration-state",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "migrate",
+      "--check",
+      "--settings=config.settings.migration"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/migration-state.txt"
+  },
+  {
+    "id": "django-deploy-local",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check",
+      "--deploy"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/django-deploy-local.txt"
+  },
+  {
+    "id": "node-tests",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=tap",
+      "tests/config.test.mjs",
+      "tests/portal-config.test.mjs"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/node-tests.txt"
+  },
+  {
+    "id": "astro-build",
+    "command": [
+      "npm.cmd",
+      "run",
+      "build"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/astro-build.txt"
+  },
+  {
+    "id": "static-artifacts",
+    "command": [
+      "npm.cmd",
+      "run",
+      "check:dist"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/static-artifacts.txt"
+  },
+  {
+    "id": "compose-build",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "scripts/compose.py",
+      "build"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/compose-build.txt"
+  },
+  {
+    "id": "compose-up",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "scripts/compose.py",
+      "up",
+      "-d",
+      "--no-build"
+    ],
+    "status": "PASS",
+    "returncode": 0,
+    "evidence": "reports/F1.2/runs/20261206T070458Z-a5f731fc/compose-up.txt"
+  }
+]

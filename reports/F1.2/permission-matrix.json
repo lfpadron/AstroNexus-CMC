@@ -1,0 +1,507 @@
+{
+  "kind": "Matriz configurada y escenarios de autorización ejecutados; no prueba exhaustiva de cada combinación",
+  "source": "backend/apps/identity/policy.py",
+  "roles": [
+    {
+      "code": "DOCTOR",
+      "label": "Médico",
+      "granted_permissions": [
+        "contact.manage_self",
+        "profile.update_self",
+        "profile.view_self"
+      ],
+      "denied_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "company.view",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "real_estate.view",
+        "service_area.manage",
+        "service_area.view",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ]
+    },
+    {
+      "code": "OWNER",
+      "label": "Propietario",
+      "granted_permissions": [
+        "contact.manage_self",
+        "profile.update_self",
+        "profile.view_self"
+      ],
+      "denied_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "company.view",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "real_estate.view",
+        "service_area.manage",
+        "service_area.view",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ]
+    },
+    {
+      "code": "SERVICE_STAFF",
+      "label": "Personal de servicio",
+      "granted_permissions": [
+        "company.view",
+        "contact.manage_self",
+        "profile.update_self",
+        "profile.view_self",
+        "service_area.view"
+      ],
+      "denied_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "real_estate.view",
+        "service_area.manage",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ]
+    },
+    {
+      "code": "AREA_MANAGER",
+      "label": "Responsable de área",
+      "granted_permissions": [
+        "company.view",
+        "contact.manage_self",
+        "profile.update_self",
+        "profile.view_self",
+        "service_area.manage",
+        "service_area.view"
+      ],
+      "denied_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "real_estate.view",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ]
+    },
+    {
+      "code": "PUBLISHER",
+      "label": "Publicador",
+      "granted_permissions": [
+        "contact.manage_self",
+        "profile.update_self",
+        "profile.view_self"
+      ],
+      "denied_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "company.view",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "real_estate.view",
+        "service_area.manage",
+        "service_area.view",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ]
+    },
+    {
+      "code": "COMMITTEE_MEMBER",
+      "label": "Integrante del comité",
+      "granted_permissions": [
+        "contact.manage_self",
+        "profile.update_self",
+        "profile.view_self",
+        "real_estate.view"
+      ],
+      "denied_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "company.view",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "service_area.manage",
+        "service_area.view",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ]
+    },
+    {
+      "code": "SYSTEM_ADMIN",
+      "label": "Administrador de sistemas",
+      "granted_permissions": [
+        "audit.export_administrative_events",
+        "audit.view_administrative_events",
+        "company.manage",
+        "company.view",
+        "contact.manage_self",
+        "identity.assign_role",
+        "identity.deactivate_user",
+        "identity.invite_users",
+        "identity.reactivate_user",
+        "identity.resend_invitation",
+        "identity.revoke_invitation",
+        "identity.revoke_role",
+        "identity.revoke_sessions",
+        "identity.suspend_user",
+        "identity.update_user",
+        "identity.view_users",
+        "profile.update_self",
+        "profile.view_self",
+        "real_estate.change_status",
+        "real_estate.create",
+        "real_estate.export",
+        "real_estate.import",
+        "real_estate.move_office",
+        "real_estate.rename_office",
+        "real_estate.update",
+        "real_estate.view",
+        "service_area.manage",
+        "service_area.view",
+        "specialty.manage",
+        "specialty.view",
+        "system_admin.manage_appointments",
+        "system_admin.manage_duty_periods"
+      ],
+      "denied_permissions": []
+    }
+  ],
+  "unlisted_permissions": "DENY",
+  "anonymous_business_access": "DENY",
+  "common_conditions": [
+    "Cuenta activa y correo verificado",
+    "Sesión vigente y versión de credenciales actual",
+    "Institución y membresía activas",
+    "Asignación de rol vigente y ámbito compatible"
+  ],
+  "administrative_conditions": [
+    "Nombramiento vigente",
+    "Periodo administrativo habilitado",
+    "MFA válido",
+    "Reautenticación reciente para operaciones sensibles"
+  ],
+  "sensitive_permissions": [
+    "audit.export_administrative_events",
+    "audit.view_administrative_events",
+    "company.manage",
+    "identity.assign_role",
+    "identity.deactivate_user",
+    "identity.invite_users",
+    "identity.reactivate_user",
+    "identity.resend_invitation",
+    "identity.revoke_invitation",
+    "identity.revoke_role",
+    "identity.revoke_sessions",
+    "identity.suspend_user",
+    "identity.update_user",
+    "real_estate.change_status",
+    "real_estate.create",
+    "real_estate.export",
+    "real_estate.import",
+    "real_estate.move_office",
+    "real_estate.rename_office",
+    "real_estate.update",
+    "service_area.manage",
+    "specialty.manage",
+    "system_admin.manage_appointments",
+    "system_admin.manage_duty_periods"
+  ],
+  "api": {
+    "authentication": "Sesión definitiva",
+    "GET": "real_estate.view con filtro de ámbito",
+    "mutations": "DENY",
+    "default": "DENY",
+    "cross_institution": "404 o 403 según frontera"
+  },
+  "executed_scenarios": [
+    {
+      "id": "MEM-001",
+      "description": "Membresía vigente y revocación inmediata",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_RBAC_self_assignment_revocation_and_membership_are_immediate"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "RBAC-001",
+      "description": "Rechazo de autoasignación y permiso revocado",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_RBAC_self_assignment_revocation_and_membership_are_immediate"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "RBAC-002",
+      "description": "Ámbito institucional obligatorio incluso mediante SQL",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_foundation::test_RBAC_reject_cross_institution_scope_sql",
+        "tests.test_identity_real_estate::test_API_final_scope_ordinary_denial_and_invalid_filters"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SES-001",
+      "description": "Rotación, inactividad, duración absoluta y reautenticación",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_SES_rotation_idle_absolute_reauth_and_revocation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SES-002",
+      "description": "Versión de credenciales evita revocaciones obsoletas concurrentes",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_authentication::test_SES_pending_version_denies_concurrent_revocation",
+        "tests.test_zz_identity_concurrency::test_RACE_revocation_precedes_business_write"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "SES-003",
+      "description": "Polling no prolonga sesión y logout invalida acceso",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_portal::test_WEB_mfa_challenge_replay_and_no_polling_activity",
+        "F12-WEB-004 ordinary scopes, zoom, reduced motion and server logout"
+      ],
+      "commands": [
+        "npx.cmd playwright test --config playwright.identity.config.ts",
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml",
+        "reports/F1.2/runs/20261206T070242675Z-b14ca89d/playwright-identity.json"
+      ]
+    },
+    {
+      "id": "DUTY-001",
+      "description": "Máximo tres habilitados y detección de conflictos futuros",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_foundation::test_ADM_four_appointments_three_duties_and_future_boundaries",
+        "tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[duties]"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "DUTY-002",
+      "description": "Vacaciones con suplencia y retorno sin perder otros roles",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_ADM_vacation_substitute_and_return_without_losing_other_roles",
+        "tests.test_identity_portal_mutations::test_WEB_administrative_calendar_edit_cancel_alert_and_vacation"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "DUTY-003",
+      "description": "Última cobertura, sin autoextensión ni cambios retroactivos",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_directory::test_ADM_no_own_extension_retroactive_change_or_last_admin_loss"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "REWEB-001",
+      "description": "Primitivas exigen capacidad autorizada y actor auditado",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_real_estate::test_REWEB_primitives_require_authorized_capability_and_audit_actor"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    },
+    {
+      "id": "API-001",
+      "description": "Permisos definitivos, aislamiento institucional y denegación ordinaria",
+      "status": "PASS",
+      "critical": true,
+      "tests": [
+        "tests.test_identity_real_estate::test_API_final_scope_ordinary_denial_and_invalid_filters"
+      ],
+      "commands": [
+        "uv run pytest"
+      ],
+      "evidence": [
+        "reports/F1.2/runs/20261206T065828Z-524125cd/pytest.xml"
+      ]
+    }
+  ],
+  "limits": "Administrar cuentas no concede permisos de módulos futuros ni titularidad o acceso físico."
+}

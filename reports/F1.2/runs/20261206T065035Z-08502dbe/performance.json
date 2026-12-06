@@ -1,0 +1,100 @@
+{
+  "status": "PASS",
+  "kind": "local_lab_not_capacity_certification",
+  "metrics": {
+    "argon2id_hash": {
+      "samples": 3,
+      "median_ms": 90.052,
+      "max_ms": 135.082
+    },
+    "argon2id_verify": {
+      "samples": 3,
+      "median_ms": 84.434,
+      "max_ms": 88.527
+    },
+    "login_doctor": {
+      "samples": 1,
+      "median_ms": 98.843,
+      "max_ms": 98.843
+    },
+    "login_committee": {
+      "samples": 1,
+      "median_ms": 99.812,
+      "max_ms": 99.812
+    },
+    "login_publisher": {
+      "samples": 1,
+      "median_ms": 89.621,
+      "max_ms": 89.621
+    },
+    "mfa_admin2": {
+      "samples": 1,
+      "median_ms": 62.431,
+      "max_ms": 62.431
+    },
+    "mfa_admin3": {
+      "samples": 1,
+      "median_ms": 51.052,
+      "max_ms": 51.052
+    },
+    "authorization": {
+      "samples": 20,
+      "median_ms": 14.842,
+      "max_ms": 66.936
+    },
+    "users_list": {
+      "samples": 3,
+      "median_ms": 16.689,
+      "max_ms": 16.927
+    },
+    "catalog_list": {
+      "samples": 3,
+      "median_ms": 17.473,
+      "max_ms": 18.112
+    },
+    "administrative_calendar": {
+      "samples": 3,
+      "median_ms": 40.502,
+      "max_ms": 43.897
+    },
+    "excel_dry_run_250": {
+      "samples": 3,
+      "median_ms": 237.213,
+      "max_ms": 238.811
+    },
+    "excel_apply_250": {
+      "samples": 1,
+      "median_ms": 9886.02,
+      "max_ms": 9886.02
+    },
+    "excel_export": {
+      "samples": 3,
+      "median_ms": 224.49,
+      "max_ms": 252.978
+    },
+    "argon2id_two_concurrent": {
+      "workers": 2,
+      "elapsed_ms": 142.815
+    }
+  },
+  "memory": {
+    "process_baseline_rss_bytes": 98168832,
+    "peak_rss_bytes": 308297728,
+    "available_host_bytes": 1675943936,
+    "sample_interval_ms": 10
+  },
+  "argon2": {
+    "time_cost": 2,
+    "memory_cost_kib": 102400,
+    "parallelism": 8
+  },
+  "dataset": {
+    "users": 15,
+    "excel_rows": 250
+  },
+  "limits": [
+    "Muestras peque\u00f1as; no se estima percentil 95.",
+    "Sin carga productiva ni garant\u00eda de capacidad.",
+    "Concurrencia m\u00e1xima de dos en este equipo."
+  ]
+}
