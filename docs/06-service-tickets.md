@@ -17,3 +17,8 @@ Usuarios activos crean tickets; médicos/propietarios consultan propios; servici
 Rebote inicia nuevo ciclo y nuevo plazo al resolver otra vez, sin borrar evidencia. Mientras OPEN solicitante agrega evidencia; durante atención agrega respuesta solicitada, preservando original. Personal autorizado agrega bitácoras y evidencia de solución. CLOSED no se reabre: crear ticket relacionado.
 
 Preparar transferencias, reclasificación, áreas comunes, prioridades, escalamiento, responsables, notificaciones, folio legible institucional, eventos solo de adición y creación en representación autorizada. Sin SLA contractual complejo inicial. Adjuntos privados, límites, cuarentena y advertencia de no incluir información clínica. Todos estos flujos permanecen sin implementación.
+
+
+## Evolución autorizada F2
+
+El mandato F2 ratifica la frontera estricta: aceptación/rebote solo antes del deadline; al alcanzarlo corresponde cierre automático, aunque el comando esté retrasado. Un rebote crea ciclo nuevo, mantiene folio y resolución anterior. La propuesta inicial de este documento queda precisada por DEC-033–047 y ADR-016–022.

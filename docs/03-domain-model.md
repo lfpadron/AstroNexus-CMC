@@ -38,3 +38,8 @@ Actor y entidad en auditoría son referencias UUID históricas, sin borrado en c
 ## Autorización F1.1
 
 Se autoriza implementar únicamente la jerarquía inmobiliaria. Office referencia torre y piso con consistencia PostgreSQL, identificador único por torre incluso inactivo y UUID permanente. Disponibilidad efectiva derivada de estados propios/ascendientes sin sobrescribir descendientes. Propiedad, representación, ocupación y membresía siguen futuras. Nuevos eventos inmobiliarios requieren institución existente, conservando intactas referencias opcionales/sintéticas históricas.
+
+
+## Evolución autorizada F2
+
+F2 separa ServiceTicket permanente, TicketCycle, TicketTransition, TicketAssignment, TicketEntry y TicketAttachment. El folio de tickets es inmutable, a diferencia de identificadores visibles del catálogo. Los modelos F1.2/F1.3 implementados sustituyen las referencias futuras anteriores sin reescribirlas.

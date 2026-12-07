@@ -74,3 +74,26 @@ El mandato F1.3 ratifica las siguientes decisiones y autoriza su implementación
 | DEC-032 | Las preferencias de visibilidad deniegan por defecto. No se publican contactos personales automáticamente ni se crea un directorio público en esta fase. |
 
 El control de acceso físico, QR, servicios externos, F2 y producción quedan fuera de alcance. Los límites administrativos de DEC-021 no se aplican al comité. Las interpretaciones técnicas adicionales se documentarán como ADR, sin atribuir nuevas decisiones institucionales al responsable.
+
+
+## Ratificación DEC-033–047 — mandato F2
+
+Aceptadas expresamente por el responsable. Las restricciones de fases anteriores conservan su contexto histórico; F2A–F2F está autorizada y F3 permanece fuera de alcance.
+
+| ID | Decisión aprobada |
+|---|---|
+| DEC-033 | Catálogo configurable de áreas con responsables, personal, estados y vigencias. |
+| DEC-034 | Ubicación: consultorio, piso, área común, torre o general. |
+| DEC-035 | Prioridades baja, normal, alta y crítica; reclasificación autorizada y auditada. |
+| DEC-036 | Fotografías y PDF privados con límites y validación; sin archivos reales sin escáner efectivo. |
+| DEC-037 | Bitácora visible para participantes y notas internas restringidas, de solo adición. |
+| DEC-038 | Respuestas a solicitudes explícitas sin editar la solicitud original. |
+| DEC-039 | Cierre automático a cinco días naturales de la última resolución; idempotente. |
+| DEC-040 | Solicitante cancela antes de atención; después solo administración con permiso específico y motivo. |
+| DEC-041 | Vincular duplicados/relacionados sin borrar ni ampliar visibilidad. |
+| DEC-042 | Autor conserva consulta histórica con cuenta/membresía vigentes; nuevo titular no hereda tickets. |
+| DEC-043 | Representación con actor real, sujeto representado y facultades explícitas. |
+| DEC-044 | Excel autorizado y auditado; ampliación aprobada: una fila por ciclo, Rn ilimitados y timestamps de todas las transiciones. |
+| DEC-045 | Indicadores globales por administración/comité con permisos explícitos; historial inmutable. |
+| DEC-046 | El portal no sustituye canales de emergencia. |
+| DEC-047 | Selector inmobiliario reutilizable, accesible, con búsqueda, filtros y selección múltiple. |

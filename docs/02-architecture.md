@@ -35,3 +35,8 @@ Astro genera cuatro páginas estáticas y `robots.txt` desde una sola configurac
 ## Implementación F1.1
 
 `apps.real_estate` concentra modelos, consultas, servicios transaccionales, Excel y adaptadores CLI/API. AstroTrace se extiende por migraciones nuevas. El proveedor de demostración no depende del ORM. La API usa DenyAll explícito. No se añadieron Celery, Redis, S3, HTMX, IA ni Flutter.
+
+
+## Evolución autorizada F2
+
+F2 incorpora apps.tickets, servicios transaccionales y comando Django idempotente; sin brokers ni infraestructura nueva. Diseño detallado en docs/45-ticket-architecture.md.

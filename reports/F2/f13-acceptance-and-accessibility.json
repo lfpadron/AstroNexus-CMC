@@ -1,0 +1,142 @@
+{
+  "phase": "F1.3",
+  "acceptance": "Aceptada con reservas por responsable en mandato F2",
+  "visual_review_reported": "PASS",
+  "checks": [
+    {
+      "id": "F13-A11Y-MAN-001",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-002",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-003",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-004",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-005",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-006",
+      "status": "NOT RUN",
+      "reported_by": null,
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-007",
+      "status": "NOT RUN",
+      "reported_by": null,
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-008",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-009",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-010",
+      "status": "NOT RUN",
+      "reported_by": null,
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-011",
+      "status": "PASS",
+      "reported_by": "responsable",
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    },
+    {
+      "id": "F13-A11Y-MAN-012",
+      "status": "NOT RUN",
+      "reported_by": null,
+      "executed_by_agent": false,
+      "evidence": "Mandato adjunto F2, sección 5",
+      "browser": null,
+      "device": null,
+      "performed_at": null,
+      "measurements": null
+    }
+  ],
+  "contrast_caveat": "PASS reportado; no sustituye mediciones cuantitativas de todos los estados",
+  "historical_evidence_modified": false,
+  "transferred_to_f2": false
+}
