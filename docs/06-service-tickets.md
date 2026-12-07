@@ -1,5 +1,7 @@
 # Tickets de servicio — especificación F2
 
+Implementación y decisiones detalladas del candidato F2: [arquitectura](45-ticket-architecture.md), [estados](46-ticket-state-machine.md), [ciclos](47-ticket-cycles.md), [autorización](48-ticket-authorization.md), [evidencias](49-private-ticket-evidence.md), [cierre](50-automatic-ticket-close.md), [Excel](51-ticket-excel-export.md), [indicadores](52-ticket-indicators.md), [operación](53-local-ticket-operations.md), [seguridad](54-ticket-security-and-privacy.md) y [validaciones](55-ticket-validation-and-limitations.md). Las menciones iniciales a decisiones pendientes se resuelven mediante DEC-033–047 y esos documentos; no autorizan F3 ni producción.
+
 Usuarios activos crean tickets; médicos/propietarios consultan propios; servicio atiende solo áreas autorizadas. Administración/comité supervisan globalmente mediante concesión específica, nunca por nombre del rol.
 
 | Origen | Destino técnico / etiqueta | Actor y condición |

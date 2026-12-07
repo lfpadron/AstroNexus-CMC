@@ -1,0 +1,9 @@
+{% extends 'identity/base.html' %}
+{% block content %}
+<p class="notice">{{ emergency }}</p>
+<nav aria-label="Vistas de tickets"><ul class="action-links"><li><a href="{% url 'tickets:list' %}?view=mine">Mis tickets</a></li><li><a href="{% url 'tickets:list' %}?view=all">Todos los tickets autorizados</a></li>{% if can_create %}<li><a href="{% url 'tickets:create' %}">Nuevo ticket</a></li>{% endif %}<li><a href="{% url 'tickets:alerts' %}">Avisos</a></li>{% if can_queue %}<li><a href="?view=unassigned">Pendientes sin responsable</a></li>{% endif %}</ul></nav>
+{% include 'tickets/filters.html' %}
+<p role="status">{{ pagination.paginator.count }} tickets en esta consulta.</p>
+<section aria-label="Lista de tickets">{% for row in ticket_rows %}<article class="panel ticket-card"><h2><a href="{% url 'tickets:detail' row.ticket.id %}">{{ row.ticket.folio }}: {{ row.ticket.title }}</a></h2><dl><div><dt>Estado</dt><dd>{{ row.state }}</dd></div><div><dt>Área</dt><dd>{{ row.ticket.area.name }}</dd></div><div><dt>Prioridad</dt><dd>{{ row.priority }}</dd></div><div><dt>Ciclo actual</dt><dd>{% if row.ticket.current_cycle_number %}R{{ row.ticket.current_cycle_number }}{% else %}Original{% endif %}</dd></div><div><dt>Creación</dt><dd><time datetime="{{ row.ticket.opened_at|date:'c' }}">{{ row.ticket.opened_at|date:'d/m/Y H:i' }}</time></dd></div></dl></article>{% empty %}<p>No hay tickets disponibles con estos filtros.</p>{% endfor %}</section>
+<nav aria-label="Paginación de tickets">{% if pagination.has_previous %}<a href="?{{ query_string }}&amp;page={{ pagination.previous_page_number }}">Página anterior</a>{% endif %}<span>Página {{ pagination.number }} de {{ pagination.paginator.num_pages }}</span>{% if pagination.has_next %}<a href="?{{ query_string }}&amp;page={{ pagination.next_page_number }}">Página siguiente</a>{% endif %}</nav>
+{% endblock %}

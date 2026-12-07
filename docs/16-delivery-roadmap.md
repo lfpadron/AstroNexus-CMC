@@ -44,3 +44,7 @@ El nuevo mandato acepta F1.2 con reservas y autoriza F1.3A–E. `baseline-f1.2` 
 ## Autorización F2
 
 El mandato F2 acepta F1.3 con reservas y validación visual satisfactoria, autoriza F2A–F2F y ratifica DEC-033–047. baseline-f1.3 apunta al cierre documental 91f1d2d205a89c7b8d4dfd09aff9756aa2f689ef. La aceptación humana F1.3 se registra separadamente en reports/F2/f13-acceptance-and-accessibility.json, sin alterar informes históricos ni trasladarla a F2. No iniciar F3, crear baseline-f2, programar tareas persistentes o publicar.
+
+## Candidato local F2A–F2F
+
+Implementación y evidencias consolidadas en [results-F2.md](../results-F2.md), con resultado WARNING: 468 pruebas únicas aprobadas y reservas humanas/productivas explícitas. F2 queda disponible para revisión del responsable; no equivale a aceptación de baseline-f2 ni autoriza F3. Se conservan bases, volúmenes, respaldos, claves y archivos privados; los servicios del proyecto terminan detenidos.

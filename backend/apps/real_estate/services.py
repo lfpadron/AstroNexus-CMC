@@ -12,6 +12,7 @@ from django.core.exceptions import ValidationError
 from django.db import connection, transaction
 
 from apps.audit.models import AuditEvent
+from apps.identity.authorization import identity_transaction
 
 from .access import AuthenticatedContext, verify_context
 from .models import MODEL_TYPES, Building, Campus, Entity, Floor, Institution, Office
@@ -203,7 +204,9 @@ def set_status(
         verify_context(context, "real_estate.change_status", entity)
     if type(active) is not bool:
         raise ValidationError("El estado debe ser booleano.")
-    with locked(entity):
+    # Local catalog commands share the authorization lock with ticket creation.
+    # Recheck the location after either a deactivation or a creation commits.
+    with identity_transaction(institution_ids=[institution_for(entity).id]), locked(entity):
         if entity.is_active != active:
             entity.is_active = active
             entity.save(update_fields=["is_active", "updated_at"])

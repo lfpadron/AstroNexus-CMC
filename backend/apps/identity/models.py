@@ -169,7 +169,7 @@ class Company(InstitutionalCatalog):
 
 
 class ServiceArea(InstitutionalCatalog):
-    pass
+    sort_order = models.PositiveIntegerField(default=0)
 
 
 class Specialty(InstitutionalCatalog):

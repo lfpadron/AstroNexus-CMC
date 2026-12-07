@@ -5,7 +5,7 @@ import { resolve } from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { evidenceDirectory } from './evidence';
 
-const reference = JSON.parse(readFileSync(resolve('../../.cache/f13-active-demo.json'), 'utf8'));
+const reference = JSON.parse(readFileSync(resolve('../..', process.env.ASTRONEXUS_DEMO_REFERENCE ?? '.cache/f13-active-demo.json'), 'utf8'));
 const fixture = JSON.parse(readFileSync(resolve(reference.directory, 'browser-registry-fixture.json'), 'utf8'));
 const python = resolve('../../.venv/Scripts/python.exe');
 

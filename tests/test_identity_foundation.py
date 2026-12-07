@@ -196,7 +196,8 @@ def test_ADM_four_appointments_three_duties_and_future_boundaries() -> None:
 def test_RBAC_reject_cross_institution_scope_sql() -> None:
     first, second = institution(), institution()
     membership = member(first)
-    role = Role.objects.create(code="OWNER", label="Propietario")
+    # F2 now seeds explicit ticket capabilities during migration; keep the cross-scope assertion.
+    role, _ = Role.objects.get_or_create(code="OWNER", defaults={"label": "Propietario"})
     campus = create_entity(
         "campus", parent=second, context=LocalContext(), code="C", name="Campus sintético"
     )

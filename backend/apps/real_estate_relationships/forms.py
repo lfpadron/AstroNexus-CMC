@@ -11,6 +11,8 @@ from apps.identity.forms import ConfirmForm
 from apps.identity.models import InstitutionMembership, PersonProfile, Specialty
 from apps.identity.views import can, person
 from apps.real_estate.queries import office_query
+from apps.real_estate.widgets import office_field
+from apps.tickets.policy import TICKET_POWERS
 
 from .models import DirectoryVisibilityPreference, LegalEntity, PersonRecord
 
@@ -18,6 +20,7 @@ POWER_CHOICES = [
     ("VIEW_REPRESENTED_OFFICES", "Consultar los consultorios representados"),
     ("VIEW_OWNERSHIP_RELATIONSHIPS", "Consultar relaciones de titularidad representadas"),
 ]
+POWER_CHOICES.extend(TICKET_POWERS.items())
 OCCUPANCY_CHOICES = [
     ("OWNER_OCCUPANT", "Propietario ocupante"),
     ("TENANT", "Arrendatario"),
@@ -254,9 +257,13 @@ def add_representation_fields(context: AccessContext, form: ConfirmForm) -> None
     form.fields["powers"] = forms.MultipleChoiceField(
         label="Facultades expresas", choices=POWER_CHOICES, widget=forms.CheckboxSelectMultiple
     )
-    form.fields["office_ids"] = identifiers(
+    scope = require_permission(context, "representation.manage", collection=True, recent=False)
+    offices = office_query().filter(building__campus__institution_id=context.institution_id)
+    if not scope.unrestricted:
+        offices = offices.filter(building_id__in=scope.buildings)
+    form.fields["office_ids"] = office_field(
+        offices,
         "Consultorios seleccionados",
-        office_choices(context, "representation.manage"),
         required=False,
         multiple=True,
     )

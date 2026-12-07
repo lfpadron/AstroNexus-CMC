@@ -1,5 +1,12 @@
 """Explicit grants. A role name alone never authorizes a request."""
 
+from apps.tickets.policy import (
+    OWN_PERMISSIONS,
+    READ_PERMISSIONS,
+    ROLE_TICKET_GRANTS,
+    TICKET_PERMISSIONS,
+)
+
 SELF_PERMISSIONS = {
     "profile.view_self",
     "profile.update_self",
@@ -104,3 +111,15 @@ SENSITIVE_PERMISSIONS = (
         "committee.view_appointments",
     }
 )
+
+# F2 adds explicit business capabilities after freezing the historical technical grants.
+# SYSTEM_ADMIN and PUBLISHER receive no ticket grants from their role alone.
+ROLE_GRANTS["SYSTEM_ADMIN"] = set(ROLE_GRANTS["SYSTEM_ADMIN"])
+for _role, _grants in ROLE_TICKET_GRANTS.items():
+    ROLE_GRANTS[_role] = set(ROLE_GRANTS.get(_role, SELF_PERMISSIONS)) | _grants
+ROLE_LABELS.update(
+    TICKET_COORDINATOR="Coordinación de tickets", TICKET_SUPERVISOR="Supervisión de tickets"
+)
+SELF_PERMISSIONS = SELF_PERMISSIONS | OWN_PERMISSIONS
+ALL_PERMISSIONS = ALL_PERMISSIONS | TICKET_PERMISSIONS
+SENSITIVE_PERMISSIONS = SENSITIVE_PERMISSIONS | (TICKET_PERMISSIONS - READ_PERMISSIONS)

@@ -99,6 +99,34 @@ REGISTRY_EVENTS = {
         "directory.preferences_changed",
     ]
 }
+TICKET_EVENTS = {
+    "ticket." + name
+    for name in [
+        "created",
+        "cycle_created",
+        "assigned",
+        "transferred",
+        "reclassified",
+        "entry_added",
+        "information_requested",
+        "information_responded",
+        "information_finished",
+        "attachment_staged",
+        "attachment_registered",
+        "attachment_restricted",
+        "resolved",
+        "rebounded",
+        "closed_manually",
+        "closed_automatically",
+        "cancelled",
+        "related",
+        "exported",
+        "area_updated",
+        "mandate_created",
+        "mandate_ended",
+        "policy_updated",
+    ]
+}
 ENTITY_TYPES = [
     "system",
     "user",
@@ -130,6 +158,15 @@ ENTITY_TYPES = [
     "committeeappointment",
     "registryimportreview",
     "directoryvisibilitypreference",
+    "serviceticket",
+    "ticketcycle",
+    "ticketentry",
+    "ticketinformationrequest",
+    "ticketrelation",
+    "ticketattachment",
+    "stagedattachment",
+    "ticketmandate",
+    "ticketpolicy",
 ]
 ALLOWED_EVENTS = (
     {
@@ -141,11 +178,37 @@ ALLOWED_EVENTS = (
     | IDENTITY_EVENTS
     | SECURITY_EVENTS
     | REGISTRY_EVENTS
+    | TICKET_EVENTS
 )
 ALLOWED_METADATA = {
     "outcome": {"success", "failure", "denied"},
     "reason_code": {"baseline", "policy", "validation"},
 }
+
+
+def valid_export_filters(value: Any) -> bool:
+    """Closed, bounded filter vocabulary; never persist arbitrary search text."""
+    if not isinstance(value, dict) or not value:
+        return False
+    patterns = {
+        **dict.fromkeys(
+            ["area", "floor", "office"],
+            r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}",
+        ),
+        "folio_hash": r"[0-9a-f]{64}",
+        "state": r"OPEN|IN_PROGRESS|RESOLVED|CLOSED|CANCELLED",
+        "priority": r"LOW|NORMAL|HIGH|CRITICAL",
+        "close_type": r"MANUAL_ACCEPTANCE|AUTO_TIMEOUT",
+        "date_mode": r"created|last_transition|closed|any_transition",
+        "date_from": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+        "date_to": r"[0-9]{4}-[0-9]{2}-[0-9]{2}",
+    }
+    return all(
+        type(item) is bool
+        if key == "has_rebounds"
+        else key in patterns and isinstance(item, str) and bool(re.fullmatch(patterns[key], item))
+        for key, item in value.items()
+    )
 
 
 def validate_metadata(value: Any) -> None:
@@ -178,6 +241,10 @@ def validate_metadata(value: Any) -> None:
                     for field in item
                 )
             )
+        elif key in {"cycles", "transitions"}:
+            valid = type(item) is int and 0 <= item <= 100000
+        elif key == "filters":
+            valid = valid_export_filters(item)
         if not valid:
             raise ValidationError("Audit metadata contains an unapproved key or value")
 

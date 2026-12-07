@@ -13,6 +13,7 @@ SECRET_KEY = secret_key()
 DEBUG = False
 ALLOWED_HOSTS = hosts()
 INSTALLED_APPS = [
+    "apps.tickets",
     "django.contrib.auth",
     "django.contrib.contenttypes",
     "django.contrib.sessions",
@@ -91,6 +92,10 @@ IDENTITY_PASSWORD_MAX = 20
 IDENTITY_REAUTH_SECONDS = 300
 IDENTITY_TOTP_WINDOW = 1
 IDENTITY_UPLOAD_TTL = 1800
+TICKETS_SYNTHETIC_UPLOADS = os.environ.get("TICKETS_SYNTHETIC_UPLOADS", "") == "1"
+TICKETS_SYNTHETIC_HASHES = tuple(
+    value for value in os.environ.get("TICKETS_SYNTHETIC_HASHES", "").split(",") if value
+)
 IDENTITY_RATE_LIMITS = {
     "login": (5, 900),
     "mfa": (5, 300),

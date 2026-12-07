@@ -15,18 +15,25 @@ class BoundedMemoryUploadHandler(FileUploadHandler):
         super().__init__(*args, **kwargs)
         self.total = 0
         self.files = 0
+        self.current_size = 0
+        self.ticket_upload = bool(
+            self.request and self.request.path.startswith(("/portal/tickets/", "/api/v1/tickets/"))
+        )
         self.buffer = io.BytesIO()
 
     def new_file(self, *args: Any, **kwargs: Any) -> None:
         super().new_file(*args, **kwargs)
         self.files += 1
-        if self.files > 1:
-            raise RequestDataTooBig("Solo se admite un archivo por revisión.")
+        if self.files > (5 if self.ticket_upload else 1):
+            raise RequestDataTooBig("Se excedió la cantidad de archivos permitida por operación.")
+        self.current_size = 0
         self.buffer = io.BytesIO()
 
     def receive_data_chunk(self, raw_data: bytes, start: int) -> None:
         self.total += len(raw_data)
-        if self.total > MAX_FILE:
+        self.current_size += len(raw_data)
+        maximum = 10 * 1024 * 1024 if self.ticket_upload else MAX_FILE
+        if self.current_size > maximum or self.total > maximum * (5 if self.ticket_upload else 1):
             raise RequestDataTooBig("El archivo excede el límite.")
         self.buffer.write(raw_data)
 

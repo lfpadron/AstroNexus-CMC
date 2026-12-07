@@ -18,6 +18,6 @@ def evidence_path(name: str, *, output: bool = False) -> Path:
     relative = Path(name)
     if relative.is_absolute() or ".." in relative.parts or relative.drive:
         raise ValueError("Evidence path must remain inside the current run")
-    path = ROOT / ("outputs" if output else "reports") / "F1.3" / "runs" / RUN_ID / relative
+    path = ROOT / ("outputs" if output else "reports") / "F2" / "runs" / RUN_ID / relative
     path.parent.mkdir(parents=True, exist_ok=True)
     return path

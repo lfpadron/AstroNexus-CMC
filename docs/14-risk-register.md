@@ -109,3 +109,31 @@ Todos los riesgos siguientes permanecen abiertos con mitigación; documentarlos 
 | R45 | Acumulación de dumps, bases y claves | Inventario y candidatos documentales sin limpieza; política de retención y custodia independiente pendientes | Infraestructura/comité |
 | R46 | Formularios de relaciones inaccesibles o dependientes de JS | Componentes semánticos, axe, teclado y reflujo; revisión humana específica pendiente, OBS-026 conservada | Accesibilidad |
 | R47 | Demora de lote grande y consultas repetidas | Medición de tiempos, SQL y RSS; bloqueo institucional y validaciones completas conservados; sin certificación de capacidad | Backend/infraestructura |
+
+## F2 — tickets, evidencias y análisis
+
+Probabilidad e impacto son estimaciones técnicas, no frecuencias medidas. Todos permanecen abiertos con mitigación. Evidencias bajo `reports/F2/`; documentar controles no cierra reservas productivas.
+
+| ID | Riesgo | Probabilidad / impacto | Mitigación y evidencia | Responsable propuesto | Residual / estado |
+|---|---|---|---|---|---|
+| R48 | Confundir ticket, ciclo y rebote | Media / alta | Folio permanente, filas Rn y coherencia SQL; ticket-cycle-validation.json | Backend / institución | Comprensión humana pendiente; abierto |
+| R49 | Vencimiento interpretado como satisfacción | Alta / alta | Tipo de cierre separado y avisos; automatic-close-validation.json | Institución | F2-A11Y-MAN-009 pendiente; abierto |
+| R50 | Operación después de revocación | Media / alta | Autorización fresca y carreras en ambos órdenes; concurrency-results.json | Seguridad | Operador privilegiado y latencia; abierto |
+| R51 | Representación excesiva o herencia de tickets por propiedad | Media / alta | Facultades expresas, ámbito y vigencia; permission-matrix.json | Administración | Comprobación humana del mandato; abierto |
+| R52 | Archivo malicioso | Alta / alta | Parser acotado y solo bytes sintéticos autorizados; attachment-security.json | Seguridad | Sin antimalware efectivo; archivos reales bloqueados; abierto |
+| R53 | Inconsistencia entre archivos y base | Media / alta | Temporales de un uso, hashes y pruebas antes/después de commit; attachment-security.json | Backend | Huérfanos retenidos, limpieza pendiente; abierto |
+| R54 | Fuga de notas o evidencias internas | Media / alta | Permisos separados y revalidación; permission-matrix.json | Privacidad | Custodia de copias descargadas; abierto |
+| R55 | Excel ambiguo, fórmulas inyectadas o truncado | Media / alta | Tipos literales, tres hojas y rechazo de límites; export-validation.json | Supervisión | Interpretación y custodia del receptor; abierto |
+| R56 | Consumo excesivo de memoria o bloqueo | Media / alta | Límites, paginación, medición SQL/RSS; performance.json | Infraestructura | Historial en memoria, capacidad no certificada; abierto |
+| R57 | Cierre automático no ejecutado | Media / media | Lotes confirmados e idempotentes; automatic-close-validation.json | Operación | No se instala scheduler; abierto |
+| R58 | Formularios o selector inaccesibles | Media / alta | Semántica, axe, teclado y reflujo; screenshots-manifest.json | Accesibilidad | Quince verificaciones humanas NOT RUN; abierto |
+| R59 | Pérdida conjunta de respaldo y claves | Media / alta | Restauración DB/archivos/clave; restore-validation.json | Custodia | Mismo equipo, custodia externa pendiente; abierto |
+| R60 | Retención indefinida de artefactos | Alta / media | Inventario sin eliminaciones; retention-inventory.json | Comité / infraestructura | Política aprobada pendiente; abierto |
+| R61 | Prioridad crítica confundida con emergencia | Media / alta | Aviso explícito sin promesa SLA | Institución | F2-A11Y-MAN-015 pendiente; abierto |
+| R62 | Auditoría incompatible con controles anteriores | Baja / alta | Migraciones, 512 bytes, vocabulario cerrado y SQL directo | Seguridad | Privilegios del operador del motor; abierto |
+| R63 | Inclusión accidental de datos clínicos | Media / alta | Avisos de alcance, datos exclusivamente sintéticos, notas restringidas y descarga privada; attachment-security.json | Privacidad institucional | El texto libre requiere disciplina y revisión humana; abierto |
+| R64 | Cierre prematuro, doble cierre o doble rebote | Media / alta | Frontera temporal estricta, versión y bloqueo; automatic-close-validation.json y concurrency-results.json | Backend / operación | Intercalaciones no exhaustivas y reloj del servidor; abierto |
+| R65 | Folios repetidos o pérdida de historia | Baja / alta | Secuencia transaccional, UUID y guardas inmutables; ticket-cycle-validation.json | Backend | Recuperación ante fallos del motor fuera de este equipo pendiente; abierto |
+| R66 | Área receptora sin responsable tras transferencia | Alta / media | Transferencia deja explícitamente pendiente de toma; bandeja e indicador sin responsable; performance.json | Coordinación | Seguimiento operativo humano necesario; abierto |
+| R67 | Indicadores usados como satisfacción, SLA o evaluación laboral | Media / alta | Tickets únicos separados de ciclos y cierres por tipo; export-validation.json y docs/52-ticket-indicators.md | Comité / supervisión | Interpretación institucional pendiente; abierto |
+| R68 | Crecimiento de archivos privados y huérfanos | Alta / media | Límites acumulados y reconciliación de solo lectura; attachment-security.json y retention-inventory.json | Infraestructura / custodia | Sin limpieza automática ni política aprobada; abierto |

@@ -1,0 +1,3 @@
+<details class="panel" {% if filter_form.errors %}open{% endif %}><summary>Filtrar tickets</summary>
+{% if filter_form.errors %}<div class="error-summary" role="alert" tabindex="-1"><h2>Revise los filtros</h2>{{ filter_form.non_field_errors }}<ul>{% for field in filter_form %}{% for error in field.errors %}<li><a href="#{{ field.id_for_label }}">{{ field.label }}: {{ error }}</a></li>{% endfor %}{% endfor %}</ul></div>{% endif %}
+<form method="get" class="ticket-filters">{% if mode %}<input type="hidden" name="view" value="{{ mode }}">{% endif %}{{ filter_form.as_div }}<button type="submit">Aplicar filtros</button><a href="{{ request.path }}">Limpiar filtros</a></form></details>

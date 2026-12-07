@@ -57,6 +57,27 @@ def grant() -> None:
             connection.execute(
                 sql.SQL("GRANT SELECT, INSERT, UPDATE ON {} TO {}").format(registry_table, role)
             )
+        ticket_tables = connection.execute(
+            "SELECT tablename FROM pg_tables WHERE schemaname='public' "
+            "AND tablename LIKE 'tickets\\_%' ESCAPE '\\'"
+        ).fetchall()
+        for (name,) in ticket_tables:
+            ticket_table = sql.Identifier(name)
+            connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(ticket_table, role))
+            privilege = (
+                "SELECT, INSERT"
+                if name
+                in {
+                    "tickets_ticketentry",
+                    "tickets_tickettransition",
+                    "tickets_ticketnotification",
+                    "tickets_ticketrelation",
+                }
+                else "SELECT, INSERT, UPDATE"
+            )
+            connection.execute(
+                sql.SQL("GRANT {} ON {} TO {}").format(sql.SQL(privilege), ticket_table, role)
+            )
         for kind in ("institution", "campus", "building", "floor", "office"):
             catalog_table = sql.Identifier(f"real_estate_{kind}")
             connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(catalog_table, role))

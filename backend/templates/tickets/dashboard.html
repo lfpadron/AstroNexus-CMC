@@ -1,0 +1,9 @@
+{% extends 'identity/base.html' %}
+{% block content %}
+{% include 'tickets/filters.html' %}
+<div class="cards">{% for card in cards %}<section class="panel"><h2>{{ card.title }}</h2><p>{{ card.value }}</p></section>{% endfor %}</div>
+<section class="panel"><h2>Estados actuales</h2><dl>{% for label,count in state_counts %}<dt>{{ label }}</dt><dd>{{ count }}</dd>{% endfor %}</dl></section>
+<section class="panel"><h2>Áreas actuales</h2><dl>{% for label,count in area_counts %}<dt>{{ label }}</dt><dd>{{ count }}</dd>{% empty %}<dt>Sin observaciones</dt><dd>0 tickets</dd>{% endfor %}</dl></section>
+<section class="panel"><h2>Prioridades actuales</h2><dl>{% for label,count in priority_counts %}<dt>{{ label }}</dt><dd>{{ count }}</dd>{% endfor %}</dl></section>
+<a href="{% url 'tickets:export' %}">Preparar exportación</a>
+{% endblock %}

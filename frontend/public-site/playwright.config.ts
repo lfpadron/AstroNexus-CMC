@@ -3,7 +3,7 @@ import { evidenceDirectory } from './tests/evidence';
 
 export default defineConfig({
   testDir: './tests',
-  testIgnore: ['**/*.test.mjs', '**/catalog.spec.ts', '**/identity.spec.ts', '**/registry.spec.ts'],
+  testIgnore: ['**/*.test.mjs', '**/catalog.spec.ts', '**/identity.spec.ts', '**/registry.spec.ts', '**/tickets.spec.ts'],
   outputDir: `${evidenceDirectory}/accessibility/test-results`,
   reporter: [['list'], ['json', { outputFile: `${evidenceDirectory}/accessibility/playwright-public.json` }]],
   use: { baseURL: 'http://127.0.0.1:4321', browserName: 'chromium', screenshot: 'only-on-failure' },
