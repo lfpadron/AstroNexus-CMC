@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "timestamp": "2026-12-06T23:46:15.338267+00:00",
+  "source": "astronexus_cmc",
+  "isolated_target": "restore_check_415042d07b6e47adba037c2ee3f3b0a6",
+  "backup": "restore_check_415042d07b6e47adba037c2ee3f3b0a6.dump",
+  "dump_sha256": "10a771382b828a336db1537d37526e1481a8ca876c6544e805e3f55ac936a019",
+  "tables": {
+    "audit_auditevent": {
+      "count": 51,
+      "sha256": "02afcb05d1e544cdeef4d8aa1719dac6c607591981c48675c8ca18bfa48c9028"
+    },
+    "auth_group": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_group_permissions": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "auth_permission": {
+      "count": 31,
+      "sha256": "3d37cd667cac68ad4b4ebeeef6bf2a1fd3c1f2cd7f64d5be4317e9da5025c440"
+    },
+    "core_user": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "django_content_type": {
+      "count": 36,
+      "sha256": "0a627fc9fa1812a54bd29886f4b721faab1992f7002f9f8a934ecf21a3f8c211"
+    },
+    "django_migrations": {
+      "count": 36,
+      "sha256": "44decbffd2ecf32fb2a8d09bf0c611c2d3c2cbd07fbb8bcb897a09ecd466ed86"
+    },
+    "django_session": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_accounttoken": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_administratorappointment": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_administratordutyperiod": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_attemptbucket": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_company": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_contactmethod": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_emergencyrecovery": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_importreview": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_institutionmembership": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_institutionpolicy": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_invitation": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_maildelivery": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_mfacredential": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_permission": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_personprofile": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_portalsession": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_professionalprofile": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_professionalspecialty": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_recoverycode": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_role": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_roleassignment": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_rolepermission": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_servicearea": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_specialty": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "identity_staffassignment": {
+      "count": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "real_estate_building": {
+      "count": 1,
+      "sha256": "3a1c09e80f2e498a05eb3670cfab5a9c3f2cb1d3f6c35dc359abc046d54a6b0e"
+    },
+    "real_estate_campus": {
+      "count": 1,
+      "sha256": "011a1b07ff2a89d77061c56720c300f14eb0f5ef3d4ea1d4c7ec981cde1221c0"
+    },
+    "real_estate_floor": {
+      "count": 12,
+      "sha256": "6174fca4c3f93e691eb937b075bf0ee302e69baff33968530c2e17d1fd794bb9"
+    },
+    "real_estate_institution": {
+      "count": 1,
+      "sha256": "d5731eb4cc3a7aa069d1c79e2fdc292eef871f211395efd09e60ad6ac1a11327"
+    },
+    "real_estate_office": {
+      "count": 17,
+      "sha256": "4ac71066cec7aaa2d0f16cb34e493c1b046da5a79e47618414966316241047d3"
+    }
+  },
+  "source_unchanged": true,
+  "restored_matches": true,
+  "schema_matches": true,
+  "schema_sha256": {
+    "constraints": "5861875ec0384bff1e5a46efd86e6c8d7fe3a906f2445b98be93ea1e7d9a79db",
+    "triggers": "0a3f91f8781fbc6651253abbb83f168244b365fa7d0378357f1b2b7e389ff729",
+    "functions": "8e598739d652fb5f83bf2fce04e2ede522b9258869fa37bfd5e4d274f955bdb7",
+    "runtime_grants": "e1fc5745b109b14ced8332a51893140f02f5505f18d1f0ad98305da195d29962"
+  },
+  "retained": true,
+  "report": "reports/F1.3/runs/backup-20261206T234615Z-8c353fc7/backup.json"
+}

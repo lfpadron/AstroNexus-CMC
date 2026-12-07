@@ -1,0 +1,105 @@
+STEP 1/13: FROM docker.io/library/python:3.14.3-slim-bookworm
+STEP 2/13: COPY --from=ghcr.io/astral-sh/uv:0.11.15 /uv /usr/local/bin/uv
+--> Using cache 3dbe188775369f2127b3f3be364835df3b4be2bf996bca4896f8c01f8bfe2c40
+--> 3dbe18877536
+STEP 3/13: WORKDIR /app
+--> Using cache e101425f050eaa4cbaa26b94b8d7eca424b859ac6e61cc3b07846683f65d8867
+--> e101425f050e
+STEP 4/13: ENV UV_LINK_MODE=copy PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+--> Using cache 0c74a2ef9cf13f0f142c86bbf058a87819cb7ffb65767eadce2a4c33ff1ed81b
+--> 0c74a2ef9cf1
+STEP 5/13: COPY pyproject.toml uv.lock ./
+--> Using cache 46f25af0e9b09ba8bc2e8e0c45302e8c13cdceab9dbc79109f9f46f98da31c1a
+--> 46f25af0e9b0
+STEP 6/13: RUN uv sync --locked --no-default-groups --no-install-project
+--> Using cache ea6a2312e994ddaeb37d358cfb2f930632f6adfab71a2ab2cb5a757ba7c37d78
+--> ea6a2312e994
+STEP 7/13: COPY backend ./backend
+--> d09aa92409d2
+STEP 8/13: COPY institution.json ./institution.json
+--> 18f6c4450675
+STEP 9/13: RUN useradd --uid 10001 --create-home app && mkdir /app/private && chown 10001:10001 /app/private && chmod 700 /app/private
+--> 75237695b6b8
+STEP 10/13: USER 10001:10001
+--> 07337dfca10e
+STEP 11/13: ENV PATH="/app/.venv/bin:$PATH"
+--> 131020e73c5b
+STEP 12/13: EXPOSE 8000
+--> e9bb9b6ecec7
+STEP 13/13: CMD ["python", "backend/manage.py", "runserver", "0.0.0.0:8000", "--noreload"]
+COMMIT localhost/astronexus-cmc_backend:0.1
+--> bfa27213d15f
+Successfully tagged localhost/astronexus-cmc_backend:0.1
+bfa27213d15fbd7e95f837df0b9698865bfd1ea7f8b95d2eac2711773d820ef8
+[1/2] STEP 1/9: FROM docker.io/library/node:24.14.0-bookworm-slim AS build
+[1/2] STEP 2/9: WORKDIR /app/frontend/public-site
+--> Using cache 73e0ba570adc7a54b14f45f7f03f9e36299bb5af4c52f08d480edb0e516f3fcd
+--> 73e0ba570adc
+[1/2] STEP 3/9: ENV ASTRO_TELEMETRY_DISABLED=1
+--> Using cache 686323f39beff25466e649f9dd3d74736350d9b9d286567092265189ee3ae1cc
+--> 686323f39bef
+[1/2] STEP 4/9: COPY frontend/public-site/package*.json ./
+--> Using cache 957f0e07be60b67aa7b0e2c04dd474320cb22451a4f88c125b46ab1232735d81
+--> 957f0e07be60
+[1/2] STEP 5/9: RUN npm ci
+--> Using cache 7b583b4904d8e280273a81b4ec3f8883d8fc5da516bbc668ca362506e0aa4327
+--> 7b583b4904d8
+[1/2] STEP 6/9: COPY frontend/public-site ./
+--> 778fbd03d117
+[1/2] STEP 7/9: COPY institution.json /app/institution.json
+--> 87efe62aa211
+[1/2] STEP 8/9: COPY institution.schema.json /app/institution.schema.json
+--> d65a8cee7b62
+[1/2] STEP 9/9: RUN npm run build
+
+> astronexus-cmc-public-foundation@0.1.0 build
+> node scripts/build.mjs
+
+23:52:44 [types] Generated 537ms
+23:52:44 [build] output: "static"
+23:52:44 [build] mode: "static"
+23:52:44 [build] directory: /app/frontend/public-site/dist/
+23:52:44 [build] Collecting build info...
+23:52:44 [build] ✓ Completed in 608ms.
+23:52:44 [build] Building static entrypoints...
+23:52:44 [vite] ✓ built in 462ms
+23:52:45 [vite] ✓ built in 38ms
+23:52:45 [build] Rearranging server assets...
+
+ generating static routes 
+23:52:45   ├─ /404.html (+18ms) 
+23:52:45   ├─ /acceso/index.html (+6ms) 
+23:52:45   ├─ /aviso-de-privacidad/index.html (+7ms) 
+23:52:45   ├─ /robots.txt (+4ms) 
+23:52:45   ├─ /index.html (+7ms) 
+23:52:45 ✓ Completed in 58ms.
+
+23:52:45 [build] ✓ Completed in 623ms.
+23:52:45 [build] 4 page(s) built in 1.23s
+23:52:45 [build] Complete!
+--> bb3baaaf7f41
+[2/2] STEP 1/8: FROM docker.io/library/python:3.14.3-slim-bookworm
+[2/2] STEP 2/8: RUN useradd --uid 10001 --create-home app
+--> Using cache f68aaf33705b1f6dc44fbbb8c30e6bd0f7298dd188978ffcb7398051eabf17e4
+--> f68aaf33705b
+[2/2] STEP 3/8: WORKDIR /site
+--> Using cache 139c9e7323746abc741a2bf9e9126850c5ac001d82cf2b51e6bc9f48613a6791
+--> 139c9e732374
+[2/2] STEP 4/8: COPY --from=build /app/frontend/public-site/dist ./
+--> Using cache 6151217b1153ffbfd87806a3695fac3d8945a0dfb48d83ac033719f9d7cfe0e3
+--> 6151217b1153
+[2/2] STEP 5/8: COPY infrastructure/containers/serve_static.py /usr/local/bin/serve_static.py
+--> Using cache 40688bf6b3222f107272696d1638e26eeb237d3de518a5403c6ca7582a41f36e
+--> 40688bf6b322
+[2/2] STEP 6/8: USER 10001:10001
+--> Using cache 4d8bc40e4d8aa604081fae7fe836a579a3d5a111803dd605e4486c01a261e7f1
+--> 4d8bc40e4d8a
+[2/2] STEP 7/8: EXPOSE 4321
+--> Using cache d98aeebf4abd170ca316fbf00bbe20fae1d39241328cb4290a4ec443e885458c
+--> d98aeebf4abd
+[2/2] STEP 8/8: CMD ["python", "/usr/local/bin/serve_static.py", "--port", "4321", "--bind", "0.0.0.0"]
+--> Using cache 2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae
+[2/2] COMMIT localhost/astronexus-cmc_public:0.1
+--> 2b0949fd66b9
+Successfully tagged localhost/astronexus-cmc_public:0.1
+2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae

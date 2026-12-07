@@ -1,0 +1,116 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.config.ts"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/reports/F1.3/runs/20261207T001149794Z-16067233/accessibility/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [
+          "**/*.test.mjs",
+          "**/catalog.spec.ts",
+          "**/identity.spec.ts",
+          "**/registry.spec.ts"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F1.3\\runs\\20261207T001149794Z-16067233\\accessibility\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {},
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [
+          "**/*.test.mjs",
+          "**/catalog.spec.ts",
+          "**/identity.spec.ts",
+          "**/registry.spec.ts"
+        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4321",
+          "browserName": "chromium",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F1.3\\runs\\20261207T001149794Z-16067233/accessibility/playwright-public.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 8,
+    "webServer": {
+      "command": "npm run preview -- --port 4321",
+      "url": "http://127.0.0.1:4321",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "Error: http://127.0.0.1:4321 is already used, make sure that nothing is running on the port/url or set reuseExistingServer:true in config.webServer.",
+      "stack": "Error: http://127.0.0.1:4321 is already used, make sure that nothing is running on the port/url or set reuseExistingServer:true in config.webServer."
+    }
+  ],
+  "stats": {
+    "startTime": "2026-12-07T00:11:49.800Z",
+    "duration": 75.452,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

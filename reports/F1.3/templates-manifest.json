@@ -1,0 +1,162 @@
+{
+  "status": "PASS",
+  "templates": [
+    {
+      "mode": "offices",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-consultorios-v1.xlsx",
+      "sha256": "0bf1b4da13ab13dbbd8ecf3224c59b91a937b9dc5019062304b89dc9aac2a46e",
+      "empty": true,
+      "version": "astronexus-offices/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador consultorios F1.1/F1.3",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    },
+    {
+      "mode": "persons",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-personas-v1.xlsx",
+      "sha256": "1f910af623cc99ae0304e06b390a4f41ddbdcabea1cbada8826e5f1889431cae",
+      "empty": true,
+      "version": "astronexus-registry/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador padrón F1.3, modalidad persons",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    },
+    {
+      "mode": "legal_entities",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-personas-morales-v1.xlsx",
+      "sha256": "4da05c9ddb7a9b90ab191a387f4e31c3606a3b13e582c4b86720bd84aed10098",
+      "empty": true,
+      "version": "astronexus-registry/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador padrón F1.3, modalidad legal_entities",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    },
+    {
+      "mode": "ownership",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-titularidad-v1.xlsx",
+      "sha256": "53f59cb787ff9745ca9ca7760f7bc925ba90e13289303713fb5a1923add4faaa",
+      "empty": true,
+      "version": "astronexus-registry/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador padrón F1.3, modalidad ownership",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    },
+    {
+      "mode": "representatives",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-representantes-v1.xlsx",
+      "sha256": "4abcf8d135d5df170ee03c3a93e2d756c44f54f8da53cdf13567f04e57e33d42",
+      "empty": true,
+      "version": "astronexus-registry/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador padrón F1.3, modalidad representatives",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    },
+    {
+      "mode": "occupants",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-ocupantes-v1.xlsx",
+      "sha256": "aceda263f8594db51889acbc532db3696d70f97e472d86370b18482b2f5e182f",
+      "empty": true,
+      "version": "astronexus-registry/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador padrón F1.3, modalidad occupants",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    },
+    {
+      "mode": "integral",
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+      "sha256": "d94239df14575bc9e7d0d6c803d26d4419b4e05e38f689f75ae827550ea28073",
+      "empty": true,
+      "version": "astronexus-registry/1",
+      "purpose": "Plantilla vacía descargable",
+      "compatibility": "Importador padrón F1.3, modalidad integral",
+      "context": "Solo institución/torre de la demostración aislada; descargar otra plantilla para otro contexto",
+      "synthetic_only": true
+    }
+  ],
+  "examples": [
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-consultorios-v1.xlsx",
+      "bytes": 12459,
+      "sha256": "e274de7ad3725a820657ff58e1f14305e8fc1669c66ee22b7de289dad5c6d5be",
+      "version": "astronexus-offices/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-importacion-integral-v1.xlsx",
+      "bytes": 69529,
+      "sha256": "fe341dca8457d174be2ae86f5efa565bb5a1fb4a2da9299f0153ec4973c0c7ea",
+      "version": "astronexus-registry/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-ocupantes-v1.xlsx",
+      "bytes": 25722,
+      "sha256": "d12448020910037fa570ef5bfa5744b634224663a43c0e886abab9c8ffb26f31",
+      "version": "astronexus-registry/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-personas-morales-v1.xlsx",
+      "bytes": 9738,
+      "sha256": "4f7acee8e7d113d6a28bb90730f6cf0e9f980e34aa8397baf675ecdbfb0850c4",
+      "version": "astronexus-registry/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-personas-v1.xlsx",
+      "bytes": 24142,
+      "sha256": "826597745262137057efb1e0507e3f721b582a72e4e2de37ae5e14ca8f9e25af",
+      "version": "astronexus-registry/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-representantes-v1.xlsx",
+      "bytes": 14118,
+      "sha256": "5430c147867adb87e081a992c601ecd193d25ea0de681f2c4298aa9d94fb0b4c",
+      "version": "astronexus-registry/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/AstroNexus-CMC-titularidad-v1.xlsx",
+      "bytes": 20774,
+      "sha256": "28f99ec4c7fa9aac11e9150338218becde44481e7828976bf047d2e8be5b5582",
+      "version": "astronexus-registry/1",
+      "purpose": "Exportación compatible sintética para revisión y reimportación",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    },
+    {
+      "path": "outputs/F1.3/runs/20261207T000231Z-cd523b60/examples/integral-synthetic.xlsx",
+      "bytes": 68626,
+      "sha256": "2af3e86e1b01752d504b7af8756f96af28d5ba191285db88219d48ffc7e53bcb",
+      "version": "astronexus-registry/1",
+      "purpose": "Lote integral inicial de 1602 filas",
+      "compatibility": "Mismo contexto UUID de demostración; no cargar en la base original",
+      "synthetic_only": true
+    }
+  ],
+  "visual_inspection": {
+    "status": "PASS",
+    "evidence": "reports/F1.3/runs/render-b4ca6a04/render-manifest.json",
+    "rendered_views_reviewed": 13,
+    "scope": "Instrucciones, Catálogos y hojas del libro integral, ejemplo de personas y consultorios; inspección visual técnica, no aprobación humana de accesibilidad."
+  }
+}

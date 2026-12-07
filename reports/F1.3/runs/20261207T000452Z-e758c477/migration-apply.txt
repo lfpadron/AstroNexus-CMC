@@ -1,0 +1,4 @@
+Operations to perform:
+  Apply all migrations: audit, auth, contenttypes, core, identity, real_estate, real_estate_relationships, sessions
+Running migrations:
+  No migrations to apply.

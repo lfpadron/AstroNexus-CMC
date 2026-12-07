@@ -1,0 +1,421 @@
+{
+  "status": "PASS",
+  "database": "PostgreSQL real; conexiones independientes",
+  "total": 26,
+  "historical": 13,
+  "new_registry": 13,
+  "cases": [
+    {
+      "case": "appointments",
+      "sessions": [
+        7681,
+        7682
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-appointments",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/appointments.json",
+      "historical": true
+    },
+    {
+      "case": "duties",
+      "sessions": [
+        7699,
+        7700
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-duties",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/duties.json",
+      "historical": true
+    },
+    {
+      "case": "four_contacts",
+      "sessions": [
+        7660,
+        7659
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-four_contacts",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/four_contacts.json",
+      "historical": true
+    },
+    {
+      "case": "invitation",
+      "sessions": [
+        7624,
+        7625
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-invitation",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/invitation.json",
+      "historical": true
+    },
+    {
+      "case": "password_reset",
+      "sessions": [
+        7631,
+        7632
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-password_reset",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/password_reset.json",
+      "historical": true
+    },
+    {
+      "case": "recovery_code",
+      "sessions": [
+        7649,
+        7650
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-recovery_code",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/recovery_code.json",
+      "historical": true
+    },
+    {
+      "case": "registry_account_link",
+      "sessions": [
+        7723,
+        7724
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_account_link",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_account_link.json",
+      "historical": false
+    },
+    {
+      "case": "catalog_changed",
+      "status": "PASS",
+      "sessions": [
+        7797,
+        7796
+      ],
+      "workers": 2,
+      "order": "mutation_or_expiry_before_protected_operation",
+      "outcome": "rejected",
+      "id": "F13-CONC-registry_catalog_changed",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_catalog_changed.json",
+      "historical": false
+    },
+    {
+      "case": "committee_expired",
+      "status": "PASS",
+      "sessions": [
+        7827,
+        7828
+      ],
+      "workers": 2,
+      "order": "mutation_or_expiry_before_protected_operation",
+      "outcome": "rejected",
+      "id": "F13-CONC-registry_committee_expired",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_committee_expired.json",
+      "historical": false
+    },
+    {
+      "case": "importer_permission_revoked",
+      "status": "PASS",
+      "sessions": [
+        7817,
+        7818
+      ],
+      "workers": 2,
+      "order": "mutation_or_expiry_before_protected_operation",
+      "outcome": "rejected",
+      "id": "F13-CONC-registry_importer_permission_revoked",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_importer_permission_revoked.json",
+      "historical": false
+    },
+    {
+      "case": "registry_integral_import",
+      "sessions": [
+        7763,
+        7762
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_integral_import",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_integral_import.json",
+      "historical": false
+    },
+    {
+      "case": "registry_occupancy_duplicate",
+      "sessions": [
+        7745,
+        7746
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_occupancy_duplicate",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_occupancy_duplicate.json",
+      "historical": false
+    },
+    {
+      "case": "occupancy_ended",
+      "status": "PASS",
+      "sessions": [
+        7789,
+        7790
+      ],
+      "workers": 2,
+      "order": "mutation_or_expiry_before_protected_operation",
+      "outcome": "rejected",
+      "id": "F13-CONC-registry_occupancy_ended",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_occupancy_ended.json",
+      "historical": false
+    },
+    {
+      "case": "registry_ownership_duplicate",
+      "sessions": [
+        7728,
+        7729
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_ownership_duplicate",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_ownership_duplicate.json",
+      "historical": false
+    },
+    {
+      "case": "registry_ownership_percentage",
+      "sessions": [
+        7739,
+        7738
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_ownership_percentage",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_ownership_percentage.json",
+      "historical": false
+    },
+    {
+      "case": "registry_person_reference",
+      "sessions": [
+        7717,
+        7716
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_person_reference",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_person_reference.json",
+      "historical": false
+    },
+    {
+      "case": "relationship_changed",
+      "status": "PASS",
+      "sessions": [
+        7804,
+        7805
+      ],
+      "workers": 2,
+      "order": "mutation_or_expiry_before_protected_operation",
+      "outcome": "rejected",
+      "id": "F13-CONC-registry_relationship_changed",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_relationship_changed.json",
+      "historical": false
+    },
+    {
+      "case": "registry_representation_duplicate",
+      "sessions": [
+        7753,
+        7752
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-registry_representation_duplicate",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_representation_duplicate.json",
+      "historical": false
+    },
+    {
+      "case": "representation_revoked",
+      "status": "PASS",
+      "sessions": [
+        7776,
+        7775
+      ],
+      "workers": 2,
+      "order": "mutation_or_expiry_before_protected_operation",
+      "outcome": "rejected",
+      "id": "F13-CONC-registry_representation_revoked",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/registry_representation_revoked.json",
+      "historical": false
+    },
+    {
+      "case": "revocation_before_business_write",
+      "outcome": "rejected",
+      "workers": 2,
+      "session_id_recording": "El formato histórico registra dos workers, sin PID; no se inventan IDs.",
+      "id": "F13-CONC-revocation_write",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/revocation_write.json",
+      "historical": true
+    },
+    {
+      "case": "totp",
+      "sessions": [
+        7639,
+        7640
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "workers": 2,
+      "id": "F13-CONC-totp",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/concurrency/totp.json",
+      "historical": true
+    },
+    {
+      "case": "normalized_duplicate",
+      "sessions": [
+        7603,
+        7604
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "id": "F13-CONC-catalog-normalized_duplicate",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/regression/concurrency-results.json",
+      "historical": true
+    },
+    {
+      "case": "rename_collision",
+      "sessions": [
+        7606,
+        7607
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "id": "F13-CONC-catalog-rename_collision",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/regression/concurrency-results.json",
+      "historical": true
+    },
+    {
+      "case": "simultaneous_imports",
+      "sessions": [
+        7609,
+        7610
+      ],
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "id": "F13-CONC-catalog-simultaneous_imports",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/regression/concurrency-results.json",
+      "historical": true
+    },
+    {
+      "case": "ancestor_inactivation_vs_create",
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "id": "F13-CONC-catalog-ancestor_inactivation_vs_create",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/regression/concurrency-results.json",
+      "historical": true
+    },
+    {
+      "case": "move_vs_import_stale_plan",
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "id": "F13-CONC-catalog-move_vs_import_stale_plan",
+      "status": "PASS",
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/regression/concurrency-results.json",
+      "historical": true
+    }
+  ],
+  "limitations": "Los casos ordenados verifican revocación confirmada antes de la operación. No certifican todo intercalado posible."
+}

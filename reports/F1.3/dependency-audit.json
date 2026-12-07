@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "python": {
+    "command": "uv export --locked --format requirements-txt --no-hashes --output-file .cache/f13-audit-requirements.txt; uv run pip-audit -r .cache/f13-audit-requirements.txt --no-deps --disable-pip --format json --output .cache/f13-pip-audit.json",
+    "packages": 77,
+    "vulnerabilities": 0,
+    "evidence": "reports/F1.3/runs/audit-close-20261207T002510Z/python-dependencies.json"
+  },
+  "npm": {
+    "command": "npm.cmd audit --json",
+    "vulnerabilities": 0,
+    "evidence": "reports/F1.3/runs/audit-close-20261207T002510Z/npm-audit.json"
+  },
+  "oci": "NOT RUN",
+  "docker_runtime": "NOT RUN",
+  "ubuntu_independent": "NOT RUN",
+  "lockfiles_changed": false
+}

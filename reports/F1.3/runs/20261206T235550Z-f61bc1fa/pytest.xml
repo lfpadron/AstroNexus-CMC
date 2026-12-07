@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="11.064" timestamp="2026-12-06T17:55:51.041898-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_identity_observations" name="test_LINK_002_email_collision_change_and_lifecycle_preserve_registry_identity" time="6.036" /><testcase classname="tests.test_identity_observations" name="test_SEC_004_active_account_invitation_requires_existing_password_and_mfa" time="2.633" /><testcase classname="tests.test_identity_observations" name="test_SEC_005_targeted_revocation_and_absolute_session_expiry" time="1.581"><failure message="django.db.utils.IntegrityError: Immutable credential or reviewed receipt&#10;CONTEXT:  PL/pgSQL function identity_credential_guard() line 19 at RAISE">.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.CheckViolation: Immutable credential or reviewed receipt
+E   CONTEXT:  PL/pgSQL function identity_credential_guard() line 19 at RAISE
+
+The above exception was the direct cause of the following exception:
+tests\test_identity_observations.py:108: in test_SEC_005_targeted_revocation_and_absolute_session_expiry
+    PortalSession.objects.filter(id=second.session_id).update(
+.venv\Lib\site-packages\django\db\models\query.py:1263: in update
+    rows = query.get_compiler(self.db).execute_sql(ROW_COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:2060: in execute_sql
+    row_count = super().execute_sql(result_type)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:1623: in execute_sql
+    cursor.execute(sql, params)
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.IntegrityError: Immutable credential or reviewed receipt
+E   CONTEXT:  PL/pgSQL function identity_credential_guard() line 19 at RAISE</failure></testcase></testsuite></testsuites>

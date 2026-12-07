@@ -1,0 +1,49 @@
+{
+  "status": "PASS",
+  "command": "uv run python .cache/f13_operations_smoke.py",
+  "containers": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "running": true,
+      "health": "healthy",
+      "read_only": false,
+      "privileged": false
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "running": true,
+      "health": "healthy",
+      "read_only": true,
+      "privileged": false
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "running": true,
+      "health": "healthy",
+      "read_only": true,
+      "privileged": false
+    }
+  ],
+  "backend_security": {
+    "uid": 10001,
+    "key_readable": true,
+    "key_writable": false,
+    "private_writable": true,
+    "root_writable": false
+  },
+  "http": [
+    {
+      "url": "http://127.0.0.1:4321/",
+      "status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/portal/login/",
+      "status": 200
+    }
+  ],
+  "readiness_repetitions": 50,
+  "source_runtime_connections_before": 0,
+  "source_runtime_connections_after": 0,
+  "development_connection_regression": "PASS",
+  "production_deployment": false
+}

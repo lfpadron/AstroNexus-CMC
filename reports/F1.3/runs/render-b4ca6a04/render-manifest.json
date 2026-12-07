@@ -1,0 +1,80 @@
+[
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Instrucciones",
+    "range": "A1:B18",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Instrucciones.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Consultorios",
+    "range": "A1:D5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Consultorios.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Personas",
+    "range": "A1:I5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Personas.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Personas morales",
+    "range": "A1:G5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Personas-morales.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Titularidad",
+    "range": "A1:I5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Titularidad.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Representantes",
+    "range": "A1:G5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Representantes.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Facultades",
+    "range": "A1:B5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Facultades.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Consultorios representados",
+    "range": "A1:C5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Consultorios-representados.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Ocupantes",
+    "range": "A1:H5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Ocupantes.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Especialidades adicionales",
+    "range": "A1:B5",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Especialidades-adicionales.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sheet": "Catálogos",
+    "range": "A1:D8",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-importacion-integral-v1-Catálogos.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/examples/AstroNexus-CMC-personas-v1.xlsx",
+    "sheet": "Personas",
+    "range": "A1:I7",
+    "render": "reports/F1.3/runs/render-b4ca6a04/examples-AstroNexus-CMC-personas-v1-Personas.png"
+  },
+  {
+    "file": "outputs/F1.3/runs/20261206T234934Z-758ac5a5/templates/AstroNexus-CMC-consultorios-v1.xlsx",
+    "sheet": "Instrucciones",
+    "range": "A1:B12",
+    "render": "reports/F1.3/runs/render-b4ca6a04/templates-AstroNexus-CMC-consultorios-v1-Instrucciones.png"
+  }
+]

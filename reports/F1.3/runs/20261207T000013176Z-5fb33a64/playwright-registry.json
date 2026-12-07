@@ -1,0 +1,317 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.registry.config.ts"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.registry.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/.cache/registry-demo/f13_demo_db00e181fcb74840835adb1d89262143/browser-results/20261207T000013176Z-5fb33a64",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/registry.spec.ts"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\registry-demo\\f13_demo_db00e181fcb74840835adb1d89262143\\browser-results\\20261207T000013176Z-5fb33a64",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/registry.spec.ts",
+        "timeout": 300000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8001",
+          "browserName": "chromium",
+          "timezoneId": "America/Mexico_City",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F1.3\\runs\\20261207T000013176Z-5fb33a64/playwright-registry.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "\"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe\" \"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\tests\\run_identity_demo.py\"",
+      "url": "http://127.0.0.1:8001/api/v1/health/ready/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "registry.spec.ts",
+      "file": "registry.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F13-REWEB-001 administration, seven templates, integral review and atomic result",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10424,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('heading', { level: 1 })\nExpected: \u001b[32m\"Verificación en dos pasos\"\u001b[39m\nReceived: \u001b[31m\"Acceso al portal privado\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('heading', { level: 1 })\nExpected: \u001b[32m\"Verificación en dos pasos\"\u001b[39m\nReceived: \u001b[31m\"Acceso al portal privado\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:32:59)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:59:3",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                      "column": 59,
+                      "line": 32
+                    },
+                    "snippet": " \u001b[90m 30 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Iniciar sesión'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 31 |\u001b[39m   \u001b[36mif\u001b[39m (user\u001b[33m.\u001b[39msecret) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 32 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { level\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m }))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Verificación en dos pasos'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 33 |\u001b[39m     \u001b[36mconst\u001b[39m code \u001b[33m=\u001b[39m execFileSync(python\u001b[33m,\u001b[39m [\u001b[32m'-c'\u001b[39m\u001b[33m,\u001b[39m \u001b[32m'import sys,pyotp; print(pyotp.TOTP(sys.stdin.read()).now())'\u001b[39m]\u001b[33m,\u001b[39m { input\u001b[33m:\u001b[39m user\u001b[33m.\u001b[39msecret\u001b[33m,\u001b[39m encoding\u001b[33m:\u001b[39m \u001b[32m'utf8'\u001b[39m })\u001b[33m.\u001b[39mtrim()\u001b[33m;\u001b[39m\n \u001b[90m 34 |\u001b[39m     \u001b[36mawait\u001b[39m protectedInput(page\u001b[33m,\u001b[39m \u001b[32m'code'\u001b[39m\u001b[33m,\u001b[39m code)\u001b[33m;\u001b[39m\n \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Verificar código'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                        "column": 59,
+                        "line": 32
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator:  getByRole('heading', { level: 1 })\nExpected: \u001b[32m\"Verificación en dos pasos\"\u001b[39m\nReceived: \u001b[31m\"Acceso al portal privado\"\u001b[39m\nTimeout:  10000ms\n\nCall log:\n\u001b[2m  - Expect \"toHaveText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n\n  30 |   await page.getByRole('button', { name: 'Iniciar sesión', exact: true }).click();\n  31 |   if (user.secret) {\n> 32 |     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Verificación en dos pasos');\n     |                                                           ^\n  33 |     const code = execFileSync(python, ['-c', 'import sys,pyotp; print(pyotp.TOTP(sys.stdin.read()).now())'], { input: user.secret, encoding: 'utf8' }).trim();\n  34 |     await protectedInput(page, 'code', code);\n  35 |     await page.getByRole('button', { name: 'Verificar código', exact: true }).click();\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:32:59)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:59:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T00:00:16.030Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\registry-demo\\f13_demo_db00e181fcb74840835adb1d89262143\\browser-results\\20261207T000013176Z-5fb33a64\\registry-F13-REWEB-001-adm-2462b-al-review-and-atomic-result\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                    "column": 59,
+                    "line": 32
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "51a26bcd46c74498915c-aaa73f26dacaedf0585b",
+          "file": "registry.spec.ts",
+          "line": 58,
+          "column": 1
+        },
+        {
+          "title": "F13-A11Y-001 own offices, private preferences, mobile reflow and revocation by logout",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10349,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:37:57)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:107:3",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                      "column": 57,
+                      "line": 37
+                    },
+                    "snippet": " \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Verificar código'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { level\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m }))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Bienvenido'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m   page\u001b[33m.\u001b[39moff(\u001b[32m'request'\u001b[39m\u001b[33m,\u001b[39m observe)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m   expect(checks\u001b[33m.\u001b[39mlength)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m value \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m.\u001b[39mall(checks)) expect(value)\u001b[33m.\u001b[39mtoEqual({ origin\u001b[33m:\u001b[39m \u001b[32m'http://127.0.0.1:8001'\u001b[39m\u001b[33m,\u001b[39m referrer\u001b[33m:\u001b[39m \u001b[36mfalse\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                        "column": 57,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n\n  35 |     await page.getByRole('button', { name: 'Verificar código', exact: true }).click();\n  36 |   }\n> 37 |   await expect(page.getByRole('heading', { level: 1 })).toContainText('Bienvenido');\n     |                                                         ^\n  38 |   page.off('request', observe);\n  39 |   expect(checks.length).toBeGreaterThan(0);\n  40 |   for (const value of await Promise.all(checks)) expect(value).toEqual({ origin: 'http://127.0.0.1:8001', referrer: false });\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:37:57)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:107:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T00:00:27.347Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\registry-demo\\f13_demo_db00e181fcb74840835adb1d89262143\\browser-results\\20261207T000013176Z-5fb33a64\\registry-F13-A11Y-001-own--3577a-ow-and-revocation-by-logout\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                    "column": 57,
+                    "line": 37
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "51a26bcd46c74498915c-a0b4c6d804914b530ecd",
+          "file": "registry.spec.ts",
+          "line": 106,
+          "column": 1
+        },
+        {
+          "title": "F13-RESAUTH-001 empty own collection does not disclose registry or foreign offices",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10373,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:37:57)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:142:3",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                      "column": 57,
+                      "line": 37
+                    },
+                    "snippet": " \u001b[90m 35 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Verificar código'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 36 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 37 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { level\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m }))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Bienvenido'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 38 |\u001b[39m   page\u001b[33m.\u001b[39moff(\u001b[32m'request'\u001b[39m\u001b[33m,\u001b[39m observe)\u001b[33m;\u001b[39m\n \u001b[90m 39 |\u001b[39m   expect(checks\u001b[33m.\u001b[39mlength)\u001b[33m.\u001b[39mtoBeGreaterThan(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 40 |\u001b[39m   \u001b[36mfor\u001b[39m (\u001b[36mconst\u001b[39m value \u001b[36mof\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m.\u001b[39mall(checks)) expect(value)\u001b[33m.\u001b[39mtoEqual({ origin\u001b[33m:\u001b[39m \u001b[32m'http://127.0.0.1:8001'\u001b[39m\u001b[33m,\u001b[39m referrer\u001b[33m:\u001b[39m \u001b[36mfalse\u001b[39m })\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                        "column": 57,
+                        "line": 37
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 10000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 10000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    23 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n\n  35 |     await page.getByRole('button', { name: 'Verificar código', exact: true }).click();\n  36 |   }\n> 37 |   await expect(page.getByRole('heading', { level: 1 })).toContainText('Bienvenido');\n     |                                                         ^\n  38 |   page.off('request', observe);\n  39 |   expect(checks.length).toBeGreaterThan(0);\n  40 |   for (const value of await Promise.all(checks)) expect(value).toEqual({ origin: 'http://127.0.0.1:8001', referrer: false });\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:37:57)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts:142:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T00:00:38.499Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\registry-demo\\f13_demo_db00e181fcb74840835adb1d89262143\\browser-results\\20261207T000013176Z-5fb33a64\\registry-F13-RESAUTH-001-e-45928-registry-or-foreign-offices\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\registry.spec.ts",
+                    "column": 57,
+                    "line": 37
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "51a26bcd46c74498915c-458cee91dc85075b461d",
+          "file": "registry.spec.ts",
+          "line": 141,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T00:00:13.183Z",
+    "duration": 36219.08,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

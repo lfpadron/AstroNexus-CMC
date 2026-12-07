@@ -1,0 +1,173 @@
+{
+  "status": "PASS",
+  "backup_report": "reports/F1.3/runs/backup-20261207T000409Z-d58ecd87/backup.json",
+  "source": "f13_demo_db00e181fcb74840835adb1d89262143",
+  "isolated_target": "restore_check_f479a96b622947c0b3951bfd275caa97",
+  "mfa_credentials_decrypted": 5,
+  "wrong_key_rejected": true,
+  "role_assignments": 15,
+  "runtime_privileges_preserved": true,
+  "audit_triggers_enabled": 5,
+  "registry_triggers_enabled": 22,
+  "registry_privileges": [
+    [
+      "registry_committeeappointment",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_directoryvisibilitypreference",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_legalentity",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_legalrepresentation",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_officeassignment",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_officeownership",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_personrecord",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_registryimportreview",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_relationshiprevision",
+      true,
+      true,
+      false,
+      false,
+      false
+    ],
+    [
+      "registry_representationoffice",
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    [
+      "registry_representationpower",
+      true,
+      true,
+      true,
+      false,
+      false
+    ]
+  ],
+  "registry_data": {
+    "real_estate_building": {
+      "count": 1,
+      "sha256": "0902ab9f7ffbf81bc248f90d94bf50f98239c5688e9935852aa7127b285c4549"
+    },
+    "real_estate_campus": {
+      "count": 1,
+      "sha256": "6eba8219aa23a39635dce910fdd99c1183e2dba76b291f92a0c1d12e7357ebaa"
+    },
+    "real_estate_floor": {
+      "count": 2,
+      "sha256": "cfc6ece1112c3fba383ea290748620e3946a5971ca2c0db394bd40c0c7e98745"
+    },
+    "real_estate_institution": {
+      "count": 2,
+      "sha256": "070b8145136e16ac82f9c6efdd6c8eb1091385d2a700edffd351e74688c10dec"
+    },
+    "real_estate_office": {
+      "count": 252,
+      "sha256": "e45d4ab94003ef75fd6bf5392cd9cfc248f47ccb072daa84206ce17f27986fcc"
+    },
+    "registry_committeeappointment": {
+      "count": 2,
+      "sha256": "9fd705bab4fa03e5b1d502e38521758a82bd3adf86b710b5a2480c1e026dabfe"
+    },
+    "registry_directoryvisibilitypreference": {
+      "count": 1,
+      "sha256": "690577d8cde763e6d873579dbf3fe1e975b03149c6719119b1d476d6225c88c2"
+    },
+    "registry_legalentity": {
+      "count": 31,
+      "sha256": "6d2969ed64a8095cc757a52f19fedc5bfb5978287499e80bdceb8c61533d0574"
+    },
+    "registry_legalrepresentation": {
+      "count": 61,
+      "sha256": "64a4b7f1cb50b4030a8969968cfd323f8c3a499e543fdcb33aa5eb24e303dea1"
+    },
+    "registry_officeassignment": {
+      "count": 454,
+      "sha256": "beb90601870e92706995baecf2f1687826e0c3159278f326bfb09efda3a64eba"
+    },
+    "registry_officeownership": {
+      "count": 303,
+      "sha256": "ae0ad85c69469aa097c1d5f39529254da17a077a8cf3ebad17f9f5288c9acff0"
+    },
+    "registry_personrecord": {
+      "count": 401,
+      "sha256": "330f8f1a4ef0cc1b28491dfce72cc22808933f75e31865d74bd622c7da89e4fb"
+    },
+    "registry_registryimportreview": {
+      "count": 50,
+      "sha256": "86b92e039eafe10ee13f68bdb898cde075e79aac3aee3d11d09a48dba494c714"
+    },
+    "registry_relationshiprevision": {
+      "count": 820,
+      "sha256": "d98b0a840150d1434a2ff80e97d6d237c663ab9395412f28cfcbddf891b401b3"
+    },
+    "registry_representationoffice": {
+      "count": 31,
+      "sha256": "5ebf023a2919bb91145b133cd7417ad25c6f22bc8571073afad05132901ce763"
+    },
+    "registry_representationpower": {
+      "count": 91,
+      "sha256": "1824517128c8d2ab1708d84f5e798ddce872559ce6c7c2b0f53189a522eddbe7"
+    }
+  },
+  "runtime_destructive_statements_rejected": true,
+  "separate_key_required_and_verified": true,
+  "key_stored_in_database": false,
+  "independent_custody": "NOT RUN",
+  "all_backups_and_databases_retained": true
+}

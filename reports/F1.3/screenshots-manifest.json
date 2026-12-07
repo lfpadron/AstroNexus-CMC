@@ -1,0 +1,271 @@
+{
+  "status": "PASS",
+  "screenshots": [
+    {
+      "path": "reports/F1.3/screenshots/committee-appointments.png",
+      "bytes": 70174,
+      "sha256": "e6d11c9f856683b557f654482b0848219c274ea4f38a15f3241c70cdb72b10d4",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/committee-appointments.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/committee-expired.png",
+      "bytes": 65320,
+      "sha256": "049c203b6b747a17a0e6886ae4c92c92b891b4cff2c77f4d788ab900878a9f78",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/committee-expired.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/directory-preferences.png",
+      "bytes": 67013,
+      "sha256": "41418996f188fb35368b84be7f38baa2d875c4d4cb0f09e11b481ecfd926c846",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/directory-preferences.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/import-center.png",
+      "bytes": 72063,
+      "sha256": "db4d1f64e2f1a3ac9209382d82e84d569a857a55b11809b2ba0e29572b955f06",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/import-center.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/integral-import-differences.png",
+      "bytes": 125904,
+      "sha256": "d7fe738e6c8dbd5c6b3cb5eb7c5e8208f7fd0a0c818eb41160b2849027493b47",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/integral-import-differences.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/integral-import-dry-run.png",
+      "bytes": 117898,
+      "sha256": "2a31d90caa5baa9f14259c79fd13ff32b8eec38f8e8cd79ca9527c574da1dbdc",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/integral-import-dry-run.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/integral-import-errors.png",
+      "bytes": 116704,
+      "sha256": "6dc2dad1a0bfe32eaae11e65e43aa78eb62b0bcdd99d96ba9d517368d1f334de",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/integral-import-errors.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/integral-import-result.png",
+      "bytes": 52707,
+      "sha256": "52f5b834b2a615ed75d63f382e9161872447607a1aee7ab47a1a6748ca0c0a17",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/integral-import-result.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/integral-import-upload.png",
+      "bytes": 75906,
+      "sha256": "09185343883c608e7a5f794276efa0e76c035ad1b1675156b7a6eae82e65525c",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/integral-import-upload.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/legal-entities.png",
+      "bytes": 156486,
+      "sha256": "b1611fe4d646742b094787d576dffe66271351ee216d170109a382633383ca51",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/legal-entities.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/legal-representation.png",
+      "bytes": 210106,
+      "sha256": "e16d6ab0a4747a920f873e0b5f5bc0fdfbde988643709d0fbfe4d33b836773c8",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/legal-representation.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/multiple-owners.png",
+      "bytes": 87482,
+      "sha256": "147ecd46fa2fdefa8bf493cde03399e8885250d9684edd41011c8f4ae437aa29",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/multiple-owners.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/my-offices-desktop.png",
+      "bytes": 71228,
+      "sha256": "1f8829d8198756a8c66759d95c549939fa8f56fb4d08681506e5a33625645de0",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/my-offices-desktop.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/my-offices-empty.png",
+      "bytes": 43334,
+      "sha256": "89110b10a9c442125059db0e3fe7f008fa68352aebd42d23a0d0e96c9219db74",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/my-offices-empty.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/my-offices-mobile.png",
+      "bytes": 68868,
+      "sha256": "c33e60006e009bbde145f5f23e4341175173dd9abf4ea38e5f3f72fde6037010",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/my-offices-mobile.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/office-occupancy.png",
+      "bytes": 210343,
+      "sha256": "6aab002eb30827e15e4a8ab7014d5eede99666a1fccd4b744b6ef478f6cd4c7f",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/office-occupancy.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/office-ownership.png",
+      "bytes": 204124,
+      "sha256": "40401713b7aa76a2d9b804cc2bcd03ea65af7504cdc62e2cfd299c4d097c30cd",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/office-ownership.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/office-relationships.png",
+      "bytes": 87482,
+      "sha256": "147ecd46fa2fdefa8bf493cde03399e8885250d9684edd41011c8f4ae437aa29",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/office-relationships.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/person-without-account.png",
+      "bytes": 93901,
+      "sha256": "c075d82385360710571035274578aef8b0049d83d43f4bf8278ebe97e0e27622",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/person-without-account.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/registry-persons.png",
+      "bytes": 169709,
+      "sha256": "1dce1fcab4ab4c204430d4a2a791b75ad17393403925c97a1f609172200ea4d9",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/registry-persons.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/representation-capabilities.png",
+      "bytes": 572036,
+      "sha256": "3e1f64904c1b00874e50d329922cc79871140762bdbf081919ce3026f176d501",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/representation-capabilities.png",
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F1.3/screenshots/template-downloads.png",
+      "bytes": 74776,
+      "sha256": "8ea95787ad289260d01d2fbb6a5137f409b7ce9cd36a16e61983f6e94d749e82",
+      "source": "reports/F1.3/runs/20261207T000607300Z-62e116ba/screenshots/template-downloads.png",
+      "synthetic_only": true
+    }
+  ],
+  "axe": [
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-committee-appointments.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-committee-expired.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-directory-preferences.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-import-center.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-integral-import-differences.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-integral-import-dry-run.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-integral-import-errors.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-integral-import-result.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-integral-import-upload.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-legal-entities.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-legal-representation.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-multiple-owners.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-my-offices-desktop.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-my-offices-empty.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-my-offices-mobile.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-office-occupancy.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-office-ownership.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-office-relationships.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-person-without-account.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-registry-persons.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-representation-capabilities.json",
+      "status": "PASS",
+      "violations": 0
+    },
+    {
+      "path": "reports/F1.3/runs/20261207T000607300Z-62e116ba/accessibility/axe-template-downloads.json",
+      "status": "PASS",
+      "violations": 0
+    }
+  ]
+}

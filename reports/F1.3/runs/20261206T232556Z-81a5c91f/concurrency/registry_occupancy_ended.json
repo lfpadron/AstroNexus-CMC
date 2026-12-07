@@ -1,0 +1,1 @@
+{"case": "occupancy_ended", "status": "PASS", "sessions": [5244, 5245], "workers": 2, "order": "mutation_or_expiry_before_protected_operation", "outcome": "rejected"}

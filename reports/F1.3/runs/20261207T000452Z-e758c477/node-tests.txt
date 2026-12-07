@@ -1,0 +1,112 @@
+TAP version 13
+# Subtest: HP-016/017 DEMO accepts identified pending institutional data
+ok 1 - HP-016/017 DEMO accepts identified pending institutional data
+  ---
+  duration_ms: 4.1347
+  type: 'test'
+  ...
+# Subtest: HP-018 PUBLICATION rejects actual incomplete content and missing authorization
+ok 2 - HP-018 PUBLICATION rejects actual incomplete content and missing authorization
+  ---
+  duration_ms: 5.3532
+  type: 'test'
+  ...
+# Subtest: HP-018 complete synthetic configuration passes without deployment
+ok 3 - HP-018 complete synthetic configuration passes without deployment
+  ---
+  duration_ms: 2.8978
+  type: 'test'
+  ...
+# Subtest: HP-002/003 alternate institution resources and identity need no component edits
+ok 4 - HP-002/003 alternate institution resources and identity need no component edits
+  ---
+  duration_ms: 4.28
+  type: 'test'
+  ...
+# Subtest: HP-004 invalid confirmed phone and email are rejected
+ok 5 - HP-004 invalid confirmed phone and email are rejected
+  ---
+  duration_ms: 1.793
+  type: 'test'
+  ...
+# Subtest: HP-016 unknown fields, missing names and malformed theme are rejected
+ok 6 - HP-016 unknown fields, missing names and malformed theme are rejected
+  ---
+  duration_ms: 0.9512
+  type: 'test'
+  ...
+# Subtest: HP-021 external assets and path traversal are rejected
+ok 7 - HP-021 external assets and path traversal are rejected
+  ---
+  duration_ms: 3.5777
+  type: 'test'
+  ...
+# Subtest: HP-003 confirmed resource requires real local file and descriptive alternative
+ok 8 - HP-003 confirmed resource requires real local file and descriptive alternative
+  ---
+  duration_ms: 1.3977
+  type: 'test'
+  ...
+# Subtest: HP-005/006 unsafe or empty access links are rejected
+ok 9 - HP-005/006 unsafe or empty access links are rejected
+  ---
+  duration_ms: 0.454
+  type: 'test'
+  ...
+# Subtest: HP-022 invalid canonical domain is rejected
+ok 10 - HP-022 invalid canonical domain is rejected
+  ---
+  duration_ms: 4.1194
+  type: 'test'
+  ...
+# Subtest: HP-016 schema implementation fails closed on unsupported keywords
+ok 11 - HP-016 schema implementation fails closed on unsupported keywords
+  ---
+  duration_ms: 0.8246
+  type: 'test'
+  ...
+# Subtest: HP-019/021 static build contains only public assets and no active scripts/forms
+ok 12 - HP-019/021 static build contains only public assets and no active scripts/forms
+  ---
+  duration_ms: 7.9959
+  type: 'test'
+  ...
+# Subtest: HP-003/018 synthetic PUBLICATION builds in isolation with substituted assets and identity
+ok 13 - HP-003/018 synthetic PUBLICATION builds in isolation with substituted assets and identity
+  ---
+  duration_ms: 2993.1878
+  type: 'test'
+  ...
+# Subtest: NAV-001 default public page remains independent of backend
+ok 14 - NAV-001 default public page remains independent of backend
+  ---
+  duration_ms: 1.03
+  type: 'test'
+  ...
+# Subtest: NAV-002 explicit loopback portal enables local review
+ok 15 - NAV-002 explicit loopback portal enables local review
+  ---
+  duration_ms: 0.335
+  type: 'test'
+  ...
+# Subtest: NAV-003 malformed external or credential-bearing local overrides fail
+ok 16 - NAV-003 malformed external or credential-bearing local overrides fail
+  ---
+  duration_ms: 0.62
+  type: 'test'
+  ...
+# Subtest: NAV-004 local review option cannot pass publication gate
+ok 17 - NAV-004 local review option cannot pass publication gate
+  ---
+  duration_ms: 0.1762
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3138.3105

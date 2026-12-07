@@ -1,0 +1,164 @@
+{
+  "status": "NOT RUN",
+  "phase": "F1.3",
+  "human_approval_transferred_from_f12": false,
+  "automated_evidence": "reports/F1.3/screenshots-manifest.json",
+  "checks": [
+    {
+      "id": "F13-A11Y-MAN-001",
+      "description": "Recorrido completo con teclado físico: formularios, tablas, diálogos y descargas",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-002",
+      "description": "Lector de pantalla: personas sin cuenta, copropiedad, facultades, errores y resultados",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-003",
+      "description": "Foco visible y orden lógico con tecnología de apoyo",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-004",
+      "description": "Contraste numérico de todos los estados, temas y alto contraste del sistema",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-005",
+      "description": "Dispositivo táctil real: objetivos, gestos y formulario de representantes amplio",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-006",
+      "description": "Zoom/reflujo y ampliación de texto con navegador y pantalla reales",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-007",
+      "description": "Comprensión de vigencia, porcentaje desconocido, cancelación y revocación",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-008",
+      "description": "Errores asociados, resumen y recuperación del formulario sin pérdida de contexto",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-009",
+      "description": "Comprensión de simulación, cambios, atomicidad y confirmación de Excel",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-010",
+      "description": "Facilidad de lectura/edición de las siete plantillas con tecnología de apoyo",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-011",
+      "description": "Preferencias de privacidad y ausencia de publicación automática comprensibles",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    },
+    {
+      "id": "F13-A11Y-MAN-012",
+      "description": "Mensajes sin JavaScript y aceptación de la dependencia del transporte privado",
+      "status": "NOT RUN",
+      "command": "Revisión humana según este protocolo; no ejecutada",
+      "evidence": [
+        "reports/F1.3/manual-accessibility-checklist.md"
+      ],
+      "reviewer": null,
+      "device": null,
+      "browser": null,
+      "date": null
+    }
+  ]
+}

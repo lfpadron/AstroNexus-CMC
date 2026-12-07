@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "files_checked": 1427,
+  "known_secret_matches": [],
+  "forbidden_distribution_paths": [],
+  "historical_mismatches": [],
+  "source_diff_check_exit": 0,
+  "scope": "Known environment, key and fixture values; XLSX members included; not universal certification",
+  "source_evidence": "reports/F1.3/runs/20261207T002609Z-47433a40/distribution-check.json"
+}

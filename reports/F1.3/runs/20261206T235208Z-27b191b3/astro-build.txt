@@ -1,0 +1,26 @@
+
+> astronexus-cmc-public-foundation@0.1.0 build
+> node scripts/build.mjs
+
+17:52:24 [types] Generated 63ms
+17:52:24 [build] output: "static"
+17:52:24 [build] mode: "static"
+17:52:24 [build] directory: C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\dist\
+17:52:24 [build] Collecting build info...
+17:52:24 [build] ✓ Completed in 107ms.
+17:52:24 [build] Building static entrypoints...
+17:52:24 [vite] ✓ built in 244ms
+17:52:25 [vite] ✓ built in 21ms
+17:52:25 [build] Rearranging server assets...
+
+ generating static routes 
+17:52:25   ├─ /404.html (+23ms) 
+17:52:25   ├─ /acceso/index.html (+7ms) 
+17:52:25   ├─ /aviso-de-privacidad/index.html (+7ms) 
+17:52:25   ├─ /robots.txt (+5ms) 
+17:52:25   ├─ /index.html (+7ms) 
+17:52:25 ✓ Completed in 63ms.
+
+17:52:25 [build] ✓ Completed in 413ms.
+17:52:25 [build] 4 page(s) built in 530ms
+17:52:25 [build] Complete!

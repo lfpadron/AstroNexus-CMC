@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+  "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/coverage.json",
+  "current": {
+    "covered_lines": 5148,
+    "num_statements": 5415,
+    "percent_covered": 92.3196825846677,
+    "percent_covered_display": "92",
+    "missing_lines": 267,
+    "excluded_lines": 26,
+    "percent_statements_covered": 95.06925207756233,
+    "percent_statements_covered_display": "95",
+    "num_branches": 1642,
+    "num_partial_branches": 255,
+    "covered_branches": 1367,
+    "missing_branches": 275,
+    "percent_branches_covered": 83.25213154689403,
+    "percent_branches_covered_display": "83"
+  },
+  "historical_lines": {
+    "covered_lines": 3504,
+    "num_statements": 3656,
+    "percent_covered": 95.84245076586433,
+    "percent_covered_display": "96",
+    "missing_lines": 152,
+    "excluded_lines": 26,
+    "percent_statements_covered": 95.84245076586433,
+    "percent_statements_covered_display": "96"
+  },
+  "line_gate_percent": 90,
+  "combined_gate_percent": 90,
+  "exclusions": [
+    "Migraciones generadas: verificadas mediante PostgreSQL directo y restauración, fuera del cálculo Python",
+    "Entradas declarativas apps.py, __init__.py, configuración base/desarrollo/migración, URLs y WSGI",
+    "Guardas if __name__ == __main__:"
+  ],
+  "excluded_source_roots": [
+    ".cache",
+    ".venv",
+    "node_modules",
+    "reports",
+    "outputs"
+  ],
+  "methodology": "Líneas actuales e históricas comparables por porcentaje, sobre universos distintos. Ramas medidas separadamente por primera vez; 275 ramas faltantes, sin declarar cobertura total."
+}

@@ -1,0 +1,1224 @@
+{
+  "status": "PASS",
+  "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+  "cases": [
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-001"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-002"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-003"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-004"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-005"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-006"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-007"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-008"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-009"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-010"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-011"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-012"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-013"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-014"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-015"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-016"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-017"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-018"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-019"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-020"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-021"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-022"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-023"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-024"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-025"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-026"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-027"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-028"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-029"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-030"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-031"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-032"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-033"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-034"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-035"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-036"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-037"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-038"
+    },
+    {
+      "role": "OWNER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-039"
+    },
+    {
+      "role": "OWNER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-040"
+    },
+    {
+      "role": "OWNER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-041"
+    },
+    {
+      "role": "OWNER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-042"
+    },
+    {
+      "role": "OWNER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-043"
+    },
+    {
+      "role": "OWNER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-044"
+    },
+    {
+      "role": "OWNER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-045"
+    },
+    {
+      "role": "OWNER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-046"
+    },
+    {
+      "role": "OWNER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-047"
+    },
+    {
+      "role": "OWNER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-048"
+    },
+    {
+      "role": "OWNER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-049"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-050"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-051"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-052"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-053"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-054"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-055"
+    },
+    {
+      "role": "OWNER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-056"
+    },
+    {
+      "role": "OWNER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-057"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-058"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-059"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-060"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-061"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-062"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-063"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-064"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-065"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-066"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-067"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-068"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-069"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-070"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-071"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-072"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-073"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-074"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-075"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-076"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-077"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-078"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-079"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-080"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-081"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-082"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-083"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-084"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-085"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-086"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-087"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-088"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-089"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-090"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-091"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-092"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-093"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-094"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-095"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-096"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-097"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-098"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-099"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-100"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-101"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-102"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-103"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-104"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-105"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-106"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-107"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-108"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-109"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-110"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-111"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-112"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-113"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-114"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-115"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-116"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-117"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-118"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-119"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-120"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-121"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-122"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-123"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-124"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-125"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-126"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-127"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-128"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-129"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-130"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-131"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-132"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-133"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.view_appointments",
+      "appointment": true,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-134"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.view_appointments",
+      "appointment": "ENDED",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS",
+      "id": "F13-RESAUTH-MATRIX-135"
+    }
+  ],
+  "recent_authentication_required_for_mutation": true,
+  "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/permission-matrix.json",
+  "observed_cases": 135
+}

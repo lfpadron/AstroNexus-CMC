@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-07T00:27:00.027604+00:00",
+  "command": "python .cache/f13_verify_close.py",
+  "functional_candidate": "d484286d28a55fb18e37011e46628ef32885b5e0",
+  "report_sections": 61,
+  "unique_tests": 328,
+  "historical_tests": 229,
+  "new_tests": 99,
+  "criterion_status_counts": {
+    "PASS": 60,
+    "NOT RUN": 21,
+    "NOT APPLICABLE": 1
+  },
+  "protected_hashes_checked": 557,
+  "protected_mismatches": 0,
+  "json_files_parsed": 290,
+  "report_links_checked": 36,
+  "templates_checked": 7,
+  "examples_checked": 8,
+  "screenshots_checked": 22,
+  "delivery_files": 599,
+  "no_baseline_f13": true,
+  "known_secret_scan": "PASS",
+  "source_diff_check": "PASS",
+  "services_stopped_evidence": "reports/F1.3/operations-close.json",
+  "later_documentary_commit": "To be recorded separately; contains evidence and report only"
+}

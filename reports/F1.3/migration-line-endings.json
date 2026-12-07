@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "command": "AST comparison before/after CRLF to LF normalization; git diff baseline-f1.2 --check",
+  "files": [
+    {
+      "path": "backend/apps/audit/migrations/0009_remove_auditevent_audit_event_type_allowed_and_more.py",
+      "semantic_ast_unchanged": true,
+      "before_sha256": "0ba6063c2635d37272456220a4e8e8e3d0c1cdc288b3dec45336cb7376307c40",
+      "after_sha256": "53a1ca34f049e9b862b9102f19c9e61c15541e13e32b30896293d2108c042f9f"
+    },
+    {
+      "path": "backend/apps/identity/migrations/0010_professionalprofile_person_record_and_more.py",
+      "semantic_ast_unchanged": true,
+      "before_sha256": "23b79886a7ac5c128252a5913471fd96a3b2aaee56c396940f549fe30677b831",
+      "after_sha256": "56550486f82fa64e961e4d419f561e5e807e72f90a91e2d1789defeff477876d"
+    },
+    {
+      "path": "backend/apps/real_estate_relationships/migrations/0001_initial.py",
+      "semantic_ast_unchanged": true,
+      "before_sha256": "94453da6b63d9a389a10bde5cb4bd124c97751d348f601aa00d4e6fcdd980861",
+      "after_sha256": "8ea9b8d49b6ba6a80eb3ff0008cef17502b33b4e25c304cac7a1506caab9f5fc"
+    },
+    {
+      "path": "backend/apps/real_estate_relationships/migrations/0004_relationshiprevision.py",
+      "semantic_ast_unchanged": true,
+      "before_sha256": "fdd471c3123d361a0df2b1c6f6821df0ee7e1531c681ba1e5142c9231cdd923b",
+      "after_sha256": "1849ec30ac217e133234db5b90fbe8d9f48371ba8f36d27241a76156cbb10362"
+    }
+  ],
+  "historical_migrations_changed": 0
+}

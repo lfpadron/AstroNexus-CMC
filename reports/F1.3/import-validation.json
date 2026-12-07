@@ -1,0 +1,731 @@
+{
+  "status": "PASS",
+  "commands": [
+    "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+    "npm.cmd exec playwright test -- --config=playwright.registry.config.ts"
+  ],
+  "tests": [
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[formula]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.06
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[headers]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.043
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_id]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.043
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_floor]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.045
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[numeric_description_zero]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.043
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[empty_id]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.044
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[active]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.043
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[control]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.042
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[long]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.044
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_row]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.042
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_column]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.044
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[hidden_sheet]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.045
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[merge]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.043
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[extra_column]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.044
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[extra_sheet]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.046
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[row_limit]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.039
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[macro]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.026
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[external]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.027
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[dtd]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.025
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[duplicate_zip]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.025
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[zip_entries]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.028
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[corrupt]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.023
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[format]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.021
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_005_014_reject_unsafe_files[file_limit]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.027
+    },
+    {
+      "id": "PY::tests.test_excel_security::test_XLS_literal_text_and_leading_zero",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.039
+    },
+    {
+      "id": "PY::tests.test_real_estate::test_XLS_atomic_plan_update_export",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.931
+    },
+    {
+      "id": "PY::tests.test_real_estate::test_XLS_errors_and_staleness",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.773
+    },
+    {
+      "id": "PY::tests.test_real_estate::test_XLS_030_performance_250",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 12.232
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_002_person_import_idempotence_private_review_and_no_accounts",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 3.207
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSINT_001_dependency_order_atomic_apply_and_idempotent_export",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 4.693
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSINT_002_failure_after_dependencies_rolls_back_everything",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 3.097
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_003_stale_plan_tampered_upload_and_expiry",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.146
+    },
+    {
+      "id": "PY::tests.test_registry_portal::test_REWEB_003_all_exchange_downloads_private_preview_and_atomic_result",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 10.969
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[reference]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.399
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[doctor_specialty]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.338
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[invalid_rfc]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.336
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[nan_percentage]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.418
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[zero_percentage]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.307
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[over_percentage]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.188
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[precision]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.253
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[unknown_owner]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.505
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[foreign_building]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.461
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[naive_date]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.383
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[bad_date]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.452
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[bad_interval]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.453
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[empty_powers]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.637
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[empty_scope]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.707
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[unknown_power]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.956
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[owner_occupant]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.949
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[duplicate_reference]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.942
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[duplicate_relationship]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.691
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[sum_percentage]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 2.168
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[integral_import]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 4.07
+    },
+    {
+      "id": "PY::tests.test_configuration::test_SEC_003_production_rejects_insecure_origins",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.002
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_missing_configuration",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_reject_wildcard_hosts[*]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_reject_wildcard_hosts[localhost,]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_reject_wildcard_hosts[,localhost]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_reject_weak_secrets[short]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_reject_weak_secrets[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_reject_weak_secrets[django-insecure-abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123abc123]",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_foundation::test_SEC_003_valid_configuration",
+      "status": "PASS",
+      "historical": true,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.001
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSTPL_001_empty_templates_context_and_literal_headers[persons]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.073
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSTPL_001_empty_templates_context_and_literal_headers[legal_entities]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.066
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSTPL_001_empty_templates_context_and_literal_headers[ownership]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.072
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSTPL_001_empty_templates_context_and_literal_headers[representatives]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.086
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSTPL_001_empty_templates_context_and_literal_headers[occupants]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.06
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSTPL_001_empty_templates_context_and_literal_headers[integral]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.115
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[formula]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.063
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[hidden_sheet]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.062
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[hidden_row]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.064
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[hidden_column]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.066
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[merged]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.065
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[controls]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.065
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[oversized_cell]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.066
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[extra_column]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.054
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[extra_row]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.054
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[external]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.054
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[validation_formula]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.068
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[unknown_sheet]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.07
+    },
+    {
+      "id": "PY::tests.test_registry_excel::test_XLSREG_001_hostile_or_incompatible_workbooks[version]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.067
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_SEC_003_archive_attacks_fail_closed[corrupt]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.028
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_SEC_003_archive_attacks_fail_closed[oversize]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.03
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_SEC_003_archive_attacks_fail_closed[xxe]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.032
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_SEC_003_archive_attacks_fail_closed[zip_path]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.033
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_SEC_003_archive_attacks_fail_closed[macros]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.033
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_SEC_003_archive_attacks_fail_closed[duplicate_zip]",
+      "status": "PASS",
+      "historical": false,
+      "command": "$env:TEST_DATABASE_NAME='test_f13_20261206g'; uv run pytest --reuse-db --cov-branch -q",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "seconds": 0.031
+    },
+    {
+      "id": "PW::registry.spec.ts::F13-REWEB-001 administration, seven templates, integral review and atomic result::",
+      "status": "PASS",
+      "historical": false,
+      "command": "npm.cmd exec playwright test -- --config=playwright.registry.config.ts",
+      "cwd": "frontend/public-site",
+      "evidence": "reports/F1.3/runs/20261207T000607300Z-62e116ba/playwright-registry.json"
+    }
+  ],
+  "templates": 7,
+  "initial_rows": 1602,
+  "initial_users_before": 15,
+  "initial_users_after": 15,
+  "bulk_invitations": false,
+  "integral_atomicity": "PASS",
+  "forced_failure_rollback": "PASS",
+  "repeat_import_idempotence": "PASS",
+  "private_review_expiry_tampering_staleness": "PASS",
+  "evidence": [
+    "reports/F1.3/runs/20261207T000231Z-cd523b60/synthetic-demo.json",
+    "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+    "reports/F1.3/runs/20261207T000607300Z-62e116ba/playwright-registry.json"
+  ],
+  "limitations": [
+    "Los cambios de identidad, periodo, facultades y porcentajes de relaciones existentes requieren formulario individual y motivo.",
+    "Los ejemplos están vinculados a una institución sintética y no deben importarse en la base original."
+  ]
+}

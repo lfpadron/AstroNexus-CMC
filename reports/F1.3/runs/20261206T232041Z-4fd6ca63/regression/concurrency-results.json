@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "database": "PostgreSQL real, base test_ aislada",
+  "cases": [
+    {
+      "case": "normalized_duplicate",
+      "sessions": [
+        4885,
+        4886
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ]
+    },
+    {
+      "case": "rename_collision",
+      "sessions": [
+        4888,
+        4889
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ]
+    },
+    {
+      "case": "simultaneous_imports",
+      "sessions": [
+        4891,
+        4892
+      ],
+      "outcomes": [
+        "committed",
+        "rejected"
+      ]
+    },
+    {
+      "case": "ancestor_inactivation_vs_create",
+      "outcomes": [
+        "committed",
+        "rejected"
+      ]
+    },
+    {
+      "case": "move_vs_import_stale_plan",
+      "outcomes": [
+        "committed",
+        "rejected"
+      ]
+    }
+  ]
+}

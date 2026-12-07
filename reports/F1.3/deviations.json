@@ -1,0 +1,70 @@
+{
+  "final_unresolved_critical_failures": 0,
+  "items": [
+    {
+      "id": "DEV-001",
+      "finding": "Backend de desarrollo acumuló 97 conexiones idle; posteriormente Compose conservó la imagen antigua.",
+      "resolution": "CONN_MAX_AGE=0 en development; force-recreate solo de backend. 50 consultas, cero conexiones remanentes.",
+      "evidence": "reports/F1.3/operations-smoke.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-002",
+      "finding": "Guard genérico de una migración nueva resolvía NEW.user_id sobre otra tabla.",
+      "resolution": "Acceso tipado por JSON en la migración nueva y validación sobre bases nuevas; las anteriores se conservaron.",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-003",
+      "finding": "Expectativas históricas del comité eran de rol sin nombramiento.",
+      "resolution": "Fixtures con nombramiento explícito y prueba adicional de denegación por DEC-031; mismos 181 casos históricos.",
+      "evidence": "docs/40-registry-architecture.md",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-004",
+      "finding": "Preparación sintética encontró archivo privado existente después de aplicar el lote.",
+      "resolution": "Archivo browser-registry-fixture separado y continuación de la base aislada; nueva ejecución completa final.",
+      "evidence": "reports/F1.3/runs/20261207T000231Z-cd523b60/synthetic-demo.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-005",
+      "finding": "Misma ruta de performance/manifiesto dentro de una preparación nueva era reutilizada por la ronda detallada.",
+      "resolution": "Medición inicial preservada en synthetic-demo.json; helpers futuros usan initial/ e initial-performance.json separados. No se cambiaron evidencias históricas.",
+      "evidence": "reports/F1.3/runs/20261207T000231Z-cd523b60/synthetic-demo.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-006",
+      "finding": "Formulario con campo action ocultaba la propiedad DOM; reflujo 320 px + 200% desbordaba encabezado.",
+      "resolution": "getAttribute(action), envoltura de encabezado y texto; descarga real y reflujo Playwright aprobados.",
+      "evidence": "reports/F1.3/runs/20261207T000607300Z-62e116ba/playwright-registry.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-007",
+      "finding": "Preparaciones repetidas activaron límites de autenticación; servidor anterior ocupaba puertos de pruebas.",
+      "resolution": "Demostraciones nuevas, sin desactivar límites; detención solo de procesos verificados de este proyecto.",
+      "evidence": "reports/F1.3/runs/20261207T000856022Z-d1da5a50/playwright-identity.json",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-008",
+      "finding": "Preparación de prueba intentó modificar credencial inmutable.",
+      "resolution": "Crear sesión sintética vencida desde el inicio; conservar guard SQL.",
+      "evidence": "reports/F1.3/runs/20261206T235700Z-1171418c/pytest.xml",
+      "status": "PASS"
+    },
+    {
+      "id": "DEV-009",
+      "finding": "Cuatro migraciones generadas nuevas tenían CRLF; revisión del diff completo las detectó al incorporarlas.",
+      "resolution": "Commit adicional normaliza LF; AST idéntico, 25 migraciones históricas intactas, sin reescribir commits.",
+      "evidence": "reports/F1.3/migration-line-endings.json",
+      "status": "PASS"
+    }
+  ],
+  "earlier_runs_preserved": true,
+  "note": "Los fallos iniciales de entorno, selectores y formato permanecen en runs; una ejecución incompleta no se cuenta como aprobada."
+}

@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="3" time="8.707" timestamp="2026-12-06T16:55:51.809128-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_registry_foundation" name="test_REGISTRY_001_people_without_accounts_and_no_fuzzy_merge" time="4.961" /><testcase classname="tests.test_registry_foundation" name="test_LINK_001_explicit_account_link_preserves_uuid_and_credentials" time="1.476" /><testcase classname="tests.test_registry_foundation" name="test_OWN_001_percentage_temporal_boundaries_and_unknown_share" time="1.577"><failure message="django.db.utils.ProgrammingError: record &quot;new&quot; has no field &quot;user_id&quot;&#10;CONTEXT:  SQL expression &quot;TG_TABLE_NAME='registry_registryimportreview' AND NOT EXISTS (SELECT 1 FROM identity_institutionmembership WHERE institution_id=institution AND user_id=NEW.user_id)&quot;&#10;PL/pgSQL function registry_record_guard() line 53 at IF">.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.UndefinedColumn: record "new" has no field "user_id"
+E   CONTEXT:  SQL expression "TG_TABLE_NAME='registry_registryimportreview' AND NOT EXISTS (SELECT 1 FROM identity_institutionmembership WHERE institution_id=institution AND user_id=NEW.user_id)"
+E   PL/pgSQL function registry_record_guard() line 53 at IF
+
+The above exception was the direct cause of the following exception:
+tests\test_registry_foundation.py:111: in test_OWN_001_percentage_temporal_boundaries_and_unknown_share
+    services.create_ownership(
+backend\apps\real_estate_relationships\services.py:329: in create_ownership
+    item.save()
+.venv\Lib\site-packages\django\db\models\base.py:902: in save
+    self.save_base(
+.venv\Lib\site-packages\django\db\models\base.py:1008: in save_base
+    updated = self._save_table(
+.venv\Lib\site-packages\django\db\models\base.py:1169: in _save_table
+    results = self._do_insert(
+.venv\Lib\site-packages\django\db\models\base.py:1210: in _do_insert
+    return manager._insert(
+.venv\Lib\site-packages\django\db\models\manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1873: in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:1882: in execute_sql
+    cursor.execute(sql, params)
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: record "new" has no field "user_id"
+E   CONTEXT:  SQL expression "TG_TABLE_NAME='registry_registryimportreview' AND NOT EXISTS (SELECT 1 FROM identity_institutionmembership WHERE institution_id=institution AND user_id=NEW.user_id)"
+E   PL/pgSQL function registry_record_guard() line 53 at IF</failure></testcase></testsuite></testsuites>

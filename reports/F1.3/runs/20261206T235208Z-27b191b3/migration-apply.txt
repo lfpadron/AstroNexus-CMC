@@ -1,0 +1,12 @@
+Operations to perform:
+  Apply all migrations: audit, auth, contenttypes, core, identity, real_estate, real_estate_relationships, sessions
+Running migrations:
+  Applying real_estate_relationships.0001_initial... OK
+  Applying identity.0010_professionalprofile_person_record_and_more... OK
+  Applying real_estate_relationships.0002_database_guards... OK
+  Applying identity.0011_registry_profiles... OK
+  Applying audit.0009_remove_auditevent_audit_event_type_allowed_and_more... OK
+  Applying audit.0010_registry_context... OK
+  Applying real_estate_relationships.0003_explicit_permissions... OK
+  Applying real_estate_relationships.0004_relationshiprevision... OK
+  Applying real_estate_relationships.0005_revision_guards... OK
