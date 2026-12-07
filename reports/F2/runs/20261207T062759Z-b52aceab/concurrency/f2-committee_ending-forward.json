@@ -1,0 +1,22 @@
+{
+  "case": "committee_ending",
+  "order": "first_before_second",
+  "sessions": [
+    13299,
+    13300
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "5e1220b9-cc06-4141-b9a0-61b1c1db629c",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1
+    }
+  ],
+  "status": "PASS"
+}

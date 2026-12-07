@@ -1,0 +1,22 @@
+{
+  "case": "location_deactivation",
+  "order": "second_before_first",
+  "sessions": [
+    9612,
+    9613
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "final_invariants": [
+    {
+      "id": "07168e0f-f6c5-44f5-ab40-ed254fde4c16",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1
+    }
+  ],
+  "status": "PASS"
+}

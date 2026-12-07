@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="13.652" timestamp="2026-12-06T23:19:33.716857-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_ticket_lifecycle" name="test_TKT_001_idempotence_immutable_identity_and_explicit_visibility" time="11.127" /><testcase classname="tests.test_ticket_lifecycle" name="test_TKT_002_rebound_preserves_cycles_twenty_times" time="1.676"><failure message="django.db.utils.NotSupportedError: FOR UPDATE cannot be applied to the nullable side of an outer join">.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.FeatureNotSupported: FOR UPDATE cannot be applied to the nullable side of an outer join
+
+The above exception was the direct cause of the following exception:
+tests\test_ticket_lifecycle.py:43: in test_TKT_002_rebound_preserves_cycles_twenty_times
+    services.assign_ticket(world.staff, ticket.id)
+backend\apps\tickets\services.py:414: in assign_ticket
+    with ticket_transaction(context, identifier, expected_version=expected_version) as ticket:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Python314\Lib\contextlib.py:141: in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+backend\apps\tickets\authorization.py:258: in ticket_transaction
+    .first()
+     ^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1106: in first
+    for obj in queryset[:1]:
+               ^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:386: in __iter__
+    self._fetch_all()
+.venv\Lib\site-packages\django\db\models\query.py:1954: in _fetch_all
+    self._result_cache = list(self._iterable_class(self))
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:93: in __iter__
+    results = compiler.execute_sql(
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:1623: in execute_sql
+    cursor.execute(sql, params)
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.NotSupportedError: FOR UPDATE cannot be applied to the nullable side of an outer join</failure></testcase></testsuite></testsuites>

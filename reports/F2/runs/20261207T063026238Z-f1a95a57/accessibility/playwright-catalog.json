@@ -1,0 +1,349 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.catalog.config.ts"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.catalog.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/reports/F2/runs/20261207T063026238Z-f1a95a57/accessibility/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/catalog.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F2\\runs\\20261207T063026238Z-f1a95a57\\accessibility\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/catalog.spec.ts",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8000",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F2\\runs\\20261207T063026238Z-f1a95a57/accessibility/playwright-catalog.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 8,
+    "webServer": {
+      "command": "\"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe\" \"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\backend\\manage.py\" run_catalog_demo",
+      "url": "http://127.0.0.1:8000/api/v1/health/live/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "catalog.spec.ts",
+      "file": "catalog.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "RE-UI-001/009/010/014/016/019 desktop",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7662,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:30:30.394Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-40a08483322f816bb697",
+          "file": "catalog.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "RE-UI-001/009/010/014/016/019 tablet",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7266,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:30:38.432Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-ea582bf635ddab4afdbc",
+          "file": "catalog.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "RE-UI-001/009/010/014/016/019 mobile",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6518,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:30:45.734Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-441972203d8638e37e20",
+          "file": "catalog.spec.ts",
+          "line": 16,
+          "column": 3
+        },
+        {
+          "title": "RE-UI-005/006/007/008/012 filters and empty result",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 1847,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:30:52.276Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-2d1a076437dabbc813ae",
+          "file": "catalog.spec.ts",
+          "line": 30,
+          "column": 1
+        },
+        {
+          "title": "RE-UI-013/015 keyboard and text at 200%",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 875,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:30:54.155Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-e2b572005b75fb1f4fcc",
+          "file": "catalog.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "RE-UI-002/003/017 demo works while database stopped",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 258,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m503\u001b[39m\nReceived: \u001b[31m200\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m503\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\catalog.spec.ts:79:65",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\catalog.spec.ts",
+                      "column": 65,
+                      "line": 79
+                    },
+                    "snippet": " \u001b[90m 77 |\u001b[39m\n \u001b[90m 78 |\u001b[39m test(\u001b[32m'RE-UI-002/003/017 demo works while database stopped'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page\u001b[33m,\u001b[39m request }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 79 |\u001b[39m   expect((\u001b[36mawait\u001b[39m request\u001b[33m.\u001b[39mget(\u001b[32m'/api/v1/health/ready/'\u001b[39m))\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m503\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 80 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(\u001b[32m'/demo/real-estate/'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m'Demostración local'\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 82 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'input[type=password], input[type=email], form[method=post]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveCount(\u001b[35m0\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\catalog.spec.ts",
+                        "column": 65,
+                        "line": 79
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m503\u001b[39m\nReceived: \u001b[31m200\u001b[39m\n\n  77 |\n  78 | test('RE-UI-002/003/017 demo works while database stopped', async ({ page, request }) => {\n> 79 |   expect((await request.get('/api/v1/health/ready/')).status()).toBe(503);\n     |                                                                 ^\n  80 |   await page.goto('/demo/real-estate/');\n  81 |   await expect(page.getByText('Demostración local', { exact: true })).toBeVisible();\n  82 |   await expect(page.locator('input[type=password], input[type=email], form[method=post]')).toHaveCount(0);\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\catalog.spec.ts:79:65"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:30:55.057Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F2\\runs\\20261207T063026238Z-f1a95a57\\accessibility\\test-results\\catalog-RE-UI-002-003-017-demo-works-while-database-stopped\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\catalog.spec.ts",
+                    "column": 65,
+                    "line": 79
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-8b76dce5933a1168cf3e",
+          "file": "catalog.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T06:30:26.253Z",
+    "duration": 29815.2,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

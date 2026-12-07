@@ -1,0 +1,67 @@
+E501 Line too long (101 > 100)
+   --> tests\test_ticket_contracts.py:268:101
+    |
+266 |                 "(id,timestamp,event_type,actor_id,entity_type,entity_id,institution_id,"
+267 |                 "correlation_id,channel,metadata) "
+268 |                 "VALUES (%s,clock_timestamp(),'ticket.exported',%s,'institution',%s,%s,%s,'web',%s)",
+    |                                                                                                     ^
+269 |                 [
+270 |                     uuid4(),
+    |
+
+I001 [*] Import block is un-sorted or un-formatted
+  --> tests\test_zzzzzz_ticket_storage_runtime.py:3:1
+   |
+ 1 |   """Committed storage recovery and actual PostgreSQL runtime privileges."""
+ 2 |
+ 3 | / import hashlib
+ 4 | | import json
+ 5 | | import os
+ 6 | | from concurrent.futures import ThreadPoolExecutor
+ 7 | | from pathlib import Path
+ 8 | | from typing import Any
+ 9 | | from unittest.mock import patch
+10 | |
+11 | | import psycopg
+12 | | import pytest
+13 | | from dotenv import dotenv_values
+14 | | from apps.tickets import attachments
+15 | | from apps.tickets.models import TicketAttachment
+16 | | from cryptography.fernet import Fernet
+17 | | from django.core.exceptions import ValidationError
+18 | | from django.db import connection
+19 | |
+20 | | from scripts.evidence import evidence_path
+21 | | from scripts.grant_runtime import grant
+22 | | from tests.test_ticket_attachments import synthetic_image
+23 | | from tests.test_zz_identity_concurrency import isolated
+24 | | from tests.ticket_helpers import new_ticket, ticket_world
+   | |_________________________________________________________^
+25 |
+26 |   pytestmark = pytest.mark.django_db
+   |
+help: Organize imports
+   |
+12 | import pytest
+   - from dotenv import dotenv_values
+13 | from apps.tickets import attachments
+--------------------------------------------------------------------------------
+17 | from django.db import connection
+18 + from dotenv import dotenv_values
+19 |
+   |
+
+E501 Line too long (108 > 100)
+  --> tests\ticket_capacity.py:41:101
+   |
+39 |                     "available_memory_before_bytes": available,
+40 |                     "required_available_memory_bytes": 2 * 1024**3,
+41 |                     "reason": "La guarda de recursos impide el escenario opcional sin dos GiB disponibles.",
+   |                                                                                                     ^^^^^^^^
+42 |                     "capacity_certification": False,
+43 |                     "source_unchanged": True,
+   |
+
+Found 3 errors.
+[*] 1 fixable with `--fix`.
+

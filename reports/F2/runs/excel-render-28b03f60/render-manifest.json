@@ -1,0 +1,30 @@
+[
+  {
+    "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+    "sheet": "Incidentes y rebotes",
+    "range": "A1:J10",
+    "render": "reports/F2/runs/excel-render-28b03f60/cycles-identity.png",
+    "sha256": "608c697c1d6581b0db63369d7bde28290f3dcb30b67644412af6ce101b5b3708"
+  },
+  {
+    "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+    "sheet": "Incidentes y rebotes",
+    "range": "K1:V10",
+    "render": "reports/F2/runs/excel-render-28b03f60/cycles-times.png",
+    "sha256": "3d2f8d52a0bce79d5075f385d018195bedc3d541b9c406086832b894924c1c39"
+  },
+  {
+    "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+    "sheet": "Transiciones",
+    "range": "A1:G10",
+    "render": "reports/F2/runs/excel-render-28b03f60/transitions.png",
+    "sha256": "36011c9295bc151911d46240f180824e709e76713fd2853670d84e924c8dceee"
+  },
+  {
+    "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+    "sheet": "Parámetros",
+    "range": "A1:B22",
+    "render": "reports/F2/runs/excel-render-28b03f60/parameters.png",
+    "sha256": "389c6627d57ff9c19979cc6667aad94c57d7bc7671ee1b3223497389f19d6272"
+  }
+]

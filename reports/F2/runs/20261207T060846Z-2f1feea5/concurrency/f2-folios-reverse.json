@@ -1,0 +1,35 @@
+{
+  "case": "folios",
+  "order": "second_before_first",
+  "sessions": [
+    10507,
+    10508
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "final_invariants": [
+    {
+      "id": "063a3e54-7007-477c-ae75-c8fdfb375c84",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 1,
+      "active_cycles": 1,
+      "active_assignments": 0
+    },
+    {
+      "id": "a90f5924-7122-4bef-b58f-84f2dbcfae2f",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 1,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

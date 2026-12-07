@@ -1,0 +1,1 @@
+{"actor_role": "publisher", "checks": [{"endpoint": "", "expected": 403, "observed": 403, "status": "PASS"}, {"endpoint": "d95e268d-b6d8-4aee-bfad-565bdf570157/", "expected": 403, "observed": 403, "status": "PASS"}, {"endpoint": "metrics/", "expected": 403, "observed": 403, "status": "PASS"}]}

@@ -1,0 +1,1 @@
+{"case": "committee_expired", "status": "PASS", "sessions": [12804, 12805], "workers": 2, "order": "mutation_or_expiry_before_protected_operation", "outcome": "rejected"}

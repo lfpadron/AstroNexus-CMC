@@ -1,0 +1,1 @@
+{"case": "importer_permission_revoked", "status": "PASS", "sessions": [10481, 10482], "workers": 2, "order": "mutation_or_expiry_before_protected_operation", "outcome": "rejected"}

@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "scope": "Only newly added migration files; historical migrations untouched",
+  "changes": [
+    {
+      "path": "backend/apps/audit/migrations/0011_remove_auditevent_audit_event_type_allowed_and_more.py",
+      "before_sha256": "d4007a3ab514ebc89a4903d5cd9a2d0785e1a1c02bdb73bae7e9b81a53255e15",
+      "after_sha256": "e38671368a61071bd9c99fbbdb095aeb50aa1bce19ffd1dbfbcba43bfb4a987d",
+      "ast_identical": true
+    },
+    {
+      "path": "backend/apps/identity/migrations/0012_servicearea_sort_order.py",
+      "before_sha256": "2237e7127fb24e649d49ca020b1c20818e0d7017d363127f184aa59b4bb700a9",
+      "after_sha256": "aac85e8a58e0da5df67082729f1dfa2cc34a05d923c27d2978c4105b8fe2bb79",
+      "ast_identical": true
+    },
+    {
+      "path": "backend/apps/real_estate_relationships/migrations/0006_remove_representationpower_registry_power_allowed_and_more.py",
+      "before_sha256": "814c03ce9213a2f55e6128af9097c1e3e94966fd2748734771ac76f8a759644c",
+      "after_sha256": "e120d1f7c7c6cf92d05bd3f92be44603a66aaac381787063b1d236cbaf8d241a",
+      "ast_identical": true
+    },
+    {
+      "path": "backend/apps/tickets/migrations/0001_initial.py",
+      "before_sha256": "9461b46ef62e6215669a940f2f637c97198a0a5bc5f61f0f02dd8db5dcea162f",
+      "after_sha256": "ea2ecd192e493dc6fe084c175138926e0666e966137c239abed69824dc0f2f16",
+      "ast_identical": true
+    },
+    {
+      "path": "backend/apps/tickets/migrations/0006_alter_ticketcycle_result_alter_tickettransition_kind.py",
+      "before_sha256": "3c6686b90336c1372c559e2ec97181437eeda2749e1e6b958514e9060d0a9c9c",
+      "after_sha256": "43de95a423f387675e9a2d9fa64a972389ff67147dfdead2776fc1cb12148c6b",
+      "ast_identical": true
+    }
+  ],
+  "reason": "Normalize generated CRLF to LF; Python AST unchanged. No functional change after full regression."
+}

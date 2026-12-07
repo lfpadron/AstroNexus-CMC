@@ -1,0 +1,26 @@
+{
+  "case": "role_revocation",
+  "order": "first_before_second",
+  "sessions": [
+    10776,
+    10777
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "d1bf37af-2506-4e6b-9b21-751a898cb9b1",
+      "state": "IN_PROGRESS",
+      "cycles": 1,
+      "transitions": 2,
+      "version": 2,
+      "active_cycles": 1,
+      "active_assignments": 1
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

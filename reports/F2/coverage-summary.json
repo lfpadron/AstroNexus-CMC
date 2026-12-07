@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/coverage.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/coverage.xml",
+    "reports/F2/runs/20261207T062759Z-b52aceab/pytest.xml"
+  ],
+  "lines_percent": 94.66303607896528,
+  "branches_percent": 81.94570135746606,
+  "combined_percent": 91.72161172161172,
+  "totals": {
+    "covered_lines": 6953,
+    "num_statements": 7345,
+    "percent_covered": 91.72161172161172,
+    "percent_covered_display": "92",
+    "missing_lines": 392,
+    "excluded_lines": 29,
+    "percent_statements_covered": 94.66303607896528,
+    "percent_statements_covered_display": "95",
+    "num_branches": 2210,
+    "num_partial_branches": 359,
+    "covered_branches": 1811,
+    "missing_branches": 399,
+    "percent_branches_covered": 81.94570135746606,
+    "percent_branches_covered_display": "82"
+  },
+  "historical_line_target": 90,
+  "gate_retained": 90,
+  "exclusions": {
+    "configuration_and_migrations": "Declarative Django scaffolding, migrations and module initializers retain historical exclusions; direct PostgreSQL migration guards are executed separately.",
+    "dependencies": "Installed dependencies, .cache, .venv, node_modules and generated evidence are outside own source.",
+    "test_harness": "Tests and synthetic dataset builders are test inputs, not production source."
+  },
+  "branch_residual": "359 partial branches / 399 missing branch arcs; no claim of exhaustive branch coverage."
+}

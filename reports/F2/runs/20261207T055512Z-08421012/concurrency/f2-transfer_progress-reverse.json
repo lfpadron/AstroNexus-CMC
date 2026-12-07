@@ -1,0 +1,26 @@
+{
+  "case": "transfer_progress",
+  "order": "second_before_first",
+  "sessions": [
+    8536,
+    8537
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "final_invariants": [
+    {
+      "id": "56eceb3e-496d-4478-81b6-cef716447917",
+      "state": "IN_PROGRESS",
+      "cycles": 1,
+      "transitions": 2,
+      "version": 4,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

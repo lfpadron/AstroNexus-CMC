@@ -1,0 +1,26 @@
+{
+  "case": "two_claims",
+  "order": "second_before_first",
+  "sessions": [
+    8496,
+    8497
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "8cb8ce49-eaff-4140-b16c-319f3418ca21",
+      "state": "IN_PROGRESS",
+      "cycles": 1,
+      "transitions": 2,
+      "version": 2,
+      "active_cycles": 1,
+      "active_assignments": 1
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

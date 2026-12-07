@@ -1,0 +1,22 @@
+{
+  "case": "representation_revocation",
+  "order": "second_before_first",
+  "sessions": [
+    10918,
+    10919
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "final_invariants": [
+    {
+      "id": "20a2dcb8-2667-4a43-a77b-0a6bc04a1fc5",
+      "state": "IN_PROGRESS",
+      "cycles": 2,
+      "transitions": 4
+    }
+  ],
+  "status": "PASS"
+}

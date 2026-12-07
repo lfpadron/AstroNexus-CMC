@@ -1,0 +1,110 @@
+{
+  "status": "PASS",
+  "database": "f2_demo_load_b03807248d71439d98f48d4c5cabbe22",
+  "initial_tickets": 501,
+  "tickets": 5000,
+  "seed_seconds": 652.2498438000039,
+  "available_memory_before_bytes": 2573910016,
+  "rounds": {
+    "my_tickets_page": [
+      {
+        "seconds": 0.214712,
+        "queries": 13,
+        "initial_rss_bytes": 99037184,
+        "sampled_peak_rss_bytes": 99151872,
+        "final_rss_bytes": 99131392
+      },
+      {
+        "seconds": 0.157506,
+        "queries": 13,
+        "initial_rss_bytes": 99131392,
+        "sampled_peak_rss_bytes": 99155968,
+        "final_rss_bytes": 99131392
+      },
+      {
+        "seconds": 0.145192,
+        "queries": 13,
+        "initial_rss_bytes": 99131392,
+        "sampled_peak_rss_bytes": 99155968,
+        "final_rss_bytes": 99131392
+      }
+    ],
+    "global_metrics": [
+      {
+        "seconds": 3.582738,
+        "queries": 22,
+        "initial_rss_bytes": 99131392,
+        "sampled_peak_rss_bytes": 246403072,
+        "final_rss_bytes": 246378496
+      },
+      {
+        "seconds": 4.04122,
+        "queries": 22,
+        "initial_rss_bytes": 246378496,
+        "sampled_peak_rss_bytes": 318644224,
+        "final_rss_bytes": 298835968
+      },
+      {
+        "seconds": 3.722387,
+        "queries": 22,
+        "initial_rss_bytes": 298835968,
+        "sampled_peak_rss_bytes": 384921600,
+        "final_rss_bytes": 383799296
+      }
+    ],
+    "export_5000": [
+      {
+        "seconds": 26.820679,
+        "queries": 57,
+        "initial_rss_bytes": 383799296,
+        "sampled_peak_rss_bytes": 403255296,
+        "final_rss_bytes": 383746048,
+        "bytes": 851258,
+        "cycle_rows": 5170
+      },
+      {
+        "seconds": 24.728162,
+        "queries": 57,
+        "initial_rss_bytes": 383315968,
+        "sampled_peak_rss_bytes": 398307328,
+        "final_rss_bytes": 384991232,
+        "bytes": 851259,
+        "cycle_rows": 5170
+      },
+      {
+        "seconds": 23.064674,
+        "queries": 57,
+        "initial_rss_bytes": 385142784,
+        "sampled_peak_rss_bytes": 400891904,
+        "final_rss_bytes": 383938560,
+        "bytes": 851258,
+        "cycle_rows": 5170
+      }
+    ]
+  },
+  "summary": {
+    "my_tickets_page": {
+      "rounds": 3,
+      "median_seconds": 0.157506,
+      "max_seconds": 0.214712,
+      "max_queries": 13,
+      "peak_rss_bytes": 99155968
+    },
+    "global_metrics": {
+      "rounds": 3,
+      "median_seconds": 3.722387,
+      "max_seconds": 4.04122,
+      "max_queries": 22,
+      "peak_rss_bytes": 384921600
+    },
+    "export_5000": {
+      "rounds": 3,
+      "median_seconds": 24.728162,
+      "max_seconds": 26.820679,
+      "max_queries": 57,
+      "peak_rss_bytes": 403255296
+    }
+  },
+  "capacity_certification": false,
+  "source_unchanged": true
+}

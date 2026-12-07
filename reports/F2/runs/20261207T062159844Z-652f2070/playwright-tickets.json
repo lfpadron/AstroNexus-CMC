@@ -1,0 +1,401 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.tickets.config.ts"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.tickets.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/.cache/ticket-demo/f2_demo_2ecd2f6474cd44a3a5a8d36819cc6747/browser-results/20261207T062159844Z-652f2070",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/tickets.spec.ts"
+        ],
+        "timeout": 300000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\ticket-demo\\f2_demo_2ecd2f6474cd44a3a5a8d36819cc6747\\browser-results\\20261207T062159844Z-652f2070",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/tickets.spec.ts",
+        "timeout": 300000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8001",
+          "browserName": "chromium",
+          "timezoneId": "America/Mexico_City",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F2\\runs\\20261207T062159844Z-652f2070/playwright-tickets.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "\"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe\" \"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\tests\\run_ticket_demo.py\"",
+      "url": "http://127.0.0.1:8001/api/v1/health/ready/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "tickets.spec.ts",
+      "file": "tickets.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F2-WEB-001 requester history, states, evidence and reflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 38745,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:22:02.783Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-c09e033804e13f418d90",
+          "file": "tickets.spec.ts",
+          "line": 54,
+          "column": 1
+        },
+        {
+          "title": "F2-WEB-002 staff queue and internal note boundary",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10660,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:22:41.848Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-d60a7d22e2093cc5f433",
+          "file": "tickets.spec.ts",
+          "line": 94,
+          "column": 1
+        },
+        {
+          "title": "F2-WEB-003 manager assignment and explicit solution",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5236,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:22:52.535Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-c7a99d8c5f273d62e076",
+          "file": "tickets.spec.ts",
+          "line": 102,
+          "column": 1
+        },
+        {
+          "title": "F2-WEB-004 coordinator transfer, policy and mandates",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8289,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:22:57.789Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-02073b1b3041b2799ab8",
+          "file": "tickets.spec.ts",
+          "line": 108,
+          "column": 1
+        },
+        {
+          "title": "F2-WEB-005 supervisor counts and scoped Excel",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 5513,
+                  "error": {
+                    "message": "Error: locator.click: Error: strict mode violation: locator('main button[type=submit]') resolved to 2 elements:\n    1) <button type=\"submit\">Aplicar filtros</button> aka getByText('Aplicar filtros')\n    2) <button type=\"submit\">Generar Excel privado</button> aka getByRole('button', { name: 'Generar Excel privado' })\n\nCall log:\n\u001b[2m  - waiting for locator('main button[type=submit]')\u001b[22m\n",
+                    "stack": "Error: locator.click: Error: strict mode violation: locator('main button[type=submit]') resolved to 2 elements:\n    1) <button type=\"submit\">Aplicar filtros</button> aka getByText('Aplicar filtros')\n    2) <button type=\"submit\">Generar Excel privado</button> aka getByRole('button', { name: 'Generar Excel privado' })\n\nCall log:\n\u001b[2m  - waiting for locator('main button[type=submit]')\u001b[22m\n\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts:122:50",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts",
+                      "column": 50,
+                      "line": 122
+                    },
+                    "snippet": " \u001b[90m 120 |\u001b[39m   \u001b[36mawait\u001b[39m confirm(page)\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m   \u001b[36mconst\u001b[39m pending \u001b[33m=\u001b[39m page\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'download'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 122 |\u001b[39m   \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'main button[type=submit]'\u001b[39m)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 123 |\u001b[39m   expect((\u001b[36mawait\u001b[39m pending)\u001b[33m.\u001b[39msuggestedFilename())\u001b[33m.\u001b[39mtoMatch(\u001b[35m/\\.xlsx$/\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 124 |\u001b[39m   \u001b[36mconst\u001b[39m denied \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mrequest\u001b[33m.\u001b[39mpost(\u001b[32m'/api/v1/tickets/export/'\u001b[39m\u001b[33m,\u001b[39m { data\u001b[33m:\u001b[39m { confirm\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m\u001b[33m,\u001b[39m include_internal\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m } })\u001b[33m;\u001b[39m\n \u001b[90m 125 |\u001b[39m   expect(denied\u001b[33m.\u001b[39mstatus())\u001b[33m.\u001b[39mtoBe(\u001b[35m403\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts",
+                        "column": 50,
+                        "line": 122
+                      },
+                      "message": "Error: locator.click: Error: strict mode violation: locator('main button[type=submit]') resolved to 2 elements:\n    1) <button type=\"submit\">Aplicar filtros</button> aka getByText('Aplicar filtros')\n    2) <button type=\"submit\">Generar Excel privado</button> aka getByRole('button', { name: 'Generar Excel privado' })\n\nCall log:\n\u001b[2m  - waiting for locator('main button[type=submit]')\u001b[22m\n\n\n  120 |   await confirm(page);\n  121 |   const pending = page.waitForEvent('download');\n> 122 |   await page.locator('main button[type=submit]').click();\n      |                                                  ^\n  123 |   expect((await pending).suggestedFilename()).toMatch(/\\.xlsx$/);\n  124 |   const denied = await page.request.post('/api/v1/tickets/export/', { data: { confirm: true, include_internal: true } });\n  125 |   expect(denied.status()).toBe(403);\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts:122:50"
+                    },
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts",
+                        "column": 24,
+                        "line": 121
+                      },
+                      "message": "Error: page.waitForEvent: Test ended.\n=========================== logs ===========================\nwaiting for event \"download\"\n============================================================\n\n  119 |   await visit(page, 'export/?has_rebounds=yes', 'export-filters');\n  120 |   await confirm(page);\n> 121 |   const pending = page.waitForEvent('download');\n      |                        ^\n  122 |   await page.locator('main button[type=submit]').click();\n  123 |   expect((await pending).suggestedFilename()).toMatch(/\\.xlsx$/);\n  124 |   const denied = await page.request.post('/api/v1/tickets/export/', { data: { confirm: true, include_internal: true } });\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts:121:24"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:23:06.098Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\ticket-demo\\f2_demo_2ecd2f6474cd44a3a5a8d36819cc6747\\browser-results\\20261207T062159844Z-652f2070\\tickets-F2-WEB-005-supervisor-counts-and-scoped-Excel\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\tickets.spec.ts",
+                    "column": 50,
+                    "line": 122
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-fd76a2a8223fea733125",
+          "file": "tickets.spec.ts",
+          "line": 116,
+          "column": 1
+        },
+        {
+          "title": "F2-WEB-006 shared office selector keeps explicit selections across pages",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6873,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:23:12.465Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-324e5536405cf4ebb3b3",
+          "file": "tickets.spec.ts",
+          "line": 128,
+          "column": 1
+        },
+        {
+          "title": "F2-WEB-007 browser creation and cancellation preserve original description",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 300000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 7272,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-07T06:23:19.532Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d0af0b82280f1821db49-7cb736fb0ec690f609bb",
+          "file": "tickets.spec.ts",
+          "line": 158,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-07T06:21:59.850Z",
+    "duration": 87435.553,
+    "expected": 6,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

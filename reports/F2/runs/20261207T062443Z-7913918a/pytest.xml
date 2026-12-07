@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="4" time="27.853" timestamp="2026-12-07T00:24:43.491034-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_ticket_contracts" name="test_TCOMMAND_001_simulation_confirmation_limits_and_reconciliation" time="2.794" /><testcase classname="tests.test_ticket_contracts" name="test_TWEB_004_information_assignment_transfer_priority_and_policy" time="15.148" /><testcase classname="tests.test_ticket_contracts" name="test_TAPI_004_upload_history_download_restriction_and_schema" time="5.385" /><testcase classname="tests.test_ticket_contracts" name="test_XLS_TKT_012_api_export_filters_audit_and_internal_separation" time="3.132"><failure message="django.core.exceptions.FieldError: Cannot resolve keyword 'institution' into field. Choices are: actor_id, channel, correlation_id, entity_id, entity_type, event_type, id, institution_id, metadata, timestamp">tests\test_ticket_contracts.py:198: in test_XLS_TKT_012_api_export_filters_audit_and_internal_separation
+    events = AuditEvent.objects.filter(event_type="ticket.exported", institution=world.institution)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1495: in filter
+    return self._filter_or_exclude(False, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1513: in _filter_or_exclude
+    clone._filter_or_exclude_inplace(negate, args, kwargs)
+.venv\Lib\site-packages\django\db\models\query.py:1523: in _filter_or_exclude_inplace
+    self._query.add_q(Q(*args, **kwargs))
+.venv\Lib\site-packages\django\db\models\sql\query.py:1648: in add_q
+    clause, _ = self._add_q(q_object, can_reuse)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\query.py:1680: in _add_q
+    child_clause, needed_inner = self.build_filter(
+.venv\Lib\site-packages\django\db\models\sql\query.py:1528: in build_filter
+    lookups, parts, reffed_expression = self.solve_lookup_type(arg, summarize)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\query.py:1335: in solve_lookup_type
+    _, field, _, lookup_parts = self.names_to_path(lookup_splitted, self.get_meta())
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\query.py:1813: in names_to_path
+    raise FieldError(
+E   django.core.exceptions.FieldError: Cannot resolve keyword 'institution' into field. Choices are: actor_id, channel, correlation_id, entity_id, entity_type, event_type, id, institution_id, metadata, timestamp</failure></testcase></testsuite></testsuites>

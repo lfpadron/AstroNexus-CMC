@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="7" time="15.835" timestamp="2026-12-06T23:51:11.351010-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[suspended]" time="2.311" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[membership]" time="1.766" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[role]" time="1.825" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[staff]" time="1.728" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[manager_flag]" time="2.020" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[foreign_institution]" time="2.660" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_002_creator_history_after_sale_new_owner_no_inheritance" time="2.760"><failure message="django.core.exceptions.ValidationError: ['Conserve los datos del perfil existente; sus cambios requieren edición explícita.']">tests\test_ticket_authorization.py:82: in test_TAUTH_002_creator_history_after_sale_new_owner_no_inheritance
+    owner = linked_person(admin, world.owner_membership, "P-OWNER")
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_ticket_authorization.py:47: in linked_person
+    return person(
+tests\test_registry_foundation.py:51: in person
+    return services.save_person(
+backend\apps\real_estate_relationships\services.py:160: in save_person
+    raise ValidationError(
+E   django.core.exceptions.ValidationError: ['Conserve los datos del perfil existente; sus cambios requieren edición explícita.']</failure></testcase></testsuite></testsuites>

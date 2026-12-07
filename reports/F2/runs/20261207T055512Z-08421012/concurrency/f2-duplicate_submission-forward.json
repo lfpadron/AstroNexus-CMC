@@ -1,0 +1,26 @@
+{
+  "case": "duplicate_submission",
+  "order": "first_before_second",
+  "sessions": [
+    8473,
+    8474
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "final_invariants": [
+    {
+      "id": "9eea70d6-2bbe-4bc8-8875-7d7c4ec4f305",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 1,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

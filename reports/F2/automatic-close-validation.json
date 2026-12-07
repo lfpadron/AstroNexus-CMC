@@ -1,0 +1,26 @@
+{
+  "status": "PASS",
+  "description": "Deadline estricto e idempotencia sin scheduler instalado",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "test_ids": [
+    "PY::tests.test_ticket_authorization::test_TTIME_001_mexico_folio_year_equal_timestamps_and_old_deadline",
+    "PY::tests.test_ticket_contracts::test_TCOMMAND_001_simulation_confirmation_limits_and_reconciliation",
+    "PY::tests.test_ticket_lifecycle::test_TKT_005_strict_deadline_and_late_scheduler[-1]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_005_strict_deadline_and_late_scheduler[0]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_005_strict_deadline_and_late_scheduler[1]",
+    "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[manual_automatic-first_before_second]",
+    "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[manual_automatic-second_before_first]",
+    "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[rebound_automatic-first_before_second]",
+    "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[rebound_automatic-second_before_first]",
+    "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_automatic-first_before_second]",
+    "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_automatic-second_before_first]"
+  ],
+  "evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/pytest.xml"
+  ],
+  "scheduler_installed": false,
+  "production_schedule": "NOT RUN",
+  "days": 5,
+  "calendar_timezone": "America/Mexico_City",
+  "automatic_close_is_satisfaction": false
+}

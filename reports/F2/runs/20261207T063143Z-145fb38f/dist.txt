@@ -1,0 +1,40 @@
+
+> astronexus-cmc-public-foundation@0.1.0 check:dist
+> node scripts/check-dist.mjs
+
+{
+  "status": "PASS",
+  "files": [
+    {
+      "path": "404.html",
+      "bytes": 2438
+    },
+    {
+      "path": "acceso/index.html",
+      "bytes": 2555
+    },
+    {
+      "path": "assets/institution/demo-favicon.svg",
+      "bytes": 316
+    },
+    {
+      "path": "aviso-de-privacidad/index.html",
+      "bytes": 2618
+    },
+    {
+      "path": "index.html",
+      "bytes": 4471
+    },
+    {
+      "path": "robots.txt",
+      "bytes": 26
+    },
+    {
+      "path": "_astro/Base.BGKjzK8_.css",
+      "bytes": 7038
+    }
+  ],
+  "total_bytes": 19462,
+  "findings": []
+}
+

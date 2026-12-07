@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "command": "uv run python scripts/compose.py build; up -d --no-build --no-deps --force-recreate backend public (DATABASE_NAME demo F2)",
+  "checks": [
+    {
+      "url": "http://127.0.0.1:8000/api/v1/health/live/",
+      "status": "PASS",
+      "http_status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/api/v1/health/ready/",
+      "status": "PASS",
+      "http_status": 200
+    },
+    {
+      "url": "http://127.0.0.1:8000/portal/login/",
+      "status": "PASS",
+      "http_status": 200
+    },
+    {
+      "url": "http://127.0.0.1:4321/",
+      "status": "PASS",
+      "http_status": 200
+    }
+  ],
+  "containers": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "image": "850a2f036953dbe09006295666ee46737e4a15f9ede370bf3bf5718ec0a9e087",
+      "running": true,
+      "health": "healthy",
+      "privileged": false,
+      "user": ""
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "image": "ea1ead512166f39639a0fb3c87f5a4d547c526c5a977092c706f449444541a1e",
+      "running": true,
+      "health": "healthy",
+      "privileged": false,
+      "user": "10001:10001"
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "image": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae",
+      "running": true,
+      "health": "healthy",
+      "privileged": false,
+      "user": "10001:10001"
+    }
+  ],
+  "scope": "Checks de paquete, HTTP, login inicial y conexi\u00f3n; credenciales y archivos de la demo se validan con su servidor aislado 8001."
+}

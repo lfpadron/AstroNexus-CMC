@@ -1,0 +1,22 @@
+{
+  "case": "audit_failure",
+  "order": "second_before_first",
+  "sessions": [
+    13352,
+    13353
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "cc20349e-0c98-4c90-8396-bb7a94a72b80",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1
+    }
+  ],
+  "status": "PASS"
+}

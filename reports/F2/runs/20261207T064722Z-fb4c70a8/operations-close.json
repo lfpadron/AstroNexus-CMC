@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "command": "uv run python scripts/compose.py stop; verification of project containers and loopback ports",
+  "containers": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "running": false,
+      "status": "exited",
+      "image": "850a2f036953dbe09006295666ee46737e4a15f9ede370bf3bf5718ec0a9e087"
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "running": false,
+      "status": "exited",
+      "image": "ea1ead512166f39639a0fb3c87f5a4d547c526c5a977092c706f449444541a1e"
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "running": false,
+      "status": "exited",
+      "image": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae"
+    }
+  ],
+  "ports_listening": {
+    "8000": false,
+    "8001": false,
+    "4321": false,
+    "55432": false
+  },
+  "volumes_retained": [
+    "astronexus-cmc_postgres-data",
+    "astronexus-cmc_identity-private"
+  ],
+  "shared_machine_stopped": false,
+  "other_projects_modified": false,
+  "cleanup_executed": false
+}

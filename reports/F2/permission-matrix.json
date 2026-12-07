@@ -1,0 +1,265 @@
+{
+  "status": "PASS",
+  "description": "Respuestas reales por perfil y pruebas de autorización contextual; una autorización declarativa no se presenta como operación ejecutada.",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "test_ids": [
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[foreign_institution]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[manager_flag]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[membership]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[role]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[staff]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[suspended]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_002_creator_history_after_sale_new_owner_no_inheritance",
+    "PY::tests.test_ticket_authorization::test_TAUTH_003_legal_representation_explicit_powers_and_revocation",
+    "PY::tests.test_ticket_authorization::test_TAUTH_004_person_without_account_explicit_mandate",
+    "PY::tests.test_ticket_authorization::test_TAUTH_005_committee_requires_current_appointment",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[coordinator-True-True-False]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[manager-True-True-True]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[other-True-False-False]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[owner-True-True-False]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[publisher-False-False-False]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[receiver-True-False-True]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[staff-True-True-False]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[supervisor-True-True-True]",
+    "PY::tests.test_ticket_contracts::test_AUTH_MATRIX_001_actual_api_role_boundaries[technical-False-False-False]",
+    "PY::tests.test_ticket_contracts::test_TTIME_002_natural_committee_expiry_exact_boundary",
+    "PY::tests.test_ticket_portal::test_TAPI_003_csrf_is_enforced_and_no_anonymous_access"
+  ],
+  "evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/pytest.xml"
+  ],
+  "actual_api_cases": [
+    {
+      "actor_role": "coordinator",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "f99da24e-5ebb-40cf-a098-6e7c9ba95e93/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/coordinator.json"
+    },
+    {
+      "actor_role": "manager",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "5d4183b6-4e2c-4c30-9776-227a4c3c488c/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/manager.json"
+    },
+    {
+      "actor_role": "other",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "cad38a3f-f0d8-4563-8767-e20fc54a6cda/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/other.json"
+    },
+    {
+      "actor_role": "owner",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "49676768-cb60-44eb-9fe9-e7777d858dd7/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/owner.json"
+    },
+    {
+      "actor_role": "publisher",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "1822164d-c87d-4f72-8f6c-01d6aae40f33/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/publisher.json"
+    },
+    {
+      "actor_role": "receiver",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "09727053-347f-4517-be61-bbaa4e92661f/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/receiver.json"
+    },
+    {
+      "actor_role": "staff",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "16cae186-9ada-4100-a7bc-b27fb9cdbc4d/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/staff.json"
+    },
+    {
+      "actor_role": "supervisor",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "d9567a60-46c1-45b2-a042-61bbee337f30/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 200,
+          "observed": 200,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/supervisor.json"
+    },
+    {
+      "actor_role": "technical",
+      "checks": [
+        {
+          "endpoint": "",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "d8917341-c4d2-44dd-8a3a-756a3e5eb6ae/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        },
+        {
+          "endpoint": "metrics/",
+          "expected": 403,
+          "observed": 403,
+          "status": "PASS"
+        }
+      ],
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/permissions/technical.json"
+    }
+  ],
+  "mutations": [
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[foreign_institution]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[manager_flag]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[membership]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[role]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[staff]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[suspended]",
+    "PY::tests.test_ticket_authorization::test_TAUTH_002_creator_history_after_sale_new_owner_no_inheritance",
+    "PY::tests.test_ticket_authorization::test_TAUTH_003_legal_representation_explicit_powers_and_revocation",
+    "PY::tests.test_ticket_authorization::test_TAUTH_004_person_without_account_explicit_mandate",
+    "PY::tests.test_ticket_authorization::test_TAUTH_005_committee_requires_current_appointment",
+    "PY::tests.test_ticket_contracts::test_TAPI_004_upload_history_download_restriction_and_schema",
+    "PY::tests.test_ticket_contracts::test_XLS_TKT_012_api_export_filters_audit_and_internal_separation",
+    "PY::tests.test_ticket_lifecycle::test_TKT_003_staff_cannot_resolve_and_owner_cannot_cancel_claimed"
+  ],
+  "historical_registry_matrix": "reports/F2/runs/20261207T062759Z-b52aceab/permission-matrix.json"
+}

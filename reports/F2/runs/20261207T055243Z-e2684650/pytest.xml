@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="8" time="19.235" timestamp="2026-12-06T23:52:43.861597-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[suspended]" time="2.278" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[membership]" time="1.810" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[role]" time="1.647" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[staff]" time="1.622" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[manager_flag]" time="1.867" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_001_fresh_authorization[foreign_institution]" time="2.874" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_002_creator_history_after_sale_new_owner_no_inheritance" time="3.608" /><testcase classname="tests.test_ticket_authorization" name="test_TAUTH_003_legal_representation_explicit_powers_and_revocation" time="2.710"><failure message="django.db.utils.IntegrityError: duplicate key value violates unique constraint &quot;re_campus_code_unique&quot;&#10;DETAIL:  Key (lower(TRIM(BOTH FROM code)), institution_id)=(syn, 2068944c-faab-44c1-be2a-69ec7ee7e654) already exists.">.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.UniqueViolation: duplicate key value violates unique constraint "re_campus_code_unique"
+E   DETAIL:  Key (lower(TRIM(BOTH FROM code)), institution_id)=(syn, 2068944c-faab-44c1-be2a-69ec7ee7e654) already exists.
+
+The above exception was the direct cause of the following exception:
+tests\test_ticket_authorization.py:151: in test_TAUTH_003_legal_representation_explicit_powers_and_revocation
+    office, outside = office_for(admin, "REP-1"), office_for(admin, "REP-2")
+                                                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_registry_foundation.py:39: in office_for
+    floor = floor or Floor.objects.get(building=building_for(context))
+                                                ^^^^^^^^^^^^^^^^^^^^^
+tests\test_identity_real_estate.py:37: in building_for
+    campus = create_entity(
+backend\apps\real_estate\services.py:150: in create_entity
+    return insert()
+           ^^^^^^^^
+backend\apps\real_estate\services.py:141: in insert
+    entity = model.objects.create(**values)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:665: in create
+    obj.save(force_insert=True, using=self.db)
+.venv\Lib\site-packages\django\db\models\base.py:902: in save
+    self.save_base(
+.venv\Lib\site-packages\django\db\models\base.py:1008: in save_base
+    updated = self._save_table(
+.venv\Lib\site-packages\django\db\models\base.py:1169: in _save_table
+    results = self._do_insert(
+.venv\Lib\site-packages\django\db\models\base.py:1210: in _do_insert
+    return manager._insert(
+.venv\Lib\site-packages\django\db\models\manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1873: in _insert
+    return query.get_compiler(using=using).execute_sql(returning_fields)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:1882: in execute_sql
+    cursor.execute(sql, params)
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.IntegrityError: duplicate key value violates unique constraint "re_campus_code_unique"
+E   DETAIL:  Key (lower(TRIM(BOTH FROM code)), institution_id)=(syn, 2068944c-faab-44c1-be2a-69ec7ee7e654) already exists.</failure></testcase></testsuite></testsuites>

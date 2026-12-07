@@ -1,0 +1,26 @@
+{
+  "case": "cancel_resolve",
+  "order": "second_before_first",
+  "sessions": [
+    10764,
+    10765
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "final_invariants": [
+    {
+      "id": "ce18ca02-bcaf-4ad8-a2d1-9ef2d0c3525a",
+      "state": "CANCELLED",
+      "cycles": 1,
+      "transitions": 4,
+      "version": 4,
+      "active_cycles": 0,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

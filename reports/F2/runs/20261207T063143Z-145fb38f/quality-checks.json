@@ -1,0 +1,115 @@
+{
+  "recorded_at_utc": "2026-12-07T06:32:04.446678+00:00",
+  "checks": [
+    {
+      "check": "ruff",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "backend",
+        "scripts",
+        "infrastructure",
+        "tests"
+      ],
+      "status": "FAIL",
+      "exit_code": 1,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/ruff.txt"
+    },
+    {
+      "check": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "backend",
+        "scripts",
+        "infrastructure",
+        "tests"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/format.txt"
+    },
+    {
+      "check": "mypy",
+      "command": [
+        "uv",
+        "run",
+        "mypy",
+        "backend",
+        "scripts",
+        "infrastructure"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/mypy.txt"
+    },
+    {
+      "check": "django-check",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "check"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/django-check.txt"
+    },
+    {
+      "check": "migration-drift",
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "makemigrations",
+        "--check",
+        "--dry-run"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/migration-drift.txt"
+    },
+    {
+      "check": "pip-audit",
+      "command": [
+        "uv",
+        "run",
+        "pip-audit",
+        "--format",
+        "json"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/pip-audit.txt"
+    },
+    {
+      "check": "npm-audit",
+      "command": [
+        "npm.cmd",
+        "audit",
+        "--json"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/npm-audit.txt"
+    },
+    {
+      "check": "dist",
+      "command": [
+        "npm.cmd",
+        "run",
+        "check:dist"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T063143Z-145fb38f/dist.txt"
+    }
+  ]
+}

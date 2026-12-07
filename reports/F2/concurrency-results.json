@@ -1,0 +1,1297 @@
+{
+  "status": "PASS",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "kinds": 24,
+  "executions": 48,
+  "scope": "Dos órdenes controlados, no todas las intercalaciones posibles. Bloqueo PostgreSQL observado con sesiones distintas.",
+  "cases": [
+    {
+      "case": "area_deactivation",
+      "order": "first_before_second",
+      "sessions": [
+        13160,
+        13161
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-area_deactivation-forward.json"
+    },
+    {
+      "case": "area_deactivation",
+      "order": "second_before_first",
+      "sessions": [
+        13169,
+        13170
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "4ad2904c-ebc1-4b8c-92f4-c93d49427195",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-area_deactivation-reverse.json"
+    },
+    {
+      "case": "audit_failure",
+      "order": "first_before_second",
+      "sessions": [
+        13343,
+        13344
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "60dc94c0-581d-4199-a43c-672b1e8a7582",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-audit_failure-forward.json"
+    },
+    {
+      "case": "audit_failure",
+      "order": "second_before_first",
+      "sessions": [
+        13352,
+        13353
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "cc20349e-0c98-4c90-8396-bb7a94a72b80",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-audit_failure-reverse.json"
+    },
+    {
+      "case": "cancel_claim",
+      "order": "first_before_second",
+      "sessions": [
+        13070,
+        13071
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "5838a697-a528-4ece-a0c7-e928b0613635",
+          "state": "CANCELLED",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 2,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-cancel_claim-forward.json"
+    },
+    {
+      "case": "cancel_claim",
+      "order": "second_before_first",
+      "sessions": [
+        13082,
+        13083
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "2bf8102b-8271-452a-8545-d85cf2658041",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-cancel_claim-reverse.json"
+    },
+    {
+      "case": "cancel_resolve",
+      "order": "first_before_second",
+      "sessions": [
+        13092,
+        13093
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "90a4fdfe-453d-47e0-9a73-b0379df309f0",
+          "state": "CANCELLED",
+          "cycles": 1,
+          "transitions": 3,
+          "version": 3,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-cancel_resolve-forward.json"
+    },
+    {
+      "case": "cancel_resolve",
+      "order": "second_before_first",
+      "sessions": [
+        13104,
+        13105
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "088f696b-1e07-422c-9340-8783714f2145",
+          "state": "CANCELLED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-cancel_resolve-reverse.json"
+    },
+    {
+      "case": "committee_ending",
+      "order": "first_before_second",
+      "sessions": [
+        13299,
+        13300
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "5e1220b9-cc06-4141-b9a0-61b1c1db629c",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-committee_ending-forward.json"
+    },
+    {
+      "case": "committee_ending",
+      "order": "second_before_first",
+      "sessions": [
+        13309,
+        13310
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "7709e79d-15f7-438a-b8e6-fd2d819a085a",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-committee_ending-reverse.json"
+    },
+    {
+      "case": "download_revocation",
+      "order": "first_before_second",
+      "sessions": [
+        13209,
+        13210
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "18c52da5-bfdd-4a4e-a6fd-145687953cf9",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-download_revocation-forward.json"
+    },
+    {
+      "case": "download_revocation",
+      "order": "second_before_first",
+      "sessions": [
+        13225,
+        13226
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "15ef5a20-2c94-45d7-aa1f-978b2212994c",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-download_revocation-reverse.json"
+    },
+    {
+      "case": "duplicate_submission",
+      "order": "first_before_second",
+      "sessions": [
+        12827,
+        12828
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "f1c61136-0f9e-4199-b851-5bad2aa89790",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-duplicate_submission-forward.json"
+    },
+    {
+      "case": "duplicate_submission",
+      "order": "second_before_first",
+      "sessions": [
+        12837,
+        12838
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "cd40f6aa-f4c4-4e21-bad0-5574598c1f5a",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-duplicate_submission-reverse.json"
+    },
+    {
+      "case": "export_revocation",
+      "order": "first_before_second",
+      "sessions": [
+        13236,
+        13237
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "37c59f1c-d6e6-4eee-926e-04053e532f31",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-export_revocation-forward.json"
+    },
+    {
+      "case": "export_revocation",
+      "order": "second_before_first",
+      "sessions": [
+        13243,
+        13244
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "09a34f8a-041e-4677-901a-7e64b06ad5b9",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-export_revocation-reverse.json"
+    },
+    {
+      "case": "folios",
+      "order": "first_before_second",
+      "sessions": [
+        12811,
+        12813
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "d6d9eefe-bf2a-41e8-9177-d0bc07f15926",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        },
+        {
+          "id": "d222e72d-d569-4f6a-8da8-2d37c9c8ff83",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-folios-forward.json"
+    },
+    {
+      "case": "folios",
+      "order": "second_before_first",
+      "sessions": [
+        12819,
+        12820
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "8e57a80c-fede-41f0-a83f-3c41d553f756",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        },
+        {
+          "id": "ba3e3125-2b11-4ca7-839c-a6ac7079c2cb",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 1,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-folios-reverse.json"
+    },
+    {
+      "case": "location_deactivation",
+      "order": "first_before_second",
+      "sessions": [
+        13323,
+        13324
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-location_deactivation-forward.json"
+    },
+    {
+      "case": "location_deactivation",
+      "order": "second_before_first",
+      "sessions": [
+        13337,
+        13338
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "00d93991-b07e-4d18-b7f0-42d905ab6356",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-location_deactivation-reverse.json"
+    },
+    {
+      "case": "manual_automatic",
+      "order": "first_before_second",
+      "sessions": [
+        13024,
+        13025
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "no_op"
+      ],
+      "final_invariants": [
+        {
+          "id": "b50c5354-f430-4a03-aefb-d3429b6e5ca7",
+          "state": "CLOSED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-manual_automatic-forward.json"
+    },
+    {
+      "case": "manual_automatic",
+      "order": "second_before_first",
+      "sessions": [
+        13034,
+        13035
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "87588abd-c4e9-4257-850a-d9a2df7e6af6",
+          "state": "CLOSED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-manual_automatic-reverse.json"
+    },
+    {
+      "case": "reassignment",
+      "order": "first_before_second",
+      "sessions": [
+        12864,
+        12865
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "f836d506-80b5-433b-87a6-9d91c09e0597",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-reassignment-forward.json"
+    },
+    {
+      "case": "reassignment",
+      "order": "second_before_first",
+      "sessions": [
+        12872,
+        12874
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "1e5d3a56-d97a-40ab-8608-33650e0a57b0",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-reassignment-reverse.json"
+    },
+    {
+      "case": "rebound_automatic",
+      "order": "first_before_second",
+      "sessions": [
+        12997,
+        12998
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "no_op"
+      ],
+      "final_invariants": [
+        {
+          "id": "2deebb1c-fb5d-4583-bfcd-9bf96fa277f3",
+          "state": "IN_PROGRESS",
+          "cycles": 2,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-rebound_automatic-forward.json"
+    },
+    {
+      "case": "rebound_automatic",
+      "order": "second_before_first",
+      "sessions": [
+        13011,
+        13012
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "8c8838cf-7650-48ad-a69c-f46661f9acf1",
+          "state": "CLOSED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-rebound_automatic-reverse.json"
+    },
+    {
+      "case": "rebound_manual",
+      "order": "first_before_second",
+      "sessions": [
+        12974,
+        12975
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "a78f7143-e599-4fa5-a562-7345e04a6d79",
+          "state": "IN_PROGRESS",
+          "cycles": 2,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-rebound_manual-forward.json"
+    },
+    {
+      "case": "rebound_manual",
+      "order": "second_before_first",
+      "sessions": [
+        12987,
+        12988
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "d13dbc49-34ad-4cf6-b738-c9eeec3ea9ce",
+          "state": "CLOSED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-rebound_manual-reverse.json"
+    },
+    {
+      "case": "representation_revocation",
+      "order": "first_before_second",
+      "sessions": [
+        13265,
+        13266
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "810dc0d1-16d9-4cd7-af3b-f2a177924714",
+          "state": "RESOLVED",
+          "cycles": 1,
+          "transitions": 3
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-representation_revocation-forward.json"
+    },
+    {
+      "case": "representation_revocation",
+      "order": "second_before_first",
+      "sessions": [
+        13284,
+        13285
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "69962421-1e3e-44f7-85ec-19f7d37a797f",
+          "state": "IN_PROGRESS",
+          "cycles": 2,
+          "transitions": 4
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-representation_revocation-reverse.json"
+    },
+    {
+      "case": "role_revocation",
+      "order": "first_before_second",
+      "sessions": [
+        13118,
+        13119
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "08d5d5f9-a14d-4eac-b917-db49931db29e",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-role_revocation-forward.json"
+    },
+    {
+      "case": "role_revocation",
+      "order": "second_before_first",
+      "sessions": [
+        13127,
+        13128
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "764f9bda-c1cd-49ef-b137-32b2a733422f",
+          "state": "RESOLVED",
+          "cycles": 1,
+          "transitions": 3,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-role_revocation-reverse.json"
+    },
+    {
+      "case": "staff_removal",
+      "order": "first_before_second",
+      "sessions": [
+        13140,
+        13141
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "c9e63577-49d6-4271-8fb0-b41c2569fc66",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-staff_removal-forward.json"
+    },
+    {
+      "case": "staff_removal",
+      "order": "second_before_first",
+      "sessions": [
+        13153,
+        13154
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "d61e3503-c529-4d19-90e5-32ba3aa90c46",
+          "state": "RESOLVED",
+          "cycles": 1,
+          "transitions": 3,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-staff_removal-reverse.json"
+    },
+    {
+      "case": "transfer_progress",
+      "order": "first_before_second",
+      "sessions": [
+        12885,
+        12886
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "e2594feb-c68a-454a-9d11-fa563639bd66",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-transfer_progress-forward.json"
+    },
+    {
+      "case": "transfer_progress",
+      "order": "second_before_first",
+      "sessions": [
+        12894,
+        12895
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "final_invariants": [
+        {
+          "id": "545b7720-cc74-40b4-8a41-8f2a67735291",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 4,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-transfer_progress-reverse.json"
+    },
+    {
+      "case": "transfer_resolve",
+      "order": "first_before_second",
+      "sessions": [
+        12906,
+        12907
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "6635f116-861f-4ff5-bdaa-c2e764d48dfc",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-transfer_resolve-forward.json"
+    },
+    {
+      "case": "transfer_resolve",
+      "order": "second_before_first",
+      "sessions": [
+        12915,
+        12916
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "423c0359-5b4d-4e46-9104-1888530ffa13",
+          "state": "RESOLVED",
+          "cycles": 1,
+          "transitions": 3,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-transfer_resolve-reverse.json"
+    },
+    {
+      "case": "two_automatic",
+      "order": "first_before_second",
+      "sessions": [
+        13049,
+        13050
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "no_op"
+      ],
+      "final_invariants": [
+        {
+          "id": "4d47a29d-aca7-4281-b680-4ed448507732",
+          "state": "CLOSED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_automatic-forward.json"
+    },
+    {
+      "case": "two_automatic",
+      "order": "second_before_first",
+      "sessions": [
+        13062,
+        13063
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "no_op"
+      ],
+      "final_invariants": [
+        {
+          "id": "2fc41330-e47d-49de-ae94-9eeecd6ef02c",
+          "state": "CLOSED",
+          "cycles": 1,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 0,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_automatic-reverse.json"
+    },
+    {
+      "case": "two_claims",
+      "order": "first_before_second",
+      "sessions": [
+        12844,
+        12845
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "a60d2c8d-2d0f-4e25-b813-33563f4a0d63",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_claims-forward.json"
+    },
+    {
+      "case": "two_claims",
+      "order": "second_before_first",
+      "sessions": [
+        12852,
+        12853
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "1c99a058-b611-4b8e-847d-83681eafbbbb",
+          "state": "IN_PROGRESS",
+          "cycles": 1,
+          "transitions": 2,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_claims-reverse.json"
+    },
+    {
+      "case": "two_rebounds",
+      "order": "first_before_second",
+      "sessions": [
+        12949,
+        12950
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "79d9b982-49b1-4b99-93b6-b8c44499fccf",
+          "state": "IN_PROGRESS",
+          "cycles": 2,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_rebounds-forward.json"
+    },
+    {
+      "case": "two_rebounds",
+      "order": "second_before_first",
+      "sessions": [
+        12964,
+        12965
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "8d3c94b5-7b43-4a92-b24a-3b5da4aefac5",
+          "state": "IN_PROGRESS",
+          "cycles": 2,
+          "transitions": 4,
+          "version": 4,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_rebounds-reverse.json"
+    },
+    {
+      "case": "two_resolutions",
+      "order": "first_before_second",
+      "sessions": [
+        12927,
+        12928
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "c32590cb-ea6a-459e-9f20-21e1cad277f7",
+          "state": "RESOLVED",
+          "cycles": 1,
+          "transitions": 3,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_resolutions-forward.json"
+    },
+    {
+      "case": "two_resolutions",
+      "order": "second_before_first",
+      "sessions": [
+        12936,
+        12937
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "7bfb744d-f6ab-465f-8b72-6a5845cf837e",
+          "state": "RESOLVED",
+          "cycles": 1,
+          "transitions": 3,
+          "version": 3,
+          "active_cycles": 1,
+          "active_assignments": 1
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-two_resolutions-reverse.json"
+    },
+    {
+      "case": "upload_consumption",
+      "order": "first_before_second",
+      "sessions": [
+        13182,
+        13183
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "03ebb684-e9db-4e43-9e36-8edee4ca48f0",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-upload_consumption-forward.json"
+    },
+    {
+      "case": "upload_consumption",
+      "order": "second_before_first",
+      "sessions": [
+        13193,
+        13194
+      ],
+      "observed_lock_wait": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "final_invariants": [
+        {
+          "id": "66739b5f-fd87-4341-b821-d3caf8e800b3",
+          "state": "OPEN",
+          "cycles": 1,
+          "transitions": 1,
+          "version": 2,
+          "active_cycles": 1,
+          "active_assignments": 0
+        }
+      ],
+      "scope": "Two controlled acquisition orders; not all possible interleavings.",
+      "status": "PASS",
+      "evidence": "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/f2-upload_consumption-reverse.json"
+    }
+  ],
+  "historical_evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/appointments.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/duties.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/four_contacts.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/invitation.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/password_reset.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/recovery_code.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_account_link.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_catalog_changed.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_committee_expired.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_importer_permission_revoked.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_integral_import.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_occupancy_duplicate.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_occupancy_ended.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_ownership_duplicate.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_ownership_percentage.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_person_reference.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_relationship_changed.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_representation_duplicate.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/registry_representation_revoked.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/revocation_write.json",
+    "reports/F2/runs/20261207T062759Z-b52aceab/concurrency/totp.json"
+  ]
+}

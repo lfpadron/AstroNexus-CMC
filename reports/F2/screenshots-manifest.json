@@ -1,0 +1,462 @@
+{
+  "status": "PASS",
+  "screenshots": [
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/acceptance-form.png",
+      "bytes": 51282,
+      "sha256": "095cfe0279456aa5c04167e28b1180a6e02f5512c51bca0eac8f76e64e3b505b",
+      "context": "acceptance-form",
+      "dimensions": {
+        "width": 1440,
+        "height": 1146
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/area-work-queue.png",
+      "bytes": 328887,
+      "sha256": "a0a6d32cdc2b8235bb5097b41017b7f583bfaa19c24139bbb15cbe092c8d570a",
+      "context": "area-work-queue",
+      "dimensions": {
+        "width": 1440,
+        "height": 6673
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/assignment-form.png",
+      "bytes": 52968,
+      "sha256": "d408787996f67a397b1caad146f779fe922ea8e3c0f91dd69df1dac02c164cb1",
+      "context": "assignment-form",
+      "dimensions": {
+        "width": 1440,
+        "height": 1064
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/cancelled-ticket.png",
+      "bytes": 102998,
+      "sha256": "f93285b9c4d2a07247ac234a36451850a6f9896ee2e9962938f08ed559da3d1a",
+      "context": "cancelled-ticket",
+      "dimensions": {
+        "width": 1440,
+        "height": 2402
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/empty-results.png",
+      "bytes": 44511,
+      "sha256": "cb8cc88619f199ca54fe1740eff06333097495fb0686cb885be93f90b02457e7",
+      "context": "empty-results",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/evidence-upload.png",
+      "bytes": 58141,
+      "sha256": "92cb4a1488084ae6d449868721c72f6cc08280d1d3dd13edd33661a846654190",
+      "context": "evidence-upload",
+      "dimensions": {
+        "width": 1440,
+        "height": 1138
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/export-filters.png",
+      "bytes": 50562,
+      "sha256": "15299be080d45bd0ed859402894bc4fdbacc3285fe78b2b66aaeb7a77030d8d5",
+      "context": "export-filters",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/in-progress.png",
+      "bytes": 124286,
+      "sha256": "b6fa0acb49dd4569afe67d759d62c206a059bcfe5171d5a5ba7500aed315f2a3",
+      "context": "in-progress",
+      "dimensions": {
+        "width": 1440,
+        "height": 2847
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/information-request.png",
+      "bytes": 127118,
+      "sha256": "6eeb0b873ab982ea4acf362c9235243f96ca9def5b6dda7c1d6986301ff533ca",
+      "context": "information-request",
+      "dimensions": {
+        "width": 1440,
+        "height": 2940
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/information-response.png",
+      "bytes": 138781,
+      "sha256": "59cab01986ec2cea039398dccf384a67108a0bd7ed92dd3b0f7aa240816f6c4b",
+      "context": "information-response",
+      "dimensions": {
+        "width": 1440,
+        "height": 3200
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/internal-note-form.png",
+      "bytes": 47320,
+      "sha256": "43dd0c56af5f0dbf45e0d83a424564d0bfdf02a268b6fd1cc057b9adda6edc69",
+      "context": "internal-note-form",
+      "dimensions": {
+        "width": 1440,
+        "height": 1018
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/manual-closed.png",
+      "bytes": 158405,
+      "sha256": "16d1f2a4fd672c345e813fe88c1e316dd7a7465eee19d7c40ada2f230da36be8",
+      "context": "manual-closed",
+      "dimensions": {
+        "width": 1440,
+        "height": 3787
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/mobile-tickets.png",
+      "bytes": 346338,
+      "sha256": "2ace0740761b9f0dea9632b1335aa1262837397f1542324f5d79af15ddcea1f4",
+      "context": "mobile-tickets",
+      "dimensions": {
+        "width": 390,
+        "height": 13019
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/my-tickets.png",
+      "bytes": 321994,
+      "sha256": "836e28000156cc0230dfbdc9c2282d68aa1d140b98b7e2bf6984b94707110433",
+      "context": "my-tickets",
+      "dimensions": {
+        "width": 1440,
+        "height": 6622
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/new-ticket.png",
+      "bytes": 122022,
+      "sha256": "17b039e9d8ca4cc545220c0b8289000df6336474b287866843307377dcfb2a93",
+      "context": "new-ticket",
+      "dimensions": {
+        "width": 1440,
+        "height": 2723
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/office-selector-320.png",
+      "bytes": 178952,
+      "sha256": "b69a77ec51294be88ec8ae0cd300d6b4356b2e71ca2d9dadb1f3e83edc5b8613",
+      "context": "office-selector-320",
+      "dimensions": {
+        "width": 320,
+        "height": 5285
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/office-selector-preserved.png",
+      "bytes": 114913,
+      "sha256": "01669eaae5c2e4d8edb7344476e18caed9c08a608f89d78cd863aec7739851a6",
+      "context": "office-selector-preserved",
+      "dimensions": {
+        "width": 1440,
+        "height": 2021
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/office-selector.png",
+      "bytes": 202196,
+      "sha256": "49e0ec0567ef86a803af87069dcfb2913e9050e11e63cfbfa2000572af1f3b05",
+      "context": "office-selector",
+      "dimensions": {
+        "width": 1440,
+        "height": 3503
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/open-ticket.png",
+      "bytes": 97627,
+      "sha256": "5575cc91f5e45ea7e21171e65a7898dac0dcaed61341033b61d5c13fea013d2d",
+      "context": "open-ticket",
+      "dimensions": {
+        "width": 1440,
+        "height": 2234
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/personal-mandates.png",
+      "bytes": 213202,
+      "sha256": "37980a49edf626845e0a10618ff1eb214f25fe521126f30698ffc69bcbf5a87c",
+      "context": "personal-mandates",
+      "dimensions": {
+        "width": 1440,
+        "height": 4117
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/r1-r2-cycles.png",
+      "bytes": 178660,
+      "sha256": "de727ec6ab4ace4b3166031cbbc8c1cda1a339db12ae3eb15f9882d87a217a28",
+      "context": "r1-r2-cycles",
+      "dimensions": {
+        "width": 1440,
+        "height": 4351
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/rebound-form.png",
+      "bytes": 49558,
+      "sha256": "86c35afa4583922cad20a026455cccf47cc817199910e6710b287f1c258c4b4f",
+      "context": "rebound-form",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/reflow-320.png",
+      "bytes": 340257,
+      "sha256": "6d74fc44ae5711cab59c7ba77871eee4e36ccd61a9030e6ac3f8692417446e6e",
+      "context": "reflow-320",
+      "dimensions": {
+        "width": 320,
+        "height": 13189
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/resolution-form.png",
+      "bytes": 52659,
+      "sha256": "ca669972977443407e1b1169aa3b4f92f6763fb22495dad78505534c07f6de6b",
+      "context": "resolution-form",
+      "dimensions": {
+        "width": 1440,
+        "height": 1146
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/resolved-ticket.png",
+      "bytes": 127230,
+      "sha256": "44fb101acd0be2826317cacf066aa51ecea507d9ed216bec823e48620ab74d4d",
+      "context": "resolved-ticket",
+      "dimensions": {
+        "width": 1440,
+        "height": 2920
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/service-areas.png",
+      "bytes": 63460,
+      "sha256": "eed46980aaeb72b3cf21e8885d6eef55bf4493903b343f20aeb83e8ae38a28e1",
+      "context": "service-areas",
+      "dimensions": {
+        "width": 1440,
+        "height": 1328
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/supervision-dashboard.png",
+      "bytes": 94305,
+      "sha256": "1a90514c1cc9e2991537f6a1e57ee5a378a6e31175ad68a8ba7ec85da09055b1",
+      "context": "supervision-dashboard",
+      "dimensions": {
+        "width": 1440,
+        "height": 2397
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/text-200.png",
+      "bytes": 1310474,
+      "sha256": "485d71c7209b6403cfc3d5e885a0f1317f90e5af319afad673c5bf084429ff07",
+      "context": "text-200",
+      "dimensions": {
+        "width": 1440,
+        "height": 26095
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/ticket-policy.png",
+      "bytes": 61926,
+      "sha256": "949eef2c8b3280c911f6714ffefb633c8fc080f354f941b7e281c35aacc48e5a",
+      "context": "ticket-policy",
+      "dimensions": {
+        "width": 1440,
+        "height": 1154
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/transfer-form.png",
+      "bytes": 49648,
+      "sha256": "966d59738f56e4074a1300fe52b63b7c71d79a07f5d90908e1a291e6aeba3b0c",
+      "context": "transfer-form",
+      "dimensions": {
+        "width": 1440,
+        "height": 1064
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/unassigned-queue.png",
+      "bytes": 325020,
+      "sha256": "698352de72ac10869a4c546f9314c65aeecbd84c13b1de6b76975cdff43a3f40",
+      "context": "unassigned-queue",
+      "dimensions": {
+        "width": 1440,
+        "height": 6673
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062159844Z-652f2070/validation-errors.png",
+      "bytes": 152119,
+      "sha256": "bc71ed6c95ba2aeb6bf3ddfa4041caaed5f38d81b0aea7247583412b73c23e05",
+      "context": "validation-errors",
+      "dimensions": {
+        "width": 1440,
+        "height": 3267
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062444028Z-6de900fc/export-filters.png",
+      "bytes": 50562,
+      "sha256": "15299be080d45bd0ed859402894bc4fdbacc3285fe78b2b66aaeb7a77030d8d5",
+      "context": "export-filters",
+      "dimensions": {
+        "width": 1440,
+        "height": 1000
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/20261207T062444028Z-6de900fc/supervision-dashboard.png",
+      "bytes": 94145,
+      "sha256": "0b95b37b813cd35ba65174cea18c7582e8b49b7ba6e1ad6812c987e5fab3c75e",
+      "context": "supervision-dashboard",
+      "dimensions": {
+        "width": 1440,
+        "height": 2397
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/excel-render-28b03f60/cycles-identity.png",
+      "bytes": 38069,
+      "sha256": "608c697c1d6581b0db63369d7bde28290f3dcb30b67644412af6ce101b5b3708",
+      "context": "cycles-identity",
+      "dimensions": {
+        "width": 1912,
+        "height": 259
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/excel-render-28b03f60/cycles-times.png",
+      "bytes": 33178,
+      "sha256": "3d2f8d52a0bce79d5075f385d018195bedc3d541b9c406086832b894924c1c39",
+      "context": "cycles-times",
+      "dimensions": {
+        "width": 2560,
+        "height": 259
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/excel-render-28b03f60/parameters.png",
+      "bytes": 45540,
+      "sha256": "389c6627d57ff9c19979cc6667aad94c57d7bc7671ee1b3223497389f19d6272",
+      "context": "parameters",
+      "dimensions": {
+        "width": 1192,
+        "height": 523
+      },
+      "synthetic_only": true
+    },
+    {
+      "path": "reports/F2/screenshots/excel-render-28b03f60/transitions.png",
+      "bytes": 31122,
+      "sha256": "36011c9295bc151911d46240f180824e709e76713fd2853670d84e924c8dceee",
+      "context": "transitions",
+      "dimensions": {
+        "width": 1216,
+        "height": 259
+      },
+      "synthetic_only": true
+    }
+  ],
+  "count": 38,
+  "viewport_and_context_evidence": [
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/acceptance-form.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/area-work-queue.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/assignment-form.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/cancelled-ticket.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/empty-results.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/evidence-upload.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/export-filters.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/in-progress.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/information-request.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/information-response.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/internal-note-form.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/manual-closed.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/mobile-tickets.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/my-tickets.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/new-ticket.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/office-selector-320.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/office-selector-preserved.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/office-selector.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/open-ticket.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/personal-mandates.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/r1-r2-cycles.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/rebound-form.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/reflow-320.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/resolution-form.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/resolved-ticket.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/service-areas.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/supervision-dashboard.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/text-200.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/ticket-policy.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/transfer-form.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/unassigned-queue.json",
+    "reports/F2/runs/20261207T062159844Z-652f2070/screenshots/validation-errors.json",
+    "reports/F2/runs/20261207T062444028Z-6de900fc/screenshots/export-filters.json",
+    "reports/F2/runs/20261207T062444028Z-6de900fc/screenshots/supervision-dashboard.json"
+  ],
+  "manual_review": "NOT RUN",
+  "excel_render_method": "Read-only artifact-tool import/render of the application XLSX; no rewrite."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-07T06:55:55.618824+00:00",
+  "command": "uv run python .cache/f2_file_review.py",
+  "protected_count": 1177,
+  "historical_migrations": 35,
+  "candidate_text_files_and_artifacts_scanned": 2048,
+  "known_secret_matches": [],
+  "private_paths_excluded": true,
+  "json_parse": "PASS",
+  "diff_whitespace": "PASS",
+  "new_migrations": [
+    "backend/apps/audit/migrations/0011_remove_auditevent_audit_event_type_allowed_and_more.py",
+    "backend/apps/audit/migrations/0012_ticket_context.py",
+    "backend/apps/audit/migrations/0013_ticket_export_metadata.py",
+    "backend/apps/identity/migrations/0012_servicearea_sort_order.py",
+    "backend/apps/real_estate_relationships/migrations/0006_remove_representationpower_registry_power_allowed_and_more.py",
+    "backend/apps/tickets/migrations/0001_initial.py",
+    "backend/apps/tickets/migrations/0002_database_guards.py",
+    "backend/apps/tickets/migrations/0003_explicit_permissions.py",
+    "backend/apps/tickets/migrations/0004_additional_guards.py",
+    "backend/apps/tickets/migrations/0005_business_role_self_access.py",
+    "backend/apps/tickets/migrations/0006_alter_ticketcycle_result_alter_tickettransition_kind.py",
+    "backend/apps/tickets/migrations/0007_cycle_fact_consistency.py",
+    "backend/apps/tickets/migrations/__init__.py"
+  ],
+  "note": "Known-byte secret scan, not a proof against every possible unknown secret."
+}

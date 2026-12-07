@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="1" time="1.211" timestamp="2026-12-06T23:45:12.385622-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_ticket_portal" name="test_TWEB_001_create_detail_list_and_public_escape" time="0.410"><error message="failed on setup with &quot;__fake__.Permission.DoesNotExist: Permission matching query does not exist.&quot;">.venv\Lib\site-packages\pytest_django\plugin.py:593: in _django_db_marker
+    request.getfixturevalue("_django_db_helper")
+.venv\Lib\site-packages\pytest_django\fixtures.py:186: in django_db_setup
+    db_cfg = setup_databases(
+.venv\Lib\site-packages\django\test\utils.py:204: in setup_databases
+    connection.creation.create_test_db(
+.venv\Lib\site-packages\django\db\backends\base\creation.py:78: in create_test_db
+    call_command(
+.venv\Lib\site-packages\django\core\management\__init__.py:194: in call_command
+    return command.execute(*args, **defaults)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\core\management\base.py:464: in execute
+    output = self.handle(*args, **options)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\core\management\base.py:111: in wrapper
+    res = handle_func(*args, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\core\management\commands\migrate.py:353: in handle
+    post_migrate_state = executor.migrate(
+.venv\Lib\site-packages\django\db\migrations\executor.py:135: in migrate
+    state = self._migrate_all_forwards(
+.venv\Lib\site-packages\django\db\migrations\executor.py:167: in _migrate_all_forwards
+    state = self.apply_migration(
+.venv\Lib\site-packages\django\db\migrations\executor.py:255: in apply_migration
+    state = migration.apply(state, schema_editor)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\migrations\migration.py:132: in apply
+    operation.database_forwards(
+.venv\Lib\site-packages\django\db\migrations\operations\special.py:196: in database_forwards
+    self.code(from_state.apps, schema_editor)
+backend\apps\tickets\migrations\0005_business_role_self_access.py:12: in self_access
+    permission = Permission.objects.get(code=code)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\manager.py:87: in manager_method
+    return getattr(self.get_queryset(), name)(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:635: in get
+    raise self.model.DoesNotExist(
+E   __fake__.Permission.DoesNotExist: Permission matching query does not exist.</error></testcase></testsuite></testsuites>

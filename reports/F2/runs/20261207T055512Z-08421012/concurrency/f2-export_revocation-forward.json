@@ -1,0 +1,26 @@
+{
+  "case": "export_revocation",
+  "order": "first_before_second",
+  "sessions": [
+    8818,
+    8819
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "b1e0afa9-f6ba-4fc2-b2a8-dc6c90ddc64e",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 1,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

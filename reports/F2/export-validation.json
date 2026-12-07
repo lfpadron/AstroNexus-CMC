@@ -1,0 +1,73 @@
+{
+  "status": "PASS",
+  "description": "Contrato Excel comprobado, archivo reabierto y vistas inspeccionadas",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "test_ids": [
+    "PY::tests.test_ticket_contracts::test_XLS_TKT_012_api_export_filters_audit_and_internal_separation",
+    "PY::tests.test_ticket_reporting::test_QUERY_002_export_limits_and_internal_detail",
+    "PY::tests.test_ticket_reporting::test_XLS_TKT_001_three_sheets_complete_cycles_and_types",
+    "PY::tests.test_ticket_reporting::test_XLS_TKT_002_date_filter_selects_ticket_then_complete_history"
+  ],
+  "evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/pytest.xml"
+  ],
+  "sample": {
+    "status": "PASS",
+    "command": "uv run python .cache/f2_reports.py (openpyxl reopening and assertions)",
+    "file": {
+      "path": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+      "bytes": 189534,
+      "sha256": "248bbab309658b75576de38c0d099806ab9ec5ddc7104e78a127c13dbdd38937"
+    },
+    "unique_tickets": 500,
+    "cycle_rows": 670,
+    "max_cycles_one_ticket": 21,
+    "fixed_columns": 22,
+    "formula_cells": 0,
+    "sheets": [
+      "Incidentes y rebotes",
+      "Transiciones",
+      "Parámetros"
+    ]
+  },
+  "visual_review": {
+    "status": "PASS",
+    "reviewer": "agent",
+    "human_acceptance": "NOT RUN",
+    "views": [
+      {
+        "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+        "sheet": "Incidentes y rebotes",
+        "range": "A1:J10",
+        "render": "reports/F2/runs/excel-render-28b03f60/cycles-identity.png",
+        "sha256": "608c697c1d6581b0db63369d7bde28290f3dcb30b67644412af6ce101b5b3708",
+        "delivery_screenshot": "reports/F2/screenshots/excel-render-28b03f60/cycles-identity.png"
+      },
+      {
+        "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+        "sheet": "Incidentes y rebotes",
+        "range": "K1:V10",
+        "render": "reports/F2/runs/excel-render-28b03f60/cycles-times.png",
+        "sha256": "3d2f8d52a0bce79d5075f385d018195bedc3d541b9c406086832b894924c1c39",
+        "delivery_screenshot": "reports/F2/screenshots/excel-render-28b03f60/cycles-times.png"
+      },
+      {
+        "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+        "sheet": "Transiciones",
+        "range": "A1:G10",
+        "render": "reports/F2/runs/excel-render-28b03f60/transitions.png",
+        "sha256": "36011c9295bc151911d46240f180824e709e76713fd2853670d84e924c8dceee",
+        "delivery_screenshot": "reports/F2/screenshots/excel-render-28b03f60/transitions.png"
+      },
+      {
+        "file": "outputs/F2/ejemplo-sintetico-incidentes-y-rebotes.xlsx",
+        "sheet": "Parámetros",
+        "range": "A1:B22",
+        "render": "reports/F2/runs/excel-render-28b03f60/parameters.png",
+        "sha256": "389c6627d57ff9c19979cc6667aad94c57d7bc7671ee1b3223497389f19d6272",
+        "delivery_screenshot": "reports/F2/screenshots/excel-render-28b03f60/parameters.png"
+      }
+    ],
+    "observations": "Encabezados legibles, tipos y fechas visibles, sin errores de fórmula ni columnas nuevas por rebote."
+  }
+}

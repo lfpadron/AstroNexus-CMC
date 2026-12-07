@@ -1,0 +1,62 @@
+{
+  "recorded_at_utc": "2026-12-07T06:47:07.581762+00:00",
+  "checks": [
+    {
+      "check": "uv-sync",
+      "command": [
+        "uv",
+        "sync",
+        "--locked"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T064701Z-6e51d031/uv-sync.txt"
+    },
+    {
+      "check": "ruff",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "check",
+        "backend",
+        "scripts",
+        "infrastructure",
+        "tests"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T064701Z-6e51d031/ruff.txt"
+    },
+    {
+      "check": "format",
+      "command": [
+        "uv",
+        "run",
+        "ruff",
+        "format",
+        "--check",
+        "backend",
+        "scripts",
+        "infrastructure",
+        "tests"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T064701Z-6e51d031/format.txt"
+    },
+    {
+      "check": "node",
+      "command": [
+        "node",
+        "--test",
+        "--test-reporter=tap",
+        "tests/config.test.mjs",
+        "tests/portal-config.test.mjs"
+      ],
+      "status": "PASS",
+      "exit_code": 0,
+      "evidence": "reports/F2/runs/20261207T064701Z-6e51d031/node.txt"
+    }
+  ]
+}

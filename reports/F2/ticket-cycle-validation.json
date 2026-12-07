@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "description": "Folio permanente, cadena y hechos por ciclo",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "test_ids": [
+    "PY::tests.test_ticket_authorization::test_TSTATE_001_related_cycle_guard_and_terminal_preservation",
+    "PY::tests.test_ticket_contracts::test_DB_TKT_002_cycle_facts_and_audit_filter_guards",
+    "PY::tests.test_ticket_lifecycle::test_TKT_002_rebound_preserves_cycles_twenty_times",
+    "PY::tests.test_ticket_reporting::test_XLS_TKT_001_three_sheets_complete_cycles_and_types"
+  ],
+  "evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/pytest.xml"
+  ],
+  "max_rebounds_exercised": 20,
+  "one_active_cycle": true,
+  "previous_resolutions_preserved": true
+}

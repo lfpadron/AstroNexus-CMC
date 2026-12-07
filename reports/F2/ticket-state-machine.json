@@ -1,0 +1,75 @@
+{
+  "status": "PASS",
+  "description": "Estados persistidos y transiciones probadas",
+  "command": "uv run pytest --reuse-db --cov-branch -q",
+  "test_ids": [
+    "PY::tests.test_ticket_authorization::test_TSTATE_001_related_cycle_guard_and_terminal_preservation",
+    "PY::tests.test_ticket_contracts::test_DB_TKT_002_cycle_facts_and_audit_filter_guards",
+    "PY::tests.test_ticket_lifecycle::test_TKT_001_idempotence_immutable_identity_and_explicit_visibility",
+    "PY::tests.test_ticket_lifecycle::test_TKT_002_rebound_preserves_cycles_twenty_times",
+    "PY::tests.test_ticket_lifecycle::test_TKT_003_staff_cannot_resolve_and_owner_cannot_cancel_claimed",
+    "PY::tests.test_ticket_lifecycle::test_TKT_004_information_requires_explicit_response_and_completion",
+    "PY::tests.test_ticket_lifecycle::test_TKT_005_strict_deadline_and_late_scheduler[-1]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_005_strict_deadline_and_late_scheduler[0]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_005_strict_deadline_and_late_scheduler[1]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_006_transfer_reassign_and_optimistic_conflict",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[area]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[cycle]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[delete]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[event]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[folio]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[state]",
+    "PY::tests.test_ticket_lifecycle::test_TKT_SQL_001_direct_database_invariants[title]"
+  ],
+  "evidence": [
+    "reports/F2/runs/20261207T062759Z-b52aceab/pytest.xml"
+  ],
+  "states": [
+    "OPEN",
+    "IN_PROGRESS",
+    "RESOLVED",
+    "CLOSED",
+    "CANCELLED"
+  ],
+  "edges": [
+    [
+      "OPEN",
+      "IN_PROGRESS",
+      "claim/assign"
+    ],
+    [
+      "OPEN",
+      "CANCELLED",
+      "cancel"
+    ],
+    [
+      "IN_PROGRESS",
+      "RESOLVED",
+      "resolve"
+    ],
+    [
+      "IN_PROGRESS",
+      "CANCELLED",
+      "cancel"
+    ],
+    [
+      "RESOLVED",
+      "IN_PROGRESS",
+      "rebound before deadline"
+    ],
+    [
+      "RESOLVED",
+      "CLOSED",
+      "accept before deadline / automatic at or after deadline"
+    ],
+    [
+      "RESOLVED",
+      "CANCELLED",
+      "coordinator cancel"
+    ]
+  ],
+  "terminal_states": [
+    "CLOSED",
+    "CANCELLED"
+  ]
+}

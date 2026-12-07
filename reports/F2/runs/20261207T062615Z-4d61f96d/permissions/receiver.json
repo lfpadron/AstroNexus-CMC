@@ -1,0 +1,1 @@
+{"actor_role": "receiver", "checks": [{"endpoint": "", "expected": 200, "observed": 200, "status": "PASS"}, {"endpoint": "ae5ad3d5-a9b2-41fe-8dc8-8dc2e43fa14c/", "expected": 403, "observed": 403, "status": "PASS"}, {"endpoint": "metrics/", "expected": 200, "observed": 200, "status": "PASS"}]}
