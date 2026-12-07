@@ -1,0 +1,5 @@
+{% extends 'identity/page.html' %}
+{% block content %}
+<form method="get" class="panel" role="search" aria-label="Buscar en el padrón"><label for="registry-search">Buscar por referencia estable</label><input id="registry-search" name="q" type="search" value="{{ search }}" maxlength="100"><button type="submit">Buscar</button></form>
+{{ block.super }}
+{% endblock %}

@@ -1,0 +1,6 @@
+{% extends 'identity/page.html' %}
+{% block content %}
+<ul class="action-links"><li><a href="{% url 'registry:exchange' %}">Todas las modalidades</a></li></ul>
+<details class="panel"><summary>Instrucciones antes de cargar</summary><ol><li>Descargue la plantilla de esta modalidad y complete las hojas de datos. Las instrucciones y los catálogos están dentro del archivo.</li><li>Conserve las referencias estables y escriba los identificadores como texto. No introduzca datos clínicos, contraseñas ni roles administrativos.</li><li>Use fechas con zona horaria y seleccione facultades y ámbito explícitos para representar personas morales.</li><li>Seleccione «Cargar y simular importación». Revise errores y diferencias; la simulación no modifica el padrón.</li><li>Confirme la aplicación solo cuando las diferencias sean correctas. Un cambio posterior del catálogo, las relaciones o sus permisos exige una nueva revisión.</li></ol><p>Los campos opcionales vacíos y las filas ausentes conservan datos existentes. Las invitaciones requieren una operación individual separada.</p></details>
+{{ block.super }}
+{% endblock %}

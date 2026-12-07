@@ -137,6 +137,16 @@ def test_RBAC_self_assignment_revocation_and_membership_are_immediate(
     with pytest.raises(ValidationError):
         assign_role(admin, InstitutionMembership.objects.get(user_id=admin.actor_id).id, "OWNER")
     role = assign_role(admin, membership.id, "COMMITTEE_MEMBER")
+    from apps.real_estate_relationships.services import appoint_committee
+
+    appoint_committee(
+        admin,
+        reference="SYN-COM",
+        membership_id=membership.id,
+        position="MEMBER",
+        starts_at=timezone.now(),
+        reason="Regresión DEC-031",
+    )
     assert require_permission(context, "real_estate.view").unrestricted
     revoke_role(admin, role.id)
     with pytest.raises(PermissionDenied):

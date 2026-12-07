@@ -17,6 +17,8 @@ from .models import PortalSession
 NAVIGATION = [
     ("profile.view_self", "portal:home", "Inicio"),
     ("profile.view_self", "portal:profile", "Mi perfil"),
+    ("office_relationship.view_self", "registry:my-offices", "Mis consultorios"),
+    ("directory.manage_self_preferences", "registry:visibility", "Mi visibilidad"),
     ("profile.view_self", "portal:sessions", "Sesiones"),
     ("identity.view_users", "portal:users", "Personas"),
     ("identity.invite_users", "portal:invitations", "Invitaciones"),
@@ -26,6 +28,16 @@ NAVIGATION = [
     ("service_area.view", "portal:service-areas", "Áreas"),
     ("specialty.view", "portal:specialties", "Especialidades"),
     ("real_estate.view", "portal:real-estate", "Inmuebles"),
+    ("registry.view_person", "registry:home", "Padrón inmobiliario"),
+    ("legal_entity.view", "registry:home", "Padrón inmobiliario"),
+    ("ownership.view", "registry:home", "Padrón inmobiliario"),
+    ("representation.view", "registry:home", "Padrón inmobiliario"),
+    ("occupancy.view", "registry:home", "Padrón inmobiliario"),
+    ("committee.view_appointments", "registry:home", "Padrón inmobiliario"),
+    ("registry.import", "registry:exchange", "Importaciones y exportaciones"),
+    ("registry.export", "registry:exchange", "Importaciones y exportaciones"),
+    ("real_estate.import", "registry:exchange", "Importaciones y exportaciones"),
+    ("real_estate.export", "registry:exchange", "Importaciones y exportaciones"),
     ("audit.view_administrative_events", "portal:audit", "Auditoría"),
 ]
 
@@ -48,7 +60,8 @@ def page(
                     require_permission(context, permission, collection=True, recent=False)
                 except PermissionDenied:
                     continue
-                navigation.append((route, label))
+                if (route, label) not in navigation:
+                    navigation.append((route, label))
         except PermissionDenied:
             pass
     return render(

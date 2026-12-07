@@ -1,6 +1,31 @@
 """Explicit grants. A role name alone never authorizes a request."""
 
-SELF_PERMISSIONS = {"profile.view_self", "profile.update_self", "contact.manage_self"}
+SELF_PERMISSIONS = {
+    "profile.view_self",
+    "profile.update_self",
+    "contact.manage_self",
+    "office_relationship.view_self",
+    "directory.manage_self_preferences",
+}
+REGISTRY_PERMISSIONS = {
+    "registry.view_person",
+    "registry.create_person",
+    "registry.update_person",
+    "registry.link_account",
+    "legal_entity.view",
+    "legal_entity.manage",
+    "ownership.view",
+    "ownership.manage",
+    "representation.view",
+    "representation.manage",
+    "occupancy.view",
+    "occupancy.manage",
+    "office_relationship.view_authorized",
+    "committee.view_appointments",
+    "committee.manage_appointments",
+    "registry.import",
+    "registry.export",
+}
 IDENTITY_PERMISSIONS = {
     "identity.view_users",
     "identity.invite_users",
@@ -41,6 +66,7 @@ ALL_PERMISSIONS = (
     | REAL_ESTATE_PERMISSIONS
     | AUDIT_PERMISSIONS
     | ADMIN_PERMISSIONS
+    | REGISTRY_PERMISSIONS
 )
 ROLE_GRANTS = {
     "DOCTOR": SELF_PERMISSIONS,
@@ -48,7 +74,7 @@ ROLE_GRANTS = {
     "SERVICE_STAFF": SELF_PERMISSIONS | {"company.view", "service_area.view"},
     "AREA_MANAGER": SELF_PERMISSIONS | {"company.view", "service_area.view", "service_area.manage"},
     "PUBLISHER": SELF_PERMISSIONS,
-    "COMMITTEE_MEMBER": SELF_PERMISSIONS | {"real_estate.view"},
+    "COMMITTEE_MEMBER": SELF_PERMISSIONS | {"real_estate.view", "committee.view_appointments"},
     "SYSTEM_ADMIN": ALL_PERMISSIONS,
 }
 ROLE_LABELS = {
@@ -69,5 +95,12 @@ SENSITIVE_PERMISSIONS = (
         "service_area.view",
         "specialty.view",
         "real_estate.view",
+        "registry.view_person",
+        "legal_entity.view",
+        "ownership.view",
+        "representation.view",
+        "occupancy.view",
+        "office_relationship.view_authorized",
+        "committee.view_appointments",
     }
 )

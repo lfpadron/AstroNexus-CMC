@@ -1,0 +1,7 @@
+{% extends 'identity/base.html' %}
+{% block content %}
+{% if direct_links %}<ul class="action-links">{% for url,label in direct_links %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
+<section class="panel" aria-label="Datos del registro"><dl>{% for label,value in facts %}<dt><strong>{{ label }}</strong></dt><dd>{{ value }}</dd>{% endfor %}</dl></section>
+{% if histories %}<section class="panel"><h2>Relaciones y vigencias</h2><ul class="relationship-list">{% for relation in histories %}<li>{% if relation.url %}<a href="{{ relation.url }}">{{ relation.label }}</a>{% else %}<strong>{{ relation.label }}</strong>{% endif %}<p>{{ relation.state }} · Desde {{ relation.start }} · Fin: {{ relation.end }}</p></li>{% endfor %}</ul><p>Fechas en hora de Ciudad de México. El fin no está incluido en la vigencia.</p></section>{% endif %}
+{% if revisions %}<section aria-labelledby="revision-title"><h2 id="revision-title">Historial de cambios</h2>{% for revision in revisions %}<details class="panel"><summary>Registro del {{ revision.at }}</summary><p><strong>Motivo:</strong> {{ revision.reason }}</p><h3>Antes</h3><dl>{% for label,value in revision.before %}<dt>{{ label }}</dt><dd>{{ value }}</dd>{% empty %}<dt>Estado anterior</dt><dd>Alta inicial</dd>{% endfor %}</dl><h3>Después</h3><dl>{% for label,value in revision.after %}<dt>{{ label }}</dt><dd>{{ value }}</dd>{% endfor %}</dl></details>{% endfor %}</section>{% endif %}
+{% endblock %}

@@ -104,6 +104,18 @@ def test_WEB_admin_invitation_role_profile_and_lifecycle_mutations(
         },
     )
     assignment = RoleAssignment.objects.get(membership=member, role__code="COMMITTEE_MEMBER")
+    # DEC-031 adds an explicit current appointment; the prior lifecycle assertions remain.
+    from apps.real_estate_relationships.services import appoint_committee
+
+    assert target.get("/portal/admin/real-estate/").status_code == 403
+    appoint_committee(
+        context,
+        reference="SYN-WEB-COM",
+        membership_id=member.id,
+        position="MEMBER",
+        starts_at=timezone.now(),
+        reason="Regresión web DEC-031",
+    )
     assert target.get("/portal/admin/real-estate/").status_code == 200
     revoke = f"admin/roles/{assignment.id}/revoke/"
     assert client.get("/portal/" + revoke).status_code == 200

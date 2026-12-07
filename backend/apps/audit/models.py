@@ -73,6 +73,32 @@ SECURITY_EVENTS = {
     "security.recovery.requested",
     "security.token.rejected",
 }
+REGISTRY_EVENTS = {
+    "registry." + name
+    for name in [
+        "person.created",
+        "person.updated",
+        "person.account_linked",
+        "legal_entity.created",
+        "legal_entity.updated",
+        "ownership.created",
+        "ownership.ended",
+        "ownership.corrected",
+        "representation.created",
+        "representation.changed",
+        "representation.ended",
+        "occupancy.created",
+        "occupancy.ended",
+        "occupancy.corrected",
+        "committee.appointment_created",
+        "committee.appointment_ended",
+        "committee.appointment_corrected",
+        "import.applied",
+        "export.completed",
+        "template.generated",
+        "directory.preferences_changed",
+    ]
+}
 ENTITY_TYPES = [
     "system",
     "user",
@@ -96,6 +122,14 @@ ENTITY_TYPES = [
     "portalsession",
     "administratorappointment",
     "administratordutyperiod",
+    "personrecord",
+    "legalentity",
+    "officeownership",
+    "legalrepresentation",
+    "officeassignment",
+    "committeeappointment",
+    "registryimportreview",
+    "directoryvisibilitypreference",
 ]
 ALLOWED_EVENTS = (
     {
@@ -106,6 +140,7 @@ ALLOWED_EVENTS = (
     | REAL_ESTATE_EVENTS
     | IDENTITY_EVENTS
     | SECURITY_EVENTS
+    | REGISTRY_EVENTS
 )
 ALLOWED_METADATA = {
     "outcome": {"success", "failure", "denied"},

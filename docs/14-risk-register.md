@@ -90,3 +90,22 @@ publicación institucional. Evidencia: `reports/F1.1/lan-launcher-validation.md`
 | R35 | Capacidad de memoria y demora de importación | Medición local, concurrencia de hashes máxima dos, importación atómica | 250 filas ~10 s, sin certificación productiva; infraestructura |
 
 R14 conserva la aceptación humana F1.1 reportada por el responsable; no cubre F1.2. R17 incluye clave MFA fuera del dump, aún en el mismo equipo. R20/R27 conservan todos los dumps/restauraciones y propuesta de retención sin aprobación. R23 requiere scanner OCI efectivo; no confundir auditoría de paquetes de aplicación con imagen base. R15/R16 mantienen Docker/Ubuntu independientes pendientes.
+
+## F1.3 — riesgos del padrón y sus relaciones
+
+Todos los riesgos siguientes permanecen abiertos con mitigación; documentarlos o aprobar pruebas sintéticas no los cierra.
+
+| ID | Riesgo | Control y residual | Responsable propuesto |
+|---|---|---|---|
+| R36 | Personas duplicadas o vínculo con cuenta equivocada | UUID y referencia permanentes, vínculo explícito único, sin coincidencia aproximada; verificar identidad administrativa sigue siendo humano | Administración |
+| R37 | Confundir clasificación, rol y propiedad | Autoridades separadas, permisos por servidor y relaciones vigentes; el dato institucional puede capturarse incorrectamente | Administración/backend |
+| R38 | Titularidad o copropiedad incompleta | FK exclusiva, historial y porcentaje opcional sin reparto; no certifica escritura, cuota, voto ni completitud jurídica | Responsable institucional |
+| R39 | Representación excesiva o vencida | Facultades y ámbito explícitos, intersección con propiedad actual y revocación por origen; revisar la legitimidad del nombramiento | Administración/seguridad |
+| R40 | Ocupación vencida o acceso ajeno | Periodos, identidad de sesión, ámbitos y controles directos PostgreSQL; no constituye acceso físico | Backend/seguridad |
+| R41 | Comité sin nombramiento vigente | Rol más nombramiento temporal, sin autoadjudicación ni límites 4/3 trasladados; nombramientos requieren responsable institucional | Comité |
+| R42 | Lotes parciales, referencias ambiguas o privilegios importados | Simulación conjunta, identificadores estables, transacción y rollback; revisión humana de diferencias necesaria | Administración/backend |
+| R43 | Archivos hostiles y dependencias entre hojas | Límites ZIP/XML, catálogo cerrado, pruebas adversariales y plan reconstruido; parser de terceros y amenazas futuras | Seguridad |
+| R44 | Exposición de padrón o exportaciones masivas | Permisos por dominio, cifrado temporal, no-store y preferencias desactivadas; custodia del archivo descargado queda a cargo del autorizado | Privacidad institucional |
+| R45 | Acumulación de dumps, bases y claves | Inventario y candidatos documentales sin limpieza; política de retención y custodia independiente pendientes | Infraestructura/comité |
+| R46 | Formularios de relaciones inaccesibles o dependientes de JS | Componentes semánticos, axe, teclado y reflujo; revisión humana específica pendiente, OBS-026 conservada | Accesibilidad |
+| R47 | Demora de lote grande y consultas repetidas | Medición de tiempos, SQL y RSS; bloqueo institucional y validaciones completas conservados; sin certificación de capacidad | Backend/infraestructura |

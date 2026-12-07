@@ -22,6 +22,7 @@ INSTALLED_APPS = [
     "apps.audit",
     "apps.real_estate",
     "apps.identity",
+    "apps.real_estate_relationships",
 ]
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware",

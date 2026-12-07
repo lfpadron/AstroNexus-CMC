@@ -7,7 +7,8 @@
     form.addEventListener('submit', async event => {
       event.preventDefault();
       if (form.dataset.submitting) return;
-      const action = new URL(form.action || location.href, location.href);
+      // Named controls such as "action" may shadow HTMLFormElement properties.
+      const action = new URL(form.getAttribute('action') || location.href, location.href);
       if (action.origin !== location.origin) return;
       form.dataset.submitting = 'true';
       form.setAttribute('aria-busy', 'true');

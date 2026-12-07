@@ -1,0 +1,4 @@
+{% extends 'identity/base.html' %}
+{% block content %}
+<div class="cards">{% for mode in modes %}<section class="panel"><h2>{{ mode.label }}</h2><p>Plantilla, simulación y exportación autorizada.</p><a href="{{ mode.url }}">Abrir {{ mode.label|lower }}</a></section>{% endfor %}</div>
+{% endblock %}

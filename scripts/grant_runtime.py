@@ -42,6 +42,21 @@ def grant() -> None:
             )
         if identity_tables:
             connection.execute(sql.SQL("GRANT DELETE ON identity_attemptbucket TO {}").format(role))
+        registry_tables = connection.execute(
+            "SELECT tablename FROM pg_tables WHERE schemaname='public' "
+            "AND tablename LIKE 'registry\\_%' ESCAPE '\\'"
+        ).fetchall()
+        for (name,) in registry_tables:
+            registry_table = sql.Identifier(name)
+            connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(registry_table, role))
+            if name == "registry_relationshiprevision":
+                connection.execute(
+                    sql.SQL("GRANT SELECT, INSERT ON {} TO {}").format(registry_table, role)
+                )
+                continue
+            connection.execute(
+                sql.SQL("GRANT SELECT, INSERT, UPDATE ON {} TO {}").format(registry_table, role)
+            )
         for kind in ("institution", "campus", "building", "floor", "office"):
             catalog_table = sql.Identifier(f"real_estate_{kind}")
             connection.execute(sql.SQL("REVOKE ALL ON {} FROM {}").format(catalog_table, role))

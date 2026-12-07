@@ -152,6 +152,15 @@ def require_permission(
     )
     valid = []
     for assignment in assignments:
+        if assignment.role.code == "COMMITTEE_MEMBER" and permission not in SELF_PERMISSIONS:
+            from apps.real_estate_relationships.models import CommitteeAppointment
+
+            if not CommitteeAppointment.objects.filter(
+                current_period(),
+                membership_id=assignment.membership_id,
+                institution_id=context.institution_id,
+            ).exists():
+                continue
         if assignment.role.code == "SYSTEM_ADMIN" and permission not in SELF_PERMISSIONS:
             if not session.mfa_at or not administrator_now(
                 context.actor_id, context.institution_id

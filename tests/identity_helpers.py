@@ -76,6 +76,17 @@ def authorize_catalog_request(request: HttpRequest, institution_id: UUID) -> Non
     user = User.objects.create_user(f"{uuid4().hex}@example.test", email_verified_at=timezone.now())
     membership = InstitutionMembership.objects.create(user=user, institution_id=institution_id)
     assign_initial_roles(membership, ["COMMITTEE_MEMBER"])
+    # DEC-031: legacy catalog readers now need an explicit current appointment.
+    from apps.real_estate_relationships.models import CommitteeAppointment
+
+    CommitteeAppointment.objects.create(
+        institution_id=institution_id,
+        membership=membership,
+        reference="SYN-" + uuid4().hex.upper(),
+        position="MEMBER",
+        recorded_by=user,
+        reason="Lector sintético de regresión DEC-031",
+    )
     context = context_for(user, membership)
     request.user = user
     request.session = SessionStore()

@@ -64,7 +64,12 @@ def main() -> None:
     report = evidence_path("synthetic-demo.json")
     report.write_text(json.dumps(result, indent=2), encoding="utf-8")
     reference = {"database": name, "directory": str(directory), "report": str(report)}
-    (ROOT / ".cache" / "f12-active-demo.json").write_text(json.dumps(reference), encoding="utf-8")
+    reference_path = ROOT / os.environ.get(
+        "ASTRONEXUS_DEMO_REFERENCE", ".cache/f12-active-demo.json"
+    )
+    if not reference_path.resolve().is_relative_to((ROOT / ".cache").resolve()):
+        raise ValueError("The synthetic reference must remain in the project cache")
+    reference_path.write_text(json.dumps(reference), encoding="utf-8")
     print(
         json.dumps(
             {

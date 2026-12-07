@@ -28,8 +28,11 @@ from tests.test_identity_foundation import generated_password
 
 
 def seed_demo(directory: Path) -> dict[str, Any]:
-    if not connection.settings_dict["NAME"].startswith("f12_demo_") or User.objects.exists():
-        raise ValidationError("La demostración requiere una base f12_demo_ nueva y vacía.")
+    if (
+        not connection.settings_dict["NAME"].startswith(("f12_demo_", "f13_demo_"))
+        or User.objects.exists()
+    ):
+        raise ValidationError("La demostración requiere una base sintética nueva y vacía.")
     institution = create_entity(
         "institution", context=LocalContext(), code="SYN-F12", name="CMC · Institución sintética"
     )
@@ -69,6 +72,17 @@ def seed_demo(directory: Path) -> dict[str, Any]:
         user.profile.save(update_fields=["first_name", "updated_at"])
         members[label] = invitation.membership
         users[label] = {"id": str(user.id), "email": user.email, "password": password}
+        if "COMMITTEE_MEMBER" in roles:
+            from apps.real_estate_relationships.services import appoint_committee
+
+            appoint_committee(
+                context,
+                reference="SYN-COM",
+                membership_id=invitation.membership_id,
+                position="MEMBER",
+                starts_at=now,
+                reason="Demostración DEC-031",
+            )
         if "SYSTEM_ADMIN" in roles:
             users[label]["secret"], _ = enroll(user)
             appointment = appoint(
@@ -134,7 +148,7 @@ def seed_demo(directory: Path) -> dict[str, Any]:
     outsider = User.objects.create_user(
         "outsider@example.test", is_active=False, account_state="PENDING_ACTIVATION"
     )
-    other_member = InstitutionMembership.objects.create(user=outsider, institution=other)
+    other_member = InstitutionMembership.objects.create(user=outsider, institution_id=other.id)
     issue_invitation(other_member, ["OWNER"])
     other_password = generated_password()
     outsider = activate(last_link("invitation"), other_password)

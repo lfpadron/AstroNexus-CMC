@@ -8,7 +8,10 @@ def main() -> None:
     from pathlib import Path
 
     root = Path(__file__).resolve().parents[1]
-    reference = json.loads((root / ".cache/f12-active-demo.json").read_text(encoding="utf-8"))
+    reference_path = root / os.environ.get(
+        "ASTRONEXUS_DEMO_REFERENCE", ".cache/f12-active-demo.json"
+    )
+    reference = json.loads(reference_path.read_text(encoding="utf-8"))
     directory = Path(reference["directory"])
     os.environ["DATABASE_NAME"] = reference["database"]
     os.environ["IDENTITY_PRIVATE_ROOT"] = str(directory / "private")

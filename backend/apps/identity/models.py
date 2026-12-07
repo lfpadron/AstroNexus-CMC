@@ -44,11 +44,15 @@ class Period(Record):
 
 class PersonProfile(Record):
     user = models.OneToOneField(
-        settings.AUTH_USER_MODEL, on_delete=models.PROTECT, related_name="profile"
+        settings.AUTH_USER_MODEL,
+        on_delete=models.PROTECT,
+        related_name="profile",
+        null=True,
+        blank=True,
     )
     first_name = models.CharField(max_length=100)
     last_name = models.CharField(max_length=150)
-    primary_phone = models.CharField(max_length=32)
+    primary_phone = models.CharField(max_length=32, blank=True)
 
 
 class ContactMethod(Record):
@@ -188,7 +192,18 @@ class StaffAssignment(Period):
 
 class ProfessionalProfile(Record):
     membership = models.OneToOneField(
-        InstitutionMembership, on_delete=models.PROTECT, related_name="professional_profile"
+        InstitutionMembership,
+        on_delete=models.PROTECT,
+        related_name="professional_profile",
+        null=True,
+        blank=True,
+    )
+    person_record = models.OneToOneField(
+        "real_estate_relationships.PersonRecord",
+        on_delete=models.PROTECT,
+        related_name="professional_profile",
+        null=True,
+        blank=True,
     )
     is_doctor = models.BooleanField(default=False)
     is_owner = models.BooleanField(default=False)
@@ -200,6 +215,15 @@ class ProfessionalProfile(Record):
             Specialty, through="ProfessionalSpecialty", related_name="additional_profiles"
         )
     )
+
+    class Meta(Record.Meta):
+        constraints = [
+            models.CheckConstraint(
+                condition=models.Q(membership__isnull=False)
+                | models.Q(person_record__isnull=False),
+                name="identity_professional_person_required",
+            )
+        ]
 
 
 class ProfessionalSpecialty(Record):

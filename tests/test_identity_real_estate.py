@@ -197,6 +197,16 @@ def test_API_final_scope_ordinary_denial_and_invalid_filters(
     assign_role(
         context, membership.id, "COMMITTEE_MEMBER", scope_type="building", scope_id=building.id
     )
+    from apps.real_estate_relationships.services import appoint_committee
+
+    appoint_committee(
+        context,
+        reference="SYN-COM",
+        membership_id=membership.id,
+        position="MEMBER",
+        starts_at=timezone.now(),
+        reason="Regresión DEC-031",
+    )
     for plural in ["institutions", "campuses", "buildings", "floors", "offices"]:
         response = client.get(f"/api/v1/real-estate/{plural}/")
         assert response.status_code == 200 and response.json()["count"] == 1
