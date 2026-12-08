@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="12" time="36.879" timestamp="2026-12-07T21:53:21.926958-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_document_http_workflows" name="test_F3_API_010_publication_workflow_exact_review_then_read" time="4.564" /><testcase classname="tests.test_document_http_workflows" name="test_F3_WEB_010_document_preparation_approval_publication_and_confirmation" time="5.333"><failure message="AssertionError: b'&lt;!doctype html&gt;&#10;  &lt;html lang=&quot;es-MX&quot;&gt;&#10;  &lt;head&gt;&lt;meta charset=&quot;utf-8&quot;&gt;&lt;meta name=&quot;viewport&quot; content=&quot;width=device-width,...=&quot;/static/portal.js&quot; defer&gt;&lt;/script&gt;&lt;script src=&quot;/static/office-picker.js&quot; defer&gt;&lt;/script&gt;&lt;/head&gt;&#10;  &lt;body&gt;&#10;  &lt;noscript&gt;&lt;'&#10;assert 200 == 302&#10; +  where 200 = &lt;HttpResponse status_code=200, &quot;text/html; charset=utf-8&quot;&gt;.status_code">tests\test_document_http_workflows.py:124: in test_F3_WEB_010_document_preparation_approval_publication_and_confirmation
+    assert response.status_code == 302, response.content[:400]
+E   AssertionError: b'&lt;!doctype html&gt;
+E     &lt;html lang="es-MX"&gt;
+E     &lt;head&gt;&lt;meta charset="utf-8"&gt;&lt;meta name="viewport" content="width=device-width,...="/static/portal.js" defer&gt;&lt;/script&gt;&lt;script src="/static/office-picker.js" defer&gt;&lt;/script&gt;&lt;/head&gt;
+E     &lt;body&gt;
+E     &lt;noscript&gt;&lt;'
+E   assert 200 == 302
+E    +  where 200 = &lt;HttpResponse status_code=200, "text/html; charset=utf-8"&gt;.status_code</failure></testcase><testcase classname="tests.test_document_http_workflows" name="test_F3_OPS_001_explicit_commands_rebuild_and_reconcile" time="2.105"><failure message="argparse.ArgumentError: argument --version: conflicting option string: --version">tests\test_document_http_workflows.py:176: in test_F3_OPS_001_explicit_commands_rebuild_and_reconcile
+    call_command("rebuild_document_search", **options)
+.venv\Lib\site-packages\django\core\management\__init__.py:121: in call_command
+    parser = command.create_parser("", command_name)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\core\management\base.py:375: in create_parser
+    self.add_arguments(parser)
+backend\apps\documents\management\commands\rebuild_document_search.py:24: in add_arguments
+    parser.add_argument("--version", type=UUID)
+C:\Python314\Lib\argparse.py:1559: in add_argument
+    return self._add_action(action)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Python314\Lib\argparse.py:1983: in _add_action
+    self._optionals._add_action(action)
+C:\Python314\Lib\argparse.py:1782: in _add_action
+    action = super(_ArgumentGroup, self)._add_action(action)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Python314\Lib\argparse.py:1573: in _add_action
+    self._check_conflict(action)
+C:\Python314\Lib\argparse.py:1715: in _check_conflict
+    conflict_handler(action, confl_optionals)
+C:\Python314\Lib\argparse.py:1724: in _handle_conflict_error
+    raise ArgumentError(action, message % conflict_string)
+E   argparse.ArgumentError: argument --version: conflicting option string: --version</failure></testcase><testcase classname="tests.test_document_http_workflows" name="test_F3_API_011_review_and_schedule_contracts[withdraw]" time="1.933" /><testcase classname="tests.test_document_http_workflows" name="test_F3_API_011_review_and_schedule_contracts[reject]" time="2.028" /><testcase classname="tests.test_document_http_workflows" name="test_F3_API_011_review_and_schedule_contracts[discard]" time="1.927" /><testcase classname="tests.test_document_http_workflows" name="test_F3_API_011_review_and_schedule_contracts[schedule]" time="2.251" /><testcase classname="tests.test_document_http_workflows" name="test_F3_API_011_review_and_schedule_contracts[cancel-schedule]" time="2.197" /><testcase classname="tests.test_document_portal" name="test_F3_WEB_001_metadata_never_records_reading[portal]" time="4.322" /><testcase classname="tests.test_document_portal" name="test_F3_WEB_001_metadata_never_records_reading[api]" time="2.778" /><testcase classname="tests.test_document_portal" name="test_F3_API_002_closed_inputs_and_post_only_delivery" time="3.002" /><testcase classname="tests.test_document_portal" name="test_F3_WEB_003_manager_pages_render_without_leaking_to_owner" time="3.558" /></testsuite></testsuites>

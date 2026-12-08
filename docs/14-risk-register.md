@@ -137,3 +137,34 @@ Probabilidad e impacto son estimaciones técnicas, no frecuencias medidas. Todos
 | R66 | Área receptora sin responsable tras transferencia | Alta / media | Transferencia deja explícitamente pendiente de toma; bandeja e indicador sin responsable; performance.json | Coordinación | Seguimiento operativo humano necesario; abierto |
 | R67 | Indicadores usados como satisfacción, SLA o evaluación laboral | Media / alta | Tickets únicos separados de ciclos y cierres por tipo; export-validation.json y docs/52-ticket-indicators.md | Comité / supervisión | Interpretación institucional pendiente; abierto |
 | R68 | Crecimiento de archivos privados y huérfanos | Alta / media | Límites acumulados y reconciliación de solo lectura; attachment-security.json y retention-inventory.json | Infraestructura / custodia | Sin limpieza automática ni política aprobada; abierto |
+
+## Riesgos agregados por F3 — sin cerrar R01–R68
+
+Los responsables son propuestos. Ningún control implementado equivale a aceptación del riesgo. Las rutas de evidencia siguientes pertenecen a `reports/F3/`; su estado ejecutado se consulta en `validations.json` y en cada ejecución conservada.
+
+| ID | Riesgo | Probabilidad | Impacto | Mitigación y evidencia | Responsable propuesto | Estado y residual |
+|---|---|---|---|---|---|---|
+| R69 | Publicación accidental confidencial | Media | Alto | Revisión exacta, aprobación y audiencia; document-lifecycle-validation.json | Publicación / privacidad | Abierto; error humano y copias descargadas. |
+| R70 | Audiencia incorrecta | Media | Alto | Grupos explícitos, AND/OR correlacionados y previsualización; audience-validation.json | Custodia / institución | Abierto; configuración institucional pendiente. |
+| R71 | Autoaprobación indebida | Baja | Alto | Separación y revalidación del aprobador; document-lifecycle-validation.json | Seguridad | Abierto; operador privilegiado dentro de confianza. |
+| R72 | Sustitución incorrecta de versión | Baja | Alto | UUID, cadena, revisión y transacción; document-version-validation.json | Backend | Abierto; recuperación externa pendiente. |
+| R73 | Confusión entre periodo y vigencia | Media | Medio | Campos y etiquetas separados; F3-A11Y-MAN-008 | Institución / accesibilidad | Abierto; comprensión humana NOT RUN. |
+| R74 | Revocación incompleta | Media | Alto | Sin retorno implícito a versión anterior; concurrency-results.json | Seguridad | Abierto; no retira copias existentes. |
+| R75 | Exposición por búsqueda | Baja | Alto | Autorizar antes de buscar y contar; search-validation.json | Backend / privacidad | Abierto; ampliaciones futuras requieren igual frontera. |
+| R76 | Fragmentos no autorizados | Baja | Alto | Proyección acotada, escapado y estado vigente; search-validation.json | Seguridad | Abierto; no usar índice como fuente pública. |
+| R77 | Archivo malicioso | Alta | Alto | Motor local y fallo cerrado; antimalware-validation.json, attachment-security.json | Seguridad | Abierto; motor real BLOCKED, archivos reales no autorizados. |
+| R78 | Firmas vencidas | Media | Alto | Antigüedad y generación verificadas; antimalware-validation.json | Operación | Abierto; actualización y recuperación reales pendientes. |
+| R79 | Agotamiento de memoria | Alta | Alto | Límite OCI/parser/export y guardián del host; performance.json | Infraestructura | Abierto; margen reducido observado, sin certificación de capacidad. |
+| R80 | Fallo de almacenamiento | Media | Alto | Cifrado, conciliación y conservación de huérfanos; attachment-security.json | Infraestructura | Abierto; atomicidad disco/DB no distribuida. |
+| R81 | Corrupción de archivos | Media | Alto | Hash/tamaño exactos y rechazo de discrepancia; integrity-check.json | Custodia | Abierto; dependencia de referencia y claves confiables. |
+| R82 | Pérdida de claves | Media | Alto | Restauración DB+archivos+clave; restore-validation.json | Custodia independiente | Abierto; copia externa no validada. |
+| R83 | Copias previamente descargadas | Alta | Alto | Permisos, auditoría y guía de manejo; reading-traceability-validation.json | Privacidad / receptor | Abierto; la aplicación no recupera copias. |
+| R84 | Lectura atribuida a otro | Baja | Alto | Actor real y facultad de representación explícita; reading-traceability-validation.json | Institución / backend | Abierto; uso compartido de credenciales debe evitarse operativamente. |
+| R85 | Doble contabilización | Baja | Medio | Usuario+versión único y relaciones separadas; concurrency-results.json, export-validation.json | Supervisión | Abierto; interpretación de filas requiere revisión. |
+| R86 | Interpretación jurídica de confirmación | Media | Alto | Aviso de alcance y acción expresa; F3-A11Y-MAN-009 | Institución | Abierto; no acredita comprensión ni firma jurídica. |
+| R87 | PDF inaccesible | Alta | Alto | Estado de extracción y guía; F3-A11Y-MAN-002 | Publicación / accesibilidad | Abierto; parser seguro no certifica accesibilidad. |
+| R88 | Datos de pacientes cargados por error | Media | Alto | Alcance no clínico, revisión y restricción; attachment-security.json | Privacidad institucional | Abierto; el contenido requiere disciplina y revisión humana. |
+| R89 | Publicación programada no ejecutada | Media | Medio | Comando explícito y reporte por ejecución; document-lifecycle-validation.json | Operación | Abierto; no se instala scheduler. |
+| R90 | Acumulación de cuarentenas y respaldos | Alta | Medio | Inventario, límites y conciliación sin borrado; retention-inventory.json | Custodia / infraestructura | Abierto; falta política aprobada de eliminación. |
+| R91 | Contención institucional | Media | Alto | Mediciones SQL/RSS, tiempo y carreras; performance.json, concurrency-results.json | Backend / infraestructura | Abierto; serialización limita concurrencia. |
+| R92 | Dependencia del motor antimalware | Alta | Alto | Estado explícito, rechazo y operación manual; antimalware-validation.json | Operación / seguridad | Abierto; disponibilidad real pendiente. |

@@ -1,0 +1,152 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "playwright.catalog.config.ts",
+      "--grep",
+      "RE-UI-002/003/017"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.catalog.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/reports/F3/runs/20261208T052153741Z-3209291b/accessibility/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/catalog.spec.ts"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3\\runs\\20261208T052153741Z-3209291b\\accessibility\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/catalog.spec.ts",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8000",
+          "browserName": "chromium"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3\\runs\\20261208T052153741Z-3209291b/accessibility/playwright-catalog.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 8,
+    "webServer": {
+      "command": "\"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe\" \"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\backend\\manage.py\" run_catalog_demo",
+      "url": "http://127.0.0.1:8000/api/v1/health/live/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "catalog.spec.ts",
+      "file": "catalog.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "RE-UI-002/003/017 demo works while database stopped",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3923,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T05:21:58.159Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "30aa42b97d8966d0c2dc-8b76dce5933a1168cf3e",
+          "file": "catalog.spec.ts",
+          "line": 78,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T05:21:53.751Z",
+    "duration": 9079.646999999999,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

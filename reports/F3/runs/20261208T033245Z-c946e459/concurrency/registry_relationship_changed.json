@@ -1,0 +1,1 @@
+{"case": "relationship_changed", "status": "PASS", "sessions": [3949, 3950], "workers": 2, "order": "mutation_or_expiry_before_protected_operation", "outcome": "rejected"}

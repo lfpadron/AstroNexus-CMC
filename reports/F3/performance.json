@@ -1,0 +1,468 @@
+{
+  "evidence": "reports/F3/runs/20261208T051808Z-5bf9e141/document-performance.json",
+  "status": "PASS",
+  "database": "f3_demo_load_4733c4b1b6fc4b37862666ba5f86a6ae",
+  "counts": {
+    "offices": 252,
+    "people": 401,
+    "accounts": 300,
+    "documents": 302,
+    "versions": 602,
+    "access_events": 29992,
+    "acknowledgements": 14
+  },
+  "seed_seconds": 95.90714779999689,
+  "resource_stop": null,
+  "rounds": {
+    "list": [
+      {
+        "seconds": 0.287407,
+        "queries": 18,
+        "initial_rss_bytes": 149929984,
+        "sampled_peak_rss_bytes": 152743936,
+        "final_rss_bytes": 152743936,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.237623,
+        "queries": 18,
+        "initial_rss_bytes": 152748032,
+        "sampled_peak_rss_bytes": 155947008,
+        "final_rss_bytes": 155922432,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.235813,
+        "queries": 18,
+        "initial_rss_bytes": 155922432,
+        "sampled_peak_rss_bytes": 159105024,
+        "final_rss_bytes": 159080448,
+        "status": "PASS"
+      }
+    ],
+    "metadata_search": [
+      {
+        "seconds": 0.201315,
+        "queries": 24,
+        "initial_rss_bytes": 159080448,
+        "sampled_peak_rss_bytes": 162357248,
+        "final_rss_bytes": 162332672,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.183948,
+        "queries": 24,
+        "initial_rss_bytes": 162332672,
+        "sampled_peak_rss_bytes": 165351424,
+        "final_rss_bytes": 165343232,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.18652,
+        "queries": 24,
+        "initial_rss_bytes": 165343232,
+        "sampled_peak_rss_bytes": 168411136,
+        "final_rss_bytes": 168394752,
+        "status": "PASS"
+      }
+    ],
+    "text_search": [
+      {
+        "seconds": 0.182504,
+        "queries": 24,
+        "initial_rss_bytes": 168394752,
+        "sampled_peak_rss_bytes": 171491328,
+        "final_rss_bytes": 171466752,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.177953,
+        "queries": 24,
+        "initial_rss_bytes": 171466752,
+        "sampled_peak_rss_bytes": 174612480,
+        "final_rss_bytes": 174604288,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.245221,
+        "queries": 24,
+        "initial_rss_bytes": 174604288,
+        "sampled_peak_rss_bytes": 174632960,
+        "final_rss_bytes": 172752896,
+        "status": "PASS"
+      }
+    ],
+    "detail": [
+      {
+        "seconds": 0.123256,
+        "queries": 34,
+        "initial_rss_bytes": 172752896,
+        "sampled_peak_rss_bytes": 172785664,
+        "final_rss_bytes": 172761088,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.126969,
+        "queries": 34,
+        "initial_rss_bytes": 172761088,
+        "sampled_peak_rss_bytes": 172785664,
+        "final_rss_bytes": 172761088,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.120201,
+        "queries": 34,
+        "initial_rss_bytes": 172761088,
+        "sampled_peak_rss_bytes": 172789760,
+        "final_rss_bytes": 172765184,
+        "status": "PASS"
+      }
+    ],
+    "history": [
+      {
+        "seconds": 0.19756,
+        "queries": 15,
+        "initial_rss_bytes": 172765184,
+        "sampled_peak_rss_bytes": 173842432,
+        "final_rss_bytes": 173817856,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.227102,
+        "queries": 15,
+        "initial_rss_bytes": 173817856,
+        "sampled_peak_rss_bytes": 174006272,
+        "final_rss_bytes": 173981696,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.206388,
+        "queries": 15,
+        "initial_rss_bytes": 173981696,
+        "sampled_peak_rss_bytes": 174145536,
+        "final_rss_bytes": 174120960,
+        "status": "PASS"
+      }
+    ],
+    "pending": [
+      {
+        "seconds": 0.304462,
+        "queries": 23,
+        "initial_rss_bytes": 174120960,
+        "sampled_peak_rss_bytes": 174149632,
+        "final_rss_bytes": 174125056,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.290822,
+        "queries": 23,
+        "initial_rss_bytes": 174125056,
+        "sampled_peak_rss_bytes": 174166016,
+        "final_rss_bytes": 174141440,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.268428,
+        "queries": 23,
+        "initial_rss_bytes": 174141440,
+        "sampled_peak_rss_bytes": 175009792,
+        "final_rss_bytes": 174985216,
+        "status": "PASS"
+      }
+    ],
+    "metrics": [
+      {
+        "seconds": 0.244889,
+        "queries": 58,
+        "initial_rss_bytes": 174985216,
+        "sampled_peak_rss_bytes": 175017984,
+        "final_rss_bytes": 174993408,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.233471,
+        "queries": 58,
+        "initial_rss_bytes": 174993408,
+        "sampled_peak_rss_bytes": 175017984,
+        "final_rss_bytes": 174993408,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.238514,
+        "queries": 58,
+        "initial_rss_bytes": 174993408,
+        "sampled_peak_rss_bytes": 175017984,
+        "final_rss_bytes": 174993408,
+        "status": "PASS"
+      }
+    ],
+    "export": [
+      {
+        "seconds": 1.376687,
+        "queries": 138,
+        "initial_rss_bytes": 174993408,
+        "sampled_peak_rss_bytes": 178851840,
+        "final_rss_bytes": 175828992,
+        "status": "PASS",
+        "bytes": 36939
+      },
+      {
+        "seconds": 1.476815,
+        "queries": 138,
+        "initial_rss_bytes": 175828992,
+        "sampled_peak_rss_bytes": 176136192,
+        "final_rss_bytes": 176111616,
+        "status": "PASS",
+        "bytes": 36939
+      },
+      {
+        "seconds": 1.596478,
+        "queries": 138,
+        "initial_rss_bytes": 176111616,
+        "sampled_peak_rss_bytes": 176140288,
+        "final_rss_bytes": 176115712,
+        "status": "PASS",
+        "bytes": 36940
+      }
+    ],
+    "text_extraction": [
+      {
+        "seconds": 0.571549,
+        "queries": 0,
+        "initial_rss_bytes": 176115712,
+        "sampled_peak_rss_bytes": 176345088,
+        "final_rss_bytes": 176295936,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.625886,
+        "queries": 0,
+        "initial_rss_bytes": 176295936,
+        "sampled_peak_rss_bytes": 176369664,
+        "final_rss_bytes": 176295936,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.498403,
+        "queries": 0,
+        "initial_rss_bytes": 176295936,
+        "sampled_peak_rss_bytes": 176345088,
+        "final_rss_bytes": 176295936,
+        "status": "PASS"
+      }
+    ],
+    "reconciliation": [
+      {
+        "seconds": 1.137745,
+        "queries": 1,
+        "initial_rss_bytes": 176295936,
+        "sampled_peak_rss_bytes": 177012736,
+        "final_rss_bytes": 176988160,
+        "status": "PASS"
+      },
+      {
+        "seconds": 1.288235,
+        "queries": 1,
+        "initial_rss_bytes": 176988160,
+        "sampled_peak_rss_bytes": 177012736,
+        "final_rss_bytes": 176988160,
+        "status": "PASS"
+      },
+      {
+        "seconds": 1.09046,
+        "queries": 1,
+        "initial_rss_bytes": 176988160,
+        "sampled_peak_rss_bytes": 177012736,
+        "final_rss_bytes": 176988160,
+        "status": "PASS"
+      }
+    ],
+    "acknowledgement": [
+      {
+        "seconds": 0.255508,
+        "queries": 71,
+        "initial_rss_bytes": 176988160,
+        "sampled_peak_rss_bytes": 177012736,
+        "final_rss_bytes": 176988160,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.286669,
+        "queries": 83,
+        "initial_rss_bytes": 176984064,
+        "sampled_peak_rss_bytes": 177008640,
+        "final_rss_bytes": 176984064,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.226093,
+        "queries": 71,
+        "initial_rss_bytes": 176984064,
+        "sampled_peak_rss_bytes": 177008640,
+        "final_rss_bytes": 176984064,
+        "status": "PASS"
+      }
+    ],
+    "publication": [
+      {
+        "seconds": 1.295953,
+        "queries": 217,
+        "initial_rss_bytes": 176984064,
+        "sampled_peak_rss_bytes": 177119232,
+        "final_rss_bytes": 177094656,
+        "status": "PASS"
+      }
+    ]
+  },
+  "summary": {
+    "list": {
+      "rounds": 3,
+      "median_seconds": 0.237623,
+      "max_seconds": 0.287407,
+      "max_queries": 18,
+      "peak_rss_bytes": 159105024
+    },
+    "metadata_search": {
+      "rounds": 3,
+      "median_seconds": 0.18652,
+      "max_seconds": 0.201315,
+      "max_queries": 24,
+      "peak_rss_bytes": 168411136
+    },
+    "text_search": {
+      "rounds": 3,
+      "median_seconds": 0.182504,
+      "max_seconds": 0.245221,
+      "max_queries": 24,
+      "peak_rss_bytes": 174632960
+    },
+    "detail": {
+      "rounds": 3,
+      "median_seconds": 0.123256,
+      "max_seconds": 0.126969,
+      "max_queries": 34,
+      "peak_rss_bytes": 172789760
+    },
+    "history": {
+      "rounds": 3,
+      "median_seconds": 0.206388,
+      "max_seconds": 0.227102,
+      "max_queries": 15,
+      "peak_rss_bytes": 174145536
+    },
+    "pending": {
+      "rounds": 3,
+      "median_seconds": 0.290822,
+      "max_seconds": 0.304462,
+      "max_queries": 23,
+      "peak_rss_bytes": 175009792
+    },
+    "metrics": {
+      "rounds": 3,
+      "median_seconds": 0.238514,
+      "max_seconds": 0.244889,
+      "max_queries": 58,
+      "peak_rss_bytes": 175017984
+    },
+    "export": {
+      "rounds": 3,
+      "median_seconds": 1.476815,
+      "max_seconds": 1.596478,
+      "max_queries": 138,
+      "peak_rss_bytes": 178851840
+    },
+    "text_extraction": {
+      "rounds": 3,
+      "median_seconds": 0.571549,
+      "max_seconds": 0.625886,
+      "max_queries": 0,
+      "peak_rss_bytes": 176369664
+    },
+    "reconciliation": {
+      "rounds": 3,
+      "median_seconds": 1.137745,
+      "max_seconds": 1.288235,
+      "max_queries": 1,
+      "peak_rss_bytes": 177012736
+    },
+    "acknowledgement": {
+      "rounds": 3,
+      "median_seconds": 0.255508,
+      "max_seconds": 0.286669,
+      "max_queries": 83,
+      "peak_rss_bytes": 177012736
+    },
+    "publication": {
+      "rounds": 1,
+      "median_seconds": 1.295953,
+      "max_seconds": 1.295953,
+      "max_queries": 217,
+      "peak_rss_bytes": 177119232
+    }
+  },
+  "available_memory_before_bytes": 1162559488,
+  "available_memory_after_bytes": 2078760960,
+  "disk_free_bytes": 21894266880,
+  "postgres_container_stats": [
+    {
+      "id": "f3451330456e",
+      "name": "astronexus-cmc_db_1",
+      "cpu_time": "28m53.181819s",
+      "cpu_percent": "14.43%",
+      "avg_cpu": "14.43%",
+      "mem_usage": "386.8MB / 7.187GB",
+      "mem_percent": "5.38%",
+      "net_io": "1.49MB / 906.2kB",
+      "block_io": "412.9MB / 2.377GB",
+      "pids": "7"
+    }
+  ],
+  "lock_waiters_at_cutoff": 0,
+  "scan_observations": [
+    {
+      "bytes": 2161,
+      "result": "UNAVAILABLE",
+      "real_engine": false,
+      "seconds": 0.000468,
+      "queries": 0,
+      "initial_rss_bytes": 177094656,
+      "sampled_peak_rss_bytes": 177094656,
+      "final_rss_bytes": 177094656
+    },
+    {
+      "bytes": 65520,
+      "result": "UNAVAILABLE",
+      "real_engine": false,
+      "seconds": 0.000437,
+      "queries": 0,
+      "initial_rss_bytes": 177094656,
+      "sampled_peak_rss_bytes": 177094656,
+      "final_rss_bytes": 177094656
+    },
+    {
+      "bytes": 1048572,
+      "result": "UNAVAILABLE",
+      "real_engine": false,
+      "seconds": 0.000975,
+      "queries": 0,
+      "initial_rss_bytes": 178147328,
+      "sampled_peak_rss_bytes": 178147328,
+      "final_rss_bytes": 178147328
+    }
+  ],
+  "real_antimalware": {
+    "status": "BLOCKED",
+    "diagnostic": "ENGINE_UNAVAILABLE",
+    "memory": null,
+    "signature_update_seconds": null
+  },
+  "expanded_scenario": {
+    "status": "NOT RUN",
+    "reason": "Insufficient safe memory margin for the optional larger workload"
+  },
+  "bulk_events_are_http_requests": false,
+  "export_scope": "One version and the current owner; full exports retain the 50,000-row cap",
+  "production_capacity_certification": false,
+  "source_unchanged": true,
+  "all_artifacts_retained": true
+}

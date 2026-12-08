@@ -1,0 +1,22 @@
+{
+  "case": "audit_failure",
+  "reverse": false,
+  "status": "PASS",
+  "sessions": [
+    7906,
+    7907
+  ],
+  "lock_observed": true,
+  "outcomes": [
+    "rejected",
+    "committed"
+  ],
+  "invariants": {
+    "versions": 0,
+    "acknowledgements": 0,
+    "consumed_files": 0,
+    "publication_audits": 0
+  },
+  "scanner": "synthetic exact allowlist",
+  "coverage_limit": "Two controlled orders; not every possible interleaving."
+}

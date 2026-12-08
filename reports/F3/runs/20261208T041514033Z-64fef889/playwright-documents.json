@@ -1,0 +1,364 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config",
+      "playwright.documents.config.ts"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.documents.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/.cache/document-demo/f3_demo_68eb5adb955748dc8a12192ff5c670db/browser-results/20261208T041514033Z-64fef889",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/documents.spec.ts"
+        ],
+        "timeout": 180000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\document-demo\\f3_demo_68eb5adb955748dc8a12192ff5c670db\\browser-results\\20261208T041514033Z-64fef889",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/documents.spec.ts",
+        "timeout": 180000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8001",
+          "browserName": "chromium",
+          "timezoneId": "America/Mexico_City",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3\\runs\\20261208T041514033Z-64fef889/playwright-documents.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "\"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe\" \"C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\tests\\run_document_demo.py\"",
+      "url": "http://127.0.0.1:8001/api/v1/health/ready/",
+      "reuseExistingServer": false
+    }
+  },
+  "suites": [
+    {
+      "title": "documents.spec.ts",
+      "file": "documents.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F3-WEB-001 current list, search, pending and private file delivery",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 14707,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:15:17.973Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-badc3eaefe483d58bb97",
+          "file": "documents.spec.ts",
+          "line": 49,
+          "column": 1
+        },
+        {
+          "title": "F3-WEB-002 history remains explicitly authorized and restriction prevails",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8308,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:15:32.964Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-b4801ff0035e05ef8e0e",
+          "file": "documents.spec.ts",
+          "line": 68,
+          "column": 1
+        },
+        {
+          "title": "F3-WEB-003 financial periods, metrics and nominal export",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 10176,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:15:41.296Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-5f8185f31eebcf92ec0a",
+          "file": "documents.spec.ts",
+          "line": 82,
+          "column": 1
+        },
+        {
+          "title": "F3-WEB-004 editor forms, audience and rejected-file explanation",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 25766,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:15:51.489Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-3e9306316e3de64ec0c3",
+          "file": "documents.spec.ts",
+          "line": 95,
+          "column": 1
+        },
+        {
+          "title": "F3-WEB-005 custodian categories and exceptional restriction",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 5227,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:16:17.277Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-ef7e1ce3a2bcafd8bc24",
+          "file": "documents.spec.ts",
+          "line": 109,
+          "column": 1
+        },
+        {
+          "title": "F3-WEB-006 technical role has no documentary metadata or counts",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 3765,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:16:22.537Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-3d37a8c52dadf28da23d",
+          "file": "documents.spec.ts",
+          "line": 116,
+          "column": 1
+        },
+        {
+          "title": "F3-A11Y-AUTO-001 keyboard, mobile, 320 CSS pixels and enlarged text",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 180000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8817,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-08T04:16:26.322Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "9111b41e0f82b685c9ea-ab954504a7d000cc0522",
+          "file": "documents.spec.ts",
+          "line": 125,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-08T04:15:14.040Z",
+    "duration": 81616.411,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-08T05:23:55.845297+00:00",
+  "command": "uv run python scripts/compose.py stop; project container and loopback-port inspection after browser cleanup",
+  "containers": [
+    {
+      "name": "astronexus-cmc_db_1",
+      "running": false,
+      "status": "exited",
+      "image": "850a2f036953dbe09006295666ee46737e4a15f9ede370bf3bf5718ec0a9e087"
+    },
+    {
+      "name": "astronexus-cmc_public_1",
+      "running": false,
+      "status": "exited",
+      "image": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae"
+    },
+    {
+      "name": "astronexus-cmc-av-inspection",
+      "running": false,
+      "status": "exited",
+      "image": "8eb44718de30f10e68eaf8d7b9cf33258a0ff498b39d8241bf0a364725ad8592"
+    },
+    {
+      "name": "astronexus-cmc_backend_1",
+      "running": false,
+      "status": "exited",
+      "image": "e0df956fe1bb9a653ef570a1db0e796f828e0825700e44e866cfebc6ba391a3b"
+    }
+  ],
+  "ports_listening": {
+    "8000": false,
+    "8001": false,
+    "4321": false,
+    "55432": false
+  },
+  "shared_machine_state": "running",
+  "shared_machine_stopped": false,
+  "databases_volumes_backups_keys_private_files_retained": true,
+  "persistent_tasks_created": false,
+  "deletions": 0,
+  "publication": false,
+  "push": false,
+  "baseline_f3_created": false
+}

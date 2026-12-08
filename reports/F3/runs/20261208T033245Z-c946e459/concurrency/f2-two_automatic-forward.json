@@ -1,0 +1,26 @@
+{
+  "case": "two_automatic",
+  "order": "first_before_second",
+  "sessions": [
+    4166,
+    4167
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "no_op"
+  ],
+  "final_invariants": [
+    {
+      "id": "8ffa33a3-bba7-4a54-b07d-785b0f3b4a7b",
+      "state": "CLOSED",
+      "cycles": 1,
+      "transitions": 4,
+      "version": 4,
+      "active_cycles": 0,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

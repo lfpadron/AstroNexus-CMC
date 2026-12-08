@@ -1,0 +1,1 @@
+{"case": "totp", "sessions": [10021, 10022], "outcomes": ["rejected", "committed"], "workers": 2}

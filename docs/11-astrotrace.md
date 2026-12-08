@@ -18,3 +18,7 @@ Auditoría de negocio preserva operaciones de dominio. Eventos de seguridad regi
 ## Extensión F1.1
 
 Migraciones audit 0004/0005 amplían eventos inmobiliarios y canal local_admin preservando migraciones e historia previas. Institución existente y pertenencia de entidad se validan en PostgreSQL solo para eventos nuevos del dominio. Actor humano local no verificado: actor_id nulo; ningún usuario ficticio. Auditoría atómica, append-only, metadatos cerrados de 512 bytes; detalles en documento 29 y ADR-008.
+
+## Implementación documental F3 — actualización autorizada
+
+F3 incorpora hechos de categoría, borrador, revisión, aprobación, programación, publicación, restricción, revocación, verificación de archivo, consulta, descarga, confirmación, exportación y reconstrucción. Mutación y auditoría se serializan; las observaciones del motor persisten aunque falle después el almacenamiento. No se incluyen bytes documentales, texto extraído, contraseñas, cookies ni tokens en los metadatos. Los triggers de contexto documental y controles de solo adición se validan directamente en PostgreSQL; no protegen frente a un operador privilegiado con capacidad de alterar el esquema.

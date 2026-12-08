@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="16" time="28.910" timestamp="2026-12-07T22:43:09.539226-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_document_reporting_security" name="test_F3_PERM_002_category_revoke_role_cannot_borrow_another_scope" time="4.029"><failure message="django.core.exceptions.FieldDoesNotExist: RoleAssignment has no field named 'building'">.venv\Lib\site-packages\django\db\models\options.py:683: in get_field
+    return self.fields_map[field_name]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   KeyError: 'building'
+
+During handling of the above exception, another exception occurred:
+tests\test_document_reporting_security.py:37: in test_F3_PERM_002_category_revoke_role_cannot_borrow_another_scope
+    ).update(scope_type="building", building=building)
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1237: in update
+    query.add_update_values(kwargs)
+.venv\Lib\site-packages\django\db\models\sql\subqueries.py:88: in add_update_values
+    field = self.get_meta().get_field(name)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\options.py:685: in get_field
+    raise FieldDoesNotExist(
+E   django.core.exceptions.FieldDoesNotExist: RoleAssignment has no field named 'building'</failure></testcase><testcase classname="tests.test_document_reporting_security" name="test_F3_FILE_005_scan_fact_survives_storage_failure" time="2.213" /><testcase classname="tests.test_document_reporting_security" name="test_F3_DB_002_publication_cannot_change_approved_dates[document_date]" time="2.633" /><testcase classname="tests.test_document_reporting_security" name="test_F3_DB_002_publication_cannot_change_approved_dates[valid_from]" time="2.572" /><testcase classname="tests.test_document_reporting_security" name="test_F3_DB_002_publication_cannot_change_approved_dates[valid_until]" time="2.526" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_003_geography_preserves_former_occupant_events" time="4.605" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_004_portal_filters_confirmation_and_nominal_delivery" time="5.413"><failure message="AssertionError: assert 'no-store, private' == 'private, no-store'&#10;  &#10;  - private, no-store&#10;  + no-store, private">tests\test_document_reporting_security.py:141: in test_F3_EXPORT_004_portal_filters_confirmation_and_nominal_delivery
+    assert response["Cache-Control"] == "private, no-store"
+E   AssertionError: assert 'no-store, private' == 'private, no-store'
+E     
+E     - private, no-store
+E     + no-store, private</failure></testcase><testcase classname="tests.test_document_reporting_security" name="test_F3_HTTP_009_rescan_and_review_content_both_surfaces" time="3.508" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters0]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters1]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters2]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters3]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters4]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters5]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters6]" time="0.002" /><testcase classname="tests.test_document_reporting_security" name="test_F3_EXPORT_005_closed_filter_contract[filters7]" time="0.002" /></testsuite></testsuites>

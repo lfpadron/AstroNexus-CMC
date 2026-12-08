@@ -1,0 +1,653 @@
+{
+  "database": "f13_demo_eda590bd22e5434c80383901745b5727",
+  "institution_id": "472c6d59-3621-4a05-b778-71a17ff5a57c",
+  "users": 15,
+  "expired_invitation": true,
+  "administrative_conflict_rejected": true,
+  "synthetic_only": true,
+  "registry": {
+    "status": "PASS",
+    "synthetic_only": true,
+    "seed": "registry-v1",
+    "anchor": "2026-12-08T04:27:20+00:00",
+    "database": "f13_demo_eda590bd22e5434c80383901745b5727",
+    "counts": {
+      "offices": 250,
+      "persons": 392,
+      "legal_entities": 30,
+      "ownership": 300,
+      "representatives": 60,
+      "powers": 90,
+      "scope": 30,
+      "occupants": 450,
+      "specialties": 0
+    },
+    "persons": 400,
+    "users_before": 15,
+    "users_after": 15,
+    "timings": {
+      "integral_initial_dry_run": [
+        {
+          "seconds": 1.651348,
+          "queries": 85,
+          "rss_bytes_after": 187396096
+        }
+      ],
+      "integral_initial_apply": [
+        {
+          "seconds": 150.619822,
+          "queries": 67230,
+          "rss_bytes_after": 177565696
+        }
+      ],
+      "persons_page": [
+        {
+          "seconds": 0.022143,
+          "queries": 5,
+          "rss_bytes_after": 158154752
+        },
+        {
+          "seconds": 0.023694,
+          "queries": 5,
+          "rss_bytes_after": 158154752
+        },
+        {
+          "seconds": 0.024846,
+          "queries": 5,
+          "rss_bytes_after": 158154752
+        }
+      ],
+      "my_offices": [
+        {
+          "seconds": 0.046419,
+          "queries": 12,
+          "rss_bytes_after": 158154752
+        },
+        {
+          "seconds": 0.043234,
+          "queries": 12,
+          "rss_bytes_after": 158154752
+        },
+        {
+          "seconds": 0.042514,
+          "queries": 12,
+          "rss_bytes_after": 158154752
+        }
+      ],
+      "integral_idempotent_dry_run": [
+        {
+          "seconds": 1.440134,
+          "queries": 85,
+          "rss_bytes_after": 162148352
+        },
+        {
+          "seconds": 1.545142,
+          "queries": 85,
+          "rss_bytes_after": 162467840
+        },
+        {
+          "seconds": 1.804022,
+          "queries": 85,
+          "rss_bytes_after": 162942976
+        }
+      ],
+      "integral_export": [
+        {
+          "seconds": 1.952867,
+          "queries": 61,
+          "rss_bytes_after": 163176448
+        },
+        {
+          "seconds": 1.531446,
+          "queries": 61,
+          "rss_bytes_after": 163663872
+        },
+        {
+          "seconds": 1.546741,
+          "queries": 61,
+          "rss_bytes_after": 163774464
+        }
+      ]
+    },
+    "capacity_certification": false,
+    "rss_method": "process RSS after each operation"
+  },
+  "demonstration": {
+    "status": "PASS",
+    "database": "f13_demo_eda590bd22e5434c80383901745b5727",
+    "synthetic_only": true,
+    "seed": "registry-v1",
+    "persons": 400,
+    "users": 15,
+    "counts": {
+      "persons": 400,
+      "legal_entities": 30,
+      "ownership": 302,
+      "representatives": 60,
+      "occupants": 453,
+      "committee": 2
+    },
+    "offices": 251,
+    "operations": {
+      "template_offices": [
+        {
+          "seconds": 0.146975,
+          "queries": 32,
+          "initial_rss_bytes": 163774464,
+          "sampled_peak_rss_bytes": 163848192,
+          "final_rss_bytes": 163774464
+        },
+        {
+          "seconds": 0.149044,
+          "queries": 32,
+          "initial_rss_bytes": 163774464,
+          "sampled_peak_rss_bytes": 163848192,
+          "final_rss_bytes": 163774464
+        },
+        {
+          "seconds": 0.15422,
+          "queries": 32,
+          "initial_rss_bytes": 163774464,
+          "sampled_peak_rss_bytes": 163848192,
+          "final_rss_bytes": 163774464
+        }
+      ],
+      "template_persons": [
+        {
+          "seconds": 0.385788,
+          "queries": 49,
+          "initial_rss_bytes": 163774464,
+          "sampled_peak_rss_bytes": 163868672,
+          "final_rss_bytes": 163844096
+        },
+        {
+          "seconds": 0.296182,
+          "queries": 49,
+          "initial_rss_bytes": 163844096,
+          "sampled_peak_rss_bytes": 163868672,
+          "final_rss_bytes": 163844096
+        },
+        {
+          "seconds": 0.328354,
+          "queries": 49,
+          "initial_rss_bytes": 163844096,
+          "sampled_peak_rss_bytes": 163868672,
+          "final_rss_bytes": 163844096
+        }
+      ],
+      "dry_run_persons": [
+        {
+          "seconds": 0.650233,
+          "queries": 55,
+          "initial_rss_bytes": 163844096,
+          "sampled_peak_rss_bytes": 163926016,
+          "final_rss_bytes": 163901440
+        },
+        {
+          "seconds": 0.638618,
+          "queries": 55,
+          "initial_rss_bytes": 163901440,
+          "sampled_peak_rss_bytes": 163975168,
+          "final_rss_bytes": 163930112
+        },
+        {
+          "seconds": 0.612992,
+          "queries": 55,
+          "initial_rss_bytes": 163930112,
+          "sampled_peak_rss_bytes": 164003840,
+          "final_rss_bytes": 163934208
+        }
+      ],
+      "template_legal_entities": [
+        {
+          "seconds": 0.326501,
+          "queries": 45,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 163958784,
+          "final_rss_bytes": 163934208
+        },
+        {
+          "seconds": 0.328974,
+          "queries": 45,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 163958784,
+          "final_rss_bytes": 163934208
+        },
+        {
+          "seconds": 0.309677,
+          "queries": 45,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 163958784,
+          "final_rss_bytes": 163934208
+        }
+      ],
+      "dry_run_legal_entities": [
+        {
+          "seconds": 0.449934,
+          "queries": 51,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 163958784,
+          "final_rss_bytes": 163934208
+        },
+        {
+          "seconds": 0.417452,
+          "queries": 51,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 163958784,
+          "final_rss_bytes": 163934208
+        },
+        {
+          "seconds": 0.427413,
+          "queries": 51,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 164929536,
+          "final_rss_bytes": 163938304
+        }
+      ],
+      "template_ownership": [
+        {
+          "seconds": 0.324049,
+          "queries": 45,
+          "initial_rss_bytes": 163938304,
+          "sampled_peak_rss_bytes": 163962880,
+          "final_rss_bytes": 163938304
+        },
+        {
+          "seconds": 0.300497,
+          "queries": 45,
+          "initial_rss_bytes": 163938304,
+          "sampled_peak_rss_bytes": 163962880,
+          "final_rss_bytes": 163938304
+        },
+        {
+          "seconds": 0.313471,
+          "queries": 45,
+          "initial_rss_bytes": 163938304,
+          "sampled_peak_rss_bytes": 163962880,
+          "final_rss_bytes": 163938304
+        }
+      ],
+      "dry_run_ownership": [
+        {
+          "seconds": 0.554445,
+          "queries": 51,
+          "initial_rss_bytes": 163938304,
+          "sampled_peak_rss_bytes": 164012032,
+          "final_rss_bytes": 163934208
+        },
+        {
+          "seconds": 0.685393,
+          "queries": 51,
+          "initial_rss_bytes": 163934208,
+          "sampled_peak_rss_bytes": 164933632,
+          "final_rss_bytes": 163942400
+        },
+        {
+          "seconds": 0.572275,
+          "queries": 51,
+          "initial_rss_bytes": 163942400,
+          "sampled_peak_rss_bytes": 164016128,
+          "final_rss_bytes": 163942400
+        }
+      ],
+      "template_representatives": [
+        {
+          "seconds": 0.314732,
+          "queries": 45,
+          "initial_rss_bytes": 163942400,
+          "sampled_peak_rss_bytes": 163971072,
+          "final_rss_bytes": 163946496
+        },
+        {
+          "seconds": 0.316855,
+          "queries": 45,
+          "initial_rss_bytes": 163946496,
+          "sampled_peak_rss_bytes": 163971072,
+          "final_rss_bytes": 163946496
+        },
+        {
+          "seconds": 0.375068,
+          "queries": 45,
+          "initial_rss_bytes": 163946496,
+          "sampled_peak_rss_bytes": 163987456,
+          "final_rss_bytes": 163962880
+        }
+      ],
+      "dry_run_representatives": [
+        {
+          "seconds": 0.600526,
+          "queries": 51,
+          "initial_rss_bytes": 163962880,
+          "sampled_peak_rss_bytes": 164036608,
+          "final_rss_bytes": 163962880
+        },
+        {
+          "seconds": 0.486125,
+          "queries": 51,
+          "initial_rss_bytes": 163962880,
+          "sampled_peak_rss_bytes": 164036608,
+          "final_rss_bytes": 163971072
+        },
+        {
+          "seconds": 0.490938,
+          "queries": 51,
+          "initial_rss_bytes": 163971072,
+          "sampled_peak_rss_bytes": 164044800,
+          "final_rss_bytes": 163975168
+        }
+      ],
+      "template_occupants": [
+        {
+          "seconds": 0.327481,
+          "queries": 45,
+          "initial_rss_bytes": 163975168,
+          "sampled_peak_rss_bytes": 163999744,
+          "final_rss_bytes": 163975168
+        },
+        {
+          "seconds": 0.323678,
+          "queries": 45,
+          "initial_rss_bytes": 163975168,
+          "sampled_peak_rss_bytes": 164003840,
+          "final_rss_bytes": 163979264
+        },
+        {
+          "seconds": 0.273385,
+          "queries": 45,
+          "initial_rss_bytes": 163979264,
+          "sampled_peak_rss_bytes": 164003840,
+          "final_rss_bytes": 163979264
+        }
+      ],
+      "dry_run_occupants": [
+        {
+          "seconds": 1.185755,
+          "queries": 51,
+          "initial_rss_bytes": 163979264,
+          "sampled_peak_rss_bytes": 164974592,
+          "final_rss_bytes": 163979264
+        },
+        {
+          "seconds": 0.820237,
+          "queries": 51,
+          "initial_rss_bytes": 163979264,
+          "sampled_peak_rss_bytes": 164974592,
+          "final_rss_bytes": 163979264
+        },
+        {
+          "seconds": 0.822227,
+          "queries": 51,
+          "initial_rss_bytes": 163979264,
+          "sampled_peak_rss_bytes": 164974592,
+          "final_rss_bytes": 163987456
+        }
+      ],
+      "template_integral": [
+        {
+          "seconds": 0.466122,
+          "queries": 70,
+          "initial_rss_bytes": 163987456,
+          "sampled_peak_rss_bytes": 164012032,
+          "final_rss_bytes": 163987456
+        },
+        {
+          "seconds": 0.501129,
+          "queries": 70,
+          "initial_rss_bytes": 163987456,
+          "sampled_peak_rss_bytes": 164159488,
+          "final_rss_bytes": 164134912
+        },
+        {
+          "seconds": 0.571441,
+          "queries": 70,
+          "initial_rss_bytes": 164134912,
+          "sampled_peak_rss_bytes": 164159488,
+          "final_rss_bytes": 164134912
+        }
+      ],
+      "dry_run_integral": [
+        {
+          "seconds": 1.82343,
+          "queries": 85,
+          "initial_rss_bytes": 164151296,
+          "sampled_peak_rss_bytes": 164958208,
+          "final_rss_bytes": 164933632
+        },
+        {
+          "seconds": 1.647667,
+          "queries": 85,
+          "initial_rss_bytes": 164933632,
+          "sampled_peak_rss_bytes": 166023168,
+          "final_rss_bytes": 165675008
+        },
+        {
+          "seconds": 1.736823,
+          "queries": 85,
+          "initial_rss_bytes": 165675008,
+          "sampled_peak_rss_bytes": 169451520,
+          "final_rss_bytes": 166158336
+        }
+      ],
+      "own_offices": [
+        {
+          "seconds": 0.046038,
+          "queries": 12,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166182912,
+          "final_rss_bytes": 166158336
+        },
+        {
+          "seconds": 0.046786,
+          "queries": 12,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166182912,
+          "final_rss_bytes": 166158336
+        },
+        {
+          "seconds": 0.046184,
+          "queries": 12,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166182912,
+          "final_rss_bytes": 166158336
+        }
+      ],
+      "office_relationships": [
+        {
+          "seconds": 0.092586,
+          "queries": 20,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166182912,
+          "final_rss_bytes": 166158336
+        },
+        {
+          "seconds": 0.087683,
+          "queries": 20,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166182912,
+          "final_rss_bytes": 166158336
+        },
+        {
+          "seconds": 0.087758,
+          "queries": 20,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166182912,
+          "final_rss_bytes": 166158336
+        }
+      ],
+      "permission": [
+        {
+          "seconds": 0.016904,
+          "queries": 4,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166158336,
+          "final_rss_bytes": 166158336
+        },
+        {
+          "seconds": 0.016761,
+          "queries": 4,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166158336,
+          "final_rss_bytes": 166158336
+        },
+        {
+          "seconds": 0.017055,
+          "queries": 4,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166158336,
+          "final_rss_bytes": 166158336
+        }
+      ],
+      "export_integral": [
+        {
+          "seconds": 1.758893,
+          "queries": 61,
+          "initial_rss_bytes": 166158336,
+          "sampled_peak_rss_bytes": 166256640,
+          "final_rss_bytes": 166232064
+        },
+        {
+          "seconds": 1.802964,
+          "queries": 61,
+          "initial_rss_bytes": 166232064,
+          "sampled_peak_rss_bytes": 166256640,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 1.807605,
+          "queries": 61,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        }
+      ],
+      "list_persons": [
+        {
+          "seconds": 0.026663,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.026907,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.027588,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        }
+      ],
+      "list_ownership": [
+        {
+          "seconds": 0.027658,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166236160,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.027116,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.026043,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        }
+      ],
+      "list_representatives": [
+        {
+          "seconds": 0.024418,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.023112,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166215680,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.023655,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        }
+      ],
+      "list_occupants": [
+        {
+          "seconds": 0.027088,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.026509,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        },
+        {
+          "seconds": 0.026291,
+          "queries": 5,
+          "initial_rss_bytes": 166215680,
+          "sampled_peak_rss_bytes": 166240256,
+          "final_rss_bytes": 166215680
+        }
+      ],
+      "integral_idempotent_apply": [
+        {
+          "seconds": 2.422971,
+          "queries": 206,
+          "initial_rss_bytes": 163553280,
+          "sampled_peak_rss_bytes": 166846464,
+          "final_rss_bytes": 165994496
+        },
+        {
+          "seconds": 2.565866,
+          "queries": 206,
+          "initial_rss_bytes": 167129088,
+          "sampled_peak_rss_bytes": 168206336,
+          "final_rss_bytes": 167264256
+        },
+        {
+          "seconds": 2.197229,
+          "queries": 206,
+          "initial_rss_bytes": 167591936,
+          "sampled_peak_rss_bytes": 169480192,
+          "final_rss_bytes": 167587840
+        }
+      ]
+    },
+    "environment": {
+      "python": "3.14.3",
+      "django": "5.2.20",
+      "os": "Windows-11-10.0.26300-SP0",
+      "postgresql_version": 170012
+    },
+    "memory_method": "RSS sampled every 10 ms; short peaks may be missed",
+    "capacity_certification": false,
+    "limitations": [
+      "Single local process; warm database; no load test",
+      "Synthetic identity and business data only",
+      "Repeated apply is idempotent, not a new 1602-row creation"
+    ]
+  }
+}

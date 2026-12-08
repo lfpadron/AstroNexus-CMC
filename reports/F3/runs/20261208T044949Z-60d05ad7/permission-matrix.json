@@ -1,0 +1,1087 @@
+{
+  "status": "PASS",
+  "command": "uv run pytest tests/test_registry_security.py",
+  "cases": [
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SYSTEM_ADMIN",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "DOCTOR",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "OWNER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "SERVICE_STAFF",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "AREA_MANAGER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "PUBLISHER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.manage_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.view_appointments",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "directory.manage_self_preferences",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "legal_entity.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "legal_entity.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "occupancy.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "occupancy.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "office_relationship.view_authorized",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "office_relationship.view_self",
+      "appointment": false,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "ownership.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "ownership.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.create_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.export",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.import",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.link_account",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.update_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "registry.view_person",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "representation.manage",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "representation.view",
+      "appointment": false,
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.view_appointments",
+      "appointment": true,
+      "expected": "ALLOW",
+      "actual": "ALLOW",
+      "status": "PASS"
+    },
+    {
+      "role": "COMMITTEE_MEMBER",
+      "permission": "committee.view_appointments",
+      "appointment": "ENDED",
+      "expected": "DENY",
+      "actual": "DENY",
+      "status": "PASS"
+    }
+  ],
+  "recent_authentication_required_for_mutation": true
+}

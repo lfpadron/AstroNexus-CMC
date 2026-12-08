@@ -1,0 +1,22 @@
+{
+  "case": "engine_changed",
+  "reverse": true,
+  "status": "PASS",
+  "sessions": [
+    4886,
+    4887
+  ],
+  "lock_observed": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "invariants": {
+    "versions": 0,
+    "acknowledgements": 0,
+    "consumed_files": 0,
+    "publication_audits": 0
+  },
+  "scanner": "controlled transport",
+  "coverage_limit": "Two controlled orders; not every possible interleaving."
+}

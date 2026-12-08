@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="21.345" timestamp="2026-12-07T20:57:48.674066-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_document_lifecycle" name="test_F3_DOC_001_publication_delivery_and_explicit_acknowledgement" time="17.463"><failure message="django.db.utils.ProgrammingError: record &quot;old&quot; has no field &quot;consumed_at&quot;&#10;CONTEXT:  SQL expression &quot;TG_TABLE_NAME='documents_documentfile' AND (&#10;      (body-ARRAY['consumed_at','updated_at'])&lt;&gt;(old_body-ARRAY['consumed_at','updated_at']) OR&#10;      OLD.consumed_at IS NOT NULL OR NEW.consumed_at IS NULL OR NEW.validation_state&lt;&gt;'ACCEPTED')&quot;&#10;PL/pgSQL function document_guard() line 17 at IF">.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.UndefinedColumn: record "old" has no field "consumed_at"
+E   CONTEXT:  SQL expression "TG_TABLE_NAME='documents_documentfile' AND (
+E         (body-ARRAY['consumed_at','updated_at'])&lt;&gt;(old_body-ARRAY['consumed_at','updated_at']) OR
+E         OLD.consumed_at IS NOT NULL OR NEW.consumed_at IS NULL OR NEW.validation_state&lt;&gt;'ACCEPTED')"
+E   PL/pgSQL function document_guard() line 17 at IF
+
+The above exception was the direct cause of the following exception:
+tests\test_document_lifecycle.py:13: in test_F3_DOC_001_publication_delivery_and_explicit_acknowledgement
+    world = document_world(settings, tmp_path)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:36: in document_world
+    world.category = configure_category(world.custodian, code="RULES", name="Reglamentos sintéticos", configuration=deepcopy(DEFAULT_POLICY))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend\apps\documents\services.py:145: in configure_category
+    category.save(update_fields=["current_policy", "updated_at"])
+.venv\Lib\site-packages\django\db\models\base.py:902: in save
+    self.save_base(
+.venv\Lib\site-packages\django\db\models\base.py:1008: in save_base
+    updated = self._save_table(
+.venv\Lib\site-packages\django\db\models\base.py:1138: in _save_table
+    updated = self._do_update(
+.venv\Lib\site-packages\django\db\models\base.py:1203: in _do_update
+    return filtered._update(values) &gt; 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1288: in _update
+    return query.get_compiler(self.db).execute_sql(ROW_COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:2060: in execute_sql
+    row_count = super().execute_sql(result_type)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:1623: in execute_sql
+    cursor.execute(sql, params)
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: record "old" has no field "consumed_at"
+E   CONTEXT:  SQL expression "TG_TABLE_NAME='documents_documentfile' AND (
+E         (body-ARRAY['consumed_at','updated_at'])&lt;&gt;(old_body-ARRAY['consumed_at','updated_at']) OR
+E         OLD.consumed_at IS NOT NULL OR NEW.consumed_at IS NULL OR NEW.validation_state&lt;&gt;'ACCEPTED')"
+E   PL/pgSQL function document_guard() line 17 at IF</failure></testcase><testcase classname="tests.test_document_lifecycle" name="test_F3_DOC_002_restriction_denies_all_ordinary_paths" time="2.626"><failure message="django.db.utils.ProgrammingError: record &quot;old&quot; has no field &quot;consumed_at&quot;&#10;CONTEXT:  SQL expression &quot;TG_TABLE_NAME='documents_documentfile' AND (&#10;      (body-ARRAY['consumed_at','updated_at'])&lt;&gt;(old_body-ARRAY['consumed_at','updated_at']) OR&#10;      OLD.consumed_at IS NOT NULL OR NEW.consumed_at IS NULL OR NEW.validation_state&lt;&gt;'ACCEPTED')&quot;&#10;PL/pgSQL function document_guard() line 17 at IF">.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.UndefinedColumn: record "old" has no field "consumed_at"
+E   CONTEXT:  SQL expression "TG_TABLE_NAME='documents_documentfile' AND (
+E         (body-ARRAY['consumed_at','updated_at'])&lt;&gt;(old_body-ARRAY['consumed_at','updated_at']) OR
+E         OLD.consumed_at IS NOT NULL OR NEW.consumed_at IS NULL OR NEW.validation_state&lt;&gt;'ACCEPTED')"
+E   PL/pgSQL function document_guard() line 17 at IF
+
+The above exception was the direct cause of the following exception:
+tests\test_document_lifecycle.py:33: in test_F3_DOC_002_restriction_denies_all_ordinary_paths
+    world = document_world(settings, tmp_path)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:36: in document_world
+    world.category = configure_category(world.custodian, code="RULES", name="Reglamentos sintéticos", configuration=deepcopy(DEFAULT_POLICY))
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend\apps\documents\services.py:145: in configure_category
+    category.save(update_fields=["current_policy", "updated_at"])
+.venv\Lib\site-packages\django\db\models\base.py:902: in save
+    self.save_base(
+.venv\Lib\site-packages\django\db\models\base.py:1008: in save_base
+    updated = self._save_table(
+.venv\Lib\site-packages\django\db\models\base.py:1138: in _save_table
+    updated = self._do_update(
+.venv\Lib\site-packages\django\db\models\base.py:1203: in _do_update
+    return filtered._update(values) &gt; 0
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\query.py:1288: in _update
+    return query.get_compiler(self.db).execute_sql(ROW_COUNT)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:2060: in execute_sql
+    row_count = super().execute_sql(result_type)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\models\sql\compiler.py:1623: in execute_sql
+    cursor.execute(sql, params)
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:105: in _execute
+    return self.cursor.execute(sql, params)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: record "old" has no field "consumed_at"
+E   CONTEXT:  SQL expression "TG_TABLE_NAME='documents_documentfile' AND (
+E         (body-ARRAY['consumed_at','updated_at'])&lt;&gt;(old_body-ARRAY['consumed_at','updated_at']) OR
+E         OLD.consumed_at IS NOT NULL OR NEW.consumed_at IS NULL OR NEW.validation_state&lt;&gt;'ACCEPTED')"
+E   PL/pgSQL function document_guard() line 17 at IF</failure></testcase></testsuite></testsuites>

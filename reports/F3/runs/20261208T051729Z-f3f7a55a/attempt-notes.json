@@ -1,0 +1,72 @@
+{
+  "source": "Observed terminal outcomes retained as notes; these do not replace executed assertions or original run artifacts.",
+  "attempts": [
+    {
+      "id": "F3-ATTEMPT-CLI-001",
+      "status": "FAIL",
+      "observed": "Direct manage.py invocation could not import scripts.evidence.",
+      "resolution": "Added repository root to the management entry point and copied scripts into backend OCI. Three CLI help entries and six real demo commands passed afterward.",
+      "evidence": "reports/F3/runs/20261208T050153Z-facff3be/manual-commands.json"
+    },
+    {
+      "id": "F3-ATTEMPT-CLI-002",
+      "status": "FAIL",
+      "observed": "Direct python scripts/antimalware.py invocation could not import its package.",
+      "resolution": "Documented and verified python -m scripts.antimalware. Engine availability remains BLOCKED, not PASS.",
+      "evidence": "reports/F3/runs/20261208T045924Z-3d5c240a/antimalware-operation.json"
+    },
+    {
+      "id": "F3-ATTEMPT-DEMO-001",
+      "status": "FAIL",
+      "observed": "A report attempted the handover document with a supervisor outside that audience; authorization correctly denied it.",
+      "resolution": "New demo exports the general rules version, with actual representative reading events. The denied demo database and files were retained.",
+      "evidence": "reports/F3/runs/20261208T045354Z-fb5f27dc/document-synthetic-demo.json"
+    },
+    {
+      "id": "F3-ATTEMPT-CUMULATIVE-001",
+      "status": "FAIL",
+      "observed": "The reused cumulative database retained synthetic audit rows from the prior transaction tests. The first historical test expected zero rows; run interrupted.",
+      "resolution": "A fresh named PostgreSQL test database was used for the final cumulative run. No previous database was deleted.",
+      "evidence": ".cache/f3-final-database.json"
+    },
+    {
+      "id": "F3-ATTEMPT-CAPACITY-001",
+      "status": "FAIL",
+      "observed": "First load preparation selected an administrator whose duty was on vacation; authorization denied the operation.",
+      "resolution": "Selected the already enabled alternate admin2; no role or duty limits changed."
+    },
+    {
+      "id": "F3-ATTEMPT-CAPACITY-002",
+      "status": "BLOCKED",
+      "observed": "Host memory guard interrupted load; later measurement encountered expired recent authentication.",
+      "resolution": "Refresh synthetic measurement contexts; preserve partial data and resume same load reference."
+    },
+    {
+      "id": "F3-ATTEMPT-CAPACITY-003",
+      "status": "BLOCKED",
+      "observed": "Retried load stopped at 183 documents and 343 versions below the 512 MiB host margin.",
+      "evidence": "reports/F3/runs/20261208T044910Z-bccd72de/document-performance.json",
+      "resolution": "Retried after stopping local application containers without reducing the guard."
+    },
+    {
+      "id": "F3-ATTEMPT-CAPACITY-004",
+      "status": "FAIL",
+      "observed": "After reaching 300 documents, filling extra versions selected an existing future document; publication correctly rejected an earlier effective date.",
+      "resolution": "Restrict fill targets to documents explicitly created for capacity; retained the rejected draft."
+    },
+    {
+      "id": "F3-ATTEMPT-RESTORE-001",
+      "status": "BLOCKED",
+      "observed": "Restore refused to snapshot while the browser demonstration was connected.",
+      "resolution": "Browser server finished; restore then passed in new targets.",
+      "evidence": "reports/F3/runs/20261208T045930Z-75984705/document-restore.json"
+    },
+    {
+      "id": "F3-ATTEMPT-EXCEL-001",
+      "status": "FAIL",
+      "observed": "Review helper incorrectly expected A2 on every sheet; four sheets intentionally freeze C2 to retain identifiers.",
+      "resolution": "Verified header row plus identifier columns, reviewed all 20 previews, sources unchanged.",
+      "evidence": "reports/F3/runs/20261208T051118Z-70a4d1e2/excel-visual-structural-review.json"
+    }
+  ]
+}

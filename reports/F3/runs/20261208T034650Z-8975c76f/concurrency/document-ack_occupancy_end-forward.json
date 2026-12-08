@@ -1,0 +1,22 @@
+{
+  "case": "ack_occupancy_end",
+  "reverse": false,
+  "status": "PASS",
+  "sessions": [
+    4700,
+    4701
+  ],
+  "lock_observed": true,
+  "outcomes": [
+    "committed",
+    "committed"
+  ],
+  "invariants": {
+    "versions": 1,
+    "acknowledgements": 1,
+    "consumed_files": 1,
+    "publication_audits": 1
+  },
+  "scanner": "synthetic exact allowlist",
+  "coverage_limit": "Two controlled orders; not every possible interleaving."
+}

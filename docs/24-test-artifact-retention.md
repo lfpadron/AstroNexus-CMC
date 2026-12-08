@@ -25,3 +25,7 @@ Se conservan los cinco dumps y cinco restore_check anteriores. Cada nuevo dump/r
 ## Avance F1.2 — 6 de diciembre de 2026
 
 Se conserva la evidencia anterior y cada ejecución F1.2 en una carpeta única. Ver la propuesta no aprobada en 38-retention-and-independent-custody.md; no se borraron dumps ni restauraciones.
+
+## Implementación documental F3 — actualización autorizada
+
+Cada ejecución F3 usa un identificador único bajo `reports/F3/runs/` y `outputs/F3/runs/`; temporales privados permanecen bajo `.cache/pytest/<run>/`. No se borran bases de pruebas al terminar (`--reuse-db` sobre nombres nuevos). Reutilizar una base puede conservar auditorías de casos transaccionales anteriores; la suite acumulativa final inicia con nombre nuevo y conserva también ejecuciones interrumpidas. No sobrescribir evidencia fallida ni fotografías anteriores. El inventario final distingue artefactos públicos sintéticos de bases, dumps, claves y archivos privados excluidos de Git.

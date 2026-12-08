@@ -1,0 +1,126 @@
+{
+  "status": "PASS",
+  "command": "uv run pytest --reuse-db; npx playwright test --config playwright.documents.config.ts",
+  "test_count": 4,
+  "tests": [
+    {
+      "id": "PW::documents.spec.ts::F3-WEB-001 current list, search, pending and private file delivery::",
+      "historical": false,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T045642267Z-69fac87d/playwright-documents.json",
+      "command": "npx playwright test --config playwright.documents.config.ts",
+      "seconds": 23.974,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T040907413Z-695c6ab9/playwright-documents.json",
+          "command": "npx playwright test --config playwright.documents.config.ts",
+          "seconds": 12.947
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514033Z-64fef889/playwright-documents.json",
+          "command": "npx playwright test --config playwright.documents.config.ts",
+          "seconds": 14.707
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T045642267Z-69fac87d/playwright-documents.json",
+          "command": "npx playwright test --config playwright.documents.config.ts",
+          "seconds": 23.974
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_document_domain::test_F3_SEARCH_001_restriction_and_technical_denial_apply_without_rebuild",
+      "historical": false,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 6.525,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T032530Z-4334a538/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.98
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.058
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.5
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 6.525
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzzz_document_concurrency::test_F3_CONC_001_ordered_transactions[restriction_search-first_before_second]",
+      "historical": false,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.407,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T034650Z-8975c76f/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.209
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.106
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.407
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzzz_document_concurrency::test_F3_CONC_001_ordered_transactions[restriction_search-second_before_first]",
+      "historical": false,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.302,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T034650Z-8975c76f/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.037
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.755
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.302
+        }
+      ]
+    }
+  ],
+  "limits": "Synthetic controlled files. Unit transport/parser limits and engine availability are distinguished from a real antivirus run. Export visual review is separate."
+}

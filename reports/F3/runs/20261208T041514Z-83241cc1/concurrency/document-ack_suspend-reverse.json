@@ -1,0 +1,22 @@
+{
+  "case": "ack_suspend",
+  "reverse": true,
+  "status": "PASS",
+  "sessions": [
+    7834,
+    7835
+  ],
+  "lock_observed": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "invariants": {
+    "versions": 1,
+    "acknowledgements": 0,
+    "consumed_files": 1,
+    "publication_audits": 1
+  },
+  "scanner": "synthetic exact allowlist",
+  "coverage_limit": "Two controlled orders; not every possible interleaving."
+}

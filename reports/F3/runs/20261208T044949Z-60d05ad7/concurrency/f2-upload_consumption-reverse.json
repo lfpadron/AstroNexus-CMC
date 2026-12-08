@@ -1,0 +1,26 @@
+{
+  "case": "upload_consumption",
+  "order": "second_before_first",
+  "sessions": [
+    10567,
+    10568
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "eeb26ed7-baa3-42d3-973e-8a2dac6d751a",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 2,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

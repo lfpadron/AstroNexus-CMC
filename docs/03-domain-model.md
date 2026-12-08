@@ -43,3 +43,7 @@ Se autoriza implementar únicamente la jerarquía inmobiliaria. Office referenci
 ## Evolución autorizada F2
 
 F2 separa ServiceTicket permanente, TicketCycle, TicketTransition, TicketAssignment, TicketEntry y TicketAttachment. El folio de tickets es inmutable, a diferencia de identificadores visibles del catálogo. Los modelos F1.2/F1.3 implementados sustituyen las referencias futuras anteriores sin reescribirlas.
+
+## Implementación documental F3 — actualización autorizada
+
+Documento y versión tienen UUID independientes; el documento conserva folio y periodo. Categorías/políticas, revisiones, aprobaciones, archivos/verificaciones, publicaciones, audiencias, reglas de lectura, consultas, confirmaciones y fotografías inmobiliarias se conservan por separado. Las versiones publicadas son inmutables y una confirmación pertenece a persona y versión. Modelo concreto: [dominio F3](57-document-domain.md).

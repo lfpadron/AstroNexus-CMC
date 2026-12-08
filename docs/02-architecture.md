@@ -40,3 +40,7 @@ Astro genera cuatro páginas estáticas y `robots.txt` desde una sola configurac
 ## Evolución autorizada F2
 
 F2 incorpora apps.tickets, servicios transaccionales y comando Django idempotente; sin brokers ni infraestructura nueva. Diseño detallado en docs/45-ticket-architecture.md.
+
+## Implementación documental F3 — actualización autorizada
+
+El monolito agrega `documents` y `file_security`; este último comparte verificación exacta con evidencias F2. PostgreSQL conserva permisos, snapshots y búsqueda española; el almacenamiento local cifrado permanece fuera del sitio público. El proceso de extracción tiene límites de CPU temporal, memoria y salida. No se agregaron Redis, Celery, S3, IA ni servicios de notificación. Véanse [arquitectura F3](56-document-architecture.md) y ADR-023–027.

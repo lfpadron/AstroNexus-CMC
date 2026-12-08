@@ -23,3 +23,7 @@ Vista ordinaria: vigente; anteriores mediante control triangular nativo `<detail
 Finanzas según audiencia individual de cada documento (DEC-003), sin acceso automático de administrador de sistemas. Audiencias futuras por institución/campus/torre/piso/consultorio/rol/usuarios; evaluar en lectura, descarga, histórico, exportación, avisos y notificación. Definir precedencia, vigencia y cambios de audiencia antes de implementar.
 
 Incidente: restringir inmediatamente mediante autorización excepcional, detener enlaces/notificaciones/cachés, preservar evidencia mínima segregada, revisión de privacidad, remediar y registrar motivo/actor. Eliminación legal excepcional con revisión competente, autorización institucional y tratamiento de copias/respaldos; no existe promesa de borrado absoluto de todos los backups ni cumplimiento legal integral.
+
+## Implementación documental F3 — actualización autorizada
+
+El mandato F3 autoriza ahora la implementación local descrita en [ciclo documental](58-document-lifecycle.md), [categorías](59-document-category-policy.md), [audiencias](60-document-audiences.md) y [periodos](62-document-periods.md). La fase previa de este documento es histórica. Las categorías disponen de política versionada; la revisión aprobada y sus archivos exactos se revalidan al publicar. No hay publicación de archivos reales sin motor efectivo. La restricción excepcional conserva los hechos y prevalece incluso sobre consulta histórica ordinaria.

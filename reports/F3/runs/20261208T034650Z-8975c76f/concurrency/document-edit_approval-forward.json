@@ -1,0 +1,22 @@
+{
+  "case": "edit_approval",
+  "reverse": false,
+  "status": "PASS",
+  "sessions": [
+    4533,
+    4534
+  ],
+  "lock_observed": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "invariants": {
+    "versions": 0,
+    "acknowledgements": 0,
+    "consumed_files": 0,
+    "publication_audits": 0
+  },
+  "scanner": "synthetic exact allowlist",
+  "coverage_limit": "Two controlled orders; not every possible interleaving."
+}

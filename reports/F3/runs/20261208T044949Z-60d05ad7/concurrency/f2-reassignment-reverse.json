@@ -1,0 +1,26 @@
+{
+  "case": "reassignment",
+  "order": "second_before_first",
+  "sessions": [
+    10288,
+    10289
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "80a21c12-7f88-45f8-a6fb-8e0ce10cd4c1",
+      "state": "IN_PROGRESS",
+      "cycles": 1,
+      "transitions": 2,
+      "version": 3,
+      "active_cycles": 1,
+      "active_assignments": 1
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

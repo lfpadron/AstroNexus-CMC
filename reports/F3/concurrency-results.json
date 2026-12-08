@@ -1,0 +1,2850 @@
+{
+  "status": "PASS",
+  "command": "uv run pytest --reuse-db",
+  "cases": [
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_occupancy_end-forward.json",
+      "case": "ack_occupancy_end",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10862,
+        10863
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_occupancy_end-reverse.json",
+      "case": "ack_occupancy_end",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10876,
+        10877
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_representation_end-forward.json",
+      "case": "ack_representation_end",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10886,
+        10887
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_representation_end-reverse.json",
+      "case": "ack_representation_end",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10899,
+        10900
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_supersede-forward.json",
+      "case": "ack_supersede",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10815,
+        10816
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 1,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_supersede-reverse.json",
+      "case": "ack_supersede",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10828,
+        10829
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 0,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_suspend-forward.json",
+      "case": "ack_suspend",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10911,
+        10912
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-ack_suspend-reverse.json",
+      "case": "ack_suspend",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10923,
+        10924
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-approve_role_revocation-forward.json",
+      "case": "approve_role_revocation",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10683,
+        10684
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-approve_role_revocation-reverse.json",
+      "case": "approve_role_revocation",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10690,
+        10691
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-audit_failure-forward.json",
+      "case": "audit_failure",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        11000,
+        11001
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-audit_failure-reverse.json",
+      "case": "audit_failure",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        11009,
+        11010
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-category_inactive-forward.json",
+      "case": "category_inactive",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10946,
+        10947
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-category_inactive-reverse.json",
+      "case": "category_inactive",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10955,
+        10956
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-double_ack-forward.json",
+      "case": "double_ack",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10837,
+        10838
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-double_ack-reverse.json",
+      "case": "double_ack",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10849,
+        10850
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-double_temporary_consumption-forward.json",
+      "case": "double_temporary_consumption",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10965,
+        10966
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-double_temporary_consumption-reverse.json",
+      "case": "double_temporary_consumption",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10972,
+        10973
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-download_restrict-forward.json",
+      "case": "download_restrict",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10790,
+        10791
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-download_restrict-reverse.json",
+      "case": "download_restrict",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10801,
+        10802
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-download_revoke-forward.json",
+      "case": "download_revoke",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10772,
+        10773
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-download_revoke-reverse.json",
+      "case": "download_revoke",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10780,
+        10781
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-edit_approval-forward.json",
+      "case": "edit_approval",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10665,
+        10666
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-edit_approval-reverse.json",
+      "case": "edit_approval",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10673,
+        10674
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-engine_changed-forward.json",
+      "case": "engine_changed",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        11076,
+        11077
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "controlled transport",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-engine_changed-reverse.json",
+      "case": "engine_changed",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        11085,
+        11086
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "controlled transport",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-export_revocation-forward.json",
+      "case": "export_revocation",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10929,
+        10930
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-export_revocation-reverse.json",
+      "case": "export_revocation",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10939,
+        10940
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-initial_publications-forward.json",
+      "case": "initial_publications",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10619,
+        10620
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-initial_publications-reverse.json",
+      "case": "initial_publications",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10630,
+        10631
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-modified_bytes-forward.json",
+      "case": "modified_bytes",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10983,
+        10984
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-modified_bytes-reverse.json",
+      "case": "modified_bytes",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10993,
+        10994
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-new_versions-forward.json",
+      "case": "new_versions",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10642,
+        10643
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 0,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-new_versions-reverse.json",
+      "case": "new_versions",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10655,
+        10656
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 0,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-policy_changed-forward.json",
+      "case": "policy_changed",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        11059,
+        11060
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-policy_changed-reverse.json",
+      "case": "policy_changed",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        11066,
+        11067
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-publish_audience_edit-forward.json",
+      "case": "publish_audience_edit",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10715,
+        10716
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-publish_audience_edit-reverse.json",
+      "case": "publish_audience_edit",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10724,
+        10725
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-publish_role_revocation-forward.json",
+      "case": "publish_role_revocation",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10699,
+        10700
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-publish_role_revocation-reverse.json",
+      "case": "publish_role_revocation",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10708,
+        10709
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-relationship_snapshot-forward.json",
+      "case": "relationship_snapshot",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        11019,
+        11020
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-relationship_snapshot-reverse.json",
+      "case": "relationship_snapshot",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        11033,
+        11034
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-restriction_search-forward.json",
+      "case": "restriction_search",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        11044,
+        11045
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-restriction_search-reverse.json",
+      "case": "restriction_search",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        11050,
+        11051
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-scheduled_cancel-forward.json",
+      "case": "scheduled_cancel",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10732,
+        10733
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-scheduled_cancel-reverse.json",
+      "case": "scheduled_cancel",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10743,
+        10744
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-two_executors-forward.json",
+      "case": "two_executors",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        10750,
+        10751
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    },
+    {
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/concurrency/document-two_executors-reverse.json",
+      "case": "two_executors",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        10761,
+        10762
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving."
+    }
+  ],
+  "count": 48,
+  "historical_tests": [
+    {
+      "id": "PY::tests.test_z_real_estate_concurrency::test_CAT_026_real_postgresql_concurrency",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 1.39,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.209
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.297
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.39
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[appointments]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 4.724,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.855
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.14
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.724
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_administrative_future_capacity[duties]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 4.848,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.659
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.718
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.848
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_four_contacts_serialized",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.622,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.125
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.328
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.622
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_revocation_precedes_business_write",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.095,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.654
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.562
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.095
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_single_consumption[invitation]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.002,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.248
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.632
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.002
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_single_consumption[password_reset]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.728,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.113
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.24
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.728
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_single_consumption[recovery_code]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.531,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.225
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.22
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.531
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zz_identity_concurrency::test_RACE_single_consumption[totp]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.647,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.071
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.093
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.647
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[catalog_changed]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.991,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.883
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.221
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.991
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[committee_expired]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 4.729,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.229
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.946
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.729
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[importer_permission_revoked]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.745,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.305
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.736
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.745
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[occupancy_ended]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.422,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.794
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.901
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.422
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[relationship_changed]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.227,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.934
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.461
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.227
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[representation_revoked]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.573,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.85
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.469
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.573
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[account_link]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.078,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.728
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.756
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.078
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[integral_import]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 5.342,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.375
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 6.322
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 5.342
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[occupancy_duplicate]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.364,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.881
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.984
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.364
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[ownership_duplicate]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.296,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.003
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.02
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.296
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[ownership_percentage]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.456,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.063
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.192
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.456
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[person_reference]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 1.667,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.442
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.536
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.667
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_serializes_competing_writes[representation_duplicate]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.541,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.163
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.396
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.541
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[area_deactivation-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.354,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.733
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.858
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.354
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[area_deactivation-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.365,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.784
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.875
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.365
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[cancel_claim-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.533,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.592
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.486
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.533
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[cancel_claim-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.467,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.781
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.898
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.467
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[cancel_resolve-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.85,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.207
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.179
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.85
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[cancel_resolve-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.939,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.487
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.801
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.939
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[download_revocation-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.34,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.942
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.879
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.34
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[download_revocation-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.35,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.023
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.084
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.35
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[duplicate_submission-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.731,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.908
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.342
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.731
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[duplicate_submission-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.59,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.818
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.494
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.59
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[export_revocation-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.303,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.444
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.077
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.303
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[export_revocation-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.404,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.196
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.227
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.404
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[folios-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.446,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.868
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.56
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.446
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[folios-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.537,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 1.853
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.393
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.537
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[manual_automatic-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.966,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.265
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.762
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.966
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[manual_automatic-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.916,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.086
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.436
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.916
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[reassignment-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.719,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.477
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.123
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.719
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[reassignment-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.743,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.603
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.346
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.743
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[rebound_automatic-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.387,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.093
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.011
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.387
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[rebound_automatic-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.374,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.38
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.036
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.374
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[rebound_manual-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.329,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.944
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.743
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.329
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[rebound_manual-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.221,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.938
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.695
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.221
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[role_revocation-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.534,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.035
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.84
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.534
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[role_revocation-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.965,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.272
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.819
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.965
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[staff_removal-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.015,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.28
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.5
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.015
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[staff_removal-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.89,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.309
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.683
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.89
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[transfer_progress-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.916,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.385
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 4.642
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.916
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[transfer_progress-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.194,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.631
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.699
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.194
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[transfer_resolve-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.738,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.486
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.36
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.738
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[transfer_resolve-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.865,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.495
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.908
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.865
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_automatic-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.836,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.82
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.214
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.836
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_automatic-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.867,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.949
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.333
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.867
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_claims-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.759,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.261
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.716
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.759
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_claims-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.563,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.257
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.264
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.563
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_rebounds-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.073,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.897
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.533
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.073
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_rebounds-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.081,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.879
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.382
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.081
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_resolutions-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.78,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.515
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.632
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.78
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[two_resolutions-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 2.898,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.449
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.343
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.898
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[upload_consumption-first_before_second]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.222,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.579
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.312
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.222
+        }
+      ]
+    },
+    {
+      "id": "PY::tests.test_zzzz_ticket_concurrency::test_CONC_TKT_ordered_transactions[upload_consumption-second_before_first]",
+      "historical": true,
+      "status": "PASS",
+      "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+      "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+      "seconds": 3.38,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T033245Z-c946e459/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.822
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T041514Z-83241cc1/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 2.946
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3/runs/20261208T044949Z-60d05ad7/pytest.xml",
+          "command": "uv run pytest --reuse-db (isolated PostgreSQL)",
+          "seconds": 3.38
+        }
+      ]
+    }
+  ],
+  "limits": "Two observed PostgreSQL sessions, real contention and both controlled orders; not every possible interleaving. Engine-change case uses controlled transport, not real ClamAV."
+}

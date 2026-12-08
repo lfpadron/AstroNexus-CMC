@@ -32,3 +32,7 @@ Administración mediante CLI con confirmación explícita, credenciales operativ
 ## Avance F1.2 — 6 de diciembre de 2026
 
 F1.2 incorpora Argon2id, TOTP cifrado, sesiones revocables, permisos por servidor, límites PostgreSQL y transporte de formularios sin Referer. Ver documentos 33, 34 y 39; no se habilitaron correo real ni producción.
+
+## Implementación documental F3 — actualización autorizada
+
+F3 deniega por defecto por permiso, rol permitido en la categoría, ámbito y audiencia vigentes; el rol técnico no adquiere documentos por administrar cuentas. Se vuelven a verificar sesión y relaciones dentro de la frontera transaccional. Los archivos originales quedan cifrados, con hash y diagnóstico; la cuarentena no es una carpeta web. PDF activo y XLSX con contenido externo o contenedores desproporcionados se rechazan. La extracción ocurre en proceso acotado; no hay OCR. Véanse [antimalware](63-local-antimalware.md), [almacenamiento](64-document-private-storage.md) y riesgos R69–R92.

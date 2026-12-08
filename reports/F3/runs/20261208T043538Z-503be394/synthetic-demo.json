@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "synthetic_only": true,
+  "counts": {
+    "tickets": 500,
+    "cycles": 670,
+    "transitions": 1887,
+    "offices": 252,
+    "persons": 401,
+    "legal_entities": 31,
+    "users": 18
+  },
+  "examples": {
+    "open": "7cc16b60-f386-4c6a-b02d-5138deb16be0",
+    "in_progress": "67ccc228-1d14-48dc-b67a-0ae5a9629c7c",
+    "resolved": "2ac4c4a9-e045-4e9b-aa61-8f108239ae9f",
+    "closed_manual": "c078386d-6fc3-4507-8d3a-06bcd7edb4bd",
+    "multiple_cycles": "ea515ba6-992e-4ecf-8f8e-e68e1bfecfd8",
+    "information": "582f1334-059c-4cce-bedb-7e1d9b5fa524",
+    "transferred": "dc67c01f-04d7-4ee2-aa85-da3b417e1aa3",
+    "cancelled": "e532bd12-9a39-4a19-9245-01b0d8e52278",
+    "response": "425a3d0c-d4d5-438d-8df1-5c9b3840c0bd"
+  },
+  "automatic_close": {
+    "mode": "APPLY",
+    "candidates": 97,
+    "closed": 97,
+    "skipped": 0,
+    "limit": 1000,
+    "timestamp_utc": "2026-12-08T04:43:47.412258+00:00"
+  },
+  "states": {
+    "OPEN": 50,
+    "IN_PROGRESS": 100,
+    "RESOLVED": 3,
+    "CLOSED": 297,
+    "CANCELLED": 50
+  },
+  "export_sha256": "ef3801978f1ef6822f452c9dc0ca97d287823af5e8fddc22404299d39f85848b",
+  "backdated_clone_only": [
+    "InstitutionMembership",
+    "RoleAssignment",
+    "StaffAssignment"
+  ],
+  "scanner": "SYNTHETIC_ONLY"
+}

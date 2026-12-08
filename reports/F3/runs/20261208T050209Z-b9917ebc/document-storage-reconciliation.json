@@ -1,0 +1,15 @@
+{
+  "mode": "DRY_RUN",
+  "missing": [],
+  "corrupt": [],
+  "rejected": [
+    "7aadae09-500d-4502-8531-aa54512ce860"
+  ],
+  "unconsumed": [
+    "6a384e20-3be1-4ee2-8f10-e2e4f995bd75",
+    "2405425d-caa5-4822-83bb-e06fbdb40e88",
+    "7aadae09-500d-4502-8531-aa54512ce860"
+  ],
+  "orphan_files": [],
+  "deleted": 0
+}

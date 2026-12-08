@@ -1,0 +1,22 @@
+{
+  "status": "PASS",
+  "violations": [],
+  "passes": [
+    "aria-deprecated-role",
+    "aria-hidden-body",
+    "aria-required-attr",
+    "aria-roles",
+    "bypass",
+    "color-contrast",
+    "document-title",
+    "html-has-lang",
+    "html-lang-valid",
+    "link-name",
+    "list",
+    "listitem",
+    "meta-viewport",
+    "target-size"
+  ],
+  "incomplete": [],
+  "human_validation": "NOT RUN"
+}

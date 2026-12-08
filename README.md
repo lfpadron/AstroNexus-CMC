@@ -135,3 +135,7 @@ Demostración: http://127.0.0.1:8000/demo/real-estate/ . La API de negocio perma
 Identidad, invitaciones, MFA, permisos, sesiones y administración temporal implementados para revisión local. [Operación y reproducción](docs/37-local-identity-operations.md), [arquitectura](docs/32-identity-architecture.md), [catálogo web y Excel](docs/36-private-portal-and-excel.md) e [informe](results-F1.2.md). No hay registro público ni usuarios reales nuevos. El portal local está en `http://127.0.0.1:8000/portal/login/`; la demostración aislada usa el puerto 8001. La configuración de clave separada es obligatoria. No se publica ni inicia F1.3.
 
 Las evidencias nuevas van a `reports/F1.2/runs/` y `outputs/F1.2/runs/` con identificadores únicos. Para las pruebas del sitio público use `uv run python scripts/compose.py stop`, conservando los volúmenes. Los resultados y ubicaciones anteriores se conservan como historia.
+
+## Implementación documental F3 — actualización autorizada
+
+Gestión documental F3A–F3G disponible para revisión local sintética. Consulte [operación y comandos](docs/68-local-document-operations.md), [arquitectura](docs/56-document-architecture.md), [validación y límites](docs/70-document-validation-and-limitations.md) e [informe de entrega](results-F3.md). La demostración usa una copia PostgreSQL nueva y el puerto 8001. Los archivos reales permanecen bloqueados mientras el motor antimalware y sus firmas no estén validados. F4, publicación y baseline-f3 requieren autorización posterior.

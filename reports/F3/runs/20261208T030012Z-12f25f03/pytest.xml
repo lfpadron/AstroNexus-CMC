@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="20.921" timestamp="2026-12-07T21:00:12.629593-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_document_lifecycle" name="test_F3_DOC_001_publication_delivery_and_explicit_acknowledgement" time="16.645"><failure message="django.db.utils.ProgrammingError: column reference &quot;v.id&quot; is ambiguous&#10;LINE 3:       JOIN documents_documentversion v ON v.id=NEW.version_i...&#10;                                                  ^&#10;DETAIL:  It could refer to either a PL/pgSQL variable or a table column.&#10;QUERY:  NOT EXISTS (&#10;      SELECT 1 FROM documents_documentfile f JOIN file_security_filescanresult s ON s.id=f.scan_id&#10;[+6 more lines; full report in element text]">.venv\Lib\site-packages\django\db\backends\utils.py:103: in _execute
+    return self.cursor.execute(sql)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.AmbiguousColumn: column reference "v.id" is ambiguous
+E   LINE 3:       JOIN documents_documentversion v ON v.id=NEW.version_i...
+E                                                     ^
+E   DETAIL:  It could refer to either a PL/pgSQL variable or a table column.
+E   QUERY:  NOT EXISTS (
+E         SELECT 1 FROM documents_documentfile f JOIN file_security_filescanresult s ON s.id=f.scan_id
+E         JOIN documents_documentversion v ON v.id=NEW.version_id JOIN documents_documentdraftrevision r ON r.id=v.revision_id
+E         WHERE f.id=NEW.file_id AND f.draft_id=r.draft_id AND f.consumed_at IS NOT NULL
+E           AND f.validation_state='ACCEPTED' AND s.result='CLEAN' AND f.content_hash=s.content_hash
+E           AND f.byte_count=s.byte_count AND r.payload-&gt;'file_ids' ? f.id::text
+E       )
+E   CONTEXT:  PL/pgSQL function document_consistency() line 36 at IF
+
+The above exception was the direct cause of the following exception:
+tests\test_document_lifecycle.py:14: in test_F3_DOC_001_publication_delivery_and_explicit_acknowledgement
+    version = published_version(world)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:60: in published_version
+    return publish(world.publisher, draft.id, expected_revision=2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend\apps\documents\services.py:504: in publish
+    with draft_transaction(context, identifier, "document.publish", expected_revision) as (
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Python314\Lib\contextlib.py:148: in __exit__
+    next(self.gen)
+backend\apps\documents\services.py:93: in draft_transaction
+    with identity_transaction(
+C:\Python314\Lib\contextlib.py:148: in __exit__
+    next(self.gen)
+backend\apps\identity\authorization.py:239: in identity_transaction
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:103: in _execute
+    return self.cursor.execute(sql)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: column reference "v.id" is ambiguous
+E   LINE 3:       JOIN documents_documentversion v ON v.id=NEW.version_i...
+E                                                     ^
+E   DETAIL:  It could refer to either a PL/pgSQL variable or a table column.
+E   QUERY:  NOT EXISTS (
+E         SELECT 1 FROM documents_documentfile f JOIN file_security_filescanresult s ON s.id=f.scan_id
+E         JOIN documents_documentversion v ON v.id=NEW.version_id JOIN documents_documentdraftrevision r ON r.id=v.revision_id
+E         WHERE f.id=NEW.file_id AND f.draft_id=r.draft_id AND f.consumed_at IS NOT NULL
+E           AND f.validation_state='ACCEPTED' AND s.result='CLEAN' AND f.content_hash=s.content_hash
+E           AND f.byte_count=s.byte_count AND r.payload-&gt;'file_ids' ? f.id::text
+E       )
+E   CONTEXT:  PL/pgSQL function document_consistency() line 36 at IF</failure></testcase><testcase classname="tests.test_document_lifecycle" name="test_F3_DOC_002_restriction_denies_all_ordinary_paths" time="3.518"><failure message="django.db.utils.ProgrammingError: column reference &quot;v.id&quot; is ambiguous&#10;LINE 3:       JOIN documents_documentversion v ON v.id=NEW.version_i...&#10;                                                  ^&#10;DETAIL:  It could refer to either a PL/pgSQL variable or a table column.&#10;QUERY:  NOT EXISTS (&#10;      SELECT 1 FROM documents_documentfile f JOIN file_security_filescanresult s ON s.id=f.scan_id&#10;[+6 more lines; full report in element text]">.venv\Lib\site-packages\django\db\backends\utils.py:103: in _execute
+    return self.cursor.execute(sql)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.AmbiguousColumn: column reference "v.id" is ambiguous
+E   LINE 3:       JOIN documents_documentversion v ON v.id=NEW.version_i...
+E                                                     ^
+E   DETAIL:  It could refer to either a PL/pgSQL variable or a table column.
+E   QUERY:  NOT EXISTS (
+E         SELECT 1 FROM documents_documentfile f JOIN file_security_filescanresult s ON s.id=f.scan_id
+E         JOIN documents_documentversion v ON v.id=NEW.version_id JOIN documents_documentdraftrevision r ON r.id=v.revision_id
+E         WHERE f.id=NEW.file_id AND f.draft_id=r.draft_id AND f.consumed_at IS NOT NULL
+E           AND f.validation_state='ACCEPTED' AND s.result='CLEAN' AND f.content_hash=s.content_hash
+E           AND f.byte_count=s.byte_count AND r.payload-&gt;'file_ids' ? f.id::text
+E       )
+E   CONTEXT:  PL/pgSQL function document_consistency() line 36 at IF
+
+The above exception was the direct cause of the following exception:
+tests\test_document_lifecycle.py:34: in test_F3_DOC_002_restriction_denies_all_ordinary_paths
+    version = published_version(world)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:60: in published_version
+    return publish(world.publisher, draft.id, expected_revision=2)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend\apps\documents\services.py:504: in publish
+    with draft_transaction(context, identifier, "document.publish", expected_revision) as (
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+C:\Python314\Lib\contextlib.py:148: in __exit__
+    next(self.gen)
+backend\apps\documents\services.py:93: in draft_transaction
+    with identity_transaction(
+C:\Python314\Lib\contextlib.py:148: in __exit__
+    next(self.gen)
+backend\apps\identity\authorization.py:239: in identity_transaction
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:103: in _execute
+    return self.cursor.execute(sql)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.ProgrammingError: column reference "v.id" is ambiguous
+E   LINE 3:       JOIN documents_documentversion v ON v.id=NEW.version_i...
+E                                                     ^
+E   DETAIL:  It could refer to either a PL/pgSQL variable or a table column.
+E   QUERY:  NOT EXISTS (
+E         SELECT 1 FROM documents_documentfile f JOIN file_security_filescanresult s ON s.id=f.scan_id
+E         JOIN documents_documentversion v ON v.id=NEW.version_id JOIN documents_documentdraftrevision r ON r.id=v.revision_id
+E         WHERE f.id=NEW.file_id AND f.draft_id=r.draft_id AND f.consumed_at IS NOT NULL
+E           AND f.validation_state='ACCEPTED' AND s.result='CLEAN' AND f.content_hash=s.content_hash
+E           AND f.byte_count=s.byte_count AND r.payload-&gt;'file_ids' ? f.id::text
+E       )
+E   CONTEXT:  PL/pgSQL function document_consistency() line 36 at IF</failure></testcase></testsuite></testsuites>

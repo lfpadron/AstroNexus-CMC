@@ -1,0 +1,41 @@
+{
+  "status": "PASS",
+  "synthetic_only": true,
+  "real_scanner": "BLOCKED",
+  "persistent_schedule": false,
+  "source_f2_unchanged": true,
+  "examples": {
+    "rules_v1": "c63eb200-416e-43ca-8d72-c1c6b9e07394",
+    "rules_v2": "3a040785-149d-4e95-a6cd-930aef28b4c6",
+    "rules_v3": "be945b91-c76b-4acd-887b-43befea248e1",
+    "finance_8": "1ada82e9-b104-4daa-b8f3-23e1f8603b5b",
+    "finance_9": "691804ae-2740-4526-9cb0-f6fe340bd33d",
+    "finance_correction": "b7038dce-901b-402e-802b-9ed17203aa13",
+    "finance_10": "32ae8391-cd21-40c2-ba6e-ea7b212611eb",
+    "committee": "4848afcd-891b-4224-8f83-7970c8b33fdd",
+    "untracked": "4bc969d5-ad0e-4b3e-aa9c-c1ccf0d931e8",
+    "optional_reading": "27c5392d-f93a-4ef2-a4c2-3f3bbf5d4a91",
+    "no_text": "c006fc63-9a29-4b0e-8b25-1ba933dfe07e",
+    "future": "1188b7af-bf3a-4aa3-bf59-993c0076860b",
+    "scheduled": "f6c96daf-cc90-4221-8693-60a2b9777ee5",
+    "revoked": "f65e45d0-7dc0-48f6-9808-3831078f6ec1",
+    "restricted": "4087f691-a6dd-47ca-9ad1-17a47b63240d",
+    "expired": "e3ef0137-8aad-46f0-88b8-b4fd2ffb3808",
+    "owners": "7f115385-dad2-4d79-a13a-32718d684c2a",
+    "occupants": "1c10b545-2810-47da-8d8a-cedb144f3280",
+    "office": "e25bf460-824c-4c65-9369-b38899bd4128",
+    "floor": "c61bce9a-2489-470f-8e5b-4ccf070d0b64",
+    "representatives": "ba8a060a-c7b9-4b60-9d46-90aee77723f4",
+    "rejected_draft": "29207129-92ba-4276-9721-796a76c309bb",
+    "manual_draft": "8c21f201-1860-49bc-96f1-2d81c7e67c0d"
+  },
+  "counts": {
+    "documents": 20,
+    "versions": 20,
+    "drafts": 23,
+    "events": 1,
+    "offices": 252,
+    "persons": 401,
+    "users": 18
+  }
+}

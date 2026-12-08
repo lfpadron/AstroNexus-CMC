@@ -1,0 +1,8 @@
+{
+  "database": "f12_demo_db31bc96ed98474ab331cd4d4935179f",
+  "institution_id": "9870b00c-7b52-455a-824c-a765d65a77e8",
+  "users": 15,
+  "expired_invitation": true,
+  "administrative_conflict_rejected": true,
+  "synthetic_only": true
+}

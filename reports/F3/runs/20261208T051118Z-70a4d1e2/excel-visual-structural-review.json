@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "command": "Read-only artifact_tool import/render and openpyxl structural inspection; all 20 rendered previews viewed with view_image",
+  "workbooks": [
+    {
+      "path": "outputs/F3/runs/20261208T045354Z-fb5f27dc/demo/lectura-nominal.xlsx",
+      "sha256": "c9dfae3d5f2e0bd8a97521a31d2216d5c1c522a459e7fe2bc3674e1a141f588b",
+      "sheets": [
+        {
+          "name": "Resumen",
+          "rows": 2,
+          "columns": 18,
+          "freeze": "C2",
+          "filter": "A1:R2"
+        },
+        {
+          "name": "Usuarios y confirmaciones",
+          "rows": 12,
+          "columns": 11,
+          "freeze": "C2",
+          "filter": "A1:K12"
+        },
+        {
+          "name": "Consultas y descargas",
+          "rows": 3,
+          "columns": 10,
+          "freeze": "C2",
+          "filter": "A1:J3"
+        },
+        {
+          "name": "Relaciones inmobiliarias",
+          "rows": 11,
+          "columns": 11,
+          "freeze": "C2",
+          "filter": "A1:K11"
+        },
+        {
+          "name": "Parámetros",
+          "rows": 12,
+          "columns": 2,
+          "freeze": "A2",
+          "filter": "A1:B12"
+        }
+      ],
+      "typed_datetime_cells": 3,
+      "formulas": 0,
+      "error_cells": 0,
+      "external_links": 0,
+      "source_unchanged": true
+    },
+    {
+      "path": "outputs/F3/runs/20261208T045354Z-fb5f27dc/demo/lectura-agregada.xlsx",
+      "sha256": "e4436e3299d18edda892e3fb512b7aec1cca66baaac371624a4f260b8c153e42",
+      "sheets": [
+        {
+          "name": "Resumen",
+          "rows": 2,
+          "columns": 18,
+          "freeze": "C2",
+          "filter": "A1:R2"
+        },
+        {
+          "name": "Usuarios y confirmaciones",
+          "rows": 1,
+          "columns": 11,
+          "freeze": "C2",
+          "filter": "A1:K1"
+        },
+        {
+          "name": "Consultas y descargas",
+          "rows": 1,
+          "columns": 10,
+          "freeze": "C2",
+          "filter": "A1:J1"
+        },
+        {
+          "name": "Relaciones inmobiliarias",
+          "rows": 1,
+          "columns": 11,
+          "freeze": "C2",
+          "filter": "A1:K1"
+        },
+        {
+          "name": "Parámetros",
+          "rows": 12,
+          "columns": 2,
+          "freeze": "A2",
+          "filter": "A1:B12"
+        }
+      ],
+      "typed_datetime_cells": 0,
+      "formulas": 0,
+      "error_cells": 0,
+      "external_links": 0,
+      "source_unchanged": true
+    }
+  ],
+  "visual_review": "reports/F3/runs/20261208T045741111Z-7b47427c/excel-review/review.json",
+  "preview_count": 20,
+  "visual_observations": "Cinco hojas de ambos libros inspeccionadas. Encabezados y texto sin recorte; timestamps UTC largos ajustan línea y conservan su valor completo. El agregado deja vacías las tres hojas nominales. Fechas locales son celdas datetime y también se conserva UTC.",
+  "human_excel_acceptance": "NOT RUN",
+  "recalculation": "NOT APPLICABLE: exports contain literal values only, intentionally no formulas"
+}

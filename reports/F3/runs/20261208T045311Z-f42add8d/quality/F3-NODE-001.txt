@@ -1,0 +1,30 @@
+
+> astronexus-cmc-public-foundation@0.1.0 test:unit
+> node --test tests/config.test.mjs tests/portal-config.test.mjs
+
+✔ HP-016/017 DEMO accepts identified pending institutional data (9.23ms)
+✔ HP-018 PUBLICATION rejects actual incomplete content and missing authorization (7.7295ms)
+✔ HP-018 complete synthetic configuration passes without deployment (7.2543ms)
+✔ HP-002/003 alternate institution resources and identity need no component edits (3.1774ms)
+✔ HP-004 invalid confirmed phone and email are rejected (2.2034ms)
+✔ HP-016 unknown fields, missing names and malformed theme are rejected (1.3761ms)
+✔ HP-021 external assets and path traversal are rejected (6.7957ms)
+✔ HP-003 confirmed resource requires real local file and descriptive alternative (2.259ms)
+✔ HP-005/006 unsafe or empty access links are rejected (0.5382ms)
+✔ HP-022 invalid canonical domain is rejected (4.4128ms)
+✔ HP-016 schema implementation fails closed on unsupported keywords (1.1511ms)
+✔ HP-019/021 static build contains only public assets and no active scripts/forms (11.6118ms)
+✔ HP-003/018 synthetic PUBLICATION builds in isolation with substituted assets and identity (3790.7132ms)
+✔ NAV-001 default public page remains independent of backend (1.5332ms)
+✔ NAV-002 explicit loopback portal enables local review (0.4434ms)
+✔ NAV-003 malformed external or credential-bearing local overrides fail (0.6031ms)
+✔ NAV-004 local review option cannot pass publication gate (0.237ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4022.4
+

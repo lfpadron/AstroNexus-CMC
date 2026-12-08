@@ -18,3 +18,9 @@ No copiar base de datos ni código de otros sistemas. Cambios incompatibles requ
 ## Autorización F1.1
 
 Preparar contrato inmobiliario v1 con UUID/códigos de institución, campus, torre y piso; orden de piso; identificador/descripción de consultorio; estados individual/efectivo y updated_at UTC. DEC-012–016 conservan UUID ante renombrados/movimientos. API `/api/v1/real-estate/` denegada durante F1.1, sin consultas públicas operativas. IDs heredados requieren comparación/autorización futura, sin consultar otro proyecto ni sincronizar. DEC-010 sigue condicionada.
+
+## Implementación documental F3 — actualización autorizada
+
+Las afirmaciones iniciales sobre rutas inexistentes corresponden a F0. Los contratos actuales de identidad, catálogo, relaciones, tickets y documentos requieren autorización en servidor; [API documental](67-document-api.md) detalla las rutas F3.
+
+Preparación estrictamente documental para F4, sin consumidor implementado: una futura consulta solo podrá recibir `institution_id`, `document_id`, `version_id`, `file_id`, `sha256`, `content_type`, `extraction_state`, `authorized_at_utc` y texto de la versión cuya visibilidad se haya revalidado con el actor actual. La referencia debe conservar el UUID de versión y hash; no resolver automáticamente otra versión. Un UUID no es una capacidad de acceso. Restricción, revocación, vencimiento, cambio de audiencia o cierre de sesión invalidan la entrega futura. El contrato no permite ejecutar instrucciones contenidas en documentos ni enviar texto a un proveedor. No existe endpoint F4, cliente IA, vector store, automatización o autorización para transmitir información.

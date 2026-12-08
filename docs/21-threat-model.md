@@ -32,3 +32,7 @@ Confianza: cliente nunca autoriza; metadatos de documentos no dan instrucciones 
 ## Avance F1.2 — 6 de diciembre de 2026
 
 Las amenazas específicas de credenciales, sesiones, vigencias, Excel privado y usuarios institucionales están ampliadas en 39-identity-validation-and-threats.md. TOTP no es resistente al phishing y los operadores privilegiados requieren controles institucionales independientes.
+
+## Implementación documental F3 — actualización autorizada
+
+Superficies F3: políticas cambiadas después de aprobar; archivos sustituidos; firmas obsoletas; bypass sintético; bombas PDF/ZIP/XML; referencias cruzadas; filtraciones en búsqueda y conteos; mezcla de ámbitos de dos roles; confirmación delegada; acceso después de cambio de titular; exportaciones desmedidas y fórmulas. Controles: revisión/hash/política exactos, verificación sobre bytes finales, guardias SQL, autorización actual, sandbox de extracción, presupuestos y texto literal Excel. Pruebas relevantes: `test_document_reporting_security.py`, `test_document_security.py`, `test_document_validation.py` y carreras `test_zzzzz_document_concurrency.py`. El operador privilegiado, el compromiso del host y la custodia externa quedan dentro de los riesgos explícitos.

@@ -1,0 +1,108 @@
+{
+  "status": "PASS",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "scripts/compose.py",
+    "-f",
+    "compose.yaml",
+    "-f",
+    ".cache\\document-container\\f3_demo_container_cccaea7c68c440b6ae0b94b12c8440a8\\compose.yaml",
+    "up",
+    "-d",
+    "--no-deps",
+    "--no-build",
+    "backend",
+    "public"
+  ],
+  "database": "f3_demo_container_cccaea7c68c440b6ae0b94b12c8440a8",
+  "reference": ".cache\\document-container\\f3_demo_container_cccaea7c68c440b6ae0b94b12c8440a8\\reference.json",
+  "checks": [
+    {
+      "id": "F3-OCI-HTTP-001",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-HTTP-002",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-LOGIN-owner",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-AUTH-owner",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-PDF-001",
+      "actual": 200,
+      "expected": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-PDF-002",
+      "actual": "607ced9f981279e58a610117da89fc152145ca33a1c48ab03a9e3a07587d5a90",
+      "expected": "607ced9f981279e58a610117da89fc152145ca33a1c48ab03a9e3a07587d5a90",
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-CACHE-001",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-LOGIN-admin2",
+      "actual": true,
+      "expected": true,
+      "status": "PASS"
+    },
+    {
+      "id": "F3-OCI-AUTH-admin2",
+      "actual": 403,
+      "expected": 403,
+      "status": "PASS"
+    }
+  ],
+  "containers": [
+    {
+      "service": "db",
+      "running": true,
+      "image": "850a2f036953dbe09006295666ee46737e4a15f9ede370bf3bf5718ec0a9e087",
+      "user": "",
+      "readonly_rootfs": false,
+      "privileged": false
+    },
+    {
+      "service": "backend",
+      "running": true,
+      "image": "e0df956fe1bb9a653ef570a1db0e796f828e0825700e44e866cfebc6ba391a3b",
+      "user": "10001:10001",
+      "readonly_rootfs": true,
+      "privileged": false
+    },
+    {
+      "service": "public",
+      "running": true,
+      "image": "2b0949fd66b96316bc8469e22b23f3e3f8b62b6de0e02e07ef7a1ea05e311bae",
+      "user": "10001:10001",
+      "readonly_rootfs": true,
+      "privileged": false
+    }
+  ],
+  "docker_engine": "BLOCKED",
+  "ubuntu_host": "NOT RUN",
+  "local_linux_containers": true,
+  "real_antimalware": "BLOCKED",
+  "source_unchanged": true
+}

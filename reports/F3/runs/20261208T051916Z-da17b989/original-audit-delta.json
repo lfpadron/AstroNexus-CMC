@@ -1,0 +1,47 @@
+{
+  "historical_count": 56,
+  "historical_sha256": "f5c9b8b3d33f12ddfd0c974f322e3d590a2432c865fe898ee3194b5b96327114",
+  "expected": {
+    "count": 56,
+    "sha256": "f5c9b8b3d33f12ddfd0c974f322e3d590a2432c865fe898ee3194b5b96327114"
+  },
+  "historical_identical": true,
+  "delta": [
+    {
+      "id": "e43cff63-402f-4138-a971-18f1a23b3eff",
+      "event_type": "foundation.checked",
+      "timestamp_utc": "2026-12-08T03:48:00.918289+00:00",
+      "channel": "system",
+      "actor_id": null,
+      "institution_id": null,
+      "metadata_keys": [
+        "outcome",
+        "reason_code"
+      ]
+    },
+    {
+      "id": "74798896-7b78-4450-8bb2-82f0d11d72aa",
+      "event_type": "foundation.checked",
+      "timestamp_utc": "2026-12-08T04:38:59.005011+00:00",
+      "channel": "system",
+      "actor_id": null,
+      "institution_id": null,
+      "metadata_keys": [
+        "outcome",
+        "reason_code"
+      ]
+    },
+    {
+      "id": "77c09f21-347d-469c-9833-7548d98eb767",
+      "event_type": "foundation.checked",
+      "timestamp_utc": "2026-12-08T05:16:11.418493+00:00",
+      "channel": "system",
+      "actor_id": null,
+      "institution_id": null,
+      "metadata_keys": [
+        "outcome",
+        "reason_code"
+      ]
+    }
+  ]
+}

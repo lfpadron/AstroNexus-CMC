@@ -1,0 +1,467 @@
+{
+  "status": "BLOCKED",
+  "database": "f3_demo_load_4733c4b1b6fc4b37862666ba5f86a6ae",
+  "counts": {
+    "offices": 252,
+    "people": 401,
+    "accounts": 300,
+    "documents": 301,
+    "versions": 601,
+    "access_events": 5312,
+    "acknowledgements": 11
+  },
+  "seed_seconds": 63.2252167000006,
+  "resource_stop": "HOST_MEMORY_MARGIN",
+  "rounds": {
+    "list": [
+      {
+        "seconds": 0.307595,
+        "queries": 18,
+        "initial_rss_bytes": 133791744,
+        "sampled_peak_rss_bytes": 136863744,
+        "final_rss_bytes": 136863744,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.312576,
+        "queries": 18,
+        "initial_rss_bytes": 136867840,
+        "sampled_peak_rss_bytes": 139919360,
+        "final_rss_bytes": 139919360,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.303205,
+        "queries": 18,
+        "initial_rss_bytes": 139919360,
+        "sampled_peak_rss_bytes": 143052800,
+        "final_rss_bytes": 143052800,
+        "status": "PASS"
+      }
+    ],
+    "metadata_search": [
+      {
+        "seconds": 0.284194,
+        "queries": 24,
+        "initial_rss_bytes": 143052800,
+        "sampled_peak_rss_bytes": 146300928,
+        "final_rss_bytes": 146300928,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.252082,
+        "queries": 24,
+        "initial_rss_bytes": 146300928,
+        "sampled_peak_rss_bytes": 149798912,
+        "final_rss_bytes": 149774336,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.395718,
+        "queries": 24,
+        "initial_rss_bytes": 149774336,
+        "sampled_peak_rss_bytes": 152064000,
+        "final_rss_bytes": 152039424,
+        "status": "PASS"
+      }
+    ],
+    "text_search": [
+      {
+        "seconds": 0.273305,
+        "queries": 24,
+        "initial_rss_bytes": 152039424,
+        "sampled_peak_rss_bytes": 152412160,
+        "final_rss_bytes": 152387584,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.24296,
+        "queries": 24,
+        "initial_rss_bytes": 152387584,
+        "sampled_peak_rss_bytes": 152428544,
+        "final_rss_bytes": 152403968,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.30613,
+        "queries": 24,
+        "initial_rss_bytes": 152403968,
+        "sampled_peak_rss_bytes": 152715264,
+        "final_rss_bytes": 152690688,
+        "status": "PASS"
+      }
+    ],
+    "detail": [
+      {
+        "seconds": 0.159332,
+        "queries": 34,
+        "initial_rss_bytes": 152690688,
+        "sampled_peak_rss_bytes": 152715264,
+        "final_rss_bytes": 152690688,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.164751,
+        "queries": 34,
+        "initial_rss_bytes": 152690688,
+        "sampled_peak_rss_bytes": 152715264,
+        "final_rss_bytes": 152690688,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.172252,
+        "queries": 34,
+        "initial_rss_bytes": 152690688,
+        "sampled_peak_rss_bytes": 152715264,
+        "final_rss_bytes": 152690688,
+        "status": "PASS"
+      }
+    ],
+    "history": [
+      {
+        "seconds": 0.291813,
+        "queries": 15,
+        "initial_rss_bytes": 152690688,
+        "sampled_peak_rss_bytes": 154189824,
+        "final_rss_bytes": 154165248,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.255112,
+        "queries": 15,
+        "initial_rss_bytes": 154165248,
+        "sampled_peak_rss_bytes": 154255360,
+        "final_rss_bytes": 154230784,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.295139,
+        "queries": 15,
+        "initial_rss_bytes": 154230784,
+        "sampled_peak_rss_bytes": 154411008,
+        "final_rss_bytes": 154386432,
+        "status": "PASS"
+      }
+    ],
+    "pending": [
+      {
+        "seconds": 0.329246,
+        "queries": 23,
+        "initial_rss_bytes": 154386432,
+        "sampled_peak_rss_bytes": 154411008,
+        "final_rss_bytes": 154386432,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.356925,
+        "queries": 23,
+        "initial_rss_bytes": 154386432,
+        "sampled_peak_rss_bytes": 159944704,
+        "final_rss_bytes": 159920128,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.326098,
+        "queries": 23,
+        "initial_rss_bytes": 159920128,
+        "sampled_peak_rss_bytes": 165646336,
+        "final_rss_bytes": 165621760,
+        "status": "PASS"
+      }
+    ],
+    "metrics": [
+      {
+        "seconds": 0.269981,
+        "queries": 58,
+        "initial_rss_bytes": 165621760,
+        "sampled_peak_rss_bytes": 165662720,
+        "final_rss_bytes": 165638144,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.346454,
+        "queries": 58,
+        "initial_rss_bytes": 165638144,
+        "sampled_peak_rss_bytes": 165675008,
+        "final_rss_bytes": 164601856,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.26729,
+        "queries": 58,
+        "initial_rss_bytes": 164601856,
+        "sampled_peak_rss_bytes": 164626432,
+        "final_rss_bytes": 164601856,
+        "status": "PASS"
+      }
+    ],
+    "export": [
+      {
+        "seconds": 0.92597,
+        "queries": 138,
+        "initial_rss_bytes": 164601856,
+        "sampled_peak_rss_bytes": 164638720,
+        "final_rss_bytes": 163676160,
+        "status": "PASS",
+        "bytes": 16241
+      },
+      {
+        "seconds": 0.979368,
+        "queries": 138,
+        "initial_rss_bytes": 163676160,
+        "sampled_peak_rss_bytes": 164044800,
+        "final_rss_bytes": 164020224,
+        "status": "PASS",
+        "bytes": 16242
+      },
+      {
+        "seconds": 0.962468,
+        "queries": 138,
+        "initial_rss_bytes": 164020224,
+        "sampled_peak_rss_bytes": 164044800,
+        "final_rss_bytes": 164020224,
+        "status": "PASS",
+        "bytes": 16241
+      }
+    ],
+    "text_extraction": [
+      {
+        "seconds": 0.660458,
+        "queries": 0,
+        "initial_rss_bytes": 164020224,
+        "sampled_peak_rss_bytes": 164069376,
+        "final_rss_bytes": 164020224,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.639136,
+        "queries": 0,
+        "initial_rss_bytes": 164020224,
+        "sampled_peak_rss_bytes": 164069376,
+        "final_rss_bytes": 164020224,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.630844,
+        "queries": 0,
+        "initial_rss_bytes": 164020224,
+        "sampled_peak_rss_bytes": 164069376,
+        "final_rss_bytes": 164020224,
+        "status": "PASS"
+      }
+    ],
+    "reconciliation": [
+      {
+        "seconds": 1.890064,
+        "queries": 1,
+        "initial_rss_bytes": 164020224,
+        "sampled_peak_rss_bytes": 164061184,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      },
+      {
+        "seconds": 1.905275,
+        "queries": 1,
+        "initial_rss_bytes": 164036608,
+        "sampled_peak_rss_bytes": 164061184,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      },
+      {
+        "seconds": 1.543568,
+        "queries": 1,
+        "initial_rss_bytes": 164036608,
+        "sampled_peak_rss_bytes": 164061184,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      }
+    ],
+    "acknowledgement": [
+      {
+        "seconds": 0.332562,
+        "queries": 71,
+        "initial_rss_bytes": 164036608,
+        "sampled_peak_rss_bytes": 164061184,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.341402,
+        "queries": 83,
+        "initial_rss_bytes": 164036608,
+        "sampled_peak_rss_bytes": 164061184,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      },
+      {
+        "seconds": 0.305255,
+        "queries": 71,
+        "initial_rss_bytes": 164036608,
+        "sampled_peak_rss_bytes": 164061184,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      }
+    ],
+    "publication": [
+      {
+        "seconds": 1.643397,
+        "queries": 217,
+        "initial_rss_bytes": 164036608,
+        "sampled_peak_rss_bytes": 164085760,
+        "final_rss_bytes": 164036608,
+        "status": "PASS"
+      }
+    ]
+  },
+  "summary": {
+    "list": {
+      "rounds": 3,
+      "median_seconds": 0.307595,
+      "max_seconds": 0.312576,
+      "max_queries": 18,
+      "peak_rss_bytes": 143052800
+    },
+    "metadata_search": {
+      "rounds": 3,
+      "median_seconds": 0.284194,
+      "max_seconds": 0.395718,
+      "max_queries": 24,
+      "peak_rss_bytes": 152064000
+    },
+    "text_search": {
+      "rounds": 3,
+      "median_seconds": 0.273305,
+      "max_seconds": 0.30613,
+      "max_queries": 24,
+      "peak_rss_bytes": 152715264
+    },
+    "detail": {
+      "rounds": 3,
+      "median_seconds": 0.164751,
+      "max_seconds": 0.172252,
+      "max_queries": 34,
+      "peak_rss_bytes": 152715264
+    },
+    "history": {
+      "rounds": 3,
+      "median_seconds": 0.291813,
+      "max_seconds": 0.295139,
+      "max_queries": 15,
+      "peak_rss_bytes": 154411008
+    },
+    "pending": {
+      "rounds": 3,
+      "median_seconds": 0.329246,
+      "max_seconds": 0.356925,
+      "max_queries": 23,
+      "peak_rss_bytes": 165646336
+    },
+    "metrics": {
+      "rounds": 3,
+      "median_seconds": 0.269981,
+      "max_seconds": 0.346454,
+      "max_queries": 58,
+      "peak_rss_bytes": 165675008
+    },
+    "export": {
+      "rounds": 3,
+      "median_seconds": 0.962468,
+      "max_seconds": 0.979368,
+      "max_queries": 138,
+      "peak_rss_bytes": 164638720
+    },
+    "text_extraction": {
+      "rounds": 3,
+      "median_seconds": 0.639136,
+      "max_seconds": 0.660458,
+      "max_queries": 0,
+      "peak_rss_bytes": 164069376
+    },
+    "reconciliation": {
+      "rounds": 3,
+      "median_seconds": 1.890064,
+      "max_seconds": 1.905275,
+      "max_queries": 1,
+      "peak_rss_bytes": 164061184
+    },
+    "acknowledgement": {
+      "rounds": 3,
+      "median_seconds": 0.332562,
+      "max_seconds": 0.341402,
+      "max_queries": 83,
+      "peak_rss_bytes": 164061184
+    },
+    "publication": {
+      "rounds": 1,
+      "median_seconds": 1.643397,
+      "max_seconds": 1.643397,
+      "max_queries": 217,
+      "peak_rss_bytes": 164085760
+    }
+  },
+  "available_memory_before_bytes": 1007947776,
+  "available_memory_after_bytes": 582651904,
+  "disk_free_bytes": 22143201280,
+  "postgres_container_stats": [
+    {
+      "id": "f3451330456e",
+      "name": "astronexus-cmc_db_1",
+      "cpu_time": "28m18.760597s",
+      "cpu_percent": "14.37%",
+      "avg_cpu": "14.37%",
+      "mem_usage": "443MB / 7.187GB",
+      "mem_percent": "6.16%",
+      "net_io": "1.49MB / 906.2kB",
+      "block_io": "412.9MB / 2.207GB",
+      "pids": "8"
+    }
+  ],
+  "lock_waiters_at_cutoff": 0,
+  "scan_observations": [
+    {
+      "bytes": 2161,
+      "result": "UNAVAILABLE",
+      "real_engine": false,
+      "seconds": 0.000355,
+      "queries": 0,
+      "initial_rss_bytes": 164036608,
+      "sampled_peak_rss_bytes": 164036608,
+      "final_rss_bytes": 164036608
+    },
+    {
+      "bytes": 65520,
+      "result": "UNAVAILABLE",
+      "real_engine": false,
+      "seconds": 0.000736,
+      "queries": 0,
+      "initial_rss_bytes": 164036608,
+      "sampled_peak_rss_bytes": 164036608,
+      "final_rss_bytes": 164036608
+    },
+    {
+      "bytes": 1048572,
+      "result": "UNAVAILABLE",
+      "real_engine": false,
+      "seconds": 0.001363,
+      "queries": 0,
+      "initial_rss_bytes": 165089280,
+      "sampled_peak_rss_bytes": 165089280,
+      "final_rss_bytes": 165089280
+    }
+  ],
+  "real_antimalware": {
+    "status": "BLOCKED",
+    "diagnostic": "ENGINE_UNAVAILABLE",
+    "memory": null,
+    "signature_update_seconds": null
+  },
+  "expanded_scenario": {
+    "status": "NOT RUN",
+    "reason": "Insufficient safe memory margin for the optional larger workload"
+  },
+  "bulk_events_are_http_requests": false,
+  "export_scope": "One version and the current owner; full exports retain the 50,000-row cap",
+  "production_capacity_certification": false,
+  "source_unchanged": true,
+  "all_artifacts_retained": true
+}

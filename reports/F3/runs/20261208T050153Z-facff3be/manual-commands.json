@@ -1,0 +1,106 @@
+{
+  "database": "f3_demo_3db4e00f697243e8a1a68d32582056ed",
+  "runtime_role": true,
+  "checks": [
+    {
+      "id": "F3-CLI-migration-applied",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "migrate",
+        "--check"
+      ],
+      "output": ""
+    },
+    {
+      "id": "F3-CLI-scheduled-dry-run",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "publish_scheduled_documents",
+        "--limit",
+        "100"
+      ],
+      "output": "{\"checked\": 0, \"published\": 0, \"report\": \"C:\\\\Users\\\\lfpad\\\\Documents\\\\Scripts\\\\AstroNexus-CMC\\\\reports\\\\F3\\\\runs\\\\20261208T050157Z-ad3559c7\\\\scheduled-documents.json\"}\n"
+    },
+    {
+      "id": "F3-CLI-scheduled-apply",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "publish_scheduled_documents",
+        "--limit",
+        "100",
+        "--apply",
+        "--confirm"
+      ],
+      "output": "{\"checked\": 0, \"published\": 0, \"report\": \"C:\\\\Users\\\\lfpad\\\\Documents\\\\Scripts\\\\AstroNexus-CMC\\\\reports\\\\F3\\\\runs\\\\20261208T050159Z-b4b77d46\\\\scheduled-documents.json\"}\n"
+    },
+    {
+      "id": "F3-CLI-search-dry-run",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "rebuild_document_search",
+        "--institution",
+        "15c9890a-94b4-489e-ad3b-117592083c75",
+        "--actor",
+        "d9325e9a-72a6-43c8-8495-932836b30e04",
+        "--limit",
+        "100"
+      ],
+      "output": "{\"checked\": 23, \"report\": \"C:\\\\Users\\\\lfpad\\\\Documents\\\\Scripts\\\\AstroNexus-CMC\\\\reports\\\\F3\\\\runs\\\\20261208T050201Z-f365c9e6\\\\commands\\\\0d2cf86ba7b44a298ffcc5b8be1e31e3\\\\document-search-rebuild.json\"}\n"
+    },
+    {
+      "id": "F3-CLI-search-apply",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "rebuild_document_search",
+        "--institution",
+        "15c9890a-94b4-489e-ad3b-117592083c75",
+        "--actor",
+        "d9325e9a-72a6-43c8-8495-932836b30e04",
+        "--limit",
+        "100",
+        "--apply",
+        "--confirm"
+      ],
+      "output": "{\"checked\": 23, \"report\": \"C:\\\\Users\\\\lfpad\\\\Documents\\\\Scripts\\\\AstroNexus-CMC\\\\reports\\\\F3\\\\runs\\\\20261208T050204Z-6d4f6fba\\\\commands\\\\99fb9a709b664537a614363189833894\\\\document-search-rebuild.json\"}\n"
+    },
+    {
+      "id": "F3-CLI-storage-read-only",
+      "status": "PASS",
+      "exit_code": 0,
+      "command": [
+        "uv",
+        "run",
+        "python",
+        "backend/manage.py",
+        "reconcile_document_storage"
+      ],
+      "output": "{\"mode\": \"DRY_RUN\", \"deleted\": 0, \"report\": \"C:\\\\Users\\\\lfpad\\\\Documents\\\\Scripts\\\\AstroNexus-CMC\\\\reports\\\\F3\\\\runs\\\\20261208T050209Z-b9917ebc\\\\document-storage-reconciliation.json\"}\n"
+    }
+  ],
+  "scheduled_note": "The demo date remains future; this invocation does not publish that future example."
+}

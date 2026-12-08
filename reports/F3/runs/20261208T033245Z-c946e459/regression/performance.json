@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "count": 250,
+  "scope": "Una ejecuci\u00f3n local sint\u00e9tica, no escala productiva",
+  "memory": "NOT RUN",
+  "template_seconds": 0.0998141999989457,
+  "dry_run_seconds": 0.06322899999941001,
+  "apply_seconds": 9.353643299997202,
+  "export_seconds": 0.34798890000092797,
+  "hierarchy_seconds": 0.01860600000145496,
+  "hierarchy_query_count": 5,
+  "search_filter_seconds": 0.00662200000078883,
+  "search_filter_query_count": 1
+}

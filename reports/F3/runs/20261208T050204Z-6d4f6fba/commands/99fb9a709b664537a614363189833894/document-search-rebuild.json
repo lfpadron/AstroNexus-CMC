@@ -1,0 +1,120 @@
+{
+  "mode": "APPLY",
+  "results": [
+    {
+      "version_id": "13145baa-bf0f-49b0-ad54-79b0ea548fd4",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "23ba2899-293b-4404-a1fc-370b8bb466d8",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "50ef2840-3307-4407-a103-e15289157d86",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "56288a9f-5c2d-4053-8e59-48653eabe3f6",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "56d919fe-89d2-48af-a61c-1a7a30da0901",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "5d223617-3d1e-4a73-9f1a-49a50dca208b",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "5e4e06d5-e7e6-403b-ae34-5b60da438537",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "6570b76e-8113-4081-a4ef-700ff152d4a7",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "69133fa5-6213-4a51-b8e8-92c4df3d130c",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "6a624122-408a-415d-95c5-06f08f5e95b2",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "81103dc2-1e9a-4fb3-b598-bd0cf1dddb94",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "828457d6-b137-41b3-8833-a8901aef83bd",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "83033a26-b054-4950-9e61-38f45428f02a",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "849fd774-c37b-4464-b52c-73d28d7aa256",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "86614a27-8746-4c20-a21b-25e4c034504e",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "9e4577d1-b141-4562-b92e-0c357960585b",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "b641d61b-689f-4150-a1ee-31d964a4ce9e",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "b93842e3-df36-4262-8ed1-88014188b190",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "ba9858f0-477c-455e-9149-e8d6d08538d3",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "beea4e7c-7ba7-4957-a7b6-6fad0d945896",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "c0571900-0051-4ce7-abde-51a2591ce2c6",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "c41ca09d-fe54-41c1-b5e2-15cbb5b6d27a",
+      "status": "PASS",
+      "applied": true
+    },
+    {
+      "version_id": "d37472ea-de18-47ed-9016-7772b5040c4a",
+      "status": "PASS",
+      "applied": true
+    }
+  ]
+}

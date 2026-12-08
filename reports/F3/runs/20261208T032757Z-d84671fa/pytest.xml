@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="1" failures="0" skipped="0" tests="11" time="31.305" timestamp="2026-12-07T21:27:57.374057-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[owners-expected0]" time="2.876" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[occupants-expected1]" time="2.039" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[representatives-expected2]" time="2.141" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[owner_floor8-expected3]" time="2.224" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[owner_floor9-expected4]" time="2.143" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[union-expected5]" time="2.282" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_001_dimension_intersection_group_union[role_and_relation-expected6]" time="2.110" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_002_snapshot_all_offices_and_actual_actor" time="3.781" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_003_new_owner_gets_pending_without_inheriting_ack" time="3.785" /><testcase classname="tests.test_document_audiences" name="test_F3_AUD_004_representation_is_actual_person_and_live_power" time="3.712"><error message="failed on teardown with &quot;django.db.utils.IntegrityError: Representation requires explicit powers and scope&#10;CONTEXT:  PL/pgSQL function registry_validate_institution(uuid) line 39 at RAISE&#10;SQL statement &quot;SELECT registry_validate_institution(institution)&quot;&#10;PL/pgSQL function registry_recheck() line 7 at PERFORM&quot;">.venv\Lib\site-packages\django\db\backends\utils.py:103: in _execute
+    return self.cursor.execute(sql)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   psycopg.errors.CheckViolation: Representation requires explicit powers and scope
+E   CONTEXT:  PL/pgSQL function registry_validate_institution(uuid) line 39 at RAISE
+E   SQL statement "SELECT registry_validate_institution(institution)"
+E   PL/pgSQL function registry_recheck() line 7 at PERFORM
+
+The above exception was the direct cause of the following exception:
+.venv\Lib\site-packages\pytest_django\fixtures.py:305: in _django_db_helper
+    test_case._post_teardown()
+.venv\Lib\site-packages\django\test\testcases.py:1231: in _post_teardown
+    self._fixture_teardown()
+.venv\Lib\site-packages\django\test\testcases.py:1486: in _fixture_teardown
+    connections[db_name].check_constraints()
+.venv\Lib\site-packages\django\db\backends\postgresql\base.py:482: in check_constraints
+    cursor.execute("SET CONSTRAINTS ALL IMMEDIATE")
+.venv\Lib\site-packages\django\db\backends\utils.py:79: in execute
+    return self._execute_with_wrappers(
+.venv\Lib\site-packages\django\db\backends\utils.py:92: in _execute_with_wrappers
+    return executor(sql, params, many, context)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\backends\utils.py:100: in _execute
+    with self.db.wrap_database_errors:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\django\db\utils.py:91: in __exit__
+    raise dj_exc_value.with_traceback(traceback) from exc_value
+.venv\Lib\site-packages\django\db\backends\utils.py:103: in _execute
+    return self.cursor.execute(sql)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+.venv\Lib\site-packages\psycopg\cursor.py:117: in execute
+    raise ex.with_traceback(None)
+E   django.db.utils.IntegrityError: Representation requires explicit powers and scope
+E   CONTEXT:  PL/pgSQL function registry_validate_institution(uuid) line 39 at RAISE
+E   SQL statement "SELECT registry_validate_institution(institution)"
+E   PL/pgSQL function registry_recheck() line 7 at PERFORM</error></testcase><testcase classname="tests.test_document_audiences" name="test_F3_AUD_005_people_without_account_not_in_denominator" time="3.415" /></testsuite></testsuites>

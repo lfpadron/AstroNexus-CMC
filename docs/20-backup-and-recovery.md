@@ -29,3 +29,7 @@ La verificación actual compara datos de todas las tablas, incluidos UUID/estado
 ## Avance F1.2 — 6 de diciembre de 2026
 
 F1.2 verifica una restauración aislada con usuarios, roles, cifrado MFA y clave separada. La política propuesta e inventario están en 38-retention-and-independent-custody.md y reports/F1.2/retention-inventory.json. No se ejecutó limpieza ni se validó custodia externa.
+
+## Implementación documental F3 — actualización autorizada
+
+La recuperación F3 incluye base, esquema, constraints, triggers, funciones, permisos, archivos privados y clave de cifrado. `tests/restore_document_demo.py` crea un restore nuevo, compara huellas y opera sobre una copia adicional del restore; conserva el destino exacto y nunca restaura sobre el origen. Verifica identidad/MFA, PDF exacto, lectura, permisos, búsqueda, exportación y continuidad de tickets. Una clave incorrecta debe impedir descifrado. Este ejercicio local no valida custodia independiente ni pérdida total del equipo. Evidencia: `reports/F3/restore-validation.json`.

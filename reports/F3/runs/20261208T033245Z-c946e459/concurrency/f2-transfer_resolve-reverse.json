@@ -1,0 +1,26 @@
+{
+  "case": "transfer_resolve",
+  "order": "second_before_first",
+  "sessions": [
+    4061,
+    4062
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "238e0fdf-f6e3-4c55-817c-8283488c623f",
+      "state": "RESOLVED",
+      "cycles": 1,
+      "transitions": 3,
+      "version": 3,
+      "active_cycles": 1,
+      "active_assignments": 1
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

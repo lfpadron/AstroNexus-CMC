@@ -1,0 +1,175 @@
+{
+  "mode": "READ_ONLY",
+  "results": [
+    {
+      "source": "outputs\\F3\\runs\\20261208T040625Z-f9f6da30\\demo\\lectura-nominal.xlsx",
+      "unchanged": true,
+      "overview": {
+        "recordCount": 5,
+        "truncated": false,
+        "metadata": {
+          "revision": "onsdfk",
+          "target": {
+            "id": "wb/n7dybg",
+            "beforeLines": 0,
+            "afterLines": 0
+          },
+          "kind": {
+            "requested": "sheet",
+            "tokens": [
+              "sheet"
+            ]
+          },
+          "include": {
+            "requested": "id,name",
+            "tokens": [
+              "id",
+              "name"
+            ]
+          },
+          "exclude": {
+            "tokens": []
+          },
+          "notices": []
+        }
+      },
+      "sheets": [
+        {
+          "sheet": "Resumen",
+          "range": "A1:F3",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-0-0.png"
+        },
+        {
+          "sheet": "Resumen",
+          "range": "G1:L3",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-0-1.png"
+        },
+        {
+          "sheet": "Resumen",
+          "range": "M1:R3",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-0-2.png"
+        },
+        {
+          "sheet": "Usuarios y confirmaciones",
+          "range": "A1:F8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-1-0.png"
+        },
+        {
+          "sheet": "Usuarios y confirmaciones",
+          "range": "G1:K8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-1-1.png"
+        },
+        {
+          "sheet": "Consultas y descargas",
+          "range": "A1:F8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-2-0.png"
+        },
+        {
+          "sheet": "Consultas y descargas",
+          "range": "G1:K8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-2-1.png"
+        },
+        {
+          "sheet": "Relaciones inmobiliarias",
+          "range": "A1:F8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-3-0.png"
+        },
+        {
+          "sheet": "Relaciones inmobiliarias",
+          "range": "G1:K8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-3-1.png"
+        },
+        {
+          "sheet": "Parámetros",
+          "range": "A1:B12",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\nominal-4-0.png"
+        }
+      ]
+    },
+    {
+      "source": "outputs\\F3\\runs\\20261208T040625Z-f9f6da30\\demo\\lectura-agregada.xlsx",
+      "unchanged": true,
+      "overview": {
+        "recordCount": 5,
+        "truncated": false,
+        "metadata": {
+          "revision": "v5t6qn",
+          "target": {
+            "id": "wb/49qui0",
+            "beforeLines": 0,
+            "afterLines": 0
+          },
+          "kind": {
+            "requested": "sheet",
+            "tokens": [
+              "sheet"
+            ]
+          },
+          "include": {
+            "requested": "id,name",
+            "tokens": [
+              "id",
+              "name"
+            ]
+          },
+          "exclude": {
+            "tokens": []
+          },
+          "notices": []
+        }
+      },
+      "sheets": [
+        {
+          "sheet": "Resumen",
+          "range": "A1:F3",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-0-0.png"
+        },
+        {
+          "sheet": "Resumen",
+          "range": "G1:L3",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-0-1.png"
+        },
+        {
+          "sheet": "Resumen",
+          "range": "M1:R3",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-0-2.png"
+        },
+        {
+          "sheet": "Usuarios y confirmaciones",
+          "range": "A1:F8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-1-0.png"
+        },
+        {
+          "sheet": "Usuarios y confirmaciones",
+          "range": "G1:K8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-1-1.png"
+        },
+        {
+          "sheet": "Consultas y descargas",
+          "range": "A1:F8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-2-0.png"
+        },
+        {
+          "sheet": "Consultas y descargas",
+          "range": "G1:K8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-2-1.png"
+        },
+        {
+          "sheet": "Relaciones inmobiliarias",
+          "range": "A1:F8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-3-0.png"
+        },
+        {
+          "sheet": "Relaciones inmobiliarias",
+          "range": "G1:K8",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-3-1.png"
+        },
+        {
+          "sheet": "Parámetros",
+          "range": "A1:B12",
+          "preview": "reports\\F3\\runs\\20261208T043443378Z-3c244c66\\excel-review\\agregada-4-0.png"
+        }
+      ]
+    }
+  ]
+}

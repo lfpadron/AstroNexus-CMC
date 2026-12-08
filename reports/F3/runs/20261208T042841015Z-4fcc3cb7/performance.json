@@ -1,0 +1,14 @@
+{
+  "kind": "single_local_laboratory_sample",
+  "lcp": 112,
+  "cls": 0,
+  "resources": 1,
+  "lcp_unit": "milliseconds",
+  "inp": null,
+  "field_data": false,
+  "throttling": "none",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  }
+}

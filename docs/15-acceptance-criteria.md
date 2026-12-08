@@ -134,3 +134,7 @@ Prefijos: IDN, MEM, RBAC, INV, PWD, AUTH, MFA, REC, EMAIL, SES, ADM, DUTY, EMG, 
 ## Avance F1.2 — 6 de diciembre de 2026
 
 La matriz acumulativa F1.2 con IDs estables, pruebas individuales, comandos y evidencia está en reports/F1.2/validations.json. La lista humana F1.2 permanece NOT RUN en manual-accessibility-checklist.md. Los resultados previos no se transfieren automáticamente.
+
+## Implementación documental F3 — actualización autorizada
+
+La aceptación local F3 se conserva por ID en `reports/F3/validations.json`; los resultados individuales permanecen bajo `reports/F3/runs/`. Se exigen regresión acumulativa, concurrencia PostgreSQL, permiso de operación real, versiones exactas e inmutables, ausencia de filtraciones, restore aislado y cobertura combinada ≥90%. PASS local no implica producción. WARNING permite reservas humanas o antimalware real bloqueado únicamente si los archivos no autorizados siguen bloqueados. Un fallo crítico de integridad, autorización, publicación, regresión o recuperación implica FAIL. Todas las revisiones humanas F3 comienzan NOT RUN; no se hereda aceptación F2.

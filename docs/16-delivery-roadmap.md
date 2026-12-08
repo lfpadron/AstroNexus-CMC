@@ -52,3 +52,7 @@ Implementación y evidencias consolidadas en [results-F2.md](../results-F2.md), 
 ## Autorización F3 — 7 de diciembre de 2026
 
 El mandato acepta F2 con reservas y revisión visual satisfactoria, autoriza F3A–F3G y DEC-048–062. `baseline-f2` apunta al cierre documental aceptado `43411a89513227966fd8788e5e8480356d3dc084`; el commit posterior del responsable `a9f8fe7` conserva dos evidencias históricas, sin cambios funcionales. Once verificaciones humanas F2 se registran como PASS reportado y cuatro siguen NOT RUN, en `reports/F3/f2-acceptance-and-accessibility.json`; no se atribuyen a F3. Las restricciones anteriores conservan su contexto histórico. No se autoriza F4, publicación, operación institucional real, scheduler persistente ni baseline-f3.
+
+## Candidato local F3A–F3G
+
+Implementación y evidencias consolidadas en [results-F3.md](../results-F3.md), con clasificación WARNING: 729 pruebas únicas aprobadas, cobertura combinada 90.54%, restauración aislada y preservación histórica verificadas. Permanecen abiertos el motor antimalware real, escaneo OCI, revisión humana y custodia independiente. El candidato funcional es `4b4b8265d9b95231ebe8d09699baf2514d7c0c4d`; el cierre documental se registra por separado. Servicios del proyecto detenidos, recursos conservados y máquina compartida preservada. No se crea baseline-f3 ni se inicia F4.

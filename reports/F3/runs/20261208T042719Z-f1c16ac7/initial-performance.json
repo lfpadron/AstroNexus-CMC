@@ -1,0 +1,107 @@
+{
+  "status": "PASS",
+  "synthetic_only": true,
+  "seed": "registry-v1",
+  "anchor": "2026-12-08T04:27:20+00:00",
+  "database": "f13_demo_eda590bd22e5434c80383901745b5727",
+  "counts": {
+    "offices": 250,
+    "persons": 392,
+    "legal_entities": 30,
+    "ownership": 300,
+    "representatives": 60,
+    "powers": 90,
+    "scope": 30,
+    "occupants": 450,
+    "specialties": 0
+  },
+  "persons": 400,
+  "users_before": 15,
+  "users_after": 15,
+  "timings": {
+    "integral_initial_dry_run": [
+      {
+        "seconds": 1.651348,
+        "queries": 85,
+        "rss_bytes_after": 187396096
+      }
+    ],
+    "integral_initial_apply": [
+      {
+        "seconds": 150.619822,
+        "queries": 67230,
+        "rss_bytes_after": 177565696
+      }
+    ],
+    "persons_page": [
+      {
+        "seconds": 0.022143,
+        "queries": 5,
+        "rss_bytes_after": 158154752
+      },
+      {
+        "seconds": 0.023694,
+        "queries": 5,
+        "rss_bytes_after": 158154752
+      },
+      {
+        "seconds": 0.024846,
+        "queries": 5,
+        "rss_bytes_after": 158154752
+      }
+    ],
+    "my_offices": [
+      {
+        "seconds": 0.046419,
+        "queries": 12,
+        "rss_bytes_after": 158154752
+      },
+      {
+        "seconds": 0.043234,
+        "queries": 12,
+        "rss_bytes_after": 158154752
+      },
+      {
+        "seconds": 0.042514,
+        "queries": 12,
+        "rss_bytes_after": 158154752
+      }
+    ],
+    "integral_idempotent_dry_run": [
+      {
+        "seconds": 1.440134,
+        "queries": 85,
+        "rss_bytes_after": 162148352
+      },
+      {
+        "seconds": 1.545142,
+        "queries": 85,
+        "rss_bytes_after": 162467840
+      },
+      {
+        "seconds": 1.804022,
+        "queries": 85,
+        "rss_bytes_after": 162942976
+      }
+    ],
+    "integral_export": [
+      {
+        "seconds": 1.952867,
+        "queries": 61,
+        "rss_bytes_after": 163176448
+      },
+      {
+        "seconds": 1.531446,
+        "queries": 61,
+        "rss_bytes_after": 163663872
+      },
+      {
+        "seconds": 1.546741,
+        "queries": 61,
+        "rss_bytes_after": 163774464
+      }
+    ]
+  },
+  "capacity_certification": false,
+  "rss_method": "process RSS after each operation"
+}

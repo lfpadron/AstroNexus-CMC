@@ -1,0 +1,105 @@
+{
+  "recorded_at_utc": "2026-12-08T04:53:59.847955+00:00",
+  "checks": [
+    {
+      "id": "F3-LOCK-001",
+      "command": "uv sync --locked",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.148,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-LOCK-001.txt"
+    },
+    {
+      "id": "F3-RUFF-001",
+      "command": "uv run ruff check .",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.334,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-RUFF-001.txt"
+    },
+    {
+      "id": "F3-FORMAT-001",
+      "command": "uv run ruff format --check .",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 0.38,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-FORMAT-001.txt"
+    },
+    {
+      "id": "F3-MYPY-001",
+      "command": "uv run mypy backend scripts infrastructure --no-incremental",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 20.441,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-MYPY-001.txt"
+    },
+    {
+      "id": "F3-DJANGO-001",
+      "command": "uv run python backend/manage.py check",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.67,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-DJANGO-001.txt"
+    },
+    {
+      "id": "F3-MIGRATION-001",
+      "command": "uv run python backend/manage.py makemigrations --check --dry-run",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.922,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-MIGRATION-001.txt"
+    },
+    {
+      "id": "F3-NODE-001",
+      "command": "\"C:\\Program Files\\nodejs\\npm.cmd\" run test:unit",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 4.919,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-NODE-001.txt"
+    },
+    {
+      "id": "F3-ASTRO-001",
+      "command": "\"C:\\Program Files\\nodejs\\npm.cmd\" run build",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 3.725,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-ASTRO-001.txt"
+    },
+    {
+      "id": "F3-NPM-AUDIT-001",
+      "command": "\"C:\\Program Files\\nodejs\\npm.cmd\" audit --json",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 2.253,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-NPM-AUDIT-001.txt"
+    },
+    {
+      "id": "F3-PYTHON-AUDIT-001",
+      "command": "uv run pip-audit --format json",
+      "status": "PASS",
+      "exit_code": 0,
+      "seconds": 6.682,
+      "evidence": "reports/F3/runs/20261208T045311Z-f42add8d/quality/F3-PYTHON-AUDIT-001.txt"
+    },
+    {
+      "id": "F3-COMPOSE-001",
+      "command": "uv run python scripts/compose.py config (output withheld)",
+      "status": "PASS",
+      "exit_code": 0
+    },
+    {
+      "id": "F3-OCI-001",
+      "command": "Local scanner and resource preflight",
+      "status": "BLOCKED",
+      "observed": {
+        "available_memory_bytes": 1576177664,
+        "disk_free_bytes": 22911868928,
+        "scanner_commands": {
+          "trivy": null,
+          "grype": null
+        }
+      },
+      "reason": "No local OCI vulnerability scanner; insufficient safe memory margin for a scanner container"
+    }
+  ]
+}

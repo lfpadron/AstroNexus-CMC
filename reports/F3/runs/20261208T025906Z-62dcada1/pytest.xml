@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="2" time="23.012" timestamp="2026-12-07T20:59:06.091613-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_document_lifecycle" name="test_F3_DOC_001_publication_delivery_and_explicit_acknowledgement" time="18.119"><failure message="django.core.exceptions.ImproperlyConfigured: Falta la clave independiente de identidad; ejecute init_identity_key.">tests\test_document_lifecycle.py:14: in test_F3_DOC_001_publication_delivery_and_explicit_acknowledgement
+    version = published_version(world)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:55: in published_version
+    draft = prepared_draft(world, **changes)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:48: in prepared_draft
+    item = stage_file(world.editor, draft.id, expected_revision=1, name="reglamento-sintetico.pdf", content=pdf_content())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend\apps\documents\files.py:103: in stage_file
+    private_write(file_path(identifier), cipher().encrypt(content))
+                                         ^^^^^^^^
+backend\apps\identity\crypto.py:18: in cipher
+    raise ImproperlyConfigured(
+E   django.core.exceptions.ImproperlyConfigured: Falta la clave independiente de identidad; ejecute init_identity_key.</failure></testcase><testcase classname="tests.test_document_lifecycle" name="test_F3_DOC_002_restriction_denies_all_ordinary_paths" time="4.186"><failure message="django.core.exceptions.ImproperlyConfigured: Falta la clave independiente de identidad; ejecute init_identity_key.">tests\test_document_lifecycle.py:34: in test_F3_DOC_002_restriction_denies_all_ordinary_paths
+    version = published_version(world)
+              ^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:55: in published_version
+    draft = prepared_draft(world, **changes)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\document_helpers.py:48: in prepared_draft
+    item = stage_file(world.editor, draft.id, expected_revision=1, name="reglamento-sintetico.pdf", content=pdf_content())
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+backend\apps\documents\files.py:103: in stage_file
+    private_write(file_path(identifier), cipher().encrypt(content))
+                                         ^^^^^^^^
+backend\apps\identity\crypto.py:18: in cipher
+    raise ImproperlyConfigured(
+E   django.core.exceptions.ImproperlyConfigured: Falta la clave independiente de identidad; ejecute init_identity_key.</failure></testcase></testsuite></testsuites>

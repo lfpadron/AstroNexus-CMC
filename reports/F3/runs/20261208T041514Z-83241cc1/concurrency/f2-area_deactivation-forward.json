@@ -1,0 +1,16 @@
+{
+  "case": "area_deactivation",
+  "order": "first_before_second",
+  "sessions": [
+    7476,
+    7477
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}
