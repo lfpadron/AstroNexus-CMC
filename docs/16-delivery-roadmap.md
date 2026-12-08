@@ -8,8 +8,8 @@
 | F1.1A–D | Catálogo, comandos locales, Excel, API protegida y demo sintética | Autorizada en mandato F1.1; sin web operativa ni integración externa |
 | F1.2A-E | Identidad, MFA, permisos, sesiones y portal administrativo | Aceptada con reservas por mandato F1.3 |
 | F1.3A-E | Padrón, titularidad, representación, ocupación, comité y Excel | Aceptada con reservas por mandato F2 |
-| F2A–F2F | Tickets, ciclos, portal, evidencias privadas, cierre y Excel | Autorizada por mandato F2; operación real y publicación bloqueadas |
-| F3 | Documentos y lectura | Futuro |
+| F2A–F2F | Tickets, ciclos, portal, evidencias privadas, cierre y Excel | Aceptada con reservas por mandato F3 |
+| F3A–F3G | Documentos, audiencias, lectura, búsqueda y antimalware local | Autorizada por mandato F3; operación real y publicación bloqueadas |
 | F4 | Avisos, calendario e IA | Futuro |
 | F5 | Notificaciones y tableros | Futuro |
 | F6 | PWA y estabilización | Futuro |
@@ -48,3 +48,7 @@ El mandato F2 acepta F1.3 con reservas y validación visual satisfactoria, autor
 ## Candidato local F2A–F2F
 
 Implementación y evidencias consolidadas en [results-F2.md](../results-F2.md), con resultado WARNING: 468 pruebas únicas aprobadas y reservas humanas/productivas explícitas. F2 queda disponible para revisión del responsable; no equivale a aceptación de baseline-f2 ni autoriza F3. Se conservan bases, volúmenes, respaldos, claves y archivos privados; los servicios del proyecto terminan detenidos.
+
+## Autorización F3 — 7 de diciembre de 2026
+
+El mandato acepta F2 con reservas y revisión visual satisfactoria, autoriza F3A–F3G y DEC-048–062. `baseline-f2` apunta al cierre documental aceptado `43411a89513227966fd8788e5e8480356d3dc084`; el commit posterior del responsable `a9f8fe7` conserva dos evidencias históricas, sin cambios funcionales. Once verificaciones humanas F2 se registran como PASS reportado y cuatro siguen NOT RUN, en `reports/F3/f2-acceptance-and-accessibility.json`; no se atribuyen a F3. Las restricciones anteriores conservan su contexto histórico. No se autoriza F4, publicación, operación institucional real, scheduler persistente ni baseline-f3.

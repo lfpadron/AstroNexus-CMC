@@ -97,3 +97,25 @@ Aceptadas expresamente por el responsable. Las restricciones de fases anteriores
 | DEC-045 | Indicadores globales por administración/comité con permisos explícitos; historial inmutable. |
 | DEC-046 | El portal no sustituye canales de emergencia. |
 | DEC-047 | Selector inmobiliario reutilizable, accesible, con búsqueda, filtros y selección múltiple. |
+
+## Ratificación DEC-048–062 — mandato F3
+
+Aprobadas sin observaciones por el responsable; se conservan DEC-001–047. Operación local exclusivamente sintética. Las interpretaciones se documentan en ADR y no constituyen decisiones institucionales adicionales.
+
+| ID | Decisión aprobada |
+|---|---|
+| DEC-048 | Categorías configurables con políticas independientes. |
+| DEC-049 | PDF inicialmente; Excel para documentos financieros y anexos autorizados. |
+| DEC-050 | Borradores editables antes de publicación, con acceso restringido. |
+| DEC-051 | Aprobación configurable por categoría y separación entre publicador y aprobador cuando corresponda. |
+| DEC-052 | Inicio y fin opcionales; publicación inmediata o programada. |
+| DEC-053 | Periodos mes, trimestre, año o rango, independientes de publicación. |
+| DEC-054 | Audiencias por institución, torre, piso, consultorio, rol y relaciones inmobiliarias. |
+| DEC-055 | Lectura obligatoria configurable por documento y versión. |
+| DEC-056 | Nuevos integrantes reciben documentos vigentes obligatorios que les correspondan. |
+| DEC-057 | Confirmación expresa; abrir o descargar no equivale a confirmar. |
+| DEC-058 | Reportes Excel por documento, versión, usuario, consultorio y fechas. |
+| DEC-059 | Restricción excepcional conserva historia y auditoría. |
+| DEC-060 | Servicio antimalware local compartido entre tickets y documentos. |
+| DEC-061 | Búsqueda de metadatos y texto PDF autorizado; sin IA ni OCR. |
+| DEC-062 | Lectura del representante atribuida a su identidad real, no automáticamente al representado. |
