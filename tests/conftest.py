@@ -4,10 +4,16 @@ from pathlib import Path
 
 import pytest
 
-from scripts.evidence import evidence_path
+from scripts.evidence import ROOT, RUN_ID, evidence_path
 
 
 def pytest_configure(config: pytest.Config) -> None:
+    if not config.option.basetemp:
+        private = ROOT / ".cache" / "pytest" / RUN_ID
+        if private.exists():
+            raise pytest.UsageError("Use una ejecución nueva para conservar temporales privados.")
+        private.parent.mkdir(parents=True, exist_ok=True)
+        config.option.basetemp = str(private)
     if not config.option.xmlpath:
         config.option.xmlpath = str(evidence_path("pytest.xml"))
     destinations = [Path(config.option.xmlpath)]

@@ -17,7 +17,10 @@ def main() -> None:
     import psycopg
     from psycopg import sql
 
-    source = json.loads((root / ".cache/f13-active-demo.json").read_text(encoding="utf-8"))
+    source_path = root / os.environ.get(
+        "ASTRONEXUS_REGISTRY_REFERENCE", ".cache/f13-active-demo.json"
+    )
+    source = json.loads(source_path.read_text(encoding="utf-8"))
     if not source["database"].startswith("f13_demo_"):
         raise ValueError("Only the isolated synthetic F1.3 fixture may be cloned")
     name = "f2_demo_" + uuid4().hex
@@ -81,7 +84,12 @@ def main() -> None:
     report = evidence_path("synthetic-demo.json")
     report.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
     reference["report"] = str(report)
-    (root / ".cache/f2-active-demo.json").write_text(json.dumps(reference), encoding="utf-8")
+    reference_path = root / os.environ.get(
+        "ASTRONEXUS_DEMO_REFERENCE", ".cache/f2-active-demo.json"
+    )
+    if not reference_path.resolve().is_relative_to((root / ".cache").resolve()):
+        raise ValueError("The synthetic reference must remain in the project cache")
+    reference_path.write_text(json.dumps(reference), encoding="utf-8")
     print(
         json.dumps(
             {

@@ -9,8 +9,10 @@ def main() -> None:
 
     root = Path(__file__).resolve().parents[1]
     sys.path.insert(0, str(root))
-    os.environ["ASTRONEXUS_DEMO_REFERENCE"] = ".cache/f2-active-demo.json"
-    reference = json.loads((root / ".cache/f2-active-demo.json").read_text(encoding="utf-8"))
+    reference_path = os.environ.setdefault(
+        "ASTRONEXUS_DEMO_REFERENCE", ".cache/f2-active-demo.json"
+    )
+    reference = json.loads((root / reference_path).read_text(encoding="utf-8"))
     if not reference["database"].startswith("f2_demo_"):
         raise ValueError("Synthetic F2 database required")
     fixture = json.loads(

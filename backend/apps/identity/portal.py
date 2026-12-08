@@ -17,6 +17,12 @@ from .models import PortalSession
 NAVIGATION = [
     ("profile.view_self", "portal:home", "Inicio"),
     ("profile.view_self", "portal:profile", "Mi perfil"),
+    ("document.view", "documents:list", "Documentos"),
+    ("document.acknowledge", "documents:pending", "Lecturas pendientes"),
+    ("document.manage_drafts", "documents:drafts", "Gestión documental"),
+    ("document.manage_categories", "documents:categories", "Categorías documentales"),
+    ("document.export_aggregate", "documents:export-all", "Reportes documentales"),
+    ("document.export_nominal", "documents:export-all", "Reportes documentales"),
     ("ticket.view_own", "tickets:list", "Tickets"),
     ("ticket.view_area", "tickets:list", "Tickets"),
     ("ticket.view_all", "tickets:list", "Tickets"),

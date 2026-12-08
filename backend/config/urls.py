@@ -3,6 +3,7 @@ from apps.real_estate.demo import catalog_demo
 from django.urls import include, path
 
 urlpatterns = [
+    path("portal/documents/", include("apps.documents.urls")),
     path("portal/tickets/", include("apps.tickets.urls")),
     path("portal/registry/", include("apps.real_estate_relationships.urls")),
     path("portal/", include("apps.identity.urls")),
@@ -11,6 +12,7 @@ urlpatterns = [
     path("api/v1/real-estate/", include("apps.real_estate.api")),
     path("api/v1/registry/", include("apps.real_estate_relationships.api")),
     path("api/v1/tickets/", include("apps.tickets.api")),
+    path("api/v1/documents/", include("apps.documents.api")),
     path(
         "api/v1/",
         include(

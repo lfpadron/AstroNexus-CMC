@@ -13,6 +13,8 @@ SECRET_KEY = secret_key()
 DEBUG = False
 ALLOWED_HOSTS = hosts()
 INSTALLED_APPS = [
+    "apps.file_security",
+    "apps.documents",
     "apps.tickets",
     "django.contrib.auth",
     "django.contrib.contenttypes",
@@ -93,6 +95,17 @@ IDENTITY_REAUTH_SECONDS = 300
 IDENTITY_TOTP_WINDOW = 1
 IDENTITY_UPLOAD_TTL = 1800
 TICKETS_SYNTHETIC_UPLOADS = os.environ.get("TICKETS_SYNTHETIC_UPLOADS", "") == "1"
+FILE_SCAN_TRANSPORT = os.environ.get("FILE_SCAN_TRANSPORT", "disabled")
+FILE_SCAN_ENGINE = os.environ.get("FILE_SCAN_ENGINE", "podman")
+FILE_SCAN_CONTAINER = os.environ.get("FILE_SCAN_CONTAINER", "astronexus-cmc_antimalware_1")
+FILE_SCAN_HOST = os.environ.get("FILE_SCAN_HOST", "antimalware")
+FILE_SCAN_PORT = int(os.environ.get("FILE_SCAN_PORT", "3310"))
+FILE_SCAN_TIMEOUT_SECONDS = int(os.environ.get("FILE_SCAN_TIMEOUT_SECONDS", "20"))
+FILE_SCAN_MAX_SIGNATURE_HOURS = int(os.environ.get("FILE_SCAN_MAX_SIGNATURE_HOURS", "48"))
+DOCUMENTS_SYNTHETIC_FILES = os.environ.get("DOCUMENTS_SYNTHETIC_FILES", "") == "1"
+DOCUMENTS_SYNTHETIC_HASHES = tuple(
+    value for value in os.environ.get("DOCUMENTS_SYNTHETIC_HASHES", "").split(",") if value
+)
 TICKETS_SYNTHETIC_HASHES = tuple(
     value for value in os.environ.get("TICKETS_SYNTHETIC_HASHES", "").split(",") if value
 )

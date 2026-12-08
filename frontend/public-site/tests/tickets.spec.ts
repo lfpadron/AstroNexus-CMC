@@ -1,15 +1,15 @@
 import { test, expect, type Page } from '@playwright/test';
 import AxeBuilder from '@axe-core/playwright';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
-import { resolve, basename } from 'node:path';
+import { resolve } from 'node:path';
 import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { evidenceDirectory } from './evidence';
 
-const reference = JSON.parse(readFileSync(resolve('../../.cache/f2-active-demo.json'), 'utf8'));
+const reference = JSON.parse(readFileSync(resolve('../..', process.env.ASTRONEXUS_DEMO_REFERENCE ?? '.cache/f2-active-demo.json'), 'utf8'));
 const fixture = JSON.parse(readFileSync(resolve(reference.directory, 'browser-ticket-fixture.json'), 'utf8'));
 const examples = fixture.tickets.examples;
-const screenshots = resolve('../../reports/F2/screenshots', basename(evidenceDirectory));
+const screenshots = resolve(evidenceDirectory, 'screenshots');
 mkdirSync(screenshots, { recursive: true });
 
 async function protectedInput(page: Page, name: string, value: string) {

@@ -2,7 +2,7 @@ import { defineConfig } from '@playwright/test';
 import { resolve, basename } from 'node:path';
 import { readFileSync } from 'node:fs';
 import { evidenceDirectory } from './tests/evidence';
-const reference = JSON.parse(readFileSync(resolve('../../.cache/f2-active-demo.json'), 'utf8'));
+const reference = JSON.parse(readFileSync(resolve('../..', process.env.ASTRONEXUS_DEMO_REFERENCE ?? '.cache/f2-active-demo.json'), 'utf8'));
 
 export default defineConfig({
   testDir: './tests', testMatch: '**/tickets.spec.ts', workers: 1, retries: 0,

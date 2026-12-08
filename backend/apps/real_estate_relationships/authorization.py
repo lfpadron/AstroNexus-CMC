@@ -51,26 +51,44 @@ def resolve_offices(
     context: AccessContext, *, power: str = "VIEW_REPRESENTED_OFFICES"
 ) -> list[OfficeAccess]:
     """Read snapshot only; mutations/exports use protected_office for the whole operation."""
-    if power not in {"VIEW_REPRESENTED_OFFICES", "VIEW_OWNERSHIP_RELATIONSHIPS"}:
+    if power not in {"VIEW_REPRESENTED_OFFICES", "VIEW_OWNERSHIP_RELATIONSHIPS", "DOCUMENT_VIEW"}:
         raise PermissionDenied("La facultad solicitada no está definida.")
     scope = require_permission(context, "office_relationship.view_self", collection=True)
-    now = timezone.now()
     people = list(
         PersonRecord.objects.filter(
             institution_id=context.institution_id, profile__user_id=context.actor_id, is_active=True
         ).values_list("id", flat=True)
     )
+    return [
+        access
+        for access in relationship_offices(context.institution_id, people, power=power)
+        if scope.unrestricted or access.office.building_id in scope.buildings
+    ]
+
+
+def relationship_offices(
+    institution_id: UUID, people: list[UUID], *, power: str
+) -> list[OfficeAccess]:
+    """Internal fresh selector. Callers must authorize before exposing any result."""
+    if power not in {
+        "VIEW_REPRESENTED_OFFICES",
+        "VIEW_OWNERSHIP_RELATIONSHIPS",
+        "DOCUMENT_VIEW",
+        "ALL_ACTIVE",
+    }:
+        raise PermissionDenied("La facultad solicitada no está definida.")
+    now = timezone.now()
     reasons: dict[UUID, list[AccessReason]] = {}
     ownerships = OfficeOwnership.objects.filter(
-        current_period(at=now), institution_id=context.institution_id, person_id__in=people
+        current_period(at=now), institution_id=institution_id, person_id__in=people
     )
     for item in ownerships:
         reasons.setdefault(item.office_id, []).append(
             AccessReason("OWNER", item.id, item.starts_at, item.ends_at)
         )
-    if power == "VIEW_REPRESENTED_OFFICES":
+    if power in {"VIEW_REPRESENTED_OFFICES", "DOCUMENT_VIEW", "ALL_ACTIVE"}:
         for occupancy in OfficeAssignment.objects.filter(
-            current_period(at=now), institution_id=context.institution_id, person_id__in=people
+            current_period(at=now), institution_id=institution_id, person_id__in=people
         ):
             reasons.setdefault(occupancy.office_id, []).append(
                 AccessReason(
@@ -80,7 +98,7 @@ def resolve_offices(
     representations = list(
         LegalRepresentation.objects.filter(
             current_period(at=now),
-            institution_id=context.institution_id,
+            institution_id=institution_id,
             person_id__in=people,
             legal_entity__is_active=True,
         )
@@ -101,13 +119,13 @@ def resolve_offices(
     entity_ownerships: dict[UUID, list[OfficeOwnership]] = {}
     for owner in OfficeOwnership.objects.filter(
         current_period(at=now),
-        institution_id=context.institution_id,
+        institution_id=institution_id,
         legal_entity_id__in=[r.legal_entity_id for r in representations],
     ):
         if owner.legal_entity_id:
             entity_ownerships.setdefault(owner.legal_entity_id, []).append(owner)
     for representation in representations:
-        if power not in {
+        if power != "ALL_ACTIVE" and power not in {
             item.code for item in cast(list[RepresentationPower], representation.current_powers)
         }:
             continue
@@ -129,11 +147,7 @@ def resolve_offices(
                     representation.legal_entity.legal_name,
                 )
             )
-    query = office_query().filter(
-        id__in=reasons, building__campus__institution_id=context.institution_id
-    )
-    if not scope.unrestricted:
-        query = query.filter(building_id__in=scope.buildings)
+    query = office_query().filter(id__in=reasons, building__campus__institution_id=institution_id)
     return [
         OfficeAccess(office, bool(cast(Any, office).is_effectively_active), reasons[office.id])
         for office in query

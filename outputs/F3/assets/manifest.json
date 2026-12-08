@@ -1,0 +1,37 @@
+{
+  "rules-v1": {
+    "path": "outputs/F3/assets/rules-v1.pdf",
+    "sha256": "4def414250878971d3380a82e84f87b618066e42e6d249c828b67c98063b722b",
+    "synthetic_only": true
+  },
+  "rules-v2": {
+    "path": "outputs/F3/assets/rules-v2.pdf",
+    "sha256": "95162cfe9401cbca05054383e0cb408842fdec935f04c2033f3831d1032787a3",
+    "synthetic_only": true
+  },
+  "rules-v3": {
+    "path": "outputs/F3/assets/rules-v3.pdf",
+    "sha256": "607ced9f981279e58a610117da89fc152145ca33a1c48ab03a9e3a07587d5a90",
+    "synthetic_only": true
+  },
+  "finance": {
+    "path": "outputs/F3/assets/finance.pdf",
+    "sha256": "822a5f6f19d4cbd09d27d55b24f326edffae9c97457ad7117f69d28567cb334c",
+    "synthetic_only": true
+  },
+  "committee": {
+    "path": "outputs/F3/assets/committee.pdf",
+    "sha256": "eeae0f9977df763d04279e5c7c3e01d04ac65da57ffc375703a3cf4ed1dbd690",
+    "synthetic_only": true
+  },
+  "general": {
+    "path": "outputs/F3/assets/general.pdf",
+    "sha256": "a2a7b4058caa9d162477877e520f0fdc686aadf6fddacbe71378768f721e59a4",
+    "synthetic_only": true
+  },
+  "no-text": {
+    "path": "outputs/F3/assets/no-text.pdf",
+    "sha256": "ea5c12522d2571ed27f7f56c55ee9c49c2bdf0a08483753a1ad2b9b365d1334f",
+    "synthetic_only": true
+  }
+}

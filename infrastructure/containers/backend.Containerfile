@@ -5,6 +5,7 @@ ENV UV_LINK_MODE=copy PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
 COPY pyproject.toml uv.lock ./
 RUN uv sync --locked --no-default-groups --no-install-project
 COPY backend ./backend
+COPY scripts ./scripts
 COPY institution.json ./institution.json
 RUN useradd --uid 10001 --create-home app && mkdir /app/private && chown 10001:10001 /app/private && chmod 700 /app/private
 USER 10001:10001

@@ -128,6 +128,23 @@ TICKET_EVENTS = {
     ]
 }
 ENTITY_TYPES = [
+    "documentcategory",
+    "documentcategorypolicy",
+    "document",
+    "documentdraft",
+    "documentdraftrevision",
+    "documentfile",
+    "documentapproval",
+    "documentversion",
+    "documentaudience",
+    "documentreadingrequirement",
+    "documentlifecycleevent",
+    "documentrestriction",
+    "documentaccessevent",
+    "documentacknowledgement",
+    "documentrecipientsnapshot",
+    "documentsearchprojection",
+    "filescanresult",
     "system",
     "user",
     "institution",
@@ -179,6 +196,36 @@ ALLOWED_EVENTS = (
     | SECURITY_EVENTS
     | REGISTRY_EVENTS
     | TICKET_EVENTS
+    | {
+        "document." + name
+        for name in (
+            "category_created",
+            "category_changed",
+            "policy_changed",
+            "draft_created",
+            "draft_edited",
+            "file_staged",
+            "file_rejected",
+            "file_previewed",
+            "submitted",
+            "withdrawn",
+            "approved",
+            "rejected",
+            "scheduled",
+            "schedule_cancelled",
+            "published",
+            "superseded",
+            "revoked",
+            "restricted",
+            "discarded",
+            "accessed",
+            "downloaded",
+            "acknowledged",
+            "exported",
+            "search_rebuilt",
+        )
+    }
+    | {"file.scan_completed"}
 )
 ALLOWED_METADATA = {
     "outcome": {"success", "failure", "denied"},
@@ -206,6 +253,28 @@ def valid_export_filters(value: Any) -> bool:
     return all(
         type(item) is bool
         if key == "has_rebounds"
+        else key in patterns and isinstance(item, str) and bool(re.fullmatch(patterns[key], item))
+        for key, item in value.items()
+    )
+
+
+def valid_document_export_filters(value: Any) -> bool:
+    if not isinstance(value, dict) or not value:
+        return False
+    patterns = {
+        **dict.fromkeys(
+            ["category", "document", "version", "user", "office", "building", "floor"],
+            r"[0-9a-f]{8}(-[0-9a-f]{4}){3}-[0-9a-f]{12}",
+        ),
+        **dict.fromkeys(
+            ["date_from", "date_to", "period_start", "period_end"], r"[0-9]{4}-[0-9]{2}-[0-9]{2}"
+        ),
+        "status": r"ACKNOWLEDGED|PENDING|HISTORICAL",
+        "event": r"DOCUMENT_ACCESSED|DOCUMENT_DOWNLOADED|ACKNOWLEDGED",
+    }
+    return all(
+        type(item) is bool
+        if key in {"nominal", "history"}
         else key in patterns and isinstance(item, str) and bool(re.fullmatch(patterns[key], item))
         for key, item in value.items()
     )
@@ -241,10 +310,12 @@ def validate_metadata(value: Any) -> None:
                     for field in item
                 )
             )
-        elif key in {"cycles", "transitions"}:
+        elif key in {"cycles", "transitions", "relationships"}:
             valid = type(item) is int and 0 <= item <= 100000
         elif key == "filters":
             valid = valid_export_filters(item)
+        elif key == "doc_filters":
+            valid = valid_document_export_filters(item)
         if not valid:
             raise ValidationError("Audit metadata contains an unapproved key or value")
 

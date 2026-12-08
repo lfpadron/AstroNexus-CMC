@@ -1,0 +1,4 @@
+# Preserve exact document bytes and checksums, including text-based PDF structures.
+*.pdf binary
+*.xlsx binary
+*.png binary

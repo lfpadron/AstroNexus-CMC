@@ -11,7 +11,15 @@ from django.core.exceptions import PermissionDenied, ValidationError
 from django.db.models import Sum
 from django.utils import timezone
 
-from apps.identity.authorization import AccessContext
+from apps.audit.service import record_event
+from apps.file_security.models import FileScanResult, TicketFileScan
+from apps.file_security.scanner import (
+    ScanObservation,
+    observation_from_record,
+    persist,
+    require_clean,
+)
+from apps.identity.authorization import AccessContext, identity_transaction
 from apps.identity.crypto import cipher
 from apps.identity.local_files import private_directory, private_write
 
@@ -94,7 +102,31 @@ def stage_files(
         raise ValidationError("Agregue entre uno y cinco archivos por operación.")
     with ticket_transaction(context, identifier, expected_version=expected_version) as ticket:
         require_upload(context, ticket, visibility)
-        validated = [validate_file(*item) for item in files]
+        captured_version = ticket.version
+    observations: dict[UUID, FileScanResult] = {}
+
+    def observed(observation: ScanObservation) -> None:
+        # Scan attempts are retained even when parsing, authorization or publication later fails.
+        # This records no document content and grants no continued access to the ticket.
+        with identity_transaction(institution_ids=[context.institution_id]):
+            scan = persist(
+                observation, institution_id=context.institution_id, actor_id=context.actor_id
+            )
+            record_event(
+                "file.scan_completed",
+                entity_type="filescanresult",
+                entity_id=scan.id,
+                actor_id=context.actor_id,
+                institution_id=context.institution_id,
+                correlation_id=context.correlation_id,
+                channel=context.channel,
+                metadata={"file_hash": scan.content_hash},
+            )
+            observations[observation.operation_id] = scan
+
+    validated = [validate_file(*item, observer=observed) for item in files]
+    with ticket_transaction(context, identifier, expected_version=captured_version) as ticket:
+        require_upload(context, ticket, visibility)
         maximum = TicketPolicy.objects.get(
             institution_id=context.institution_id
         ).attachment_total_bytes
@@ -126,6 +158,18 @@ def stage_files(
             # Files precede the commit. A failure leaves retained, unreachable orphan files.
             save_payload(upload.id, item)
             upload.save()
+            if item.validation_state == "SCANNED" and item.scans:
+                if len(item.scans) != 2:
+                    raise ValidationError("Falta verificar los bytes originales y derivados.")
+                scans = []
+                for observation in item.scans:
+                    scans.append(observations[observation.operation_id])
+                TicketFileScan.objects.create(
+                    institution_id=context.institution_id,
+                    upload=upload,
+                    original_scan=scans[0],
+                    sanitized_scan=scans[1],
+                )
             event(
                 context,
                 "attachment_staged",
@@ -165,8 +209,19 @@ def publish_files(
                 "La evidencia ya fue utilizada o venció; revise el historial del ticket."
             )
         for upload in uploads:
-            read_payload(upload, original=True)
-            read_payload(upload)
+            original, sanitized = read_payload(upload, original=True), read_payload(upload)
+            binding = (
+                TicketFileScan.objects.filter(upload=upload)
+                .select_related("original_scan", "sanitized_scan")
+                .first()
+            )
+            if binding:
+                require_clean(
+                    observation_from_record(binding.original_scan), original, same_generation=True
+                )
+                require_clean(
+                    observation_from_record(binding.sanitized_scan), sanitized, same_generation=True
+                )
         log = entry(context, ticket, "ATTACHMENT", caption, visibility=uploads[0].visibility)
         for upload in uploads:
             upload.consumed_at = now
@@ -209,8 +264,16 @@ def download(
             and not internal_visible(context, ticket)
         ):
             raise PermissionDenied("La evidencia no está disponible en su ámbito autorizado.")
+        content = read_payload(attachment.upload)
+        binding = (
+            TicketFileScan.objects.filter(upload=attachment.upload)
+            .select_related("sanitized_scan")
+            .first()
+        )
+        if binding:
+            require_clean(observation_from_record(binding.sanitized_scan), content)
         return (
-            read_payload(attachment.upload),
+            content,
             attachment.upload.media_type,
             attachment.upload.original_name,
         )

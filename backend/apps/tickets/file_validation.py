@@ -1,9 +1,10 @@
-"""Content validation and scanner boundary. No effective malware scanner is bundled."""
+"""Content validation using the shared local antimalware boundary for new files."""
 
 import hashlib
 import io
 import struct
 import warnings
+from collections.abc import Callable
 from dataclasses import dataclass
 from enum import Enum
 from pathlib import PurePath
@@ -16,6 +17,8 @@ from PIL import Image, UnidentifiedImageError
 from pypdf import PdfReader, PdfWriter
 from pypdf.errors import PyPdfError
 from pypdf.generic import ArrayObject, DictionaryObject, IndirectObject
+
+from apps.file_security.scanner import ScanObservation, Verdict, scan_bytes
 
 MAX_FILE = 10 * 1024 * 1024
 MAX_FILES = 5
@@ -61,9 +64,25 @@ class MalwareScanner(Protocol):
     def scan(self, content: bytes, media_type: str) -> ScanVerdict: ...
 
 
+class LocalScanner:
+    def __init__(self) -> None:
+        self.observations: list[ScanObservation] = []
+        self.observer: Callable[[ScanObservation], None] | None = None
+
+    def scan(self, content: bytes, media_type: str) -> ScanVerdict:
+        result = scan_bytes(content)
+        self.observations.append(result)
+        if self.observer:
+            self.observer(result)
+        if result.result == Verdict.CLEAN:
+            return ScanVerdict.CLEAN
+        if result.result == Verdict.INFECTED:
+            return ScanVerdict.INFECTED
+        return ScanVerdict.UNAVAILABLE
+
+
 def scanner() -> MalwareScanner | None:
-    """An effective adapter requires separate implementation and deployment validation."""
-    return None
+    return LocalScanner() if settings.FILE_SCAN_TRANSPORT in {"tcp", "exec"} else None
 
 
 @dataclass(frozen=True)
@@ -75,6 +94,7 @@ class ValidatedFile:
     original_hash: str
     sanitized_hash: str
     validation_state: str
+    scans: tuple[ScanObservation, ...] = ()
 
 
 def image_bytes(content: bytes) -> tuple[str, bytes]:
@@ -169,7 +189,13 @@ def pdf_bytes(content: bytes) -> bytes:
     return output.getvalue()
 
 
-def validate_file(name: str, content: bytes, claimed_type: str = "") -> ValidatedFile:
+def validate_file(
+    name: str,
+    content: bytes,
+    claimed_type: str = "",
+    *,
+    observer: Callable[[ScanObservation], None] | None = None,
+) -> ValidatedFile:
     if not content or len(content) > MAX_FILE:
         raise ValidationError("Cada archivo debe pesar como máximo 10 MiB y contener datos.")
     if (
@@ -182,6 +208,29 @@ def validate_file(name: str, content: bytes, claimed_type: str = "") -> Validate
             "Use un nombre de archivo sencillo, sin rutas ni caracteres de control."
         )
     suffix = PurePath(name).suffix.lower()
+    digest = hashlib.sha256(content).hexdigest()
+    configured = scanner()
+    if observer and configured is None:
+        configured = LocalScanner()
+    if isinstance(configured, LocalScanner):
+        configured.observer = observer
+    verdict = configured.scan(content, claimed_type) if configured else ScanVerdict.UNAVAILABLE
+    state = "SCANNED"
+    if verdict is not ScanVerdict.CLEAN:
+        synthetic = (
+            verdict is ScanVerdict.UNAVAILABLE
+            and settings.TICKETS_SYNTHETIC_UPLOADS
+            and str(connection.settings_dict["NAME"]).startswith(
+                ("f2_demo_", "test_f2_", "f3_demo_", "test_f3_")
+            )
+            and digest in settings.TICKETS_SYNTHETIC_HASHES
+        )
+        if not synthetic:
+            raise ValidationError(
+                "Carga bloqueada: no hay verificación antimalware efectiva. "
+                "La demostración solo admite archivos sintéticos controlados."
+            )
+        state = "SYNTHETIC_ONLY"
     try:
         if content.startswith(b"%PDF-"):
             media_type, sanitized = "application/pdf", pdf_bytes(content)
@@ -207,23 +256,19 @@ def validate_file(name: str, content: bytes, claimed_type: str = "") -> Validate
         raise ValidationError("La extensión, el tipo declarado y el contenido no coinciden.")
     if len(sanitized) > MAX_FILE:
         raise ValidationError("La versión saneada supera 10 MiB.")
-    digest = hashlib.sha256(content).hexdigest()
-    configured = scanner()
-    verdict = configured.scan(content, media_type) if configured else ScanVerdict.UNAVAILABLE
-    state = "SCANNED"
-    if verdict is not ScanVerdict.CLEAN:
-        synthetic = (
-            verdict is ScanVerdict.UNAVAILABLE
-            and settings.TICKETS_SYNTHETIC_UPLOADS
-            and str(connection.settings_dict["NAME"]).startswith(("f2_demo_", "test_f2_"))
-            and digest in settings.TICKETS_SYNTHETIC_HASHES
-        )
-        if not synthetic:
-            raise ValidationError(
-                "Carga bloqueada: no hay verificación antimalware efectiva. "
-                "La demostración solo admite archivos sintéticos controlados."
-            )
-        state = "SYNTHETIC_ONLY"
+    if (
+        state == "SCANNED"
+        and configured
+        and configured.scan(sanitized, media_type) is not ScanVerdict.CLEAN
+    ):
+        raise ValidationError("La versión derivada no tiene verificación antimalware efectiva.")
     return ValidatedFile(
-        name, media_type, content, sanitized, digest, hashlib.sha256(sanitized).hexdigest(), state
+        name,
+        media_type,
+        content,
+        sanitized,
+        digest,
+        hashlib.sha256(sanitized).hexdigest(),
+        state,
+        tuple(configured.observations) if isinstance(configured, LocalScanner) else (),
     )

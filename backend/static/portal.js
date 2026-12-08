@@ -12,6 +12,8 @@
       if (action.origin !== location.origin) return;
       form.dataset.submitting = 'true';
       form.setAttribute('aria-busy', 'true');
+      const previewWindow = form.hasAttribute('data-document-preview') ? window.open('about:blank', '_blank') : null;
+      if (previewWindow) previewWindow.opener = null;
       try {
         const response = await fetch(action, {
           method: 'POST', mode: 'cors', credentials: 'same-origin',
@@ -19,7 +21,22 @@
         });
         if (new URL(response.url).origin !== location.origin) throw new Error('Invalid response origin');
         const disposition = response.headers.get('Content-Disposition') || '';
-        if (disposition.startsWith('attachment;')) {
+        if (form.hasAttribute('data-document-preview') && response.ok && (response.headers.get('Content-Type') || '').startsWith('application/pdf')) {
+          const objectUrl = URL.createObjectURL(await response.blob());
+          if (previewWindow) {
+            previewWindow.location.replace(objectUrl);
+          } else {
+            const link = document.createElement('a');
+            link.href = objectUrl;
+            link.target = '_blank';
+            link.rel = 'noopener';
+            link.textContent = 'Abrir PDF autorizado';
+            form.append(link);
+            link.focus();
+          }
+          setTimeout(() => URL.revokeObjectURL(objectUrl), 60000);
+        } else if (disposition.startsWith('attachment;')) {
+          previewWindow?.close();
           if (!response.ok) throw new Error('Download unavailable');
           const objectUrl = URL.createObjectURL(await response.blob());
           const link = document.createElement('a');
@@ -28,6 +45,7 @@
           link.click();
           setTimeout(() => URL.revokeObjectURL(objectUrl), 1000);
         } else {
+          previewWindow?.close();
           if (!(response.headers.get('Content-Type') || '').startsWith('text/html')) throw new Error('Invalid response type');
           const html = await response.text();
           history.replaceState(null, '', new URL(response.url).pathname + new URL(response.url).search);
@@ -38,6 +56,7 @@
           document.close();
         }
       } catch {
+        previewWindow?.close();
         let message = form.querySelector('[data-submit-error]');
         if (!message) {
           message = document.createElement('p');
