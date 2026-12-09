@@ -1,0 +1,95 @@
+{
+    "timestamp_utc":  "2026-12-09T19:21:00.5679241Z",
+    "run_id":  "20261209T192005Z-git-upload-f0a8ab9f",
+    "head":  "9da3cfc4c8770a98c216343645da256f038fef83",
+    "results":  [
+                    {
+                        "status":  "PASS",
+                        "command":  "PowerShell parser; subir_repo.bat help",
+                        "id":  "BAT-F3-001"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "Validate reviewed JSONL schema without printing contents",
+                        "id":  "BAT-F3-002"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (real project; isolated index and objects)",
+                        "id":  "BAT-F3-003"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (exact reviewed files, staging)",
+                        "id":  "BAT-F3-004"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (exact reviewed files in pending history)",
+                        "id":  "BAT-F3-005"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat diff-only (synthetic fixture)",
+                        "id":  "BAT-F3-006"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (modified reviewed file in index)",
+                        "id":  "BAT-F3-007"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (modified evidence in older commit; latest restored)",
+                        "id":  "BAT-F3-008"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (new unreviewed JSONL excluded)",
+                        "id":  "BAT-F3-009"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "git add unreviewed JSONL; subir_repo.bat check",
+                        "id":  "BAT-F3-010"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (blocked JSONL added then removed from history)",
+                        "id":  "BAT-F3-011"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "git add -f .env; subir_repo.bat check (synthetic fixture)",
+                        "id":  "BAT-F3-012"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (.env added then removed from history)",
+                        "id":  "BAT-F3-013"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "subir_repo.bat check (invalid synthetic private-key marker)",
+                        "id":  "BAT-F3-014"
+                    },
+                    {
+                        "status":  "PASS",
+                        "command":  "Compare HEAD, index SHA-256 and original evidence SHA-256 before/after",
+                        "id":  "BAT-F3-015"
+                    },
+                    {
+                        "status":  "NOT RUN",
+                        "command":  "Real fetch/commit/push",
+                        "id":  "BAT-F3-016",
+                        "reason":  "No publication requested."
+                    },
+                    {
+                        "status":  "NOT RUN",
+                        "command":  "uv sync --locked; uv run pytest; Ruff; mypy; Django/migrations; Astro; Compose; Playwright/axe; dependency audits",
+                        "id":  "BAT-F3-017",
+                        "reason":  "Launcher-only change; application and historical validation unchanged."
+                    }
+                ],
+    "launcher_sha256":  "8AFD8F6A3F7A29AA5E4547AC42A8BC7FD5EC618DE5829C94788172F199831C26"
+}

@@ -32,7 +32,11 @@ $demo = Get-Content .cache/f3-active-demo.json -Raw | ConvertFrom-Json
 notepad (Join-Path $demo.directory 'browser-document-fixture.json')
 ```
 
-No imprimirlo en logs ni copiarlo a informes o commits. Los roles de ejemplo son owner, manager, supervisor, publisher, coordinator y multiple; las habilitaciones administrativas tienen vigencia y suplencias. No confundir contraseña con un código MFA temporal. La semilla MFA sintética se conserva únicamente en ese archivo privado y sirve para generar un código temporal con un autenticador local.
+También puedes abrir `show-demo-users.bat` con doble clic o ejecutar `./show-demo-users.bat` desde PowerShell. Genera un CSV privado con las columnas Usuario demo, Correo, Contraseña, Roles iniciales, MFA / token y Notas. Incluye los casos de suspensión, activación y suplencia. La consola indica la ruta del archivo dentro de `.cache/demo-credentials/`, excluido de Git y con permisos privados; cada ejecución crea un archivo nuevo con fecha UTC y un identificador. Usa UTF-8 con BOM y el separador regional de Windows para abrirlo en Excel con acentos correctos y columnas separadas. No exporta semillas MFA ni enlaces de invitación.
+
+Lee únicamente la demo F3 privada indicada por la referencia actual; requiere `.venv`, pero no Podman ni el servidor. La ventana espera una tecla al terminar; `./show-demo-users.bat --no-pause` omite esa espera. No modifica cuentas. Son los datos de preparación: los cambios posteriores en el portal no se reflejan en este archivo y las habilitaciones administrativas siguen sujetas a su vigencia. Para conservar la consulta en pantalla, ejecutar `uv run python scripts/show_demo_users.py` sin `--csv`.
+
+No imprimir las credenciales en logs ni copiarlas a informes o commits; el CSV está previsto para pruebas locales privadas. Los roles de ejemplo son owner, manager, supervisor, publisher, coordinator y multiple; las habilitaciones administrativas tienen vigencia y suplencias. No confundir contraseña con un código MFA temporal. La semilla MFA sintética se conserva únicamente en el archivo JSON privado de la demo y sirve para generar un código temporal con un autenticador local.
 
 Para comandos manuales sobre la demostración, seleccionar primero su base y rutas, sin copiar valores secretos a la consola:
 

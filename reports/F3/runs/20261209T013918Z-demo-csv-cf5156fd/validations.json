@@ -1,0 +1,58 @@
+{
+  "scope": "CSV privado de credenciales sinteticas F3 solicitado por el usuario.",
+  "checks": [
+    {
+      "id": "DEMO-CSV-001",
+      "status": "PASS",
+      "attempt": 1,
+      "command": "show-demo-users.bat --no-pause, desde la carpeta padre",
+      "evidence": "CSV creado: 17 cuentas, 6 columnas, 4 MFA; valores comparados en memoria con la fuente; UTF-8 BOM; sin semillas MFA ni enlaces; consola sin contrasenas; referencias intactas; git check-ignore exitoso."
+    },
+    {
+      "id": "DEMO-CSV-002",
+      "status": "PASS",
+      "attempt": 1,
+      "command": "uv run ruff check scripts/show_demo_users.py; uv run ruff format --check scripts/show_demo_users.py; git diff --check",
+      "evidence": "Sin errores."
+    },
+    {
+      "id": "DEMO-CSV-003",
+      "status": "FAIL",
+      "attempt": 1,
+      "command": "uv run mypy scripts/show_demo_users.py",
+      "evidence": "Falto anotacion de tipo en la lista de filas; corregida en intento 2."
+    },
+    {
+      "id": "DEMO-CSV-003",
+      "status": "PASS",
+      "attempt": 2,
+      "command": "uv run mypy scripts/show_demo_users.py",
+      "evidence": "Success: no issues found in 1 source file."
+    },
+    {
+      "id": "DEMO-CSV-004",
+      "status": "FAIL",
+      "attempt": 1,
+      "command": ".venv/Scripts/python.exe -X utf8 - (verificacion auxiliar)",
+      "evidence": "El verificador no agrego backend a sys.path antes de importar apps. No ejecuto las comprobaciones; corregido en intento 2."
+    },
+    {
+      "id": "DEMO-CSV-004",
+      "status": "PASS",
+      "attempt": 2,
+      "command": ".venv/Scripts/python.exe -X utf8 - (csv.reader y unittest.mock)",
+      "evidence": "Con datos inventados y escritura en memoria: comillas, coma y punto y coma conservados con ambos separadores; nombres unicos; cuatro prefijos de formula rechazados sin escribir."
+    },
+    {
+      "id": "DEMO-CSV-005",
+      "status": "NOT RUN",
+      "attempt": 1,
+      "command": "Abrir el CSV en Excel",
+      "evidence": "Se verifico estructura con Python; no se abrio Excel."
+    }
+  ],
+  "limitations": [
+    "Datos de preparacion; no consulta cambios posteriores del portal.",
+    "No se repitio la suite de aplicacion: no hay cambios al portal, permisos, API o modelos."
+  ]
+}

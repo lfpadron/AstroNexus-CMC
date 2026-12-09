@@ -1,0 +1,52 @@
+{
+  "scope": "Consulta local de credenciales sinteticas F3; sin modificaciones a cuentas o permisos.",
+  "checks": [
+    {
+      "id": "DEMO-LIST-001",
+      "status": "PASS",
+      "command": "cmd /d /c <repo>/show-demo-users.bat --no-pause (salida capturada solo en memoria)",
+      "evidence": "17 renglones, 4 cuentas MFA; correo y contrasena coinciden con fixture privado; no muestra semillas ni enlaces de activacion; ejecutado desde la carpeta padre."
+    },
+    {
+      "id": "DEMO-LIST-002",
+      "status": "FAIL",
+      "attempt": 1,
+      "command": "uv run ruff check scripts/show_demo_users.py; uv run ruff format --check scripts/show_demo_users.py",
+      "evidence": "Dos lineas E501 y formato pendiente; corregidos en intento 2."
+    },
+    {
+      "id": "DEMO-LIST-002",
+      "status": "PASS",
+      "attempt": 2,
+      "command": "uv run ruff check scripts/show_demo_users.py; uv run ruff format --check scripts/show_demo_users.py; git diff --check",
+      "evidence": "Sin errores despues del formato."
+    },
+    {
+      "id": "DEMO-LIST-003",
+      "status": "PASS",
+      "command": "uv run mypy scripts/show_demo_users.py",
+      "evidence": "Success: no issues found in 1 source file."
+    },
+    {
+      "id": "DEMO-LIST-004",
+      "status": "PASS",
+      "command": ".venv/Scripts/python.exe -X utf8 - (comprobaciones locales con unittest.mock)",
+      "evidence": "Errores de archivo y JSON devuelven 1 sin detalles privados; rechaza base no F3 y carpeta fuera de .cache/document-demo; las referencias privadas conservaron sus hashes en la prueba inicial."
+    },
+    {
+      "id": "DEMO-LIST-005",
+      "status": "NOT RUN",
+      "command": "Doble clic interactivo y tecla para cerrar",
+      "evidence": "Se probo el BAT con --no-pause; cierre interactivo no ejecutado."
+    }
+  ],
+  "limitations": [
+    "Roles y credenciales de la preparacion; no consulta cambios posteriores en PostgreSQL.",
+    "La cuenta de activacion tiene contrasena propuesta; el listado no garantiza que se haya activado.",
+    "No se repitio la suite de aplicacion; no hay cambios a modelos, permisos, API ni portal."
+  ],
+  "sha256": {
+    "show-demo-users.bat": "6cad19c6b76d3722b27541e295536a3d01a7cf7e78900cec4e16a3faf3f94d63",
+    "scripts/show_demo_users.py": "5f67339a1ebbd72448df4f6e735608f43adfb751d060b230f34f81ecfa4f0307"
+  }
+}

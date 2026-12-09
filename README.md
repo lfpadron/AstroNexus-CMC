@@ -96,6 +96,12 @@ push. El segundo guarda un parche en la carpeta temporal del sistema, con fecha
 UTC. Revisar ese parche antes de compartirlo: puede contener todo el código
 preparado. Se conserva `.env.example`; se bloquean archivos de entorno privados,
 respaldos, dependencias, cachés y artefactos locales, incluso si están rastreados.
+Los `.jsonl` siguen bloqueados salvo tres evidencias históricas de métricas F3
+(`document-performance-rounds.jsonl`): el lanzador comprueba su ruta exacta y su
+hash de contenido Git, tanto en el índice como en cada commit pendiente. Una
+modificación o un archivo nuevo requiere revisión; no se permite cualquier JSONL
+por estar en `reports/`. Este ajuste conserva las evidencias y evita reescribir
+el historial para resolver el bloqueo por extensión.
 Los controles de nombres, tamaño y claves privadas no detectan todos los secretos
 ni certifican que el contenido sea apto para publicación.
 
@@ -107,6 +113,8 @@ No fuerzan ni fusionan historia, no envían etiquetas y no despliegan el portal.
 Conservan los requisitos de publicación institucional de F0.2. La adaptación del
 archivo no configura un remoto ni autoriza su ejecución en modo de subida.
 Validación y límites: [informe del lanzador](reports/F0.2/git-upload-validation.md).
+Corrección del bloqueo de métricas F3 y regresión local:
+[informe de validación F3](reports/F3/runs/20261209T192005Z-git-upload-f0a8ab9f/git-upload-validation.md).
 
 ## Mapa
 

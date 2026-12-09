@@ -32,8 +32,15 @@ $blockedGlobs = @(
     '**/frontend/public-site/reports/**',
     '**/.aws/**', '**/.ssh/**', '**/build/**', '**/dist/**', '**/*.egg-info/**'
 )
+# Reviewed F3 metrics are immutable evidence, not arbitrary JSONL exports.
+# Exceptions require both the exact path and the reviewed Git blob in every scope.
+$allowedEvidenceBlobs = @{
+    'reports/F3/runs/20261208T044910Z-bccd72de/document-performance-rounds.jsonl' = '99add0d10c4998b842f57f67881bcdd47b9d93c1'
+    'reports/F3/runs/20261208T051532Z-b7eb5fdc/document-performance-rounds.jsonl' = '812cb50a1069f8133b5749a577f04eb711fd9a6d'
+    'reports/F3/runs/20261208T051808Z-5bf9e141/document-performance-rounds.jsonl' = '9d449cca0a9f0897858f55c1322719d7282f6f99'
+}
 # The root template is tracked intentionally; no other .env variant is allowed.
-$allowedPaths = @('.env.example')
+$allowedPaths = @('.env.example') + @($allowedEvidenceBlobs.Keys)
 $blockedPaths = @($blockedGlobs | ForEach-Object { ':(glob,icase)' + $_ }) +
     @($allowedPaths | ForEach-Object { ':(exclude,literal)' + $_ })
 $safePaths = @('.') + @($blockedGlobs | ForEach-Object { ':(exclude,glob,icase)' + $_ })
@@ -77,6 +84,18 @@ function Assert-Paths {
     }
 }
 
+function Assert-EvidenceBlobs {
+    param([string]$Treeish, [string[]]$Paths)
+    foreach ($path in $allowedEvidenceBlobs.Keys) {
+        if ($Paths -ccontains $path) {
+            $blob = Invoke-Git @('rev-parse', '--verify', "${Treeish}:$path")
+            if ($blob -cne $allowedEvidenceBlobs[$path]) {
+                throw "Evidencia F3 modificada: $path. Solo se permite la version revisada; conserva el original."
+            }
+        }
+    }
+}
+
 function Assert-Index {
     $blocked = @(Invoke-Git (@('ls-files', '--cached', '--') + $blockedPaths))
     $ignored = @(Invoke-Git @('ls-files', '--cached', '--ignored', '--exclude-standard'))
@@ -84,7 +103,9 @@ function Assert-Index {
         @($blocked + $ignored) | Sort-Object -Unique | ForEach-Object { Write-Host "  Archivo bloqueado: $_" }
         throw 'Hay datos, caches o archivos privados rastreados. Retiralos del indice antes de publicar.'
     }
-    Assert-Paths @(Invoke-Git @('-c', 'core.quotepath=false', 'ls-files', '--cached'))
+    $paths = @(Invoke-Git @('-c', 'core.quotepath=false', 'ls-files', '--cached'))
+    Assert-Paths $paths
+    Assert-EvidenceBlobs -Treeish '' -Paths $paths
     Assert-NoPrivateKeys @('--cached')
     $entries = @(Invoke-Git @('ls-files', '--stage'))
     $ids = @($entries | ForEach-Object {
@@ -113,6 +134,7 @@ function Assert-History {
             throw 'La historia pendiente contiene archivos bloqueados. Limpia la historia antes de publicar.'
         }
         Assert-Paths $paths
+        Assert-EvidenceBlobs -Treeish $commit -Paths $paths
         Assert-NoPrivateKeys @($commit)
     }
     $objects = @(Invoke-Git @('rev-list', '--objects', 'HEAD', '--not', '--remotes=origin'))
@@ -146,6 +168,7 @@ push y diff publican codigo: usalos solo con autorizacion explicita.
 No despliega el portal ni modifica los gates institucionales de F0.2.
 Los diffs se guardan en la carpeta temporal del sistema, fuera del proyecto.
 Incluye .env.example; excluye .env, respaldos, dependencias y caches.
+Solo tres JSONL de metricas F3 revisados tienen excepcion por ruta y hash Git.
 Las revisiones por nombres, tamano y claves privadas no detectan todo secreto.
 "@
 }
@@ -206,7 +229,7 @@ try {
     Assert-History
     $step = 'Preparar y revisar cambios'
     Invoke-Git (@('add', '--all', '--') + $safePaths) | Out-Host
-    # Exclusion pathspecs win over inclusions, so stage the public template separately.
+    # Exclusion pathspecs win over inclusions; stage exact exceptions separately.
     foreach ($allowedPath in $allowedPaths) {
         $tracked = @(Invoke-Git @('ls-files', '--cached', '--', $allowedPath))
         if ((Test-Path -LiteralPath $allowedPath) -or $tracked.Count) {
