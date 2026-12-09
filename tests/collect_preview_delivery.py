@@ -91,13 +91,16 @@ def main():
                 )
                 result = case.get("results", [])[-1] if case.get("results") else {}
                 state = result.get("status", "skipped")
+                config = (
+                    "playwright.config.ts"
+                    if path.stem == "playwright-public"
+                    else path.stem.replace("playwright-", "playwright.") + ".config.ts"
+                )
                 attempt(
                     identifier,
                     "PASS" if state == "passed" else "NOT RUN" if state == "skipped" else "FAIL",
                     path,
-                    "npx playwright test --config "
-                    + path.stem.replace("playwright-", "playwright.")
-                    + ".config.ts",
+                    "npx playwright test --config " + config,
                     result.get("duration", 0) / 1000,
                 )
 
@@ -226,6 +229,8 @@ def main():
         "validations.json",
         {
             "phase": "F3.1A-F3.1F",
+            "functional_candidate": read(REPORT / "final-source-validation.json")["candidate"],
+            "final_source_evidence": "reports/F3.1/final-source-validation.json",
             "overall_status": "WARNING",
             "recorded_at_utc": datetime.now(UTC).isoformat(),
             "counts": counts,
@@ -240,8 +245,8 @@ def main():
                 "NOT MET: original database audit append requires responsible review"
             ),
             "python_execution": (
-                "Cumulative: full 709-test run plus targeted current tests; "
-                "interrupted repetitions retained and not counted as completed runs."
+                "See final-source-validation.json for the clean candidate run. "
+                "Interrupted repetitions remain retained and never count as completed runs."
             ),
             "numbering": (
                 "Unique historical IDs retained. Latest result supersedes earlier attempts "
@@ -434,8 +439,9 @@ def main():
                     "apps/__init__, selected base settings and bootstrap files."
                 ),
                 "provenance": (
-                    "pytest plus instrumented real Preview lifecycle runs; "
-                    "coverage combine --append --keep. No lowered threshold."
+                    "Fresh final-candidate data directory. pytest-cov combined pytest and "
+                    "instrumented real Preview lifecycle/CLI runs on identical own-source SHA. "
+                    "Earlier intermediate data excluded; no lowered threshold."
                 ),
             },
         )
