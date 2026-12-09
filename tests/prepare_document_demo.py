@@ -84,7 +84,7 @@ def main() -> None:
     with report.open("x", encoding="utf-8") as stream:
         json.dump(result, stream, ensure_ascii=False, indent=2)
     reference["report"] = str(report)
-    pointer = root / ".cache/f3-active-demo.json"
+    pointer = root / os.environ.get("ASTRONEXUS_DEMO_REFERENCE", ".cache/f3-active-demo.json")
     if pointer.exists():
         private_write(directory / "previous-reference.json", pointer.read_bytes())
     temporary = root / ".cache" / ("f3-reference-" + uuid4().hex + ".tmp")

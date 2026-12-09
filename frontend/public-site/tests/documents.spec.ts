@@ -6,7 +6,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import { evidenceDirectory } from './evidence';
 
-const reference = JSON.parse(readFileSync(resolve('../../.cache/f3-active-demo.json'), 'utf8'));
+const reference = JSON.parse(readFileSync(resolve('../..', process.env.ASTRONEXUS_DEMO_REFERENCE ?? '.cache/f3-active-demo.json'), 'utf8'));
 const fixture = JSON.parse(readFileSync(resolve(reference.directory, 'browser-document-fixture.json'), 'utf8'));
 const examples = fixture.documents.examples;
 const base = '/portal/documents/';

@@ -10,7 +10,7 @@
     "build:publication": "node scripts/build.mjs PUBLICATION",
     "validate:content": "node scripts/validate-content.mjs",
     "validate:publication": "node scripts/validate-content.mjs PUBLICATION",
-    "test:unit": "node --test tests/config.test.mjs tests/portal-config.test.mjs",
+    "test:unit": "node --test tests/config.test.mjs tests/portal-config.test.mjs tests/preview-export.test.mjs",
     "check:dist": "node scripts/check-dist.mjs",
     "preview": "astro preview --host 127.0.0.1",
     "preview:lan": "astro preview --host 0.0.0.0",

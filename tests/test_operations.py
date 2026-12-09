@@ -1,6 +1,5 @@
 """Exercise runtime permissions and a real isolated PostgreSQL restore."""
 
-import os
 import subprocess
 import uuid
 from pathlib import Path
@@ -9,6 +8,7 @@ from typing import Any
 import psycopg
 import pytest
 from dotenv import dotenv_values
+from psycopg import sql
 
 from scripts import backup_restore, compose
 from scripts.grant_runtime import grant
@@ -17,9 +17,31 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 @pytest.mark.integration
-def test_SEC_008_runtime_privileges_and_BAK_001_004_restore() -> None:
-    # Dev connection is explicit, independent of Django's automatically isolated test database.
+def test_SEC_008_runtime_privileges_and_BAK_001_004_restore(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    # Retain a new clone for this historical test; never insert audit into the original.
     values = dotenv_values(ROOT / ".env")
+    original = str(values["DATABASE_NAME"])
+    before = backup_restore.snapshot("podman", original)
+    isolated = "test_f3_operations_" + uuid.uuid4().hex
+    with psycopg.connect(
+        dbname="postgres",
+        user=values["DATABASE_MIGRATION_USER"],
+        password=values["DATABASE_MIGRATION_PASSWORD"],
+        host=values["DATABASE_HOST"],
+        port=values["DATABASE_PORT"],
+        autocommit=True,
+    ) as setup:
+        setup.execute(
+            sql.SQL("CREATE DATABASE {} TEMPLATE {} OWNER {}").format(
+                sql.Identifier(isolated),
+                sql.Identifier(original),
+                sql.Identifier(str(values["DATABASE_MIGRATION_USER"])),
+            )
+        )
+    values["DATABASE_NAME"] = isolated
+    monkeypatch.setenv("DATABASE_NAME", isolated)
     grant()
     with psycopg.connect(
         dbname=values["DATABASE_NAME"],
@@ -44,13 +66,13 @@ def test_SEC_008_runtime_privileges_and_BAK_001_004_restore() -> None:
             "VALUES (%s, now(), 'foundation.checked','system',%s,'system',%s)",
             (uuid.uuid4(), uuid.uuid4(), '{"outcome":"success","reason_code":"baseline"}'),
         )
-    for key in ("DATABASE_NAME",):
-        assert values[key]
-        os.environ[key] = str(values[key])
-    result = backup_restore.verify_backup("podman", ROOT / "backups")
+    result = backup_restore.verify_backup(
+        "podman", ROOT / ".cache/preview/operation-backups" / isolated
+    )
     assert result["status"] == "PASS"
     assert result["source_unchanged"] and result["restored_matches"]
     assert result["isolated_target"] != result["source"]
+    assert backup_restore.snapshot("podman", original) == before
 
 
 def test_BAK_failed_command_does_not_leak_secrets(monkeypatch: pytest.MonkeyPatch) -> None:
