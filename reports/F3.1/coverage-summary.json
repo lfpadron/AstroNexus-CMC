@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/coverage.json",
+  "totals": {
+    "covered_lines": 9880,
+    "num_statements": 10579,
+    "percent_covered": 90.44165639277685,
+    "percent_covered_display": "90",
+    "missing_lines": 699,
+    "excluded_lines": 44,
+    "percent_statements_covered": 93.39257018621798,
+    "percent_statements_covered_display": "93",
+    "num_branches": 3210,
+    "num_partial_branches": 543,
+    "covered_branches": 2591,
+    "missing_branches": 619,
+    "percent_branches_covered": 80.7165109034268,
+    "percent_branches_covered_display": "81"
+  },
+  "line_percent": 93.39257018621798,
+  "branch_percent": 80.7165109034268,
+  "combined_percent": 90.44165639277685,
+  "source": [
+    "backend/apps",
+    "backend/config",
+    "scripts",
+    "infrastructure"
+  ],
+  "exclusions": "Existing pyproject.toml exclusions unchanged: generated migrations, apps/__init__, selected base settings and bootstrap files.",
+  "provenance": "Fresh final-candidate data directory. pytest-cov combined pytest and instrumented real Preview lifecycle/CLI runs on identical own-source SHA. Earlier intermediate data excluded; no lowered threshold."
+}

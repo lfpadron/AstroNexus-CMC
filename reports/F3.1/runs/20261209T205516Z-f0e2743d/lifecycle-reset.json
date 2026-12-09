@@ -1,0 +1,20 @@
+{
+  "stage": "reset",
+  "instance_id": "f3706885-517e-4bea-921d-24b60088c56e",
+  "resources_before": {
+    "memory_available_bytes": 6309683200,
+    "disk_free_bytes": 27964198912
+  },
+  "original_preserved": true,
+  "failed_preparation_kept_reference": true,
+  "new_instance": "409c77c6-1109-404a-9084-b1dd6ec53b59",
+  "historical_selection": "PASS",
+  "final_instance": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "status": "PASS",
+  "elapsed_seconds": 207.009,
+  "resources_after": {
+    "memory_available_bytes": 5968998400,
+    "disk_free_bytes": 27919224832
+  },
+  "command": "uv run python tests/validate_preview_lifecycle.py reset"
+}

@@ -1,0 +1,15 @@
+{
+  "case": "location_deactivation",
+  "order": "first_before_second",
+  "sessions": [
+    3705,
+    3706
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [],
+  "status": "PASS"
+}

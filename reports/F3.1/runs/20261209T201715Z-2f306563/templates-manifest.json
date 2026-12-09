@@ -1,0 +1,44 @@
+[
+  {
+    "mode": "offices",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-consultorios-v1.xlsx",
+    "sha256": "f2482b668503c791ce9c38d4fe48aea8d9c14f034989c52a9acd19c5a0e0f255",
+    "empty": true
+  },
+  {
+    "mode": "persons",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-personas-v1.xlsx",
+    "sha256": "6e60418cd973e1535530dd89bf9cc0e924f5c3862eac14ce2f06079c52d2a272",
+    "empty": true
+  },
+  {
+    "mode": "legal_entities",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-personas-morales-v1.xlsx",
+    "sha256": "2a8fb452d4bf8f119750baa92f3f7c29599d3be7f3ddf5225855f92569f92da9",
+    "empty": true
+  },
+  {
+    "mode": "ownership",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-titularidad-v1.xlsx",
+    "sha256": "1f0869f28454721c807d3ab0ede1551da10aedc028c454de5589ca499a70e48f",
+    "empty": true
+  },
+  {
+    "mode": "representatives",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-representantes-v1.xlsx",
+    "sha256": "19961ecdff1e07894db0154ffd238a14c863944f86cc44685f0633cca0803d57",
+    "empty": true
+  },
+  {
+    "mode": "occupants",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-ocupantes-v1.xlsx",
+    "sha256": "2461a6a1405652ca1d76b5f732771d1ddacb6d5980afbbaa85fc89c48cc54bd8",
+    "empty": true
+  },
+  {
+    "mode": "integral",
+    "path": "outputs/F3.1/runs/20261209T201715Z-2f306563/templates/AstroNexus-CMC-importacion-integral-v1.xlsx",
+    "sha256": "9b9cc08190a3c6aa52b1db1ec076711fdd9466cd5ca8032ef9b20ca031240e8b",
+    "empty": true
+  }
+]

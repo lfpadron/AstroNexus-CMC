@@ -1,0 +1,225 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.preview.config.ts",
+      "--grep",
+      "F31-E2E-00[6-7]"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.preview.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/.cache/preview/instances/821468af-17b5-48ee-9c23-5e7cb6df44ee/browser-results/20261209T202636577Z-dbf048d1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/preview.spec.ts"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T202636577Z-dbf048d1",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/preview.spec.ts",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8080",
+          "browserName": "chromium",
+          "timezoneId": "America/Mexico_City",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3.1\\runs\\20261209T202636577Z-dbf048d1/playwright-preview.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "preview.spec.ts",
+      "file": "preview.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F31-E2E-006 effective profile navigation, technical denial and reflow",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 43379,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:26:38.061Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-7ab021e61ca26a45713d",
+          "file": "preview.spec.ts",
+          "line": 133,
+          "column": 1
+        },
+        {
+          "title": "F31-E2E-007 invitation links an existing person, retains ownership and inherits no reading",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 10424,
+                  "error": {
+                    "message": "Error: Command failed: C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe -c import sys,json\nfrom pathlib import Path\nfrom cryptography.fernet import Fernet\nv=json.loads(sys.stdin.read()); cipher=Fernet(Path(v['key']).read_bytes().strip())\nfor p in sorted(Path(v['mail']).glob('*.enc'),key=lambda p:p.stat().st_mtime,reverse=True):\n d=json.loads(cipher.decrypt(p.read_bytes()))\n if d.get('kind')=='invitation' and d.get('recipient')==v['recipient']:\n  sys.stdout.write(d['link'].split('#token=',1)[1]); break\nelse: raise SystemExit('Captured synthetic invitation unavailable')\nCaptured synthetic invitation unavailable\r\n",
+                    "stack": "Error: Command failed: C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe -c import sys,json\nfrom pathlib import Path\nfrom cryptography.fernet import Fernet\nv=json.loads(sys.stdin.read()); cipher=Fernet(Path(v['key']).read_bytes().strip())\nfor p in sorted(Path(v['mail']).glob('*.enc'),key=lambda p:p.stat().st_mtime,reverse=True):\n d=json.loads(cipher.decrypt(p.read_bytes()))\n if d.get('kind')=='invitation' and d.get('recipient')==v['recipient']:\n  sys.stdout.write(d['link'].split('#token=',1)[1]); break\nelse: raise SystemExit('Captured synthetic invitation unavailable')\nCaptured synthetic invitation unavailable\r\n\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:180:17",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                      "column": 17,
+                      "line": 180
+                    },
+                    "snippet": " \u001b[90m 178 |\u001b[39m     \u001b[36mconst\u001b[39m program \u001b[33m=\u001b[39m \u001b[32m`import sys,json\\nfrom pathlib import Path\\nfrom cryptography.fernet import Fernet\\nv=json.loads(sys.stdin.read()); cipher=Fernet(Path(v['key']).read_bytes().strip())\\nfor p in sorted(Path(v['mail']).glob('*.enc'),key=lambda p:p.stat().st_mtime,reverse=True):\\n d=json.loads(cipher.decrypt(p.read_bytes()))\\n if d.get('kind')=='invitation' and d.get('recipient')==v['recipient']:\\n  sys.stdout.write(d['link'].split('#token=',1)[1]); break\\nelse: raise SystemExit('Captured synthetic invitation unavailable')`\u001b[39m\u001b[33m;\u001b[39m\n \u001b[90m 179 |\u001b[39m     \u001b[90m// Captured pipe only: neither token nor key is included in evidence or console output.\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 180 |\u001b[39m     \u001b[36mconst\u001b[39m token\u001b[33m=\u001b[39mexecFileSync(resolve(\u001b[32m'../../.venv/Scripts/python.exe'\u001b[39m)\u001b[33m,\u001b[39m[\u001b[32m'-c'\u001b[39m\u001b[33m,\u001b[39mprogram]\u001b[33m,\u001b[39m{input\u001b[33m:\u001b[39m\u001b[33mJSON\u001b[39m\u001b[33m.\u001b[39mstringify({key\u001b[33m:\u001b[39mreference\u001b[33m.\u001b[39mkey_file\u001b[33m,\u001b[39mmail\u001b[33m:\u001b[39mresolve(reference\u001b[33m.\u001b[39mdirectory\u001b[33m,\u001b[39m\u001b[32m'private/mail'\u001b[39m)\u001b[33m,\u001b[39mrecipient\u001b[33m:\u001b[39memail})\u001b[33m,\u001b[39mencoding\u001b[33m:\u001b[39m\u001b[32m'utf8'\u001b[39m})\u001b[33m.\u001b[39mtrim()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 181 |\u001b[39m     \u001b[36mawait\u001b[39m person\u001b[33m.\u001b[39mgoto(\u001b[32m'/portal/activate/'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m protectedInput(person\u001b[33m,\u001b[39m\u001b[32m'token'\u001b[39m\u001b[33m,\u001b[39mtoken)\u001b[33m;\u001b[39m\n \u001b[90m 182 |\u001b[39m     \u001b[36mawait\u001b[39m person\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=first_name]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Persona'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m person\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=last_name]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Sintética Preview'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 183 |\u001b[39m     \u001b[36mawait\u001b[39m person\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=primary_phone]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'5550000000'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m protectedInput(person\u001b[33m,\u001b[39m\u001b[32m'password'\u001b[39m\u001b[33m,\u001b[39mpassword)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m submit(person)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                        "column": 17,
+                        "line": 180
+                      },
+                      "message": "Error: Command failed: C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe -c import sys,json\nfrom pathlib import Path\nfrom cryptography.fernet import Fernet\nv=json.loads(sys.stdin.read()); cipher=Fernet(Path(v['key']).read_bytes().strip())\nfor p in sorted(Path(v['mail']).glob('*.enc'),key=lambda p:p.stat().st_mtime,reverse=True):\n d=json.loads(cipher.decrypt(p.read_bytes()))\n if d.get('kind')=='invitation' and d.get('recipient')==v['recipient']:\n  sys.stdout.write(d['link'].split('#token=',1)[1]); break\nelse: raise SystemExit('Captured synthetic invitation unavailable')\nCaptured synthetic invitation unavailable\r\n\n\n  178 |     const program = `import sys,json\\nfrom pathlib import Path\\nfrom cryptography.fernet import Fernet\\nv=json.loads(sys.stdin.read()); cipher=Fernet(Path(v['key']).read_bytes().strip())\\nfor p in sorted(Path(v['mail']).glob('*.enc'),key=lambda p:p.stat().st_mtime,reverse=True):\\n d=json.loads(cipher.decrypt(p.read_bytes()))\\n if d.get('kind')=='invitation' and d.get('recipient')==v['recipient']:\\n  sys.stdout.write(d['link'].split('#token=',1)[1]); break\\nelse: raise SystemExit('Captured synthetic invitation unavailable')`;\n  179 |     // Captured pipe only: neither token nor key is included in evidence or console output.\n> 180 |     const token=execFileSync(resolve('../../.venv/Scripts/python.exe'),['-c',program],{input:JSON.stringify({key:reference.key_file,mail:resolve(reference.directory,'private/mail'),recipient:email}),encoding:'utf8'}).trim();\n      |                 ^\n  181 |     await person.goto('/portal/activate/'); await protectedInput(person,'token',token);\n  182 |     await person.locator('[name=first_name]').fill('Persona'); await person.locator('[name=last_name]').fill('Sintética Preview');\n  183 |     await person.locator('[name=primary_phone]').fill('5550000000'); await protectedInput(person,'password',password); await submit(person);\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:180:17"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [
+                    {
+                      "text": "Captured synthetic invitation unavailable\r\n"
+                    }
+                  ],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:27:21.691Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T202636577Z-dbf048d1\\preview-F31-E2E-007-invita-db788-hip-and-inherits-no-reading\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                    "column": 17,
+                    "line": 180
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-00452e92d8bff6bc009c",
+          "file": "preview.spec.ts",
+          "line": 156,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T20:26:36.598Z",
+    "duration": 55710.672999999995,
+    "expected": 1,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

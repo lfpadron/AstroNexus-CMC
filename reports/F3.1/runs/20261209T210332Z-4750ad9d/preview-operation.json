@@ -1,0 +1,11 @@
+{
+  "action": "backup",
+  "status": "PASS",
+  "exit_code": 0,
+  "elapsed_seconds": 47.12,
+  "resources": {
+    "memory_available_bytes": 5806612480,
+    "disk_free_bytes": 27872526336
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}

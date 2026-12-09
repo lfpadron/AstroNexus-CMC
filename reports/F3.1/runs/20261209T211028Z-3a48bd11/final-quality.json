@@ -1,0 +1,92 @@
+[
+  {
+    "name": "ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.25,
+    "evidence": "reports\\F3.1\\runs\\20261209T211028Z-3a48bd11\\ruff.log"
+  },
+  {
+    "name": "format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.27,
+    "evidence": "reports\\F3.1\\runs\\20261209T211028Z-3a48bd11\\format.log"
+  },
+  {
+    "name": "mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "--no-incremental"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 13.64,
+    "evidence": "reports\\F3.1\\runs\\20261209T211028Z-3a48bd11\\mypy.log"
+  },
+  {
+    "name": "django",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 2.13,
+    "evidence": "reports\\F3.1\\runs\\20261209T211028Z-3a48bd11\\django.log"
+  },
+  {
+    "name": "migration-drift",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 2.42,
+    "evidence": "reports\\F3.1\\runs\\20261209T211028Z-3a48bd11\\migration-drift.log"
+  },
+  {
+    "name": "migrations",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "migrate",
+      "--check"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 2.74,
+    "evidence": "reports\\F3.1\\runs\\20261209T211028Z-3a48bd11\\migrations.log"
+  }
+]

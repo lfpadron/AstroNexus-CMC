@@ -1,0 +1,23 @@
+{
+  "stage": "restore",
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "resources_before": {
+    "memory_available_bytes": 5417824256,
+    "disk_free_bytes": 27860258816
+  },
+  "restored_instance": "47b7c703-40b6-4c9f-870c-fc54700b5cc7",
+  "schema": {
+    "constraints": "93fcce0c7736e53816d4b0c50ef22af237c2af02d81143284b31b9f7e9b43e6c",
+    "triggers": "7ddbcb1361ab0147445e3eb20012f77b15359b52014b9e04682574ef2a928cbb",
+    "functions": "942fdeb76eeef91937b56578bf06d8e4faf735b70108a8e8dc2d7fc108934d97",
+    "runtime_grants": "2c3a9afbf76860777eecbc365245685d5a43f317233dee3a13426f3fa972fc2d"
+  },
+  "authentication": "NOT RUN; separate real browser check",
+  "status": "PASS",
+  "elapsed_seconds": 110.329,
+  "resources_after": {
+    "memory_available_bytes": 5456629760,
+    "disk_free_bytes": 27733442560
+  },
+  "command": "uv run python tests/validate_preview_lifecycle.py restore"
+}

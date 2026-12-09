@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "containers": [
+    {
+      "name": "astronexus-preview_backend_1",
+      "image_id": "fcd1c1e83ddbbf8f038e756e54734bb9a11ad62210e235166c1a2a07abf42ca1",
+      "user": "10001:10001",
+      "read_only": true,
+      "cap_drop": [
+        "CAP_CHOWN",
+        "CAP_DAC_OVERRIDE",
+        "CAP_FOWNER",
+        "CAP_FSETID",
+        "CAP_KILL",
+        "CAP_NET_BIND_SERVICE",
+        "CAP_SETFCAP",
+        "CAP_SETGID",
+        "CAP_SETPCAP",
+        "CAP_SETUID",
+        "CAP_SYS_CHROOT"
+      ],
+      "security_options": [
+        "no-new-privileges"
+      ],
+      "memory_bytes": 536870912,
+      "ports": {
+        "8000/tcp": null
+      },
+      "instance": "47b7c703-40b6-4c9f-870c-fc54700b5cc7",
+      "mounts": [
+        {
+          "type": "volume",
+          "destination": "/app/private",
+          "rw": true
+        },
+        {
+          "type": "bind",
+          "destination": "/run/secrets/identity.key",
+          "rw": false
+        }
+      ]
+    },
+    {
+      "name": "astronexus-preview_proxy_1",
+      "image_id": "4e2f4c6ed1af4c2c0631bd5c0e124f5d9cccbcb27b449817f1bac1b750f11340",
+      "user": "101:101",
+      "read_only": true,
+      "cap_drop": [
+        "CAP_CHOWN",
+        "CAP_DAC_OVERRIDE",
+        "CAP_FOWNER",
+        "CAP_FSETID",
+        "CAP_KILL",
+        "CAP_NET_BIND_SERVICE",
+        "CAP_SETFCAP",
+        "CAP_SETGID",
+        "CAP_SETPCAP",
+        "CAP_SETUID",
+        "CAP_SYS_CHROOT"
+      ],
+      "security_options": [
+        "no-new-privileges"
+      ],
+      "memory_bytes": 100663296,
+      "ports": {
+        "8080/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "8080"
+          }
+        ]
+      },
+      "instance": "47b7c703-40b6-4c9f-870c-fc54700b5cc7",
+      "mounts": [
+        {
+          "type": "bind",
+          "destination": "/etc/nginx/preview-proxy.conf",
+          "rw": false
+        },
+        {
+          "type": "bind",
+          "destination": "/etc/nginx/nginx.conf",
+          "rw": false
+        }
+      ]
+    }
+  ],
+  "environment_values_printed": false,
+  "vulnerability_scan": "BLOCKED; configuration and provenance inspection only"
+}

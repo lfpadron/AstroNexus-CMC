@@ -1,0 +1,1 @@
+{"case": "representation_revoked", "status": "PASS", "sessions": [2645, 2646], "workers": 2, "order": "mutation_or_expiry_before_protected_operation", "outcome": "rejected"}

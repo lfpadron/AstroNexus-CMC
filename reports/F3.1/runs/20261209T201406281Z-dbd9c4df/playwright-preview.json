@@ -1,0 +1,383 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.preview.config.ts",
+      "--grep",
+      "F31-E2E-00[2-6]"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.preview.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/.cache/preview/instances/821468af-17b5-48ee-9c23-5e7cb6df44ee/browser-results/20261209T201406281Z-dbd9c4df",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/preview.spec.ts"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T201406281Z-dbd9c4df",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/preview.spec.ts",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8080",
+          "browserName": "chromium",
+          "timezoneId": "America/Mexico_City",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3.1\\runs\\20261209T201406281Z-dbd9c4df/playwright-preview.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "preview.spec.ts",
+      "file": "preview.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F31-E2E-002 doctor creates evidence, maintenance progresses, R1 R2 and closure",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 40596,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:14:06.970Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-2d1b7afc8441028a6ce1",
+          "file": "preview.spec.ts",
+          "line": 22,
+          "column": 1
+        },
+        {
+          "title": "F31-E2E-003 supervision uses descending priorities and scoped Excel",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 8095,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:14:47.734Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-bbede01bdee6f5406db7",
+          "file": "preview.spec.ts",
+          "line": 59,
+          "column": 1
+        },
+        {
+          "title": "F31-E2E-004 full document prepare approve publish download acknowledge and repeat Excel",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 28288,
+                  "error": {
+                    "message": "TimeoutError: locator.check: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[name=file_ids]').first()\u001b[22m\n",
+                    "stack": "TimeoutError: locator.check: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[name=file_ids]').first()\u001b[22m\n\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:82:51",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                      "column": 51,
+                      "line": 82
+                    },
+                    "snippet": " \u001b[90m 80 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'input[type=file]'\u001b[39m)\u001b[33m.\u001b[39msetInputFiles(fixture\u001b[33m.\u001b[39mdocuments\u001b[33m.\u001b[39masset_files\u001b[33m.\u001b[39mgeneral)\u001b[33m;\u001b[39m\n \u001b[90m 81 |\u001b[39m     \u001b[36mawait\u001b[39m submit(page)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(draft\u001b[33m+\u001b[39m\u001b[32m'edit/'\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 82 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=file_ids]'\u001b[39m)\u001b[33m.\u001b[39mfirst()\u001b[33m.\u001b[39mcheck()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m submit(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 83 |\u001b[39m     \u001b[36mawait\u001b[39m inspect(page\u001b[33m,\u001b[39m\u001b[32m'document-draft'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 84 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(draft\u001b[33m+\u001b[39m\u001b[32m'actions/submit/'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m submit(page)\u001b[33m;\u001b[39m\n \u001b[90m 85 |\u001b[39m     \u001b[36mawait\u001b[39m context\u001b[33m.\u001b[39mclearCookies()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m login(page\u001b[33m,\u001b[39m\u001b[32m'supervisor'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(draft\u001b[33m+\u001b[39m\u001b[32m'actions/approve/'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                        "column": 51,
+                        "line": 82
+                      },
+                      "message": "TimeoutError: locator.check: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[name=file_ids]').first()\u001b[22m\n\n\n  80 |     await page.locator('input[type=file]').setInputFiles(fixture.documents.asset_files.general);\n  81 |     await submit(page); await page.goto(draft+'edit/');\n> 82 |     await page.locator('[name=file_ids]').first().check(); await submit(page);\n     |                                                   ^\n  83 |     await inspect(page,'document-draft');\n  84 |     await page.goto(draft+'actions/submit/'); await submit(page);\n  85 |     await context.clearCookies(); await login(page,'supervisor'); await page.goto(draft+'actions/approve/');\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:82:51"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:14:55.854Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T201406281Z-dbd9c4df\\preview-F31-E2E-004-full-d-a9d3c-cknowledge-and-repeat-Excel\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                    "column": 51,
+                    "line": 82
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-19c86d57432d7df052c1",
+          "file": "preview.spec.ts",
+          "line": 69,
+          "column": 1
+        },
+        {
+          "title": "F31-E2E-005 export feedback recovers from network, denial and overlapping submission",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 17934,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-export-status]')\nExpected: \u001b[32m\"alert\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-export-status]') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-export-status]')\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-export-status]')\nExpected: \u001b[32m\"alert\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-export-status]') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-export-status]')\u001b[22m\n\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:119:78",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                      "column": 78,
+                      "line": 119
+                    },
+                    "snippet": " \u001b[90m 117 |\u001b[39m       \u001b[36mreturn\u001b[39m request\u001b[33m.\u001b[39mfulfill({status\u001b[33m:\u001b[39mfailure\u001b[33m===\u001b[39m\u001b[32m'denied'\u001b[39m\u001b[33m?\u001b[39m\u001b[35m403\u001b[39m\u001b[33m:\u001b[39m\u001b[35m200\u001b[39m\u001b[33m,\u001b[39mcontentType\u001b[33m:\u001b[39mfailure\u001b[33m===\u001b[39m\u001b[32m'denied'\u001b[39m\u001b[33m?\u001b[39m\u001b[32m'text/html'\u001b[39m\u001b[33m:\u001b[39m\u001b[32m'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet'\u001b[39m\u001b[33m,\u001b[39mbody\u001b[33m:\u001b[39m\u001b[32m'invalid'\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 118 |\u001b[39m     })\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 119 |\u001b[39m     \u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-export-status]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m'role'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'alert'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                              \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 120 |\u001b[39m     \u001b[36mawait\u001b[39m expect(button)\u001b[33m.\u001b[39mtoBeEnabled()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=confirm]'\u001b[39m))\u001b[33m.\u001b[39mtoBeChecked()\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39munrouteAll({behavior\u001b[33m:\u001b[39m\u001b[32m'wait'\u001b[39m})\u001b[33m;\u001b[39m\n \u001b[90m 121 |\u001b[39m     \u001b[36mconst\u001b[39m pending\u001b[33m=\u001b[39mpage\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'download'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m button\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m expect(\u001b[36mawait\u001b[39m (\u001b[36mawait\u001b[39m pending)\u001b[33m.\u001b[39mfailure())\u001b[33m.\u001b[39mtoBeNull()\u001b[33m;\u001b[39m\n \u001b[90m 122 |\u001b[39m     \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mlocator(\u001b[32m'[data-export-status]'\u001b[39m))\u001b[33m.\u001b[39mtoHaveText(\u001b[32m'Reporte Excel generado correctamente.'\u001b[39m)\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                        "column": 78,
+                        "line": 119
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoHaveAttribute\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: locator('[data-export-status]')\nExpected: \u001b[32m\"alert\"\u001b[39m\nTimeout: 15000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toHaveAttribute\" locator('[data-export-status]') with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for locator('[data-export-status]')\u001b[22m\n\n\n  117 |       return request.fulfill({status:failure==='denied'?403:200,contentType:failure==='denied'?'text/html':'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',body:'invalid'});\n  118 |     });\n> 119 |     await button.click(); await expect(page.locator('[data-export-status]')).toHaveAttribute('role','alert');\n      |                                                                              ^\n  120 |     await expect(button).toBeEnabled(); await expect(page.locator('[name=confirm]')).toBeChecked(); await page.unrouteAll({behavior:'wait'});\n  121 |     const pending=page.waitForEvent('download'); await button.click(); expect(await (await pending).failure()).toBeNull();\n  122 |     await expect(page.locator('[data-export-status]')).toHaveText('Reporte Excel generado correctamente.');\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:119:78"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:15:24.957Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T201406281Z-dbd9c4df\\preview-F31-E2E-005-export-31a50--and-overlapping-submission\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                    "column": 78,
+                    "line": 119
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-0f64df4232d4d3e13b65",
+          "file": "preview.spec.ts",
+          "line": 110,
+          "column": 1
+        },
+        {
+          "title": "F31-E2E-006 effective profile navigation, technical denial and reflow",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 2,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 2527,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m10\u001b[39m\nReceived: \u001b[31m9\u001b[39m",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m10\u001b[39m\nReceived: \u001b[31m9\u001b[39m\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:138:35",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                      "column": 35,
+                      "line": 138
+                    },
+                    "snippet": " \u001b[90m 136 |\u001b[39m       \u001b[36mawait\u001b[39m login(page\u001b[33m,\u001b[39mprofile)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m inspect(page\u001b[33m,\u001b[39mprofile\u001b[33m+\u001b[39m\u001b[32m'-profile'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 137 |\u001b[39m       \u001b[36mconst\u001b[39m links\u001b[33m=\u001b[39m\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mlocator(\u001b[32m'main a'\u001b[39m)\u001b[33m.\u001b[39mevaluateAll(nodes\u001b[33m=>\u001b[39mnodes\u001b[33m.\u001b[39mmap(n\u001b[33m=>\u001b[39m\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m((n \u001b[36mas\u001b[39m \u001b[33mHTMLAnchorElement\u001b[39m)\u001b[33m.\u001b[39mhref)\u001b[33m.\u001b[39mpathname))\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 138 |\u001b[39m       expect(\u001b[36mnew\u001b[39m \u001b[33mSet\u001b[39m(links)\u001b[33m.\u001b[39msize)\u001b[33m.\u001b[39mtoBe(links\u001b[33m.\u001b[39mlength)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                   \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 139 |\u001b[39m       \u001b[36mconst\u001b[39m statuses\u001b[33m=\u001b[39m[]\u001b[33m;\u001b[39m\n \u001b[90m 140 |\u001b[39m       \u001b[36mfor\u001b[39m(\u001b[36mconst\u001b[39m route \u001b[36mof\u001b[39m [\u001b[32m'/portal/documents/'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'/portal/tickets/'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'/portal/admin/users/'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'/api/v1/documents/'\u001b[39m]) statuses\u001b[33m.\u001b[39mpush({route\u001b[33m,\u001b[39mstatus\u001b[33m:\u001b[39m(\u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgoto(route))\u001b[33m?.\u001b[39mstatus()})\u001b[33m;\u001b[39m\n \u001b[90m 141 |\u001b[39m       \u001b[36mif\u001b[39m([\u001b[32m'admin'\u001b[39m\u001b[33m,\u001b[39m\u001b[32m'reserve'\u001b[39m]\u001b[33m.\u001b[39mincludes(profile)) expect(statuses\u001b[33m.\u001b[39mfilter(x\u001b[33m=>\u001b[39mx\u001b[33m.\u001b[39mroute\u001b[33m.\u001b[39mincludes(\u001b[32m'documents'\u001b[39m)\u001b[33m||\u001b[39mx\u001b[33m.\u001b[39mroute\u001b[33m===\u001b[39m\u001b[32m'/portal/tickets/'\u001b[39m)\u001b[33m.\u001b[39mevery(x\u001b[33m=>\u001b[39mx\u001b[33m.\u001b[39mstatus\u001b[33m===\u001b[39m\u001b[35m403\u001b[39m))\u001b[33m.\u001b[39mtoBeTruthy()\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                        "column": 35,
+                        "line": 138
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBe\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m) // Object.is equality\u001b[22m\n\nExpected: \u001b[32m10\u001b[39m\nReceived: \u001b[31m9\u001b[39m\n\n  136 |       await login(page,profile); await inspect(page,profile+'-profile');\n  137 |       const links=await page.locator('main a').evaluateAll(nodes=>nodes.map(n=>new URL((n as HTMLAnchorElement).href).pathname));\n> 138 |       expect(new Set(links).size).toBe(links.length);\n      |                                   ^\n  139 |       const statuses=[];\n  140 |       for(const route of ['/portal/documents/','/portal/tickets/','/portal/admin/users/','/api/v1/documents/']) statuses.push({route,status:(await page.goto(route))?.status()});\n  141 |       if(['admin','reserve'].includes(profile)) expect(statuses.filter(x=>x.route.includes('documents')||x.route==='/portal/tickets/').every(x=>x.status===403)).toBeTruthy();\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:138:35"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:15:43.897Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T201406281Z-dbd9c4df\\preview-F31-E2E-006-effect-8e438-technical-denial-and-reflow\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                    "column": 35,
+                    "line": 138
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-7ab021e61ca26a45713d",
+          "file": "preview.spec.ts",
+          "line": 131,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T20:14:06.304Z",
+    "duration": 100361.936,
+    "expected": 2,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="0.830" timestamp="2026-12-09T14:55:07.873044-06:00" hostname="LAPTOP-N2LQL1E3"><testcase classname="tests.test_audit_catalog_scope" name="test_RE_AUD_014_existing_wrong_institution_and_context" time="0.523"><failure message="assert 2360 == 0&#10; +  where 2360 = count()&#10; +    where count = &lt;django.db.models.manager.Manager object at 0x000001C7095E9A50&gt;.count&#10; +      where &lt;django.db.models.manager.Manager object at 0x000001C7095E9A50&gt; = AuditEvent.objects">tests\test_audit_catalog_scope.py:33: in test_RE_AUD_014_existing_wrong_institution_and_context
+    assert AuditEvent.objects.count() == 0
+E   assert 2360 == 0
+E    +  where 2360 = count()
+E    +    where count = &lt;django.db.models.manager.Manager object at 0x000001C7095E9A50&gt;.count
+E    +      where &lt;django.db.models.manager.Manager object at 0x000001C7095E9A50&gt; = AuditEvent.objects</failure></testcase></testsuite></testsuites>

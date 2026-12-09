@@ -1,0 +1,42 @@
+[
+  {
+    "name": "node-unit",
+    "command": [
+      "node",
+      "--test",
+      "--test-reporter=junit",
+      "--test-reporter-destination=C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3.1\\runs\\20261209T204434Z-57361c86\\node-unit.xml",
+      "tests/config.test.mjs",
+      "tests/portal-config.test.mjs",
+      "tests/preview-export.test.mjs"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 2.14,
+    "evidence": "reports\\F3.1\\runs\\20261209T204434Z-57361c86\\node-unit.log"
+  },
+  {
+    "name": "astro-build",
+    "command": [
+      "npm.cmd",
+      "run",
+      "build"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 2.48,
+    "evidence": "reports\\F3.1\\runs\\20261209T204434Z-57361c86\\astro-build.log"
+  },
+  {
+    "name": "npm-audit",
+    "command": [
+      "npm.cmd",
+      "audit",
+      "--json"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 1.09,
+    "evidence": "reports\\F3.1\\runs\\20261209T204434Z-57361c86\\npm-audit.log"
+  }
+]

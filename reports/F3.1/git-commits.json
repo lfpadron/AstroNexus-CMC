@@ -1,0 +1,10 @@
+{
+  "acceptance": "0c3af133f89bca570b47a5eda4256201010701c7",
+  "integration": "044b3c197294e892a457528399a994164f1bbacd",
+  "navigation_ux": "b0201e073df96e2146bb16dc94668472082c2185",
+  "functional_candidate": "09ade543b023a6e893bad3db5126a917f672ab11",
+  "final_validation_helpers": "56fa438330f0f13ecd6e4d202d0cb6c7841fb2d5",
+  "baseline_f3_target": "9da3cfc4c8770a98c216343645da256f038fef83",
+  "baseline_f3_tag_object": "f4175db4038ee11be272997837a1dc05e2246068",
+  "documentary_close_locator": "git log -1 --diff-filter=A --format=%H -- results-F3.1.md"
+}

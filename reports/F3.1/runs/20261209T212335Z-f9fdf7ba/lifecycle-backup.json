@@ -1,0 +1,17 @@
+{
+  "stage": "backup",
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "resources_before": {
+    "memory_available_bytes": 5612617728,
+    "disk_free_bytes": 27921358848
+  },
+  "backup": "20261209T212403Z-5b85020c",
+  "restore_functional": "NOT RUN",
+  "status": "PASS",
+  "elapsed_seconds": 61.138,
+  "resources_after": {
+    "memory_available_bytes": 5430071296,
+    "disk_free_bytes": 27864915968
+  },
+  "command": "uv run python tests/validate_preview_lifecycle.py backup"
+}

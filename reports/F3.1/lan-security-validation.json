@@ -1,0 +1,10 @@
+{
+  "status": "BLOCKED",
+  "enabled": false,
+  "reason": "No trusted HTTPS certificate and restricted network verification on physical devices.",
+  "http_fallback": false,
+  "firewall_changed": false,
+  "certificate_store_changed": false,
+  "loopback_evidence": "reports/F3.1/runs/20261209T211501Z-be30bb46/proxy-security-validation.json",
+  "physical_devices": "NOT RUN"
+}

@@ -22,3 +22,10 @@ Migraciones audit 0004/0005 amplían eventos inmobiliarios y canal local_admin p
 ## Implementación documental F3 — actualización autorizada
 
 F3 incorpora hechos de categoría, borrador, revisión, aprobación, programación, publicación, restricción, revocación, verificación de archivo, consulta, descarga, confirmación, exportación y reconstrucción. Mutación y auditoría se serializan; las observaciones del motor persisten aunque falle después el almacenamiento. No se incluyen bytes documentales, texto extraído, contraseñas, cookies ni tokens en los metadatos. Los triggers de contexto documental y controles de solo adición se validan directamente en PostgreSQL; no protegen frente a un operador privilegiado con capacidad de alterar el esquema.
+
+
+## Trazabilidad F3.1 — Preview 0.1
+
+DEC-063–072 se implementan en `scripts/preview*.py`, `infrastructure/preview/`, settings Preview y navegación efectiva. UX-003 corresponde al orden semántico de prioridades; UX-004/005 a exportación verificada y mensajes recuperables. ADR-028/029 documentan las decisiones técnicas.
+
+Cada ID histórico y nuevo conserva comando, estado e intentos en `reports/F3.1/validations.json`; las matrices de permisos/rutas, las carreras, los lanzadores, los recorridos, la restauración y el checklist humano tienen informes separados. `results-F3.1.md` es el índice de cierre. El criterio de origen idéntico queda FAIL por la desviación de auditoría documentada; no se traslada a F3.1 la aceptación humana de F3.

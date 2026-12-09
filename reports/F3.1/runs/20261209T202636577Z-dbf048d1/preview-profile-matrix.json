@@ -1,0 +1,278 @@
+{
+  "status": "PASS",
+  "matrix": [
+    {
+      "profile": "owner",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/documents/",
+        "/portal/documents/pending/",
+        "/portal/tickets/",
+        "/portal/tickets/alerts/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 200
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 200
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile": "multiple",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/documents/",
+        "/portal/documents/pending/",
+        "/portal/tickets/",
+        "/portal/tickets/alerts/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 200
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 200
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile": "staff",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/documents/",
+        "/portal/documents/pending/",
+        "/portal/tickets/",
+        "/portal/tickets/alerts/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/admin/companies/",
+        "/portal/admin/service-areas/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 200
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 200
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile": "cleaner",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/documents/",
+        "/portal/documents/pending/",
+        "/portal/tickets/",
+        "/portal/tickets/alerts/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/admin/companies/",
+        "/portal/admin/service-areas/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 200
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 200
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile": "manager",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/documents/",
+        "/portal/documents/pending/",
+        "/portal/documents/drafts/",
+        "/portal/tickets/",
+        "/portal/tickets/supervision/",
+        "/portal/tickets/export/",
+        "/portal/tickets/alerts/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/admin/companies/",
+        "/portal/admin/service-areas/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 200
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 200
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile": "committee",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/documents/",
+        "/portal/documents/pending/",
+        "/portal/documents/reports/export/",
+        "/portal/tickets/",
+        "/portal/tickets/supervision/",
+        "/portal/tickets/export/",
+        "/portal/tickets/alerts/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/admin/real-estate/",
+        "/portal/registry/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 200
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 200
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "profile": "admin",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/admin/users/",
+        "/portal/admin/invitations/",
+        "/portal/admin/roles/",
+        "/portal/admin/administrators/",
+        "/portal/admin/companies/",
+        "/portal/admin/service-areas/",
+        "/portal/admin/specialties/",
+        "/portal/admin/real-estate/",
+        "/portal/registry/",
+        "/portal/registry/exchange/",
+        "/portal/admin/audit/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 403
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 403
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 200
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 403
+        }
+      ]
+    },
+    {
+      "profile": "reserve",
+      "links": [
+        "/portal/reauthenticate/",
+        "/portal/registry/my-offices/",
+        "/portal/registry/visibility/",
+        "/portal/sessions/",
+        "/portal/profile/"
+      ],
+      "statuses": [
+        {
+          "route": "/portal/documents/",
+          "status": 403
+        },
+        {
+          "route": "/portal/tickets/",
+          "status": 403
+        },
+        {
+          "route": "/portal/admin/users/",
+          "status": 403
+        },
+        {
+          "route": "/api/v1/documents/",
+          "status": 403
+        }
+      ]
+    }
+  ]
+}

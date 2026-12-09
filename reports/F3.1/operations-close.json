@@ -1,0 +1,71 @@
+{
+  "evidence": "reports\\F3.1\\runs\\20261209T215447Z-5b1e6212\\operations-close.json",
+  "status": "PASS",
+  "recorded_at_utc": "2026-12-09T21:55:00.827451+00:00",
+  "command": "uv run python tests/record_preview_close.py",
+  "services": {
+    "astronexus-preview_proxy_1": "exited",
+    "astronexus-preview_backend_1": "exited",
+    "astronexus-cmc_public_1": "exited",
+    "astronexus-cmc_backend_1": "exited",
+    "astronexus-cmc_db_1": "exited"
+  },
+  "loopback_ports": {
+    "8080": "CLOSED",
+    "55432": "CLOSED",
+    "8000": "CLOSED",
+    "8001": "CLOSED",
+    "4321": "CLOSED"
+  },
+  "shared_machine": "running",
+  "active_instance": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "active_database": "f3_demo_preview_821468af17b548ee9c235e7cb6df44ee",
+  "active_reference_sha256": "b7b9cb82f84ed3e1eae27ecc6130d4f3f0ccf71e85b1f7f3566360e718858d6b",
+  "private_key_verified_by_reference": true,
+  "private_storage_retained": true,
+  "build": {
+    "built_at": "20261209T211916Z-24585f7a",
+    "commit": "09ade543b023a6e893bad3db5126a917f672ab11",
+    "source_sha256": "9edb2d336aeebe28da2c5e526c5ffe13f33d0c962b86e698a85e33d0d002f8a3"
+  },
+  "source_matches_image_build": true,
+  "resources": {
+    "memory_available_bytes": 6465069056,
+    "disk_free_bytes": 27693879296
+  },
+  "git_head_before_documentary_close": "56fa438330f0f13ecd6e4d202d0cb6c7841fb2d5",
+  "git_pending_before_documentary_close": [
+    " M README.md",
+    " M docs/11-astrotrace.md",
+    " M docs/14-risk-register.md",
+    " M docs/16-delivery-roadmap.md",
+    "?? outputs/F3.1/",
+    "?? reports/F3.1/concurrency-results.json",
+    "?? reports/F3.1/coverage-summary.json",
+    "?? reports/F3.1/demo-persistence-validation.json",
+    "?? reports/F3.1/demo-scenario-manifest.json",
+    "?? reports/F3.1/end-to-end-results.json",
+    "?? reports/F3.1/final-source-validation.json",
+    "?? reports/F3.1/integration-route-matrix.json",
+    "?? reports/F3.1/integrity-check.json",
+    "?? reports/F3.1/lan-security-validation.json",
+    "?? reports/F3.1/launcher-validation.json",
+    "?? reports/F3.1/manual-accessibility-checklist.md",
+    "?? reports/F3.1/performance.json",
+    "?? reports/F3.1/permission-matrix.json",
+    "?? reports/F3.1/preservation-deviation.md",
+    "?? reports/F3.1/proxy-security-validation.json",
+    "?? reports/F3.1/restore-validation.json",
+    "?? reports/F3.1/retention-inventory.json",
+    "?? reports/F3.1/retention-proposal.md",
+    "?? reports/F3.1/runs/",
+    "?? reports/F3.1/screenshots-manifest.json",
+    "?? reports/F3.1/ux-corrections-validation.json",
+    "?? reports/F3.1/validations.json",
+    "?? reports/F3/runs/backup-20261209T203236Z-fba9e511/",
+    "?? results-F3.1.md"
+  ],
+  "no_push": true,
+  "no_baseline_f31": true,
+  "production_ready": false
+}

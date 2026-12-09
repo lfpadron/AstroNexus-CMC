@@ -1,0 +1,26 @@
+{
+  "state": "STOPPED",
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "version": "Preview 0.1",
+  "commit": "0c3af133f89bca570b47a5eda4256201010701c7",
+  "source_sha256": "dba1d165b5c82d107f94750ee65e18738b85774327a4bd4a44c17e31000656d1",
+  "preparation_commit": "0c3af133f89bca570b47a5eda4256201010701c7",
+  "origin": "http://127.0.0.1:8080",
+  "mode": "loopback",
+  "proxy": "exited",
+  "public_http": 0,
+  "backend": "exited",
+  "database": "running",
+  "ready_http": 0,
+  "private_storage": "present",
+  "antimalware": "SYNTHETIC_ONLY; motor real BLOCKED",
+  "reservations": [
+    "Archivos reales bloqueados",
+    "LAN segura no habilitada",
+    "No autorizado para producción"
+  ],
+  "resources": {
+    "memory_available_bytes": 5859364864,
+    "disk_free_bytes": 27991912448
+  }
+}

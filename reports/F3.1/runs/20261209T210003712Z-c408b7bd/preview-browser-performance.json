@@ -1,0 +1,373 @@
+{
+  "status": "PASS",
+  "samples": [
+    {
+      "profile": "doctor",
+      "operation": "login",
+      "milliseconds": 1603.7205
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/",
+      "round": 1,
+      "milliseconds": 775.4964,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/tickets/",
+      "round": 1,
+      "milliseconds": 955.3274999999999,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/documents/",
+      "round": 1,
+      "milliseconds": 757.6743999999999,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 1,
+      "milliseconds": 677.4394000000002,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/",
+      "round": 2,
+      "milliseconds": 773.9416999999994,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/tickets/",
+      "round": 2,
+      "milliseconds": 765.4321,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/documents/",
+      "round": 2,
+      "milliseconds": 783.3433999999997,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 2,
+      "milliseconds": 801.1995000000006,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/",
+      "round": 3,
+      "milliseconds": 839.9622999999992,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/tickets/",
+      "round": 3,
+      "milliseconds": 831.0802000000003,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/documents/",
+      "round": 3,
+      "milliseconds": 642.4567000000006,
+      "status": 200
+    },
+    {
+      "profile": "doctor",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 3,
+      "milliseconds": 612.9207000000006,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "login",
+      "milliseconds": 1555.8743999999988
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/",
+      "round": 1,
+      "milliseconds": 697.2541000000001,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/tickets/",
+      "round": 1,
+      "milliseconds": 680.4848000000002,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/documents/",
+      "round": 1,
+      "milliseconds": 668.3851999999988,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 1,
+      "milliseconds": 705.2178999999996,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/",
+      "round": 2,
+      "milliseconds": 702.9276000000009,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/tickets/",
+      "round": 2,
+      "milliseconds": 630.8349999999991,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/documents/",
+      "round": 2,
+      "milliseconds": 720.1883999999991,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 2,
+      "milliseconds": 647.7258000000002,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/",
+      "round": 3,
+      "milliseconds": 713.1839,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/tickets/",
+      "round": 3,
+      "milliseconds": 680.0469999999987,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/documents/",
+      "round": 3,
+      "milliseconds": 695.1291999999994,
+      "status": 200
+    },
+    {
+      "profile": "owner",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 3,
+      "milliseconds": 699.8200999999972,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "login",
+      "milliseconds": 1572.6127000000015
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/",
+      "round": 1,
+      "milliseconds": 701.2816999999995,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/tickets/",
+      "round": 1,
+      "milliseconds": 640.4981999999982,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/documents/",
+      "round": 1,
+      "milliseconds": 635.3274999999994,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 1,
+      "milliseconds": 559.6301000000021,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/",
+      "round": 2,
+      "milliseconds": 604.4838999999993,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/tickets/",
+      "round": 2,
+      "milliseconds": 579.0625,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/documents/",
+      "round": 2,
+      "milliseconds": 580.7055,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 2,
+      "milliseconds": 591.2249000000011,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/",
+      "round": 3,
+      "milliseconds": 679.0009000000027,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/tickets/",
+      "round": 3,
+      "milliseconds": 650.206299999998,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/documents/",
+      "round": 3,
+      "milliseconds": 642.5613999999987,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "/portal/documents/?q=Reglamento",
+      "round": 3,
+      "milliseconds": 812.625,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "document-export",
+      "round": 1,
+      "milliseconds": 1762.903199999997,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "document-export",
+      "round": 2,
+      "milliseconds": 1449.2975000000006,
+      "status": 200
+    },
+    {
+      "profile": "supervisor",
+      "operation": "document-export",
+      "round": 3,
+      "milliseconds": 1657.8643999999986,
+      "status": 200
+    },
+    {
+      "profile": "admin",
+      "operation": "login-with-MFA",
+      "milliseconds": 1410.1349999999948
+    },
+    {
+      "profile": "admin",
+      "operation": "/portal/",
+      "round": 1,
+      "milliseconds": 623.1705000000002,
+      "status": 200
+    },
+    {
+      "profile": "admin",
+      "operation": "/portal/",
+      "round": 2,
+      "milliseconds": 609.8382000000056,
+      "status": 200
+    },
+    {
+      "profile": "admin",
+      "operation": "/portal/",
+      "round": 3,
+      "milliseconds": 670.5081999999966,
+      "status": 200
+    },
+    {
+      "profile": "admin2",
+      "operation": "login-with-MFA",
+      "milliseconds": 1384.7367000000013
+    },
+    {
+      "profile": "admin2",
+      "operation": "/portal/",
+      "round": 1,
+      "milliseconds": 607.8690999999963,
+      "status": 200
+    },
+    {
+      "profile": "admin2",
+      "operation": "/portal/",
+      "round": 2,
+      "milliseconds": 623.7647999999972,
+      "status": 200
+    },
+    {
+      "profile": "admin2",
+      "operation": "/portal/",
+      "round": 3,
+      "milliseconds": 609.2416000000012,
+      "status": 200
+    },
+    {
+      "profile": "admin3",
+      "operation": "login-with-MFA",
+      "milliseconds": 1420.8141000000032
+    },
+    {
+      "profile": "admin3",
+      "operation": "/portal/",
+      "round": 1,
+      "milliseconds": 571.0320999999967,
+      "status": 200
+    },
+    {
+      "profile": "admin3",
+      "operation": "/portal/",
+      "round": 2,
+      "milliseconds": 649.9553000000014,
+      "status": 200
+    },
+    {
+      "profile": "admin3",
+      "operation": "/portal/",
+      "round": 3,
+      "milliseconds": 574.8664999999964,
+      "status": 200
+    }
+  ],
+  "production_thresholds": "not defined",
+  "load": "one browser page at a time; synthetic data"
+}

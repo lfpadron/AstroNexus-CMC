@@ -1,0 +1,11 @@
+{
+  "action": "lan-enable",
+  "status": "BLOCKED",
+  "exit_code": 3,
+  "elapsed_seconds": 0.007,
+  "resources": {
+    "memory_available_bytes": 4677124096,
+    "disk_free_bytes": 27200385024
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}

@@ -1,0 +1,11 @@
+{
+  "action": "reset",
+  "status": "BLOCKED",
+  "exit_code": 3,
+  "elapsed_seconds": 0.089,
+  "resources": {
+    "memory_available_bytes": 5884452864,
+    "disk_free_bytes": 27870760960
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}

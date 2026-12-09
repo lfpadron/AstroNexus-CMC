@@ -1,0 +1,26 @@
+{
+  "case": "staff_removal",
+  "order": "first_before_second",
+  "sessions": [
+    8453,
+    8454
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "28455d1d-b1f7-4cad-add0-d73218a5787e",
+      "state": "IN_PROGRESS",
+      "cycles": 1,
+      "transitions": 2,
+      "version": 2,
+      "active_cycles": 1,
+      "active_assignments": 1
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

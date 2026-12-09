@@ -1,0 +1,558 @@
+{
+  "observed": {
+    "evidence": "reports/F3.1/runs/20261209T211501Z-be30bb46/proxy-security-validation.json",
+    "result": {
+      "status": "PASS",
+      "origin": "http://127.0.0.1:8080",
+      "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "command": "uv run python tests/validate_preview_proxy.py",
+      "checks": [
+        {
+          "id": "F31-PROXY-001",
+          "path": "/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 8.62,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-002",
+          "path": "/portal/login/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 63.6,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-003",
+          "path": "/portal",
+          "method": "GET",
+          "expected": [
+            308
+          ],
+          "observed": 308,
+          "status": "PASS",
+          "elapsed_ms": 22.85,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-004",
+          "path": "/api/v1/health/ready/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 20.46,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-005",
+          "path": "/static/document-export.mjs",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 5.06,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-006",
+          "path": "/",
+          "method": "GET",
+          "expected": [
+            400
+          ],
+          "observed": 400,
+          "status": "PASS",
+          "elapsed_ms": 4.57,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-007",
+          "path": "/portal/",
+          "method": "GET",
+          "expected": [
+            302
+          ],
+          "observed": 302,
+          "status": "PASS",
+          "elapsed_ms": 18.29,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-010",
+          "path": "/.env",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 4.17,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-011",
+          "path": "/.git/config",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 4.4,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-012",
+          "path": "/private/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 5.39,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-013",
+          "path": "/media/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 4.72,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-014",
+          "path": "/backups/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 4.52,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-015",
+          "path": "/reports/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 5.6,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-016",
+          "path": "/outputs/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 15.14,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-017",
+          "path": "/scripts/preview.py",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 5.64,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-018",
+          "path": "/infrastructure/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 4.49,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-019",
+          "path": "/diagnostics/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 5.47,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-020",
+          "path": "/demo/real-estate/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 5.04,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-021",
+          "path": "/admin/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 5.93,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-022",
+          "path": "/unknown-preview/",
+          "method": "GET",
+          "expected": [
+            404
+          ],
+          "observed": 404,
+          "status": "PASS",
+          "elapsed_ms": 4.84,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-023",
+          "path": "/portal/login/?next=https://evil.example.test",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 19.74,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-030",
+          "path": "/%2e%2e/.env",
+          "method": "GET",
+          "expected": [
+            400
+          ],
+          "observed": 400,
+          "status": "PASS",
+          "elapsed_ms": 4.56,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-031",
+          "path": "/portal/%2f../private/",
+          "method": "GET",
+          "expected": [
+            400
+          ],
+          "observed": 400,
+          "status": "PASS",
+          "elapsed_ms": 4.71,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-032",
+          "path": "/portal/%5c../private/",
+          "method": "GET",
+          "expected": [
+            400
+          ],
+          "observed": 400,
+          "status": "PASS",
+          "elapsed_ms": 4.58,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-033",
+          "path": "/portal/%252e%252e/",
+          "method": "GET",
+          "expected": [
+            400
+          ],
+          "observed": 400,
+          "status": "PASS",
+          "elapsed_ms": 4.46,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-034",
+          "path": "/portal//login/",
+          "method": "GET",
+          "expected": [
+            400
+          ],
+          "observed": 400,
+          "status": "PASS",
+          "elapsed_ms": 22.37,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-040",
+          "path": "/portal/login/",
+          "method": "POST",
+          "expected": [
+            403
+          ],
+          "observed": 403,
+          "status": "PASS",
+          "elapsed_ms": 20.87,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-041",
+          "path": "/portal/login/",
+          "method": "POST",
+          "expected": [
+            403
+          ],
+          "observed": 403,
+          "status": "PASS",
+          "elapsed_ms": 51.43,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-042",
+          "path": "/portal/login/",
+          "method": "POST",
+          "expected": [
+            403
+          ],
+          "observed": 403,
+          "status": "PASS",
+          "elapsed_ms": 55.09,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PROXY-043",
+          "path": "/portal/login/",
+          "method": "POST",
+          "expected": [
+            413
+          ],
+          "observed": 413,
+          "status": "PASS",
+          "elapsed_ms": 4.3,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 5.86,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/portal/login/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 53.46,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/api/v1/health/ready/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 40.38,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 4.71,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/portal/login/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 9.78,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/api/v1/health/ready/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 64.86,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 5.34,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/portal/login/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 10.35,
+          "no_traceback": true
+        },
+        {
+          "id": "F31-PERF-HTTP",
+          "path": "/api/v1/health/ready/",
+          "method": "GET",
+          "expected": [
+            200
+          ],
+          "observed": 200,
+          "status": "PASS",
+          "elapsed_ms": 67.58,
+          "no_traceback": true
+        }
+      ],
+      "resources": {
+        "memory_available_bytes": 5711769600,
+        "disk_free_bytes": 27945828352
+      },
+      "cookie_scope": {
+        "same_site": "Lax",
+        "domain": "host-only",
+        "transport": "HTTP loopback only"
+      },
+      "performance": [
+        {
+          "path": "/",
+          "rounds": 3,
+          "median_ms": 5.34,
+          "max_ms": 5.86
+        },
+        {
+          "path": "/portal/login/",
+          "rounds": 3,
+          "median_ms": 10.35,
+          "max_ms": 53.46
+        },
+        {
+          "path": "/api/v1/health/ready/",
+          "rounds": 3,
+          "median_ms": 64.86,
+          "max_ms": 67.58
+        }
+      ]
+    }
+  },
+  "routes": [
+    {
+      "path": "/, /acceso/, institutional static routes",
+      "service": "Nginx / Astro",
+      "authentication": "public"
+    },
+    {
+      "path": "/portal/",
+      "service": "Django",
+      "authentication": "single session; effective permissions"
+    },
+    {
+      "path": "/api/v1/",
+      "service": "Django REST",
+      "authentication": "server policy per endpoint"
+    },
+    {
+      "path": "/static/",
+      "service": "Nginx",
+      "authentication": "public code assets only"
+    },
+    {
+      "path": "/.env, /private/, /reports/, /outputs/, /scripts/",
+      "service": "deny",
+      "authentication": "404"
+    }
+  ],
+  "backend_unavailable": {
+    "evidence": "reports/F3.1/runs/20261209T213101Z-4a927023/lifecycle-degraded.json",
+    "result": {
+      "stage": "degraded",
+      "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "resources_before": {
+        "memory_available_bytes": 5486510080,
+        "disk_free_bytes": 27419074560
+      },
+      "public_with_backend_off": 200,
+      "private_with_backend_off": 503,
+      "recovered": "READY",
+      "status": "PASS",
+      "elapsed_seconds": 32.64,
+      "resources_after": {
+        "memory_available_bytes": 5458079744,
+        "disk_free_bytes": 27345051648
+      },
+      "command": "uv run python tests/validate_preview_lifecycle.py degraded"
+    }
+  }
+}

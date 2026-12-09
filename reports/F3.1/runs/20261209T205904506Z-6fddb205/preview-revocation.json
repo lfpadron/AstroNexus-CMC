@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "profile": "multiple",
+  "granted": "DOCUMENT_SUPERVISOR",
+  "revoked": true,
+  "next_export": "denied",
+  "ordinary_document_access": "retained",
+  "mutations": "UI only"
+}

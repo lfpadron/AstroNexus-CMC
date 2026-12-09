@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "source_and_documentation_command": [
+    "git",
+    "diff",
+    "--cached",
+    "--check",
+    "--",
+    ".",
+    ":(exclude)reports/**",
+    ":(exclude)outputs/**"
+  ],
+  "source_and_documentation_exit": 0,
+  "raw_evidence_check": "FAIL for original CRLF bytes when raw reports were included in git diff --check; no evidence rewritten.",
+  "resolution": "Apply the AGENTS.md exclusion of generated artifacts from own-code analysis. Preserve raw reports with their existing -text Git attributes; no rules/configuration disabled.",
+  "secrets_or_private_artifacts_staged": false
+}

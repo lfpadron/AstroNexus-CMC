@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "scope": "Only the 59 pre-existing audit rows; overall unchanged-original criterion remains FAIL due to one append.",
+  "expected": {
+    "count": 59,
+    "sha256": "6e7f83d97fd943920e76fcef246a79e4f61d329c9ceef39cc50d6d4e12db5051"
+  },
+  "observed": {
+    "count": 59,
+    "sha256": "6e7f83d97fd943920e76fcef246a79e4f61d329c9ceef39cc50d6d4e12db5051"
+  },
+  "added_event": {
+    "type": "foundation.checked",
+    "entity": "system",
+    "timestamp_utc": "2026-12-09T20:31:35.370192+00:00",
+    "cause": "Historical tests/test_operations.py inserted into dotenv original database."
+  },
+  "remediation": "Historical test now clones a new test_f3_operations database before grant/insert/restore and asserts original table hashes unchanged. No original row was deleted or rewritten."
+}

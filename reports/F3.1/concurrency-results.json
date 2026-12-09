@@ -1,0 +1,1255 @@
+{
+  "status": "PASS",
+  "count": 48,
+  "cases": [
+    {
+      "case": "ack_occupancy_end",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8793,
+        8794
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_occupancy_end-forward.json"
+    },
+    {
+      "case": "ack_occupancy_end",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8806,
+        8807
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_occupancy_end-reverse.json"
+    },
+    {
+      "case": "ack_representation_end",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8816,
+        8817
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_representation_end-forward.json"
+    },
+    {
+      "case": "ack_representation_end",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8830,
+        8831
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_representation_end-reverse.json"
+    },
+    {
+      "case": "ack_supersede",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8744,
+        8745
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 1,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_supersede-forward.json"
+    },
+    {
+      "case": "ack_supersede",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8754,
+        8755
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 0,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_supersede-reverse.json"
+    },
+    {
+      "case": "ack_suspend",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8842,
+        8843
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_suspend-forward.json"
+    },
+    {
+      "case": "ack_suspend",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8850,
+        8851
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-ack_suspend-reverse.json"
+    },
+    {
+      "case": "approve_role_revocation",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8614,
+        8615
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-approve_role_revocation-forward.json"
+    },
+    {
+      "case": "approve_role_revocation",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8620,
+        8621
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-approve_role_revocation-reverse.json"
+    },
+    {
+      "case": "audit_failure",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8928,
+        8929
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "rejected",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-audit_failure-forward.json"
+    },
+    {
+      "case": "audit_failure",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8934,
+        8935
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-audit_failure-reverse.json"
+    },
+    {
+      "case": "category_inactive",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8877,
+        8878
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-category_inactive-forward.json"
+    },
+    {
+      "case": "category_inactive",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8883,
+        8884
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-category_inactive-reverse.json"
+    },
+    {
+      "case": "double_ack",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8766,
+        8767
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-double_ack-forward.json"
+    },
+    {
+      "case": "double_ack",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8779,
+        8780
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-double_ack-reverse.json"
+    },
+    {
+      "case": "double_temporary_consumption",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8893,
+        8894
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-double_temporary_consumption-forward.json"
+    },
+    {
+      "case": "double_temporary_consumption",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8899,
+        8900
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-double_temporary_consumption-reverse.json"
+    },
+    {
+      "case": "download_restrict",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8719,
+        8720
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-download_restrict-forward.json"
+    },
+    {
+      "case": "download_restrict",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8730,
+        8731
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-download_restrict-reverse.json"
+    },
+    {
+      "case": "download_revoke",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8700,
+        8701
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-download_revoke-forward.json"
+    },
+    {
+      "case": "download_revoke",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8712,
+        8713
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-download_revoke-reverse.json"
+    },
+    {
+      "case": "edit_approval",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8595,
+        8596
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-edit_approval-forward.json"
+    },
+    {
+      "case": "edit_approval",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8603,
+        8604
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-edit_approval-reverse.json"
+    },
+    {
+      "case": "engine_changed",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        9006,
+        9007
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "controlled transport",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-engine_changed-forward.json"
+    },
+    {
+      "case": "engine_changed",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        9012,
+        9013
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "controlled transport",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-engine_changed-reverse.json"
+    },
+    {
+      "case": "export_revocation",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8861,
+        8862
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-export_revocation-forward.json"
+    },
+    {
+      "case": "export_revocation",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8867,
+        8868
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-export_revocation-reverse.json"
+    },
+    {
+      "case": "initial_publications",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8552,
+        8553
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-initial_publications-forward.json"
+    },
+    {
+      "case": "initial_publications",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8562,
+        8563
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-initial_publications-reverse.json"
+    },
+    {
+      "case": "modified_bytes",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8911,
+        8912
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-modified_bytes-forward.json"
+    },
+    {
+      "case": "modified_bytes",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8918,
+        8919
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-modified_bytes-reverse.json"
+    },
+    {
+      "case": "new_versions",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8572,
+        8573
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 0,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-new_versions-forward.json"
+    },
+    {
+      "case": "new_versions",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8585,
+        8586
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 2,
+        "acknowledgements": 0,
+        "consumed_files": 2,
+        "publication_audits": 2
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-new_versions-reverse.json"
+    },
+    {
+      "case": "policy_changed",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8989,
+        8990
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-policy_changed-forward.json"
+    },
+    {
+      "case": "policy_changed",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8996,
+        8997
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-policy_changed-reverse.json"
+    },
+    {
+      "case": "publish_audience_edit",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8646,
+        8647
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-publish_audience_edit-forward.json"
+    },
+    {
+      "case": "publish_audience_edit",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8652,
+        8653
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-publish_audience_edit-reverse.json"
+    },
+    {
+      "case": "publish_role_revocation",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8630,
+        8631
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-publish_role_revocation-forward.json"
+    },
+    {
+      "case": "publish_role_revocation",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8636,
+        8637
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-publish_role_revocation-reverse.json"
+    },
+    {
+      "case": "relationship_snapshot",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8948,
+        8949
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-relationship_snapshot-forward.json"
+    },
+    {
+      "case": "relationship_snapshot",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8962,
+        8963
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 1,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-relationship_snapshot-reverse.json"
+    },
+    {
+      "case": "restriction_search",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8969,
+        8970
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-restriction_search-forward.json"
+    },
+    {
+      "case": "restriction_search",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8980,
+        8981
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-restriction_search-reverse.json"
+    },
+    {
+      "case": "scheduled_cancel",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8663,
+        8665
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "rejected"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-scheduled_cancel-forward.json"
+    },
+    {
+      "case": "scheduled_cancel",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8671,
+        8672
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 0,
+        "acknowledgements": 0,
+        "consumed_files": 0,
+        "publication_audits": 0
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-scheduled_cancel-reverse.json"
+    },
+    {
+      "case": "two_executors",
+      "reverse": false,
+      "status": "PASS",
+      "sessions": [
+        8682,
+        8683
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-two_executors-forward.json"
+    },
+    {
+      "case": "two_executors",
+      "reverse": true,
+      "status": "PASS",
+      "sessions": [
+        8689,
+        8690
+      ],
+      "lock_observed": true,
+      "outcomes": [
+        "committed",
+        "committed"
+      ],
+      "invariants": {
+        "versions": 1,
+        "acknowledgements": 0,
+        "consumed_files": 1,
+        "publication_audits": 1
+      },
+      "scanner": "synthetic exact allowlist",
+      "coverage_limit": "Two controlled orders; not every possible interleaving.",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/concurrency/document-two_executors-reverse.json"
+    }
+  ],
+  "command": "uv run pytest --reuse-db (test_f3_ isolated database)",
+  "limits": "Two controlled PostgreSQL session orders per case; not all possible interleavings. Launcher OS locks validated separately.",
+  "launcher_lock": {
+    "evidence": "reports/F3.1/runs/20261209T210115Z-d1f94a35/launcher-validation.json",
+    "result": {
+      "status": "PASS",
+      "cases": [
+        {
+          "command": "status-astronexus.bat ",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 4.126,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\01-status-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "start-astronexus.bat --no-open",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 67.048,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\02-start-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "start-astronexus.bat --no-open",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 8.409,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\03-start-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "start-astronexus.bat --no-open",
+          "exit_code": 3,
+          "expected_exit": 3,
+          "status": "PASS",
+          "seconds": 1.003,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\04-start-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "backup-astronexus.bat ",
+          "exit_code": 3,
+          "expected_exit": 3,
+          "status": "PASS",
+          "seconds": 1.379,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\05-backup-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "reset-demo.bat --confirm",
+          "exit_code": 3,
+          "expected_exit": 3,
+          "status": "PASS",
+          "seconds": 1.355,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\06-reset-demo.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "stop-astronexus.bat ",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 29.712,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\07-stop-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "stop-astronexus.bat ",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 15.366,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\08-stop-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "start-astronexus.bat --no-open",
+          "exit_code": 3,
+          "expected_exit": 3,
+          "status": "PASS",
+          "seconds": 5.494,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\09-start-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "reset-demo.bat ",
+          "exit_code": 2,
+          "expected_exit": 2,
+          "status": "PASS",
+          "seconds": 2.753,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\10-reset-demo.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "backup-astronexus.bat ",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 48.024,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\11-backup-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "start-astronexus.bat --no-open",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 40.224,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\12-start-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        },
+        {
+          "command": "status-astronexus.bat ",
+          "exit_code": 0,
+          "expected_exit": 0,
+          "status": "PASS",
+          "seconds": 3.619,
+          "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\13-status-astronexus.bat.txt",
+          "cwd": "unrelated temporary directory",
+          "path": "junction containing spaces"
+        }
+      ],
+      "active_instance_preserved": true,
+      "retained_test_directory": "C:\\Users\\lfpad\\AppData\\Local\\Temp\\astronexus-launcher-nfkof6a8",
+      "junction_target": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC",
+      "shared_machine_stopped": false,
+      "destructive_operations": false
+    }
+  }
+}

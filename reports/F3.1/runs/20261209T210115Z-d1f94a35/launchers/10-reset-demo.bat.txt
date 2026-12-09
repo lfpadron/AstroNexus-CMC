@@ -1,0 +1,2 @@
+Se conservará la instancia 821468af-17b5-48ee-9c23-5e7cb6df44ee y se creará una nueva.
+Escriba REINICIAR para confirmar: Reinicialización cancelada; referencia conservada.

@@ -1,0 +1,19 @@
+{
+  "attempts": [
+    {
+      "status": "FAIL",
+      "check": "backend recovery after stop/start",
+      "observed": "Public 200 and private 503; backend running but Nginx retained former upstream address.",
+      "source": "Executed validate_preview_lifecycle.py degraded; assertion at final readiness failed.",
+      "resolution": "Internal DNS upstream resolve; repeated lifecycle-degraded and 39 HTTP checks PASS."
+    },
+    {
+      "status": "INTERRUPTED",
+      "check": "full regression repetition test_f3_preview_final_20261209_2104",
+      "observed": "Passing progress up to interruption; no completed JUnit result.",
+      "reason": "Stopped before historical test_operations could insert another audit event into the original.",
+      "resolution": "Historical test corrected and targeted 107 checks passed; fresh final-candidate full regression started."
+    }
+  ],
+  "evidence_policy": "These records summarize observed tool results; they are not invented successful executions."
+}

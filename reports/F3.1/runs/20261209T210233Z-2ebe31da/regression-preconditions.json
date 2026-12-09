@@ -1,0 +1,21 @@
+{
+  "status": "RESOLVED",
+  "attempts": [
+    {
+      "database": "test_f3_preview_20261209_01",
+      "result": "FAIL",
+      "reason": "Reused test database retained append-only audit rows; replaced by new test database without deletion."
+    },
+    {
+      "database": "test_f31_final_20261209_2102",
+      "result": "INTERRUPTED",
+      "reason": "Synthetic file guard correctly rejects database prefix test_f31_."
+    },
+    {
+      "database": "test_f31_final_20261209_2103",
+      "result": "FAIL",
+      "reason": "First failure SCAN_NOT_CLEAN proves test_f3_ prefix requirement."
+    }
+  ],
+  "resolution": "New test_f3_preview_final_20261209_2104 database; guards and tests unchanged; all earlier databases retained."
+}

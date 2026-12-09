@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "known_secret_paths": [],
+  "files_scanned": 4631,
+  "missing_deliverables": [],
+  "broken_local_links": [],
+  "report_sections": 44,
+  "secrets_printed": false
+}

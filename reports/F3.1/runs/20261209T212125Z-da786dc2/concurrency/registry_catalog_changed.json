@@ -1,0 +1,1 @@
+{"case": "catalog_changed", "status": "PASS", "sessions": [8122, 8123], "workers": 2, "order": "mutation_or_expiry_before_protected_operation", "outcome": "rejected"}

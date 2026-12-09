@@ -1,0 +1,108 @@
+{
+  "backup": {
+    "evidence": "reports/F3.1/runs/20261209T212335Z-f9fdf7ba/lifecycle-backup.json",
+    "result": {
+      "stage": "backup",
+      "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "resources_before": {
+        "memory_available_bytes": 5612617728,
+        "disk_free_bytes": 27921358848
+      },
+      "backup": "20261209T212403Z-5b85020c",
+      "restore_functional": "NOT RUN",
+      "status": "PASS",
+      "elapsed_seconds": 61.138,
+      "resources_after": {
+        "memory_available_bytes": 5430071296,
+        "disk_free_bytes": 27864915968
+      },
+      "command": "uv run python tests/validate_preview_lifecycle.py backup"
+    }
+  },
+  "new_destination": {
+    "evidence": "reports/F3.1/runs/20261209T212437Z-e9b193b0/lifecycle-restore.json",
+    "result": {
+      "stage": "restore",
+      "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "resources_before": {
+        "memory_available_bytes": 5417824256,
+        "disk_free_bytes": 27860258816
+      },
+      "restored_instance": "47b7c703-40b6-4c9f-870c-fc54700b5cc7",
+      "schema": {
+        "constraints": "93fcce0c7736e53816d4b0c50ef22af237c2af02d81143284b31b9f7e9b43e6c",
+        "triggers": "7ddbcb1361ab0147445e3eb20012f77b15359b52014b9e04682574ef2a928cbb",
+        "functions": "942fdeb76eeef91937b56578bf06d8e4faf735b70108a8e8dc2d7fc108934d97",
+        "runtime_grants": "2c3a9afbf76860777eecbc365245685d5a43f317233dee3a13426f3fa972fc2d"
+      },
+      "authentication": "NOT RUN; separate real browser check",
+      "status": "PASS",
+      "elapsed_seconds": 110.329,
+      "resources_after": {
+        "memory_available_bytes": 5456629760,
+        "disk_free_bytes": 27733442560
+      },
+      "command": "uv run python tests/validate_preview_lifecycle.py restore"
+    }
+  },
+  "browser_runs": [
+    {
+      "evidence": "reports/F3.1/runs/20261209T204608209Z-fd876c74/retained-browser-validation.json",
+      "result": {
+        "status": "PASS",
+        "instance_id": "f3706885-517e-4bea-921d-24b60088c56e",
+        "restored_from": "20261209T204200Z-e0de70f1",
+        "ticket": "/portal/tickets/1a0aaf7c-3657-4728-9d62-c733601f990e/",
+        "document": "/portal/documents/827fd170-e88b-4585-884b-35d742615aa4/",
+        "acknowledgement_preserved": true,
+        "administrator_mfa": "PASS",
+        "invited_account_login": "PASS",
+        "download": "PASS"
+      }
+    },
+    {
+      "evidence": "reports/F3.1/runs/20261209T205904506Z-6fddb205/retained-browser-validation.json",
+      "result": {
+        "status": "PASS",
+        "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+        "restored_from": null,
+        "ticket": "/portal/tickets/1a0aaf7c-3657-4728-9d62-c733601f990e/",
+        "document": "/portal/documents/827fd170-e88b-4585-884b-35d742615aa4/",
+        "acknowledgement_preserved": true,
+        "administrator_mfa": "PASS",
+        "invited_account_login": "PASS",
+        "download": "PASS"
+      }
+    },
+    {
+      "evidence": "reports/F3.1/runs/20261209T212724806Z-eb794c7c/retained-browser-validation.json",
+      "result": {
+        "status": "PASS",
+        "instance_id": "47b7c703-40b6-4c9f-870c-fc54700b5cc7",
+        "restored_from": "20261209T212403Z-5b85020c",
+        "ticket": "/portal/tickets/1a0aaf7c-3657-4728-9d62-c733601f990e/",
+        "document": "/portal/documents/827fd170-e88b-4585-884b-35d742615aa4/",
+        "acknowledgement_preserved": true,
+        "administrator_mfa": "PASS",
+        "invited_account_login": "PASS",
+        "download": "PASS"
+      }
+    },
+    {
+      "evidence": "reports/F3.1/runs/20261209T213328878Z-6f74fff4/retained-browser-validation.json",
+      "result": {
+        "status": "PASS",
+        "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+        "restored_from": null,
+        "ticket": "/portal/tickets/1a0aaf7c-3657-4728-9d62-c733601f990e/",
+        "document": "/portal/documents/827fd170-e88b-4585-884b-35d742615aa4/",
+        "acknowledgement_preserved": true,
+        "administrator_mfa": "PASS",
+        "invited_account_login": "PASS",
+        "download": "PASS"
+      }
+    }
+  ],
+  "original_replaced": false,
+  "key_independent_custody": "NOT RUN"
+}

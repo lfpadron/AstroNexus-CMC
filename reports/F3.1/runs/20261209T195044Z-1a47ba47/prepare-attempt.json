@@ -1,0 +1,11 @@
+{
+  "id": "F31-PREPARE-001",
+  "status": "BLOCKED",
+  "command": "uv run python -m scripts.preview prepare",
+  "observed": "Memory guard rejected preparation before any clone or reference change.",
+  "required_available_bytes": 1073741824,
+  "current_resources": {
+    "memory_available_bytes": 857509888,
+    "disk_free_bytes": 20011495424
+  }
+}

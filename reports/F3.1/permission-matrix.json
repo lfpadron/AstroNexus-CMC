@@ -1,0 +1,2189 @@
+{
+  "effective_profile_navigation": {
+    "evidence": "reports/F3.1/runs/20261209T202636577Z-dbf048d1/preview-profile-matrix.json",
+    "result": {
+      "status": "PASS",
+      "matrix": [
+        {
+          "profile": "owner",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/documents/",
+            "/portal/documents/pending/",
+            "/portal/tickets/",
+            "/portal/tickets/alerts/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 200
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 200
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "profile": "multiple",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/documents/",
+            "/portal/documents/pending/",
+            "/portal/tickets/",
+            "/portal/tickets/alerts/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 200
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 200
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "profile": "staff",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/documents/",
+            "/portal/documents/pending/",
+            "/portal/tickets/",
+            "/portal/tickets/alerts/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/admin/companies/",
+            "/portal/admin/service-areas/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 200
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 200
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "profile": "cleaner",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/documents/",
+            "/portal/documents/pending/",
+            "/portal/tickets/",
+            "/portal/tickets/alerts/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/admin/companies/",
+            "/portal/admin/service-areas/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 200
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 200
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "profile": "manager",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/documents/",
+            "/portal/documents/pending/",
+            "/portal/documents/drafts/",
+            "/portal/tickets/",
+            "/portal/tickets/supervision/",
+            "/portal/tickets/export/",
+            "/portal/tickets/alerts/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/admin/companies/",
+            "/portal/admin/service-areas/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 200
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 200
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "profile": "committee",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/documents/",
+            "/portal/documents/pending/",
+            "/portal/documents/reports/export/",
+            "/portal/tickets/",
+            "/portal/tickets/supervision/",
+            "/portal/tickets/export/",
+            "/portal/tickets/alerts/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/admin/real-estate/",
+            "/portal/registry/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 200
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 200
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 200
+            }
+          ]
+        },
+        {
+          "profile": "admin",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/admin/users/",
+            "/portal/admin/invitations/",
+            "/portal/admin/roles/",
+            "/portal/admin/administrators/",
+            "/portal/admin/companies/",
+            "/portal/admin/service-areas/",
+            "/portal/admin/specialties/",
+            "/portal/admin/real-estate/",
+            "/portal/registry/",
+            "/portal/registry/exchange/",
+            "/portal/admin/audit/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 403
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 403
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 200
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 403
+            }
+          ]
+        },
+        {
+          "profile": "reserve",
+          "links": [
+            "/portal/reauthenticate/",
+            "/portal/registry/my-offices/",
+            "/portal/registry/visibility/",
+            "/portal/sessions/",
+            "/portal/profile/"
+          ],
+          "statuses": [
+            {
+              "route": "/portal/documents/",
+              "status": 403
+            },
+            {
+              "route": "/portal/tickets/",
+              "status": 403
+            },
+            {
+              "route": "/portal/admin/users/",
+              "status": 403
+            },
+            {
+              "route": "/api/v1/documents/",
+              "status": 403
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "document_server_matrix": {
+    "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/document-permission-matrix.json",
+    "result": {
+      "status": "PASS",
+      "checks": [
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "owner",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "staff",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "receiver",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "publisher",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "editor",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "approver",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "custodian",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 200,
+          "actual": 200,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "view",
+          "route": "",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "portal",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "view",
+          "route": "",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "view",
+          "route": "<version>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "view",
+          "route": "pending/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "draft",
+          "route": "drafts/<draft>/audience/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "history",
+          "route": "?history=1",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "metrics",
+          "route": "<version>/metrics/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        },
+        {
+          "actor": "technical",
+          "surface": "api",
+          "capability": "category",
+          "route": "categories/",
+          "expected": 403,
+          "actual": 403,
+          "status": "PASS"
+        }
+      ]
+    }
+  },
+  "revocation_next_operation": {
+    "evidence": "reports/F3.1/runs/20261209T205904506Z-6fddb205/preview-revocation.json",
+    "result": {
+      "status": "PASS",
+      "profile": "multiple",
+      "granted": "DOCUMENT_SUPERVISOR",
+      "revoked": true,
+      "next_export": "denied",
+      "ordinary_document_access": "retained",
+      "mutations": "UI only"
+    }
+  },
+  "historical_security_tests": [
+    {
+      "id": "NODE::HP-018 PUBLICATION rejects actual incomplete content and missing authorization",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.006043
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.006043
+    },
+    {
+      "id": "PW::identity.spec.ts::F12-WEB-004 ordinary scopes, zoom, reduced motion and server logout::",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T201608544Z-d9c26825/playwright-identity.json",
+          "command": "npx playwright test --config playwright.identity.config.ts",
+          "seconds": 2.952
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T201608544Z-d9c26825/playwright-identity.json",
+      "command": "npx playwright test --config playwright.identity.config.ts",
+      "seconds": 2.952
+    },
+    {
+      "id": "PW::tickets.spec.ts::F2-WEB-005 supervisor counts and scoped Excel::",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T203534051Z-19017c0b/playwright-tickets.json",
+          "command": "npx playwright test --config playwright.tickets.config.ts",
+          "seconds": 8.712
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T203534051Z-19017c0b/playwright-tickets.json",
+      "command": "npx playwright test --config playwright.tickets.config.ts",
+      "seconds": 8.712
+    },
+    {
+      "id": "PY::tests.test_audit_catalog_scope::test_RE_AUD_014_existing_wrong_institution_and_context",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 0.76
+        },
+        {
+          "status": "FAIL",
+          "evidence": "reports/F3.1/runs/20261209T205507Z-0a5da47f/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 0.523
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T210053Z-766fa555/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 13.528
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 12.687
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 12.687
+    },
+    {
+      "id": "PY::tests.test_document_domain::test_F3_SEARCH_001_restriction_and_technical_denial_apply_without_rebuild",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.568
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.439
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.439
+    },
+    {
+      "id": "PY::tests.test_document_reporting_security::test_F3_PERM_002_category_revoke_role_cannot_borrow_another_scope",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.945
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.31
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.31
+    },
+    {
+      "id": "PY::tests.test_identity_directory::test_ORG_doctor_owner_staff_and_catalog_scope",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.033
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.095
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.095
+    },
+    {
+      "id": "PY::tests.test_identity_foundation::test_RBAC_reject_cross_institution_scope_sql",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 0.122
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 0.219
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 0.219
+    },
+    {
+      "id": "PY::tests.test_identity_real_estate::test_API_final_scope_ordinary_denial_and_invalid_filters",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.692
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.303
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 4.303
+    },
+    {
+      "id": "PY::tests.test_registry_portal::test_PRIV_001_ordinary_self_scope_api_idor_and_private_preferences",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.019
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.399
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 5.399
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_RESAUTH_002_permission_matrix_and_fresh_authentication",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 6.633
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.364
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 5.364
+    },
+    {
+      "id": "PY::tests.test_registry_security::test_XLSINT_003_semantic_errors_leave_business_unchanged[empty_scope]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.552
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.121
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.121
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUDIT_001_failure_rolls_back_and_direct_sql_context",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 1.896
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 1.786
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 1.786
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[foreign_institution]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.156
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.907
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.907
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[manager_flag]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.082
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.202
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.202
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[membership]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 1.904
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.749
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.749
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[role]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 1.861
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.065
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.065
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[staff]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 1.921
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.085
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.085
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_001_fresh_authorization[suspended]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 1.942
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.076
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.076
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_002_creator_history_after_sale_new_owner_no_inheritance",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.008
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.794
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.794
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_003_legal_representation_explicit_powers_and_revocation",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.941
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.376
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 4.376
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_004_person_without_account_explicit_mandate",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.196
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.346
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.346
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TAUTH_005_committee_requires_current_appointment",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.276
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.875
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.875
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TSTATE_001_related_cycle_guard_and_terminal_preservation",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.517
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.786
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.786
+    },
+    {
+      "id": "PY::tests.test_ticket_authorization::test_TTIME_001_mexico_folio_year_equal_timestamps_and_old_deadline",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.509
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.625
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 2.625
+    },
+    {
+      "id": "PY::tests.test_ticket_portal::test_TWEB_003_supervision_export_and_area_permissions",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.454
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.329
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 4.329
+    },
+    {
+      "id": "PY::tests.test_zzz_registry_concurrency::test_CONC_registry_rechecks_after_revocation_change_or_expiry[importer_permission_revoked]",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 2.794
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 3.105
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 3.105
+    }
+  ]
+}

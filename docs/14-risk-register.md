@@ -168,3 +168,16 @@ Los responsables son propuestos. Ningún control implementado equivale a aceptac
 | R90 | Acumulación de cuarentenas y respaldos | Alta | Medio | Inventario, límites y conciliación sin borrado; retention-inventory.json | Custodia / infraestructura | Abierto; falta política aprobada de eliminación. |
 | R91 | Contención institucional | Media | Alto | Mediciones SQL/RSS, tiempo y carreras; performance.json, concurrency-results.json | Backend / infraestructura | Abierto; serialización limita concurrencia. |
 | R92 | Dependencia del motor antimalware | Alta | Alto | Estado explícito, rechazo y operación manual; antimalware-validation.json | Operación / seguridad | Abierto; disponibilidad real pendiente. |
+
+## Reservas Preview 0.1 — F3.1
+
+| ID | Riesgo | Control y evidencia | Estado / responsable |
+|---|---|---|---|
+| R93 | Una prueba histórica escribe en la base original | Se identificó un evento sintético adicional; prueba corregida para clonar origen y comprobar hashes. `reports/F3.1/preservation-deviation.md` | Abierto a revisión del responsable; no borrar auditoría para ocultarlo. |
+| R94 | DNS del proxy obsoleto tras reiniciar backend | Upstream con resolución dinámica de red interna; caída y recuperación reales verificadas | Mitigado localmente; no certifica alta disponibilidad. |
+| R95 | Permisos POSIX insuficientes en bind de Windows | Volumen Linux por instancia, UID 10001, snapshots conservados y verificados | Mitigado; no eliminar volumen ni llave. |
+| R96 | Credenciales iniciales confundidas con estado actual | CSV privado identifica instancia, roles iniciales, vigencia y MFA; autorización actual en servidor | Abierto a disciplina del operador. |
+| R97 | LAN insegura o dispositivo físico no validado | Solo 127.0.0.1; LAN BLOCKED, sin bypass de TLS/firewall | Abierto; requiere configuración confiable y prueba física. |
+| R98 | Confundir axe con aceptación humana | 20 criterios humanos NOT RUN separados de F3 y de automatización | Abierto; responsable institucional. |
+| R99 | Pérdida de laptop o de llave | Respaldo/restauración local a otro destino verificados; custodia separada local | Abierto; copia externa independiente NOT RUN. |
+| R100 | Recursos limitados o acumulación de artefactos | Guardia 1 GiB RAM/3 GiB disco, límites OCI, inventario sin borrados | Abierto; capacidad productiva no evaluada. |

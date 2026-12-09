@@ -1,5 +1,19 @@
 # AstroNexus CMC
 
+## Preview 0.1 — demostración integral local
+
+La instancia persistente F3.1 se inicia con [start-astronexus.bat](start-astronexus.bat),
+abre el portal público en `http://127.0.0.1:8080/` y comparte una sola autenticación.
+Consultar las credenciales sintéticas mediante [show-demo-users.bat](show-demo-users.bat);
+el CSV privado contiene contraseñas iniciales y notas de rol/MFA. Al terminar, ejecutar
+[stop-astronexus.bat](stop-astronexus.bat). El inicio cotidiano conserva el trabajo realizado.
+
+[Guía de operación](docs/71-preview-local-operations.md) ·
+[Recorrido de 20 minutos](outputs/F3.1/demo-guide.md) ·
+[Informe F3.1](results-F3.1.md).
+LAN privada y antimalware real continúan bloqueados; usar únicamente datos y archivos sintéticos.
+Las instrucciones siguientes conservan el contexto de los portales y fases anteriores.
+
 Portal institucional F0.2 y fundamentos F0.0/F0.1 de **Astrogato Labs** para Capital Medical Center, CDMX. Conecta personas. Organiza espacios. Preserva la historia.
 
 Demostración **local**, sin registro, correos reales, archivos clínicos, IA ni operación institucional. F0.2 está lista para revisión, con recursos oficiales y validaciones humanas pendientes. Resultados actuales: [results-F0.2.md](results-F0.2.md). El [informe histórico F0.0/F0.1](results-F0.0-F0.1.md) conserva su estado WARNING y sus bytes originales.

@@ -1,0 +1,1 @@
+{"actor_role": "manager", "checks": [{"endpoint": "", "expected": 200, "observed": 200, "status": "PASS"}, {"endpoint": "382f0daa-77c5-47e4-bb12-d7dbe09bd24e/", "expected": 200, "observed": 200, "status": "PASS"}, {"endpoint": "metrics/", "expected": 200, "observed": 200, "status": "PASS"}]}

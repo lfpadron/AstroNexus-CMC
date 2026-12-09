@@ -1,0 +1,30 @@
+{
+  "status": "PASS",
+  "candidate": "09ade543b023a6e893bad3db5126a917f672ab11",
+  "source_sha256": "9edb2d336aeebe28da2c5e526c5ffe13f33d0c962b86e698a85e33d0d002f8a3",
+  "command": "TEST_DATABASE_NAME=test_f3_preview_release_20261209_2124; COVERAGE_FILE=.cache/preview/final-coverage/.coverage; uv run pytest --reuse-db -q",
+  "python_tests": 765,
+  "failures": 0,
+  "warnings": 3,
+  "seconds": 1386.99,
+  "pytest_evidence": "reports\\F3.1\\runs\\20261209T212125Z-da786dc2\\pytest.xml",
+  "coverage_evidence": "reports\\F3.1\\runs\\20261209T212125Z-da786dc2\\coverage.json",
+  "totals": {
+    "covered_lines": 9880,
+    "num_statements": 10579,
+    "percent_covered": 90.44165639277685,
+    "percent_covered_display": "90",
+    "missing_lines": 699,
+    "excluded_lines": 44,
+    "percent_statements_covered": 93.39257018621798,
+    "percent_statements_covered_display": "93",
+    "num_branches": 3210,
+    "num_partial_branches": 543,
+    "covered_branches": 2591,
+    "missing_branches": 619,
+    "percent_branches_covered": 80.7165109034268,
+    "percent_branches_covered_display": "81"
+  },
+  "coverage_scope": "New data directory for final candidate only. pytest-cov combined instrumented lifecycle and CLI runs on identical own-source SHA. Earlier intermediate coverage excluded.",
+  "warning_explanation": "Two pypdf deprecations in deliberate synthetic active-PDF rejection fixtures; one deliberate duplicate XLSX member warning."
+}

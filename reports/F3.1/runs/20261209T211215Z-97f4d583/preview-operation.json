@@ -1,0 +1,11 @@
+{
+  "action": "start",
+  "status": "PASS",
+  "exit_code": 0,
+  "elapsed_seconds": 67.753,
+  "resources": {
+    "memory_available_bytes": 5826928640,
+    "disk_free_bytes": 27816435712
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}

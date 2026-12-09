@@ -1,0 +1,14 @@
+{
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "task": "publish-documents",
+  "mode": "DRY_RUN",
+  "results": [
+    {
+      "draft_id": "b4bd81d8-9228-45f9-b83f-1677fe941ad1",
+      "status": "PASS",
+      "applied": false,
+      "reason_code": "ELIGIBLE_DRY_RUN"
+    }
+  ],
+  "persistent_schedule": false
+}

@@ -1,0 +1,395 @@
+{
+  "UX-003": [
+    {
+      "id": "PW::preview.spec.ts::F31-E2E-003 supervision uses descending priorities and scoped Excel::",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T201406281Z-dbd9c4df/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 8.095
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T201406281Z-dbd9c4df/playwright-preview.json",
+      "command": "npx playwright test --config playwright.preview.config.ts",
+      "seconds": 8.095
+    },
+    {
+      "id": "PY::tests.test_preview_portal::test_F31_UX_003_priority_order_is_semantic_with_zero_equal_and_different_counts[priorities0]",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200743Z-b5300733/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 20.372
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.668
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T211416Z-a79a2961/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 18.621
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.094
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 4.094
+    },
+    {
+      "id": "PY::tests.test_preview_portal::test_F31_UX_003_priority_order_is_semantic_with_zero_equal_and_different_counts[priorities1]",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200743Z-b5300733/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.202
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.154
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T211416Z-a79a2961/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.634
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.652
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 4.652
+    },
+    {
+      "id": "PY::tests.test_preview_portal::test_F31_UX_003_priority_order_is_semantic_with_zero_equal_and_different_counts[priorities2]",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200743Z-b5300733/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.596
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 5.708
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T211416Z-a79a2961/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.695
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 4.96
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 4.96
+    },
+    {
+      "id": "PY::tests.test_ticket_contracts::test_TWEB_004_information_assignment_transfer_priority_and_policy",
+      "historical": true,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T200857Z-cadf0a96/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 16.253
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+          "command": "uv run pytest (isolated real PostgreSQL)",
+          "seconds": 13.449
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T212125Z-da786dc2/pytest.xml",
+      "command": "uv run pytest (isolated real PostgreSQL)",
+      "seconds": 13.449
+    }
+  ],
+  "UX-004/005": [
+    {
+      "id": "NODE::F31-UX-004 cancels oversized response without claiming success",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.030457
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.030457
+    },
+    {
+      "id": "NODE::F31-UX-004 denies revoked authorization, HTML, redirects and foreign origins",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.003495
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.003495
+    },
+    {
+      "id": "NODE::F31-UX-004 interrupted response fails closed",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.001022
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.001022
+    },
+    {
+      "id": "NODE::F31-UX-004 rejects invalid archives, truncation and invalid digest",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.005802
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.005802
+    },
+    {
+      "id": "NODE::F31-UX-004 verifies complete workbook bytes and digest",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.038866
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.038866
+    },
+    {
+      "id": "NODE::F31-UX-004/005 first and second success clear previous result and announce current result",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.034685
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.034685
+    },
+    {
+      "id": "NODE::F31-UX-005 double click only sends one request and keeps control recoverable",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.015024
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.015024
+    },
+    {
+      "id": "NODE::F31-UX-005 invalid form does not clear earlier result or issue a request",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.000828
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.000828
+    },
+    {
+      "id": "NODE::F31-UX-005 network failure recovers control and preserves selected inputs",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.016467
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.016467
+    },
+    {
+      "id": "NODE::F31-UX-005 success then error never retains success; error then success recovers",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+          "command": "node --test --test-reporter=junit tests/*.test.mjs",
+          "seconds": 0.045522
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T204434Z-57361c86/node-unit.xml",
+      "command": "node --test --test-reporter=junit tests/*.test.mjs",
+      "seconds": 0.045522
+    },
+    {
+      "id": "PW::preview.spec.ts::F31-E2E-004 full document prepare approve publish download acknowledge and repeat Excel::",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "FAIL",
+          "evidence": "reports/F3.1/runs/20261209T201406281Z-dbd9c4df/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 28.288
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T201930347Z-49195cc8/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 44.124
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T201930347Z-49195cc8/playwright-preview.json",
+      "command": "npx playwright test --config playwright.preview.config.ts",
+      "seconds": 44.124
+    },
+    {
+      "id": "PW::preview.spec.ts::F31-E2E-005 export feedback recovers from network, denial and overlapping submission::",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "FAIL",
+          "evidence": "reports/F3.1/runs/20261209T201406281Z-dbd9c4df/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 17.934
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T201930347Z-49195cc8/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 13.36
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T201930347Z-49195cc8/playwright-preview.json",
+      "command": "npx playwright test --config playwright.preview.config.ts",
+      "seconds": 13.36
+    },
+    {
+      "id": "PW::preview.spec.ts::F31-E2E-008 native export without JavaScript keeps CSRF protection::",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "FAIL",
+          "evidence": "reports/F3.1/runs/20261209T202221873Z-ca5d869f/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 15.546
+        },
+        {
+          "status": "FAIL",
+          "evidence": "reports/F3.1/runs/20261209T203338555Z-e2750415/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 2.951
+        },
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T203547017Z-72129ee7/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 5.953
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T203547017Z-72129ee7/playwright-preview.json",
+      "command": "npx playwright test --config playwright.preview.config.ts",
+      "seconds": 5.953
+    },
+    {
+      "id": "PW::preview.spec.ts::F31-E2E-009 multiple roles lose revoked export permission on the next interaction::",
+      "historical": false,
+      "attempts": [
+        {
+          "status": "PASS",
+          "evidence": "reports/F3.1/runs/20261209T205904506Z-6fddb205/playwright-preview.json",
+          "command": "npx playwright test --config playwright.preview.config.ts",
+          "seconds": 12.999
+        }
+      ],
+      "status": "PASS",
+      "evidence": "reports/F3.1/runs/20261209T205904506Z-6fddb205/playwright-preview.json",
+      "command": "npx playwright test --config playwright.preview.config.ts",
+      "seconds": 12.999
+    }
+  ],
+  "wording_deviation": "Existing NORMAL label is Normal, retained; semantic order is Crítica, Alta, Normal, Baja."
+}

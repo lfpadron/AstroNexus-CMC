@@ -1,0 +1,26 @@
+{
+  "case": "rebound_automatic",
+  "order": "first_before_second",
+  "sessions": [
+    2909,
+    2910
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "no_op"
+  ],
+  "final_invariants": [
+    {
+      "id": "397c4a93-a529-40c6-be14-0f0f5fdfc8be",
+      "state": "IN_PROGRESS",
+      "cycles": 2,
+      "transitions": 4,
+      "version": 4,
+      "active_cycles": 1,
+      "active_assignments": 1
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

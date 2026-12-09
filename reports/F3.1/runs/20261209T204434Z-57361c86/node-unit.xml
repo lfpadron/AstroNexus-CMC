@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="HP-016/017 DEMO accepts identified pending institutional data" time="0.004149" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-018 PUBLICATION rejects actual incomplete content and missing authorization" time="0.006043" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-018 complete synthetic configuration passes without deployment" time="0.004240" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-002/003 alternate institution resources and identity need no component edits" time="0.003296" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-004 invalid confirmed phone and email are rejected" time="0.002760" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-016 unknown fields, missing names and malformed theme are rejected" time="0.001311" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-021 external assets and path traversal are rejected" time="0.005317" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-003 confirmed resource requires real local file and descriptive alternative" time="0.001775" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-005/006 unsafe or empty access links are rejected" time="0.000521" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-022 invalid canonical domain is rejected" time="0.004564" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-016 schema implementation fails closed on unsupported keywords" time="0.000635" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-019/021 static build contains only public assets and no active scripts/forms" time="0.004334" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="HP-003/018 synthetic PUBLICATION builds in isolation with substituted assets and identity" time="1.888685" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\config.test.mjs"/>
+	<testcase name="NAV-001 default public page remains independent of backend" time="0.001084" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\portal-config.test.mjs"/>
+	<testcase name="NAV-002 explicit loopback portal enables local review" time="0.000313" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\portal-config.test.mjs"/>
+	<testcase name="NAV-003 malformed external or credential-bearing local overrides fail" time="0.000469" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\portal-config.test.mjs"/>
+	<testcase name="NAV-004 local review option cannot pass publication gate" time="0.000185" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\portal-config.test.mjs"/>
+	<testcase name="F31-UX-004 verifies complete workbook bytes and digest" time="0.038866" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-004 rejects invalid archives, truncation and invalid digest" time="0.005802" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-004 denies revoked authorization, HTML, redirects and foreign origins" time="0.003495" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-004 cancels oversized response without claiming success" time="0.030457" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-004 interrupted response fails closed" time="0.001022" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-004/005 first and second success clear previous result and announce current result" time="0.034685" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-005 success then error never retains success; error then success recovers" time="0.045522" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-005 double click only sends one request and keeps control recoverable" time="0.015024" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-005 network failure recovers control and preserves selected inputs" time="0.016467" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<testcase name="F31-UX-005 invalid form does not clear earlier result or issue a request" time="0.000828" classname="test" file="C:\Users\lfpad\Documents\Scripts\AstroNexus-CMC\frontend\public-site\tests\preview-export.test.mjs"/>
+	<!-- tests 27 -->
+	<!-- suites 0 -->
+	<!-- pass 27 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 2057.2488 -->
+</testsuites>

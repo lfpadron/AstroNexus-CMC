@@ -1,0 +1,143 @@
+{
+  "evidence": "reports/F3.1/runs/20261209T210115Z-d1f94a35/launcher-validation.json",
+  "result": {
+    "status": "PASS",
+    "cases": [
+      {
+        "command": "status-astronexus.bat ",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 4.126,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\01-status-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "start-astronexus.bat --no-open",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 67.048,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\02-start-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "start-astronexus.bat --no-open",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 8.409,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\03-start-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "start-astronexus.bat --no-open",
+        "exit_code": 3,
+        "expected_exit": 3,
+        "status": "PASS",
+        "seconds": 1.003,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\04-start-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "backup-astronexus.bat ",
+        "exit_code": 3,
+        "expected_exit": 3,
+        "status": "PASS",
+        "seconds": 1.379,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\05-backup-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "reset-demo.bat --confirm",
+        "exit_code": 3,
+        "expected_exit": 3,
+        "status": "PASS",
+        "seconds": 1.355,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\06-reset-demo.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "stop-astronexus.bat ",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 29.712,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\07-stop-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "stop-astronexus.bat ",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 15.366,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\08-stop-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "start-astronexus.bat --no-open",
+        "exit_code": 3,
+        "expected_exit": 3,
+        "status": "PASS",
+        "seconds": 5.494,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\09-start-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "reset-demo.bat ",
+        "exit_code": 2,
+        "expected_exit": 2,
+        "status": "PASS",
+        "seconds": 2.753,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\10-reset-demo.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "backup-astronexus.bat ",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 48.024,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\11-backup-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "start-astronexus.bat --no-open",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 40.224,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\12-start-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      },
+      {
+        "command": "status-astronexus.bat ",
+        "exit_code": 0,
+        "expected_exit": 0,
+        "status": "PASS",
+        "seconds": 3.619,
+        "evidence": "reports\\F3.1\\runs\\20261209T210115Z-d1f94a35\\launchers\\13-status-astronexus.bat.txt",
+        "cwd": "unrelated temporary directory",
+        "path": "junction containing spaces"
+      }
+    ],
+    "active_instance_preserved": true,
+    "retained_test_directory": "C:\\Users\\lfpad\\AppData\\Local\\Temp\\astronexus-launcher-nfkof6a8",
+    "junction_target": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC",
+    "shared_machine_stopped": false,
+    "destructive_operations": false
+  }
+}

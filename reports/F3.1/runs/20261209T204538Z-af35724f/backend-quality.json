@@ -1,0 +1,118 @@
+[
+  {
+    "name": "uv-lock",
+    "command": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.1,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\uv-lock.log"
+  },
+  {
+    "name": "ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "exit_code": 1,
+    "status": "FAIL",
+    "seconds": 0.26,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\ruff.log"
+  },
+  {
+    "name": "format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 0.27,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\format.log"
+  },
+  {
+    "name": "mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "--no-incremental"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 12.39,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\mypy.log"
+  },
+  {
+    "name": "django-check",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 1.6,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\django-check.log"
+  },
+  {
+    "name": "migration-check",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 2.07,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\migration-check.log"
+  },
+  {
+    "name": "migration-applied",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "migrate",
+      "--check"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 1.89,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\migration-applied.log"
+  },
+  {
+    "name": "python-audit",
+    "command": [
+      "uv",
+      "run",
+      "pip-audit",
+      "--format",
+      "json"
+    ],
+    "exit_code": 0,
+    "status": "PASS",
+    "seconds": 4.4,
+    "evidence": "reports\\F3.1\\runs\\20261209T204538Z-af35724f\\python-audit.log"
+  }
+]

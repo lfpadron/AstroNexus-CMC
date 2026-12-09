@@ -1,0 +1,476 @@
+{
+  "database_and_files": {
+    "evidence": "reports/F3.1/runs/20261209T212141Z-76c71ad1/lifecycle-persistence.json",
+    "result": {
+      "stage": "persistence",
+      "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "resources_before": {
+        "memory_available_bytes": 5684322304,
+        "disk_free_bytes": 28043419648
+      },
+      "start_seconds": 40.174,
+      "tables": {
+        "tickets_ticketsequence": {
+          "count": 1,
+          "sha256": "422aed8f13ce9bceb952b4fac399ee200ff85e6cef65c63f9310f259bb1ebafc"
+        },
+        "documents_documentdraft": {
+          "count": 29,
+          "sha256": "f80ef2b57114f57242d6fa6179594770021131829e3e0c0b691eb6b29861b70a"
+        },
+        "tickets_ticketinformationrequest": {
+          "count": 50,
+          "sha256": "ee0998f36cda68983cc4ab3d79705a3287b41098da6eddaade43863154fd6055"
+        },
+        "identity_attemptbucket": {
+          "count": 51,
+          "sha256": "642ebde18a9f34a04e7f704aa97d2947e3337c269ebe1da738b84f9527a6937a"
+        },
+        "registry_legalrepresentation": {
+          "count": 61,
+          "sha256": "3131972422a1710f280c23327c64b09e2e028e8e05b751f3c6e7deb874176670"
+        },
+        "documents_documentfile": {
+          "count": 29,
+          "sha256": "aef6fd8b0c43ea17e69bcad03ad2b3ef1a4ab5ee91754128011ab2884939e104"
+        },
+        "registry_representationpower": {
+          "count": 92,
+          "sha256": "ebc4a2890e2ae1191c9c917755db58114a91a78698de3aa2674b66f9ed40d742"
+        },
+        "documents_documentaccessofficesnapshot": {
+          "count": 93,
+          "sha256": "408b5cd8876ee3531ca617eef47f711d1c3cad4c43298a460419e74d3cff3be6"
+        },
+        "documents_documentdraftrevision": {
+          "count": 55,
+          "sha256": "a44790c4eaeb6b5cc51d725d7b4418efd123b69302026400d380012f5982d210"
+        },
+        "identity_permission": {
+          "count": 95,
+          "sha256": "6e5e1c45e9be37d1772b86a6497c121f24eb8e44f69c479d25f536acb14ff652"
+        },
+        "documents_documentlifecycleevent": {
+          "count": 115,
+          "sha256": "701b723e6e9fd4c0b9f0378ab0077dac52cc540b748705e2811ce34a58915050"
+        },
+        "registry_legalentity": {
+          "count": 31,
+          "sha256": "1ce7de44372d54f9f30b674adbc76abc4e8a6c5edcc6f0abea3266e67da0b33f"
+        },
+        "documents_documentsearchprojection": {
+          "count": 24,
+          "sha256": "d5dedd22de63a53a2044fc3fdd53db74f6c31f23f7b7c37d6d5f0bd740604b71"
+        },
+        "django_session": {
+          "count": 64,
+          "sha256": "676beda043c8a06f149d65e7e8f49691ddbc9df03573e8c27af59c55009cdef7"
+        },
+        "registry_committeeappointment": {
+          "count": 2,
+          "sha256": "1d0a70688cbb755475101b90959862b6d18820a0b452f3bcff3511ef249a550e"
+        },
+        "documents_documentversion": {
+          "count": 24,
+          "sha256": "d56a749ac03e14f8cb8422108e9ebffadb261a5924e159e2e72768dc92221177"
+        },
+        "django_migrations": {
+          "count": 71,
+          "sha256": "62815e3815483b4542aa2c96f09799de1c134866252c91b6ffd9a6847c171a60"
+        },
+        "tickets_stagedattachment": {
+          "count": 3,
+          "sha256": "1f5deb5031d00fc6206f87b9347d446f41925d1da3de8b741d52d2d40f78400d"
+        },
+        "real_estate_campus": {
+          "count": 1,
+          "sha256": "7da2a6a1cc99683764fc83fd455afa6de44e933823029083ea55ea9131c471ba"
+        },
+        "identity_specialty": {
+          "count": 1,
+          "sha256": "c452a22a5ab9bc18d21b855162fb853ebe086272db3753afefbdad8c01859293"
+        },
+        "identity_servicearea": {
+          "count": 4,
+          "sha256": "3456589048abfebef32b0c467147b1801d1d2a459fc267529de30955d116b1a2"
+        },
+        "identity_company": {
+          "count": 1,
+          "sha256": "3c4c8172461f28f5c3657a563f9f6659d147e6af67a65fb151e414fb1d46a226"
+        },
+        "core_user": {
+          "count": 22,
+          "sha256": "2838f956701ac11a59ccdd59f183a6bf159b5323241c9e24aeb2e72e0f62978e"
+        },
+        "identity_invitation": {
+          "count": 23,
+          "sha256": "47a2c73a24c63cbcea809734061bd86c19044a4f582af6aea30492c22ea26678"
+        },
+        "tickets_ticketattachment": {
+          "count": 3,
+          "sha256": "b22bdba99dcf890cc100921873431c7f4004b1e97f75bf0f4e46a9a85fca2ab5"
+        },
+        "identity_contactmethod": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_accounttoken": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "file_security_filescanresult": {
+          "count": 30,
+          "sha256": "a30cddfa9067dcf9c4dab73326f6bce86f93ce35bb4d5c5e66de7295bbd76586"
+        },
+        "auth_permission": {
+          "count": 31,
+          "sha256": "3d37cd667cac68ad4b4ebeeef6bf2a1fd3c1f2cd7f64d5be4317e9da5025c440"
+        },
+        "tickets_ticketrelation": {
+          "count": 1,
+          "sha256": "ce5eba4bd53c8aa359fdb92258e729501f56b88940ea5ce5550e5f18b8a6663b"
+        },
+        "tickets_ticketmandate": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_portalsession": {
+          "count": 186,
+          "sha256": "c995663b0d13df739af1aff6ac6dd654a18c61f3de22408f33ed6fc4ce8d714d"
+        },
+        "identity_emergencyrecovery": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_administratordutyperiod": {
+          "count": 7,
+          "sha256": "912343808286aa252d96ed3d48511733ba49dcfe6c81746faebba15b8679d613"
+        },
+        "identity_administratorappointment": {
+          "count": 4,
+          "sha256": "d47cef8eb1664282e01617cc41e31d579b69432e289cb17ada7ea14e894d4c2b"
+        },
+        "documents_documentrestriction": {
+          "count": 1,
+          "sha256": "26a6ede660a6832f73e20d1bb746ea7d643c9b4bbdfc9ddbfd7905bdc8b3290e"
+        },
+        "documents_document": {
+          "count": 26,
+          "sha256": "014edc666aaa0e438a372f9beffdfc1e28695ab1965161b9e2776ccd0b468c90"
+        },
+        "django_content_type": {
+          "count": 80,
+          "sha256": "da34084734933c5086af4cbcb0794c3fd8251a1e40c2313762c44772fbe59793"
+        },
+        "real_estate_office": {
+          "count": 252,
+          "sha256": "b7ac4d3195a9ffc5fca54ac6963839770d7d2a7d31b5b53e689372f16aa79484"
+        },
+        "identity_rolepermission": {
+          "count": 268,
+          "sha256": "e278957741085759d707e21c1adf4e2c4530c78c8d510883396ff38fab818c3d"
+        },
+        "documents_documentcategory": {
+          "count": 5,
+          "sha256": "4b0086eeffee28601bf106bb4ea5c37b2554159457d2e0bb41437fd87152c41b"
+        },
+        "real_estate_floor": {
+          "count": 2,
+          "sha256": "5a568a0cc19eb8df0e2afa0f6c9dae3ace111ca2be6d6448d11688e20d5ab5d6"
+        },
+        "real_estate_building": {
+          "count": 1,
+          "sha256": "2c9f207994ffaf359f715c1caa7ef850f1692653c484350a6c8786ad1ba56a9f"
+        },
+        "real_estate_institution": {
+          "count": 2,
+          "sha256": "c398c86f0e4bb1e2b7dfeb236facd399dac5017846f81f35d94c8115203b6f64"
+        },
+        "identity_role": {
+          "count": 13,
+          "sha256": "070ef689c174b036660ccf60d01c0d17bf09b93fa3a9349931e1f43843fe65c0"
+        },
+        "registry_registryimportreview": {
+          "count": 27,
+          "sha256": "81f7c6ef446cb1f1b96e123fd9950dae7bd965980c3e0356fd77590a83a50a62"
+        },
+        "identity_maildelivery": {
+          "count": 23,
+          "sha256": "f916cfff7d9f075dfccfb150b2686ca66685262f2a624a0aace52c26f5e0957f"
+        },
+        "auth_group": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_importreview": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_officeownership": {
+          "count": 307,
+          "sha256": "d81cedb540ef3c4bdfcb2fb63bed50433a0242b6b094085824967816f3bdad84"
+        },
+        "documents_documentcategorypolicy": {
+          "count": 5,
+          "sha256": "8516b3bdb58d99651947f26af50a344b15bc38961a673884e5d928a972f42b70"
+        },
+        "documents_documentapproval": {
+          "count": 15,
+          "sha256": "a48e0429f5d2b3e0576038188407836a0e38c958e91322ad28d25b6acddadc0c"
+        },
+        "identity_recoverycode": {
+          "count": 50,
+          "sha256": "6866d6284a9916ad2e6ee6ababb1619317ec3062d6f743bb728a6068e75766db"
+        },
+        "identity_professionalprofile": {
+          "count": 404,
+          "sha256": "5f7c8352eebbc383f39dd520aad5de1983e177654dc4e595c2efa9769d1baf42"
+        },
+        "identity_personprofile": {
+          "count": 414,
+          "sha256": "8b038d216fc52bd8c4fe307dde0711762e130599977b882d0dca3313844e25af"
+        },
+        "identity_roleassignment": {
+          "count": 25,
+          "sha256": "9e435a20cab524e5556ca490e8ebc7d91f342c3e29d2834e7c21a34c3de66195"
+        },
+        "documents_documentaccessevent": {
+          "count": 11,
+          "sha256": "d7f87762a9f3acd56e90c6a24d5b311b17273f4845a9331f8fe7fc4fd2d42046"
+        },
+        "registry_personrecord": {
+          "count": 404,
+          "sha256": "d1ac7b6ef8d1183ae8bb1217a794f8727bc777eb2b38974ab81c2fb177ab3757"
+        },
+        "registry_officeassignment": {
+          "count": 454,
+          "sha256": "5677913c94ca276d9805d6e33a7aa0a3df0bd07d4dcb2f397c557a9638626332"
+        },
+        "tickets_ticketassignment": {
+          "count": 501,
+          "sha256": "73c81e1af2027f07de4dfc54b49a3e35e0f947a0bdf1ae8d0bdaf073fdb9d17a"
+        },
+        "tickets_ticketpolicy": {
+          "count": 1,
+          "sha256": "17c1d2dfcc2b264a3afd889addc4a369a010eb1193d1b4d76a327e003fdd1765"
+        },
+        "identity_staffassignment": {
+          "count": 4,
+          "sha256": "0e64a4fdc452f30fb013931d824fdd6e099eb8b978c2dec33ecfc50cb029711f"
+        },
+        "identity_mfacredential": {
+          "count": 5,
+          "sha256": "44d92b5b20bc38a59fbe14efb7c54063b4ca16a28f7e4050763aab900eef41dc"
+        },
+        "file_security_ticketfilescan": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "documents_documentaudience": {
+          "count": 24,
+          "sha256": "597a0a1652b320cefb2a8dbb3bf0f403c3a2f1c5d0e7979e59a791faf91ee43d"
+        },
+        "documents_documentacknowledgement": {
+          "count": 8,
+          "sha256": "a3936796b146f4ba50d9457ffac3aad98cef2b4a9b8df49484b745e659e2fc85"
+        },
+        "identity_institutionmembership": {
+          "count": 22,
+          "sha256": "bb558f3307fcc445c42439e47f2139c13485919dace91e25f97e41229aa68dab"
+        },
+        "documents_documentversionfile": {
+          "count": 25,
+          "sha256": "49c850954d1cd235d57d1e23b19e9861c5f26ba83e4d60bf56ad14353a527e2c"
+        },
+        "tickets_ticketcycle": {
+          "count": 674,
+          "sha256": "42c476370514225392dce7019e14774a389be0db3bcf4900bb48b2288193de44"
+        },
+        "documents_documentreadingrequirement": {
+          "count": 24,
+          "sha256": "03363a92b8a854e5808fe4abd7a6d8e38ed3e5b2c914dc1388d416d17dfbc9e6"
+        },
+        "registry_representationoffice": {
+          "count": 31,
+          "sha256": "a9c823db93cbd8c2613e02b19fa7f394bd761424e6edbccbe64091f0e4281ed5"
+        },
+        "identity_professionalspecialty": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tickets_serviceticket": {
+          "count": 502,
+          "sha256": "411074af28061e8cffc29584c52bb7eb14f041aceffff93da8a1e539cf7339b6"
+        },
+        "registry_directoryvisibilitypreference": {
+          "count": 1,
+          "sha256": "85f11ae174a23cf71553c7b45b55ddc1a3c332c9a9ff5b38bc9450683d11ecf7"
+        },
+        "identity_institutionpolicy": {
+          "count": 1,
+          "sha256": "070c1c4e5141dfcbf26f6ba4139f690075c1f63ff7af1048a8883ac35e89ec2e"
+        },
+        "registry_relationshiprevision": {
+          "count": 825,
+          "sha256": "a959aba9fda70b1095eb1e964bbce9ac24dd255abc3ad6ad79c281377718aad3"
+        },
+        "auth_group_permissions": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tickets_tickettransition": {
+          "count": 1897,
+          "sha256": "04916040852b8ec354e17ac77f9da7368a156f429bc7c71600681a5888712b28"
+        },
+        "tickets_ticketnotification": {
+          "count": 2242,
+          "sha256": "208b03ef6de3fe0875015c61a883a4e1117ee143a95771142bbd88676b729fec"
+        },
+        "tickets_ticketentry": {
+          "count": 2082,
+          "sha256": "db99294e2d0f0aefc40be9b587b44d70e7fc6877756282826a1b63141f4d2efd"
+        },
+        "audit_auditevent": {
+          "count": 5549,
+          "sha256": "8585eea98cb62b60b17adb8dd3dc1c196dd12885a5b5677d3110a2b2b27bbeec"
+        },
+        "documents_documentrecipientsnapshot": {
+          "count": 7388,
+          "sha256": "8d34a1f56897472b033a043b274d16e870849081e2c0b1f5cf04eb54df5f4aa6"
+        }
+      },
+      "files": {
+        "document-evidence/17127359-bf52-49fd-88c6-7f9af6157d73.original.enc": "66da66a34463cdb067f69f71f6b0ed18be564db4dd1a142b84431b66758ab903",
+        "document-evidence/1bbd1867-224d-4c0a-9f54-d440f6b1ae5c.original.enc": "d1d05d6b4ff68aefe0f342f8e17d53abb0560153662a88af6a12ceb6b82dd7bd",
+        "document-evidence/2405425d-caa5-4822-83bb-e06fbdb40e88.original.enc": "57bbd11aa2dcdead03de6f0fedf2176e0239c08e9cdeb4a105634a3deb710596",
+        "document-evidence/2e1171b6-2571-465f-a950-c9778387583f.original.enc": "18b3ee2508cb702f00a3843683ec4ce1f455a003a210316ff9afcecfce2d0662",
+        "document-evidence/386e5432-83be-48e7-ab8b-b45434c1bde4.original.enc": "bacc44b9fae65944f21d07188ef9abe4c69d133566a1d47097b39d3d779394c6",
+        "document-evidence/5c6ffa08-12db-4131-8409-a1cf49826199.original.enc": "4f7ccda158673b8c43676970087dc180d7e6621e198e6083090835dfcb173f6c",
+        "document-evidence/5cb69378-4808-4032-bbbb-1d23dbc262ee.original.enc": "d9f6de4361a199c3542051cd48f044974eb2a1707f2a057f56b34fb4595677b2",
+        "document-evidence/5e2255b0-00ea-45d6-b18b-5441d30afd63.original.enc": "fd225a8b06fbd06bbc55d94a7cc3a217e385c7d3b2c6305d94dee8f1d0c760c8",
+        "document-evidence/615b19bc-a03d-43a1-82a3-e8328d3b6b7b.original.enc": "32d26c70dea6650f15786eb068b688308b9d2096e898e896f4c546551cdf603a",
+        "document-evidence/6a384e20-3be1-4ee2-8f10-e2e4f995bd75.original.enc": "db53bfb87ccfaf8252c67d0752ca16c8b784049bbc18d3bcd4289725d3ba9e49",
+        "document-evidence/6ebcb83e-9197-4635-bdc4-f6b9d5cbd6fe.original.enc": "89a0ee5c8133518c5f9622f0970d1c5fd76ee9a1c8a6b7bb992ad4f570640c0f",
+        "document-evidence/6fde0e1a-a06e-4673-887d-1c8bce513af7.original.enc": "417b4f12e76164003176a09c2746b13374385b9b8ff72d8a6969b6a4f89d912a",
+        "document-evidence/77666cfb-f698-49be-b064-423fadb5379b.original.enc": "06421c3548be4f9e6da8c7901b76938d2126d40631756ca692af7d748b7c8323",
+        "document-evidence/7aadae09-500d-4502-8531-aa54512ce860.original.enc": "ede4992d6156dc0b853420211f347369f7523118a254109b787b6c592d204eab",
+        "document-evidence/7b029023-b612-4ecf-8b21-7da447a7acb3.original.enc": "568e5e9b4b86c9fcf18cb712d0c2f66dc5a4c3d8f368c7534770cc8228790582",
+        "document-evidence/7d794f31-3f84-46eb-8628-64f1a106fce0.original.enc": "14d3f483066c975073ebc099355316d6b2638f0af5473422612f2c6e4f2ab449",
+        "document-evidence/7d825276-72e5-435b-8829-2dabec73c34e.original.enc": "3c0ff8f4fd60908ed9f28a3f594a6b402f2cf93a6bb8b64a7c31b9e89d92b071",
+        "document-evidence/925d2b2f-7d9a-4ae3-82a0-aad0f2710c5f.original.enc": "f3f6c4de9ff2800ce22460babeabe4484f4869087f482a2a30a4459ce39eced1",
+        "document-evidence/93bfc62d-cf8d-4944-9c84-228ec0a3619d.original.enc": "cde7a8e77ed91154b2372e1a44268c0aa033d198984b77df50b82039a3e18e44",
+        "document-evidence/9e659b72-c9a2-488e-9e71-8b8355ca0a81.original.enc": "e3fd6efb41986ccfbbacb3bd42194768616f45a245e7b6f3116e51958738b149",
+        "document-evidence/a325ea4d-e4db-4cbf-80f7-29df590b7bbc.original.enc": "81a49acf9f7fdc02519d47148e2b2272abe9c3d4df5a51a8de3f65330253b060",
+        "document-evidence/b7b5a3ec-ab03-49c0-8636-c4f5c9c06b19.original.enc": "efcf37d93e71a4cdda45457680204dbdad89b6a4bd96e47875aee5616e1f2858",
+        "document-evidence/ca1e8fe9-a27d-44c7-90d8-06766f038d03.original.enc": "ff4993b7628809668175692b30ceef06d116e82ff158cdc9d15351ab57223673",
+        "document-evidence/d576735b-86df-4fce-b05a-c05b51ac521c.original.enc": "88a93a6b621c86065e6d6d4ce486d33e8d2f4f1e1ad855d430465de6b92891ae",
+        "document-evidence/debf48b0-cdef-4371-b097-8ccd2434b8bd.original.enc": "f05c08f6508f5c51242d23f914a07ae4a5e0129eb00f6ac090be47c9052b5d8a",
+        "document-evidence/e835b037-b15e-47a4-b6c7-8beea1078ae2.original.enc": "1eeb93b60c3c100f43ceacb09edfc4fc3d5ec28ac861dcbb073e53579e47f0d1",
+        "document-evidence/ea95c74f-5969-4ef0-bb5f-3d005754bf14.original.enc": "ce59750517834cc94bbb888ca28eb249a35fd164c256ca85e7bbd269c49c63f4",
+        "document-evidence/ed46ffa9-91be-4fa4-93f2-8dea4d2af6ca.original.enc": "b5c1a9c6c592c3f0278677a04539f7d78fc8db0242ac44fda38f78259c5e6059",
+        "document-evidence/f865f6da-be64-441e-aa19-78cbd1e9555d.original.enc": "615d2aa381e10cf223319596af2fc1a46bd7a0826de6b33eacd03ecaa5f3742d",
+        "mail/03e3ee6e-e1aa-4bfa-8806-6d1deeb7d24a.enc": "60ed317f83333bc40e79959545ee3c72249f6d865099306f6049a3aba0521490",
+        "mail/052597ea-896a-4c30-abeb-a1153504dd6c.enc": "75527f023bd2bf72535433a8d1d5dd8661496f48fcac4874436f3562b671c1ac",
+        "mail/08a422c7-90c3-4238-9239-34d0dcae65cc.enc": "a9f1adb0a78f8815f16746e5bbe36a7dfb2059a3fbab7a46694954ad04dab5cf",
+        "mail/11d4c381-f5de-4762-8c31-4e57a184b46f.enc": "c126687dd852a501b9d918db78eb3d9013da3a64d6d3c93e1096581a957ffccc",
+        "mail/30f1a0cb-1cbb-40d2-b317-0ef88d4f9c21.enc": "39860f6e949cfbd3fe7bda95b149a62c514190d0b6119bcb4a7560fea3ee7c1e",
+        "mail/34ed256b-0e2c-43a9-b342-4a24bffa77b6.enc": "2ca62669e7312c56a71785502bfcc063731d1285bd48f3885db5ba8722cd2be1",
+        "mail/43d8a39b-6e36-473f-a94b-b245264806b7.enc": "b04762d004fdc5c76c013b0c5890cbcf2227d16c716750ecf4f993751871c11b",
+        "mail/4b848ebe-8f48-4abf-beab-3d9e7907aad4.enc": "9af6e18198d85beb2204f4bc28152d751c833615862ec6430933fdec738a9515",
+        "mail/59de0587-9296-4523-8bef-1b2ebc91a231.enc": "5f33440ab44dd0c808fe5a32001b863a5f4ffca243256aacb253e33acd11d110",
+        "mail/5bf34ea5-be69-4a42-9694-a04f4dd12467.enc": "5bf9744bb747f25567707009d2d040dd1ed09ffd7ce920ab3fb4ad7da25bd583",
+        "mail/6c9eec2e-420e-484f-af55-dfd3c5146b70.enc": "3146a46dfa4e380062ca2641000af5ad7c115a1a46d8cb3baa7841cd3a2a0e82",
+        "mail/722ad668-4015-4fd9-9998-ba1e9bf66848.enc": "d274691d31fe53109cc311c1369eb1f5c25051cbae54d2e0d67e3b69dcac5164",
+        "mail/76299c6c-b7bb-457b-969f-e585ead51da3.enc": "ae6265dd017c7d55fde2c656fdfbf4c7e8712aa7b1ae957809e9f8c2d376394e",
+        "mail/7bd07dfc-e2eb-4a1a-ae14-fe3c379e56aa.enc": "e66a8255e43ffe3a8c39689d71ca382dc13448fb627be2bf76ff5752dd45840c",
+        "mail/9436b80d-da76-4035-9b35-05c530b8b610.enc": "6a9dd9f6ae12a89c5cb63a15f893b7af125b3c4fe7b9caa29526182790b91116",
+        "mail/b982618d-ff2a-43fb-a1a1-fff3d2b08878.enc": "1b30bb0bfce00035afc5e4012bb9856ef9966ae8b16b7900ae37a6579b9ff63a",
+        "mail/bedae8f0-885b-4506-8255-d9b18a713ddd.enc": "a6b3686f84d668989ec4a04d9b8deb53e00d15b63fd8c3de2fd1dcced923763a",
+        "mail/c8db80f0-d387-476c-84f7-4640c705c050.enc": "ec717876307ce9ca5da181bd8fb0130dfd812f033bb4ef071e2ee68f1b7dddd6",
+        "mail/cf54023e-e5c2-4a5a-a313-49763be09ec1.enc": "a80ada1ad999f2cda09762c1f8df2216f1bfaa330c7aa9ee048508a26e23a399",
+        "mail/d18e3b01-affc-4142-88dd-1b7ae5da1721.enc": "9ef024ceea218f1e194fa4563c9983e546320b214e25401e7fde8b8f424f5a55",
+        "mail/e130c593-9607-4720-ae39-582833b4a4e3.enc": "2e82467e2311e21bd0c84eed5a05ce8cec4be104533882dd657fd13f2cd1ad21",
+        "mail/f198e910-781f-493d-9abb-258733b7d377.enc": "c0125acd0d8e6288ae2ba989d454ce2690b2a83fadc583f3af080d718bd2b2a8",
+        "registry-imports/0af93f5c-4269-4903-8469-6806b43d5c1e.enc": "887497bddcf39ef450dc156e8734180eabf8a1f163b8a09abfa754d7b0ea3076",
+        "registry-imports/0b05c908-c097-4643-a020-a4eafed9e0bf.enc": "e3ef32868231e0de72f588310f33c255ea21daa1f15806acce2abfbde358fea1",
+        "registry-imports/0c245c95-0c6e-4954-9f69-9866ca723553.enc": "f2d16c9605cbf6aa246e71efb793457365cee6b9670423f5a00b36b700e0c657",
+        "registry-imports/28bb9ea1-1ed9-4f10-803c-675008c1f1b7.enc": "6a078dcafe7fd551bae7fbf1bcaaae807d0c63d76474024ba0b795776187941b",
+        "registry-imports/2b578773-a893-4d1b-a8ee-e6f972f9b2e3.enc": "784e6a96b624b9f2b6ebc6b8cb2c4ba074d445eb4b3b13c304df9bad37144574",
+        "registry-imports/3f878e17-ad5b-41d6-b326-ab9b4bcad5cf.enc": "8e41081998b73c2c99f2f97b2d35c4ab24af1b12cec0f0c993a12cc2f199019a",
+        "registry-imports/51a37101-9067-4175-9e13-5a6d134f4dc3.enc": "cc8a26a44ff46b1306d9546098f6bb83ef7e664f0a6697de5e56eddf75481136",
+        "registry-imports/51ce9886-0da3-4c4a-89e1-e4aed41aab37.enc": "b99acb9d21587c60f697ee91b4af490c1bd10abc0b062a6a82e0d025b3ba2958",
+        "registry-imports/5b008f68-92b5-4132-9720-59dc206da2f1.enc": "fa43a8d38b4587470a114f2d4dfb72f4741a83ccfbd66306d63dd8bca2629bb4",
+        "registry-imports/5cc4cdef-e92f-42f4-bd74-7761485257b1.enc": "345c7a98175df616c07207f92b86aec6fe27ea870f58b9a58ba5bd464be1246c",
+        "registry-imports/5fbfab02-532d-4cbf-880a-617cab002605.enc": "ae90747a9ea26bdc7470d8092abd240ffa581756cc1e5345eef48eea7077c394",
+        "registry-imports/6557849c-9ef7-4d99-8085-50bbecb25f0c.enc": "791e0d9737ce754a8928c38609efc41d126f45404b4734cf42d4e0bf9d729916",
+        "registry-imports/78a3bcac-882a-4c0e-914e-f5e2bcc6fd66.enc": "b4279191967458c8248a5f84046bc2b0e2ded7ec56402e7fc17d6d48327b3ee0",
+        "registry-imports/7afea332-6886-409c-b494-ebca700cb1a3.enc": "595107de8f13d38ddba9af3056e7fd1edcf52943bc40617c13d0e4a21558a6cf",
+        "registry-imports/7b85239f-1d93-40e3-929d-46b0d0068d42.enc": "aa776031f1b5b98ec695775d9e5236f5c89ac3ffd88b58e80bb96495e60a8863",
+        "registry-imports/8bb58286-b695-4de1-b992-6d4b1d44e94a.enc": "48d3640d61c5da995a1978b9f05a99bf88320b9131031e1f3f9aeb1e9beb8f05",
+        "registry-imports/93c1e4a3-c4b1-4eb5-9239-0f6f93a8a5aa.enc": "dfdec9709cddac21a04a873e796c2c4958f5c9028e2254328917840e9d499bde",
+        "registry-imports/988a4518-8d9c-4825-a58a-f27ab22372e6.enc": "d12150b77905a6614d21afec8d75962e51da4d46ab6178f13d63b8b5e6814658",
+        "registry-imports/99e39948-319e-4aec-b6de-9831625e496e.enc": "005a27b9c183a9eb4e04835a5aba8075d8cd4036a3f7a35c98d6695854f386e6",
+        "registry-imports/af0f7d6d-041b-448d-b9c4-81bee6c4ff33.enc": "cadf803f372b07de3aa9915549a22896b818014918ca8ccd2594217d467526fb",
+        "registry-imports/b9144a8c-1792-484c-867b-6af69738f6a5.enc": "8f88d1e179e3a5aebbfe514e087020dc24c1acc405e724f23c30321516546256",
+        "registry-imports/b9bd43ae-1501-4558-8d8f-04920a62d315.enc": "cbaaaa2449d94bf6dfba0d8fb0f98abdb66cce53dc22a548befc8131a22246a5",
+        "registry-imports/c8befb5f-31e9-4fd1-8434-29a449bd85ef.enc": "31e14aa9244da5fc8da3e022e88b55e64f15ddedb2ef4e0881cf6c14c6461742",
+        "registry-imports/cc1396b0-9208-4028-b025-05ec9d9c75ee.enc": "13f322cc8470ec5e09b21e89428ba654e975f6580de3502110f85c2b3e8ad16e",
+        "registry-imports/cc3e7881-5876-44c6-940d-7051b60b6870.enc": "78957700483415f7180fa055c036f3c91a51d4ba6ea6e0ca2c2fa16c031798e8",
+        "registry-imports/f3a67406-44ba-4f90-8f26-0486e3dd25ae.enc": "c7814e4b5c79fd8734c80bb828ae4cc53facca7f72316ae8abf593709d6ad205",
+        "registry-imports/f641c44f-02dc-42c0-a671-331a1f40c4c1.enc": "040dc69b43aee559337e3d0cfb84354158ff3e0821f7531ccaf3a79a124c0f01",
+        "ticket-evidence/40cecbb5-f50a-4288-915f-abc3e4f719f0.original.enc": "16c52356649f1322b2271fc392ef1f297701de2630aab6ccff424c8883910183",
+        "ticket-evidence/40cecbb5-f50a-4288-915f-abc3e4f719f0.sanitized.enc": "9e7651b2edc6006533f53d3fff8f20960757969a80d93af3098fbf6a837c3ff4",
+        "ticket-evidence/42ec0f05-3383-405b-bb40-796cbf3e4538.original.enc": "c6894011720489df7a7c0e968c9629fda169334960286f2b72a1479954ed6883",
+        "ticket-evidence/42ec0f05-3383-405b-bb40-796cbf3e4538.sanitized.enc": "f3c60fc5bf95b24cd3cf7b17e15c7169d53dbb8412c18a7c4b5fcc9f8da2c562",
+        "ticket-evidence/b3b174a0-7463-4e07-8ef8-79f5bcfbcb41.original.enc": "cf8609ee20fbd2e44d69f08d4a2b2eafcdca98fb09fb48a1d3e30a6dd04833bd",
+        "ticket-evidence/b3b174a0-7463-4e07-8ef8-79f5bcfbcb41.sanitized.enc": "976d0ad1a180e53de471bc4ab104795385a831f660394bd8f7db8cfd45dc0bce"
+      },
+      "active_reference_sha256": "b7b9cb82f84ed3e1eae27ecc6130d4f3f0ccf71e85b1f7f3566360e718858d6b",
+      "preserved": true,
+      "status": "PASS",
+      "elapsed_seconds": 113.163,
+      "resources_after": {
+        "memory_available_bytes": 5604667392,
+        "disk_free_bytes": 27921719296
+      },
+      "command": "uv run python tests/validate_preview_lifecycle.py persistence"
+    }
+  },
+  "browser_after_restart": {
+    "evidence": "reports/F3.1/runs/20261209T213328878Z-6f74fff4/retained-browser-validation.json",
+    "result": {
+      "status": "PASS",
+      "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "restored_from": null,
+      "ticket": "/portal/tickets/1a0aaf7c-3657-4728-9d62-c733601f990e/",
+      "document": "/portal/documents/827fd170-e88b-4585-884b-35d742615aa4/",
+      "acknowledgement_preserved": true,
+      "administrator_mfa": "PASS",
+      "invited_account_login": "PASS",
+      "download": "PASS"
+    }
+  },
+  "reset": {
+    "evidence": "reports/F3.1/runs/20261209T212741Z-56bc041e/lifecycle-reset.json",
+    "result": {
+      "stage": "reset",
+      "instance_id": "47b7c703-40b6-4c9f-870c-fc54700b5cc7",
+      "resources_before": {
+        "memory_available_bytes": 5419646976,
+        "disk_free_bytes": 27668676608
+      },
+      "original_preserved": true,
+      "failed_preparation_kept_reference": true,
+      "new_instance": "3fb2c88d-a27b-4085-bb77-2318c032bd53",
+      "historical_selection": "PASS",
+      "final_instance": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+      "status": "PASS",
+      "elapsed_seconds": 199.678,
+      "resources_after": {
+        "memory_available_bytes": 5495324672,
+        "disk_free_bytes": 27419303936
+      },
+      "command": "uv run python tests/validate_preview_lifecycle.py reset"
+    }
+  }
+}

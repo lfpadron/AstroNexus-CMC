@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "reviewer": "Codex image inspection, not human acceptance",
+  "images": [
+    "reports/F3.1/runs/20261209T201340094Z-ec139384/screenshots/preview-public-home.png",
+    "reports/F3.1/runs/20261209T202636577Z-dbf048d1/screenshots/preview-home-320.png",
+    "reports/F3.1/runs/20261209T201930347Z-49195cc8/screenshots/preview-document-export-success.png",
+    "reports/F3.1/runs/20261209T210604549Z-8f9b7636/screenshots/preview-export-error.png"
+  ],
+  "observed": "Readable hierarchy, explicit DEMO, no horizontal overflow in 320 px capture; distinct export success/error feedback; institutional image remains a declared placeholder.",
+  "human_validation": "NOT RUN"
+}

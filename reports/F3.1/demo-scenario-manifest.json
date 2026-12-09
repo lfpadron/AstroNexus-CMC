@@ -1,0 +1,155 @@
+{
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "users": {
+    "admin": {
+      "id": "d86c3446-3956-475d-acf2-b1d8dee53e92",
+      "initial_roles": [
+        "SYSTEM_ADMIN"
+      ],
+      "scenario": "Administración técnica; sin acceso de negocio por este rol.",
+      "initial_password_matches": true
+    },
+    "doctor": {
+      "id": "979e091b-0aac-4463-a3d1-ddbbc41b723d",
+      "initial_roles": [
+        "DOCTOR"
+      ],
+      "scenario": "Médico ocupante: consultorios, incidencias y documentos autorizados.",
+      "initial_password_matches": true
+    },
+    "owner": {
+      "id": "e63feeab-9c8a-414c-af36-ec6bb1df2ae1",
+      "initial_roles": [
+        "OWNER"
+      ],
+      "scenario": "Propietario no médico: titularidad y lectura documental.",
+      "initial_password_matches": true
+    },
+    "staff": {
+      "id": "e2334197-aa7e-4c8d-87bc-6b49e3c292cf",
+      "initial_roles": [
+        "SERVICE_STAFF"
+      ],
+      "scenario": "Personal de mantenimiento de su área.",
+      "initial_password_matches": true
+    },
+    "manager": {
+      "id": "cae5b37c-e22d-47ec-b886-a46d337bf116",
+      "initial_roles": [
+        "AREA_MANAGER",
+        "DOCUMENT_EDITOR"
+      ],
+      "scenario": "Responsable de mantenimiento y editor documental.",
+      "initial_password_matches": true
+    },
+    "committee": {
+      "id": "f136383b-d5e2-443a-9673-f0a9ffb6276d",
+      "initial_roles": [
+        "COMMITTEE_MEMBER"
+      ],
+      "scenario": "Comité: supervisión autorizada sin administración técnica.",
+      "initial_password_matches": true
+    },
+    "publisher": {
+      "id": "9e9d995d-809e-41be-8c64-af8b3151d626",
+      "initial_roles": [
+        "PUBLISHER"
+      ],
+      "scenario": "Publicación documental; separado del aprobador.",
+      "initial_password_matches": true
+    },
+    "multiple": {
+      "id": "a835a26b-baf8-49a1-8c3e-d38d5a68ae58",
+      "initial_roles": [
+        "DOCTOR",
+        "OWNER"
+      ],
+      "scenario": "Médico propietario y representante, con varios consultorios.",
+      "initial_password_matches": true
+    },
+    "suspended": {
+      "id": "d971c1f3-c251-4f17-83c0-c44a0cdaf54c",
+      "initial_roles": [
+        "OWNER"
+      ],
+      "scenario": "Cuenta suspendida para verificar acceso denegado.",
+      "initial_password_matches": true
+    },
+    "admin2": {
+      "id": "ab33ea38-b743-4e60-b71e-504c262fbb01",
+      "initial_roles": [
+        "SYSTEM_ADMIN"
+      ],
+      "scenario": "Administración técnica; sin acceso de negocio por este rol.",
+      "initial_password_matches": true
+    },
+    "admin3": {
+      "id": "f4587ba4-2a96-4696-bee7-9e3de3e8d408",
+      "initial_roles": [
+        "SYSTEM_ADMIN"
+      ],
+      "scenario": "Administración técnica; sin acceso de negocio por este rol.",
+      "initial_password_matches": true
+    },
+    "reserve": {
+      "id": "9aadb140-809a-4478-97e0-919dde3109e7",
+      "initial_roles": [
+        "SYSTEM_ADMIN"
+      ],
+      "scenario": "Administrador suplente; su nombramiento no equivale a habilitación vigente.",
+      "initial_password_matches": true
+    },
+    "activation": {
+      "id": "5ce551dc-2999-4fe2-b4b6-90520b49fb7c",
+      "initial_roles": [
+        "OWNER"
+      ],
+      "scenario": "Persona pendiente de activación mediante invitación local.",
+      "initial_password_matches": false
+    },
+    "outsider": {
+      "id": "efb678a7-7eae-4f92-b229-8d1f814021e6",
+      "initial_roles": [
+        "OWNER"
+      ],
+      "scenario": "Persona de otra institución: denegación del ámbito principal.",
+      "initial_password_matches": true
+    },
+    "coordinator": {
+      "id": "d9325e9a-72a6-43c8-8495-932836b30e04",
+      "initial_roles": [
+        "DOCUMENT_CUSTODIAN",
+        "TICKET_COORDINATOR"
+      ],
+      "scenario": "Coordinación de tickets y custodia documental.",
+      "initial_password_matches": true
+    },
+    "supervisor": {
+      "id": "b7838d06-889e-4723-bfdc-d5ea73c65fed",
+      "initial_roles": [
+        "DOCUMENT_APPROVER",
+        "DOCUMENT_SUPERVISOR",
+        "TICKET_SUPERVISOR"
+      ],
+      "scenario": "Supervisión de tickets y documentos; aprobación documental.",
+      "initial_password_matches": true
+    },
+    "receiver": {
+      "id": "c4a3276a-12a0-48b4-af27-b918cbc5577e",
+      "initial_roles": [
+        "AREA_MANAGER"
+      ],
+      "scenario": "Responsable receptor del área de limpieza.",
+      "initial_password_matches": true
+    },
+    "cleaner": {
+      "id": "6910447d-408c-4321-9b09-f402700c1f98",
+      "initial_roles": [
+        "SERVICE_STAFF"
+      ],
+      "scenario": "Personal de limpieza de su área.",
+      "initial_password_matches": true
+    }
+  },
+  "continuity_until_utc": "2027-03-09T19:57:30.941763+00:00"
+}

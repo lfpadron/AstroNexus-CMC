@@ -1,0 +1,6 @@
+{
+  "status": "RESOLVED",
+  "failed_attempt": "reports/F3.1/runs/20261209T215126624Z-7ffb71d7/accessibility/playwright-public.json",
+  "reason": "HP-009 requires both Django port 8000 and PostgreSQL 55432 closed; concurrent catalog validation temporarily owned 8000.",
+  "resolution": "Public regression repeated alone after catalog web server terminated; no assertion or application control changed."
+}

@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "personRoute": "/portal/registry/persons/d8a5431e-7446-431a-b824-de66daf2d72c/",
+  "ownership": "/portal/registry/ownership/ab5e1758-12fd-4714-aa7b-15ef9375fede/",
+  "existing_person_preserved": true,
+  "acknowledgement_inherited": false,
+  "mail": "local encrypted capture",
+  "mutations": "UI only"
+}

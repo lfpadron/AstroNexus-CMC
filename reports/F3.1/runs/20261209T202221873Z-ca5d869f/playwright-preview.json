@@ -1,0 +1,251 @@
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--config=playwright.preview.config.ts",
+      "--grep",
+      "F31-E2E-00[7-8]"
+    ],
+    "configFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\playwright.preview.config.ts",
+    "rootDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/.cache/preview/instances/821468af-17b5-48ee-9c23-5e7cb6df44ee/browser-results/20261209T202221873Z-ca5d869f",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "C:/Users/lfpad/Documents/Scripts/AstroNexus-CMC/frontend/public-site/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/preview.spec.ts"
+        ],
+        "timeout": 240000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T202221873Z-ca5d869f",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "snapshotDir": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests",
+        "testIgnore": [],
+        "testMatch": "**/preview.spec.ts",
+        "timeout": 240000,
+        "use": {
+          "baseURL": "http://127.0.0.1:8080",
+          "browserName": "chromium",
+          "timezoneId": "America/Mexico_City",
+          "screenshot": "off",
+          "trace": "off",
+          "video": "off",
+          "viewport": {
+            "width": 1440,
+            "height": 1000
+          },
+          "actionTimeout": 15000,
+          "navigationTimeout": 30000
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3.1\\runs\\20261209T202221873Z-ca5d869f/playwright-preview.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "preview.spec.ts",
+      "file": "preview.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "F31-E2E-007 invitation links an existing person, retains ownership and inherits no reading",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 7044,
+                  "error": {
+                    "message": "TypeError: Cannot read properties of undefined (reading 'office_id')",
+                    "stack": "TypeError: Cannot read properties of undefined (reading 'office_id')\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:170:75",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                      "column": 75,
+                      "line": 170
+                    },
+                    "snippet": " \u001b[90m 168 |\u001b[39m     \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=reference]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'OWN-PREVIEW-'\u001b[39m\u001b[33m+\u001b[39munique)\u001b[33m;\u001b[39m\n \u001b[90m 169 |\u001b[39m     \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=person_id]'\u001b[39m)\u001b[33m.\u001b[39mselectOption(personId)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 170 |\u001b[39m     \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=office_id]'\u001b[39m)\u001b[33m.\u001b[39mselectOption(fixture\u001b[33m.\u001b[39mregistry\u001b[33m.\u001b[39moffice_id)\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 171 |\u001b[39m     \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=starts_at]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'2026-12-01T08:00'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m 172 |\u001b[39m     \u001b[36mawait\u001b[39m admin\u001b[33m.\u001b[39mlocator(\u001b[32m'[name=reason]'\u001b[39m)\u001b[33m.\u001b[39mfill(\u001b[32m'Titularidad sintética previa a cuenta'\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mawait\u001b[39m submit(admin)\u001b[33m;\u001b[39m\n \u001b[90m 173 |\u001b[39m     \u001b[36mawait\u001b[39m expect(admin)\u001b[33m.\u001b[39mtoHaveURL(\u001b[35m/\\/ownership\\/[0-9a-f-]+\\/$/\u001b[39m)\u001b[33m;\u001b[39m \u001b[36mconst\u001b[39m ownership\u001b[33m=\u001b[39m\u001b[36mnew\u001b[39m \u001b[33mURL\u001b[39m(admin\u001b[33m.\u001b[39murl())\u001b[33m.\u001b[39mpathname\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                        "column": 75,
+                        "line": 170
+                      },
+                      "message": "TypeError: Cannot read properties of undefined (reading 'office_id')\n\n  168 |     await admin.locator('[name=reference]').fill('OWN-PREVIEW-'+unique);\n  169 |     await admin.locator('[name=person_id]').selectOption(personId);\n> 170 |     await admin.locator('[name=office_id]').selectOption(fixture.registry.office_id);\n      |                                                                           ^\n  171 |     await admin.locator('[name=starts_at]').fill('2026-12-01T08:00');\n  172 |     await admin.locator('[name=reason]').fill('Titularidad sintética previa a cuenta'); await submit(admin);\n  173 |     await expect(admin).toHaveURL(/\\/ownership\\/[0-9a-f-]+\\/$/); const ownership=new URL(admin.url()).pathname;\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:170:75"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:22:23.160Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T202221873Z-ca5d869f\\preview-F31-E2E-007-invita-db788-hip-and-inherits-no-reading\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts",
+                    "column": 75,
+                    "line": 170
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-00452e92d8bff6bc009c",
+          "file": "preview.spec.ts",
+          "line": 156,
+          "column": 1
+        },
+        {
+          "title": "F31-E2E-008 native export without JavaScript keeps CSRF protection",
+          "ok": false,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 240000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "",
+              "projectName": "",
+              "results": [
+                {
+                  "workerIndex": 1,
+                  "parallelIndex": 0,
+                  "status": "failed",
+                  "duration": 15546,
+                  "error": {
+                    "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 15000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    33 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n",
+                    "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 15000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    33 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview-helpers.ts:29:57)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:198:3",
+                    "location": {
+                      "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview-helpers.ts",
+                      "column": 57,
+                      "line": 29
+                    },
+                    "snippet": "\u001b[90m   at \u001b[39mpreview-helpers.ts:29\n\n \u001b[90m 27 |\u001b[39m     \u001b[36mawait\u001b[39m page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'button'\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m'Verificar código'\u001b[39m\u001b[33m,\u001b[39m exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m })\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m 28 |\u001b[39m   }\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m   \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m'heading'\u001b[39m\u001b[33m,\u001b[39m { level\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m }))\u001b[33m.\u001b[39mtoContainText(\u001b[32m'Bienvenido'\u001b[39m)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                                         \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m }\n \u001b[90m 31 |\u001b[39m \u001b[36mexport\u001b[39m \u001b[36masync\u001b[39m \u001b[36mfunction\u001b[39m inspect(page\u001b[33m:\u001b[39m \u001b[33mPage\u001b[39m\u001b[33m,\u001b[39m name\u001b[33m:\u001b[39m string) {\n \u001b[90m 32 |\u001b[39m   \u001b[36mconst\u001b[39m file \u001b[33m=\u001b[39m \u001b[32m`${evidenceDirectory}/screenshots/preview-${name}.png`\u001b[39m\u001b[33m;\u001b[39m"
+                  },
+                  "errors": [
+                    {
+                      "location": {
+                        "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview-helpers.ts",
+                        "column": 57,
+                        "line": 29
+                      },
+                      "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoContainText\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m failed\n\nLocator: getByRole('heading', { level: 1 })\nExpected substring: \u001b[32m\"\u001b[7mBienveni\u001b[27mdo\"\u001b[39m\nReceived string:    \u001b[31m\"\u001b[7mAcceso al portal priva\u001b[27mdo\"\u001b[39m\nTimeout: 15000ms\n\nCall log:\n\u001b[2m  - Expect \"toContainText\" getByRole('heading', { level: 1 }) with timeout 15000ms\u001b[22m\n\u001b[2m  - waiting for getByRole('heading', { level: 1 })\u001b[22m\n\u001b[2m    33 × locator resolved to <h1>Acceso al portal privado</h1>\u001b[22m\n\u001b[2m       - unexpected value \"Acceso al portal privado\"\u001b[22m\n\n\n   at preview-helpers.ts:29\n\n  27 |     await page.getByRole('button', { name: 'Verificar código', exact: true }).click();\n  28 |   }\n> 29 |   await expect(page.getByRole('heading', { level: 1 })).toContainText('Bienvenido');\n     |                                                         ^\n  30 | }\n  31 | export async function inspect(page: Page, name: string) {\n  32 |   const file = `${evidenceDirectory}/screenshots/preview-${name}.png`;\n    at login (C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview-helpers.ts:29:57)\n    at C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview.spec.ts:198:3"
+                    }
+                  ],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T20:22:31.506Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "error-context",
+                      "contentType": "text/markdown",
+                      "path": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\preview\\instances\\821468af-17b5-48ee-9c23-5e7cb6df44ee\\browser-results\\20261209T202221873Z-ca5d869f\\preview-F31-E2E-008-native-47e0e-cript-keeps-CSRF-protection\\error-context.md"
+                    }
+                  ],
+                  "errorLocation": {
+                    "file": "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\frontend\\public-site\\tests\\preview-helpers.ts",
+                    "column": 57,
+                    "line": 29
+                  }
+                }
+              ],
+              "status": "unexpected"
+            }
+          ],
+          "id": "f7191c1356a09079afd8-dde8a0a80b743cea8ce5",
+          "file": "preview.spec.ts",
+          "line": 196,
+          "column": 1
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T20:22:21.882Z",
+    "duration": 25707.597,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "instance_id": "f3706885-517e-4bea-921d-24b60088c56e",
+  "restored_from": "20261209T204200Z-e0de70f1",
+  "ticket": "/portal/tickets/1a0aaf7c-3657-4728-9d62-c733601f990e/",
+  "document": "/portal/documents/827fd170-e88b-4585-884b-35d742615aa4/",
+  "acknowledgement_preserved": true,
+  "administrator_mfa": "PASS",
+  "invited_account_login": "PASS",
+  "download": "PASS"
+}

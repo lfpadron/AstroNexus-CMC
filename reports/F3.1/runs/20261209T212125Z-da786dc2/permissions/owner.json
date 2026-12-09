@@ -1,0 +1,1 @@
+{"actor_role": "owner", "checks": [{"endpoint": "", "expected": 200, "observed": 200, "status": "PASS"}, {"endpoint": "a048bd2c-8a22-4fce-9423-84ee06aacfce/", "expected": 200, "observed": 200, "status": "PASS"}, {"endpoint": "metrics/", "expected": 403, "observed": 403, "status": "PASS"}]}

@@ -1,0 +1,18 @@
+{
+  "stage": "degraded",
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "resources_before": {
+    "memory_available_bytes": 5486510080,
+    "disk_free_bytes": 27419074560
+  },
+  "public_with_backend_off": 200,
+  "private_with_backend_off": 503,
+  "recovered": "READY",
+  "status": "PASS",
+  "elapsed_seconds": 32.64,
+  "resources_after": {
+    "memory_available_bytes": 5458079744,
+    "disk_free_bytes": 27345051648
+  },
+  "command": "uv run python tests/validate_preview_lifecycle.py degraded"
+}

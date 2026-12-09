@@ -1,0 +1,14 @@
+{
+  "instance_id": "821468af-17b5-48ee-9c23-5e7cb6df44ee",
+  "task": "close-tickets",
+  "mode": "DRY_RUN",
+  "results": {
+    "mode": "DRY_RUN",
+    "candidates": 0,
+    "closed": 0,
+    "skipped": 0,
+    "limit": 100,
+    "timestamp_utc": "2026-12-09T21:33:24.595397+00:00"
+  },
+  "persistent_schedule": false
+}
