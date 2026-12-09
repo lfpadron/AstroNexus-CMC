@@ -1,0 +1,204 @@
+{
+  "phase": "F3",
+  "acceptance": "ACCEPTED_WITH_RESERVATIONS",
+  "historical_result": "WARNING",
+  "functional_review": "Satisfactory, no deviations observed, as reported by the owner",
+  "f31_authorized": true,
+  "production_authorized": false,
+  "checks": [
+    {
+      "id": "F3-A11Y-MAN-001",
+      "original_instructions": "Sin ratón, entrar en Documentos, buscar, abrir historial, descargar y confirmar. Todos los controles alcanzables y activables; sin trampas.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-002",
+      "original_instructions": "Con lector de pantalla, recorrer títulos, campos, errores, tabla de métricas y confirmación. Se anuncian nombre, función, estado y asociaciones.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-003",
+      "original_instructions": "Recorrer con Tab y Shift+Tab, usar salto al contenido y corregir un error. Foco perceptible, orden lógico y retorno previsible.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-004",
+      "original_instructions": "Probar tema normal y alto contraste del sistema. Enlaces, foco, estados y errores se distinguen sin depender solo del color.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-005",
+      "original_instructions": "En dispositivo táctil físico, seleccionar audiencia, filtros, historial y confirmación. Objetivos operables sin activaciones accidentales.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-006",
+      "original_instructions": "Usar zoom real del navegador y texto ampliado, hasta el equivalente de 320 CSS px. No perder información ni controles; revisar tablas con desplazamiento contenido.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-007",
+      "original_instructions": "Comparar reglamento vigente con versiones anteriores mediante historial. Identificar documento permanente, número, sustitución y restricciones.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-008",
+      "original_instructions": "Comparar estados financieros de octubre, noviembre y diciembre; abrir corrección de noviembre. Explicar la diferencia entre periodo, publicación y vigencia.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-009",
+      "original_instructions": "Consultar y descargar sin confirmar; después marcar la casilla expresa. Reconocer que las dos primeras acciones no confirman lectura ni acreditan comprensión o firma jurídica.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-010",
+      "original_instructions": "Revisar pendientes antes y después de confirmar y al publicar una versión nueva. La confirmación anterior no satisface otra versión.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-011",
+      "original_instructions": "Preparar un grupo propietarios+piso y dos grupos alternativos; revisar conteos. Comprender AND entre dimensiones y OR entre grupos sin exponer identidades.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-012",
+      "original_instructions": "Preparar, consultar el archivo, enviar a revisión y aprobar con persona distinta. Identificar revisión exacta, audiencia, archivo seleccionado y separación de facultades.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-013",
+      "original_instructions": "Comparar archivo aceptado sintético, rechazado y motor no disponible. Comprender qué queda bloqueado y que la demostración no prueba un escaneo real.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-014",
+      "original_instructions": "Revisar versión revocada con historial autorizado y versión restringida. Distinguir conservación histórica de disponibilidad ordinaria.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-015",
+      "original_instructions": "Buscar por título y texto extraíble, usar filtros y búsqueda sin resultados. Comprender ámbito y ausencia de OCR.",
+      "status": "PASS",
+      "source": "Reported by project owner in F3.1 mandate",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-016",
+      "original_instructions": "Enviar un borrador incompleto, intervalo invertido y revisión desactualizada. Los mensajes orientan la corrección y conservan información no sensible.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-017",
+      "original_instructions": "Exportar lectura agregada y nominal autorizada; abrir las cinco hojas. Verificar encabezados, fechas, filtros, congelación y significado de denominadores.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    },
+    {
+      "id": "F3-A11Y-MAN-018",
+      "original_instructions": "Consultar como representante con varios consultorios y revisar reporte nominal autorizado. Distinguir persona actuante, entidad representada y asociaciones históricas; no atribuir lectura al representado.",
+      "status": "NOT RUN",
+      "source": "No matching complete human result reported",
+      "execution_date": null,
+      "device": null,
+      "browser": null,
+      "observations": null
+    }
+  ],
+  "reported_results_count": 10,
+  "unique_original_criteria_pass": 9,
+  "reconciliation": "Consultation/download and explicit reading confirmation both map to F3-A11Y-MAN-009; current/history distinction to 007; search/filters to 015. Original texts retained; devices/dates/tools not supplied. Remaining categories and understanding results are pending; unmatched original criteria remain NOT RUN.",
+  "additional_pending_reported": [
+    "Comprensión de categorías documentales",
+    "Comprensión de borradores y revisiones",
+    "Comprensión de aprobación y publicación",
+    "Comprensión de vigencias y periodos",
+    "Selección de audiencias",
+    "Comprensión de revocaciones y restricciones",
+    "Indicadores y exportación Excel",
+    "Mensajes de error y recuperación"
+  ],
+  "not_transferred_to_f31": true
+}

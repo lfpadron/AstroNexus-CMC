@@ -1,0 +1,1130 @@
+{
+  "recorded_at_utc": "2026-12-09T19:29:14.659733+00:00",
+  "status": "PASS",
+  "command": "Read-only PostgreSQL inventory and table/schema hashes through project-local Compose",
+  "databases": [
+    {
+      "name": "astronexus_cmc",
+      "bytes": 10502671
+    },
+    {
+      "name": "f11_synthetic_fda23a51973745d2",
+      "bytes": 8536591
+    },
+    {
+      "name": "f12_demo_3562668fb6114e48a310d012fd96456d",
+      "bytes": 12812815
+    },
+    {
+      "name": "f12_demo_4996fc48954b4e2ea33a31cb3543b46e",
+      "bytes": 10445327
+    },
+    {
+      "name": "f12_demo_662cda1c6d374738ae3bd5f7d2bf50f2",
+      "bytes": 10215951
+    },
+    {
+      "name": "f12_demo_6710b1c0b7f642399baaa267b14a7171",
+      "bytes": 10674703
+    },
+    {
+      "name": "f12_demo_6e6c6d274f4b40c486c39cc118a64c38",
+      "bytes": 10387983
+    },
+    {
+      "name": "f12_demo_92fec3e91fa644d08f36705dbf61be62",
+      "bytes": 10461711
+    },
+    {
+      "name": "f12_demo_db31bc96ed98474ab331cd4d4935179f",
+      "bytes": 14328335
+    },
+    {
+      "name": "f12_demo_fd78e0f265034f16a598f746faf1344e",
+      "bytes": 11452943
+    },
+    {
+      "name": "f13_demo_bce14f681aa942ccb2ed6f2fd651a045",
+      "bytes": 16671247
+    },
+    {
+      "name": "f13_demo_db00e181fcb74840835adb1d89262143",
+      "bytes": 18547215
+    },
+    {
+      "name": "f13_demo_eda590bd22e5434c80383901745b5727",
+      "bytes": 19300879
+    },
+    {
+      "name": "f2_demo_2ecd2f6474cd44a3a5a8d36819cc6747",
+      "bytes": 23413263
+    },
+    {
+      "name": "f2_demo_8549f3986f89414a9aeff98a0e0058ff",
+      "bytes": 24715791
+    },
+    {
+      "name": "f2_demo_load_b03807248d71439d98f48d4c5cabbe22",
+      "bytes": 35168783
+    },
+    {
+      "name": "f2_demo_registry_c259df5da35f4338963c9d8c05cbdd34",
+      "bytes": 18022927
+    },
+    {
+      "name": "f3_demo_2d576e1f77944a53ad7743dc8759f0d4",
+      "bytes": 27951631
+    },
+    {
+      "name": "f3_demo_3db4e00f697243e8a1a68d32582056ed",
+      "bytes": 28448435
+    },
+    {
+      "name": "f3_demo_68eb5adb955748dc8a12192ff5c670db",
+      "bytes": 28115471
+    },
+    {
+      "name": "f3_demo_caaf14acac854af48a1f59f4c6f08b7d",
+      "bytes": 28115471
+    },
+    {
+      "name": "f3_demo_container_cccaea7c68c440b6ae0b94b12c8440a8",
+      "bytes": 28271119
+    },
+    {
+      "name": "f3_demo_load_4733c4b1b6fc4b37862666ba5f86a6ae",
+      "bytes": 132571663
+    },
+    {
+      "name": "f3_demo_load_559b4209d9114cd694154faa3ebce0cd",
+      "bytes": 28115471
+    },
+    {
+      "name": "f3_demo_restore_6f9784cb021b4f19921bb9ddcf402803",
+      "bytes": 26853903
+    },
+    {
+      "name": "f3_demo_restore_a9c600b2591b40ebad4c54ee60489a82",
+      "bytes": 27623951
+    },
+    {
+      "name": "postgres",
+      "bytes": 7673523
+    },
+    {
+      "name": "restore_check_0507c648be664c63a984112704811436",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_0530eed711054e1aaf19ce990819322b",
+      "bytes": 8520207
+    },
+    {
+      "name": "restore_check_08c672e8f02848358dee36970a82217e",
+      "bytes": 8290831
+    },
+    {
+      "name": "restore_check_2335b0a6a5334a8286d78b3b38aa4f7b",
+      "bytes": 7946767
+    },
+    {
+      "name": "restore_check_27490fc6dbc84603b16a3d5acd39dfc5",
+      "bytes": 22446607
+    },
+    {
+      "name": "restore_check_2915da6f0c644b6588fce1a762f6b62f",
+      "bytes": 8299023
+    },
+    {
+      "name": "restore_check_2a89f525f1124a2ebdb82eaa5e4d3a0f",
+      "bytes": 8290831
+    },
+    {
+      "name": "restore_check_335451dd29374c58935ab37f6178e991",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_36725ff7897a42caa6464663dd2e2494",
+      "bytes": 10428943
+    },
+    {
+      "name": "restore_check_3b51515aa1244b0d8d121dc5495f6288",
+      "bytes": 10404367
+    },
+    {
+      "name": "restore_check_3bd282aa547f4b389ad3932c3adb42dc",
+      "bytes": 10428943
+    },
+    {
+      "name": "restore_check_3f1ae2cbe98f47e99a6a2905421dd5bd",
+      "bytes": 8290831
+    },
+    {
+      "name": "restore_check_415042d07b6e47adba037c2ee3f3b0a6",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_5cf1ecca8ba741d19847d1136ee6d32e",
+      "bytes": 10625551
+    },
+    {
+      "name": "restore_check_63b24dedcc704065bf86bc3b0bd67b4a",
+      "bytes": 9503247
+    },
+    {
+      "name": "restore_check_686d1dac6dd44046ba6db32f354d10ca",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_793d428227e84524aeebe96368e10628",
+      "bytes": 10453519
+    },
+    {
+      "name": "restore_check_83c12e1ed3884e17846f01a5f4240f57",
+      "bytes": 7954959
+    },
+    {
+      "name": "restore_check_86d79fef4ed0495194af210df08eccaa",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_876c7054f05249c880af3ab9529e455e",
+      "bytes": 7946767
+    },
+    {
+      "name": "restore_check_a0a869993b85476c96284360fb9024e5",
+      "bytes": 7946767
+    },
+    {
+      "name": "restore_check_acc779e6feca498e94dfe4bf9dc58f9f",
+      "bytes": 7946767
+    },
+    {
+      "name": "restore_check_b4952d116e884ddab551f2209f9b7e0e",
+      "bytes": 10404367
+    },
+    {
+      "name": "restore_check_bbe46ab97774485aa32805f51b529394",
+      "bytes": 26853903
+    },
+    {
+      "name": "restore_check_bdbc9bf97b3b4920a13a54d7ed5dccfc",
+      "bytes": 10420751
+    },
+    {
+      "name": "restore_check_c5b1e7a4e57c4b5494aa3268b52010b9",
+      "bytes": 7946767
+    },
+    {
+      "name": "restore_check_cb8cb80f71874236aa81647a4788db44",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_cfb8ea570daa474d87a7cb57e41a08b1",
+      "bytes": 8290831
+    },
+    {
+      "name": "restore_check_d2e89bb9307e43c6ab7781fe490594ba",
+      "bytes": 26919439
+    },
+    {
+      "name": "restore_check_d39bf9c6f1f34615afb05d08b15ebbfd",
+      "bytes": 8331791
+    },
+    {
+      "name": "restore_check_e2cebe9e84b548f0983658d1404a58d0",
+      "bytes": 10404367
+    },
+    {
+      "name": "restore_check_f479a96b622947c0b3951bfd275caa97",
+      "bytes": 17973775
+    },
+    {
+      "name": "restore_check_fb3fa0e6b6ca45aaa60e0b735e1bb727",
+      "bytes": 9585167
+    },
+    {
+      "name": "restore_check_fcb93a6763924f78b491da0388484b6d",
+      "bytes": 10404367
+    },
+    {
+      "name": "test_f13_20261206",
+      "bytes": 10969615
+    },
+    {
+      "name": "test_f13_20261206b",
+      "bytes": 13795855
+    },
+    {
+      "name": "test_f13_20261206c",
+      "bytes": 12665359
+    },
+    {
+      "name": "test_f13_20261206d",
+      "bytes": 13918735
+    },
+    {
+      "name": "test_f13_20261206e",
+      "bytes": 11584015
+    },
+    {
+      "name": "test_f13_20261206f",
+      "bytes": 11018767
+    },
+    {
+      "name": "test_f13_20261206g",
+      "bytes": 14320143
+    },
+    {
+      "name": "test_f2_branch_03dc70330e0448c38ca1707032499b49",
+      "bytes": 17703439
+    },
+    {
+      "name": "test_f2_core_4dc2d2b606d64e7688b9f6d09f1cb304",
+      "bytes": 15032847
+    },
+    {
+      "name": "test_f2_full_72e1f8f9dc034ec8a181619c6e1d5aa4",
+      "bytes": 17490447
+    },
+    {
+      "name": "test_f2_races_317a17862c8244e186ff8e50094f93dc",
+      "bytes": 15467023
+    },
+    {
+      "name": "test_f3_cumulative_a0fd5220a9cb4be2ae2f",
+      "bytes": 23159311
+    },
+    {
+      "name": "test_f3_final_1975d12521a8440c830d",
+      "bytes": 22536719
+    },
+    {
+      "name": "test_f3_first_07bc254d9e904286",
+      "bytes": 14262799
+    },
+    {
+      "name": "test_f3_first_710bba6c6b384dc0",
+      "bytes": 13787663
+    },
+    {
+      "name": "test_f3_first_e7c6540af7e44776",
+      "bytes": 13574671
+    },
+    {
+      "name": "test_f3_security_fe2eae481cd24f448a67",
+      "bytes": 19235343
+    },
+    {
+      "name": "test_f3_validation_610ad3449eaa420d9a4f",
+      "bytes": 20980239
+    }
+  ],
+  "sources": {
+    "f2": {
+      "database": "f2_demo_2ecd2f6474cd44a3a5a8d36819cc6747",
+      "tables": {
+        "tickets_ticketsequence": {
+          "count": 1,
+          "sha256": "f9bd28c365a1d751b8d18bc7dc0ffe196360f63e798ee0609b2c211f549d9dcf"
+        },
+        "identity_attemptbucket": {
+          "count": 36,
+          "sha256": "7fdd38616287bad6b0a0b3ba4596fcc0814a74250f78874656f782add1ec737b"
+        },
+        "tickets_ticketinformationrequest": {
+          "count": 50,
+          "sha256": "ee0998f36cda68983cc4ab3d79705a3287b41098da6eddaade43863154fd6055"
+        },
+        "registry_legalrepresentation": {
+          "count": 61,
+          "sha256": "3131972422a1710f280c23327c64b09e2e028e8e05b751f3c6e7deb874176670"
+        },
+        "registry_representationpower": {
+          "count": 91,
+          "sha256": "1e38b4c231ace699c63e1ec9ac1f8f911ecec61e53cc549eb32c1434d30af935"
+        },
+        "identity_permission": {
+          "count": 80,
+          "sha256": "3dfdc9461f38095f4ad049a09d7b9f664596e12c97c1cd0c3fe265fe4a700721"
+        },
+        "identity_portalsession": {
+          "count": 115,
+          "sha256": "637d75e587e8587246840f5b742f7e2bcf2d9d2ff53557688030bc1ab59eac17"
+        },
+        "registry_legalentity": {
+          "count": 31,
+          "sha256": "1ce7de44372d54f9f30b674adbc76abc4e8a6c5edcc6f0abea3266e67da0b33f"
+        },
+        "registry_committeeappointment": {
+          "count": 2,
+          "sha256": "1d0a70688cbb755475101b90959862b6d18820a0b452f3bcff3511ef249a550e"
+        },
+        "django_migrations": {
+          "count": 57,
+          "sha256": "9f92a3281024642bc632e8d71d25a415a9f7a8f279cca868b48ac9eeae8bdfe4"
+        },
+        "tickets_stagedattachment": {
+          "count": 2,
+          "sha256": "98f8c5539b4b051b0fdaf06202d36e986e187937e67f62da241a2a03d6713acf"
+        },
+        "real_estate_campus": {
+          "count": 1,
+          "sha256": "7da2a6a1cc99683764fc83fd455afa6de44e933823029083ea55ea9131c471ba"
+        },
+        "identity_specialty": {
+          "count": 1,
+          "sha256": "c452a22a5ab9bc18d21b855162fb853ebe086272db3753afefbdad8c01859293"
+        },
+        "identity_servicearea": {
+          "count": 4,
+          "sha256": "3456589048abfebef32b0c467147b1801d1d2a459fc267529de30955d116b1a2"
+        },
+        "identity_company": {
+          "count": 1,
+          "sha256": "3c4c8172461f28f5c3657a563f9f6659d147e6af67a65fb151e414fb1d46a226"
+        },
+        "core_user": {
+          "count": 18,
+          "sha256": "4f723738bdc16adb287603e5b84f65e94b17e10e0801492f93432ccbbe37c669"
+        },
+        "identity_invitation": {
+          "count": 19,
+          "sha256": "421c23faf8719789148349dc2ea16fcc80c02cf5698cd8d3ff4c72bbd1e5e3b7"
+        },
+        "identity_rolepermission": {
+          "count": 200,
+          "sha256": "56166920d6ddad54c2a1ac36d2e5ad7c1a23f5f2ae7437d48eeeefe5ce4103ae"
+        },
+        "tickets_ticketattachment": {
+          "count": 2,
+          "sha256": "2c0c29d43c7c682bab100156ec1d8d5bc76b08d0496c9c28172a91397d528330"
+        },
+        "identity_contactmethod": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_accounttoken": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "auth_permission": {
+          "count": 31,
+          "sha256": "3d37cd667cac68ad4b4ebeeef6bf2a1fd3c1f2cd7f64d5be4317e9da5025c440"
+        },
+        "tickets_ticketrelation": {
+          "count": 1,
+          "sha256": "ce5eba4bd53c8aa359fdb92258e729501f56b88940ea5ce5550e5f18b8a6663b"
+        },
+        "tickets_ticketmandate": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_emergencyrecovery": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_administratordutyperiod": {
+          "count": 5,
+          "sha256": "4badb25278fd45fc6ef4bb7123ef1561a20f0bc20bf4cd3910113621d0f7cea8"
+        },
+        "identity_administratorappointment": {
+          "count": 4,
+          "sha256": "d47cef8eb1664282e01617cc41e31d579b69432e289cb17ada7ea14e894d4c2b"
+        },
+        "django_content_type": {
+          "count": 60,
+          "sha256": "d7c92f5a485a342b0ed43c8ac053466d314d802d5a409aeef05a18e5d38649ea"
+        },
+        "real_estate_office": {
+          "count": 252,
+          "sha256": "b7ac4d3195a9ffc5fca54ac6963839770d7d2a7d31b5b53e689372f16aa79484"
+        },
+        "real_estate_floor": {
+          "count": 2,
+          "sha256": "5a568a0cc19eb8df0e2afa0f6c9dae3ace111ca2be6d6448d11688e20d5ab5d6"
+        },
+        "real_estate_building": {
+          "count": 1,
+          "sha256": "2c9f207994ffaf359f715c1caa7ef850f1692653c484350a6c8786ad1ba56a9f"
+        },
+        "real_estate_institution": {
+          "count": 2,
+          "sha256": "c398c86f0e4bb1e2b7dfeb236facd399dac5017846f81f35d94c8115203b6f64"
+        },
+        "identity_role": {
+          "count": 9,
+          "sha256": "5244a7807e8e51489ff5f8069af3ad68e2b11c7663ef1d06549cee5a42dc880a"
+        },
+        "registry_registryimportreview": {
+          "count": 27,
+          "sha256": "81f7c6ef446cb1f1b96e123fd9950dae7bd965980c3e0356fd77590a83a50a62"
+        },
+        "identity_maildelivery": {
+          "count": 19,
+          "sha256": "6bdc99311e70c39e2a91f60161cd3de1cb02e44632c4305d0068e01804929f40"
+        },
+        "auth_group": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_importreview": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_officeownership": {
+          "count": 303,
+          "sha256": "77c80f1e655512224045986464d01dca5e9d19298761d3d9cb79ef5889000c68"
+        },
+        "identity_recoverycode": {
+          "count": 50,
+          "sha256": "6866d6284a9916ad2e6ee6ababb1619317ec3062d6f743bb728a6068e75766db"
+        },
+        "registry_personrecord": {
+          "count": 401,
+          "sha256": "79d856c4c1795059959b8dfa1f1e2e2f8ce19f49020387bbb1d3476e977793e7"
+        },
+        "identity_professionalprofile": {
+          "count": 401,
+          "sha256": "413ac935878dd050183300c6906c41433aeab5e5f36e2e4469cadeeaac17f4cc"
+        },
+        "identity_personprofile": {
+          "count": 410,
+          "sha256": "7623810fc94ef3d809c1eab461f4f85daf768c2c66323500d54811806a66504e"
+        },
+        "identity_roleassignment": {
+          "count": 18,
+          "sha256": "8567761986520a279d7d174a207ec6a5563c219999ce5eb366191f42a3f646f8"
+        },
+        "registry_officeassignment": {
+          "count": 454,
+          "sha256": "5677913c94ca276d9805d6e33a7aa0a3df0bd07d4dcb2f397c557a9638626332"
+        },
+        "django_session": {
+          "count": 13,
+          "sha256": "c6d1fd111ff18b616ed9740fccae0ca24445d3da0a7cd5cff7e2d07a19760dd1"
+        },
+        "tickets_ticketassignment": {
+          "count": 500,
+          "sha256": "394e814b51735e45b70b10899c36b0dac0bf2a3b1e58183017cf2e451c7e2cab"
+        },
+        "tickets_ticketpolicy": {
+          "count": 1,
+          "sha256": "17c1d2dfcc2b264a3afd889addc4a369a010eb1193d1b4d76a327e003fdd1765"
+        },
+        "identity_staffassignment": {
+          "count": 3,
+          "sha256": "e8a1337985011f2e8aa00f33d2d524650ac657e81fb19b85406c0e7eacb2d033"
+        },
+        "identity_mfacredential": {
+          "count": 5,
+          "sha256": "8b1c8a8b8af8ee87571bb4a861fe80ea9730c8a707a4502779ad14f2f1e0bde7"
+        },
+        "identity_institutionmembership": {
+          "count": 18,
+          "sha256": "ada87469bbf71470b3b0495e30a8efe9bd9957ba4ec627fc917f13b7e48ff226"
+        },
+        "tickets_ticketcycle": {
+          "count": 671,
+          "sha256": "87519957c7286b3c5a5e23221ed02fdac4f31892da1972d2e80d94086c618f80"
+        },
+        "registry_representationoffice": {
+          "count": 31,
+          "sha256": "a9c823db93cbd8c2613e02b19fa7f394bd761424e6edbccbe64091f0e4281ed5"
+        },
+        "identity_professionalspecialty": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tickets_serviceticket": {
+          "count": 501,
+          "sha256": "20c5e5dfb70564a19fa2489fd2d3d473938967cd73651083b275f75a34e3cdac"
+        },
+        "registry_directoryvisibilitypreference": {
+          "count": 1,
+          "sha256": "85f11ae174a23cf71553c7b45b55ddc1a3c332c9a9ff5b38bc9450683d11ecf7"
+        },
+        "identity_institutionpolicy": {
+          "count": 1,
+          "sha256": "070c1c4e5141dfcbf26f6ba4139f690075c1f63ff7af1048a8883ac35e89ec2e"
+        },
+        "registry_relationshiprevision": {
+          "count": 820,
+          "sha256": "d9557f9272230e4d16b00c550ca4e80b77532b9c724d5c81896c456f24381fd2"
+        },
+        "tickets_ticketentry": {
+          "count": 2072,
+          "sha256": "f079e7d2621649be131f76a86df21d4a53005f497c429545e0ab4711d294b74e"
+        },
+        "auth_group_permissions": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tickets_tickettransition": {
+          "count": 1889,
+          "sha256": "c5de9ef2f1141a5621d4352a147db770400916e229859217de9c0cbd28700e16"
+        },
+        "audit_auditevent": {
+          "count": 4960,
+          "sha256": "62b7211f01fec0b369e37a22d71bc05cf969859799dbdd079c5126eeb169fdc7"
+        },
+        "tickets_ticketnotification": {
+          "count": 2233,
+          "sha256": "950a84792ddaf17e503cd80d9357bb938e6b0829c001d57032282b430cb37525"
+        }
+      },
+      "schema": {
+        "constraints": "64c96ef7def99de2b6a3ecfd9faa0251406f8123054a24babd420b6721472280",
+        "triggers": "da31a2b11bfc2dac455f24fe257a82c845cc303d2bb7548681d813a45b2f183d",
+        "functions": "f9931ca42abfaa67ae4ca621e8bbe8bf748b3267b5cc7e1ea1a8c9b73aeaa459",
+        "runtime_grants": "3dc12c0e15db669275c61e4dc5839d9fc0983996ddffe307aa071c1677c4b2e5"
+      }
+    },
+    "f3": {
+      "database": "f3_demo_3db4e00f697243e8a1a68d32582056ed",
+      "tables": {
+        "tickets_ticketsequence": {
+          "count": 1,
+          "sha256": "f9bd28c365a1d751b8d18bc7dc0ffe196360f63e798ee0609b2c211f549d9dcf"
+        },
+        "documents_documentdraft": {
+          "count": 27,
+          "sha256": "fadee282b5f2447e055d98d6980e967d2887ec9b7221fdfeacf77c417eeb3bc8"
+        },
+        "identity_attemptbucket": {
+          "count": 39,
+          "sha256": "41ebf565c4ae6b71dfd6fd5b46c9e9947703cfd7db0e1c8bc65f42af6362be02"
+        },
+        "tickets_ticketinformationrequest": {
+          "count": 50,
+          "sha256": "ee0998f36cda68983cc4ab3d79705a3287b41098da6eddaade43863154fd6055"
+        },
+        "documents_documentaccessofficesnapshot": {
+          "count": 78,
+          "sha256": "bb1232e1d5907300db0133c8b389f31505deaeb6cc3e434403743220d5fbda48"
+        },
+        "registry_legalrepresentation": {
+          "count": 61,
+          "sha256": "3131972422a1710f280c23327c64b09e2e028e8e05b751f3c6e7deb874176670"
+        },
+        "documents_documentfile": {
+          "count": 27,
+          "sha256": "8e8001aa2e33cc1e564926360b5f36ef7bfc71f3863d870882513bb4e7cc6118"
+        },
+        "registry_representationpower": {
+          "count": 92,
+          "sha256": "ebc4a2890e2ae1191c9c917755db58114a91a78698de3aa2674b66f9ed40d742"
+        },
+        "documents_documentdraftrevision": {
+          "count": 52,
+          "sha256": "066713c3ad736600dec0e098925e9cdea711094445a1f083bf318a15c89a4a1d"
+        },
+        "identity_permission": {
+          "count": 95,
+          "sha256": "6e5e1c45e9be37d1772b86a6497c121f24eb8e44f69c479d25f536acb14ff652"
+        },
+        "documents_documentlifecycleevent": {
+          "count": 109,
+          "sha256": "033f172d09f2f1199569a915cf36e1571ea248c643d95168c59b04101fcac064"
+        },
+        "registry_legalentity": {
+          "count": 31,
+          "sha256": "1ce7de44372d54f9f30b674adbc76abc4e8a6c5edcc6f0abea3266e67da0b33f"
+        },
+        "identity_portalsession": {
+          "count": 140,
+          "sha256": "363e6c064a3a63df53dc1884a0181615f625b9dee963da3900cd5ee3d8f231c0"
+        },
+        "documents_documentsearchprojection": {
+          "count": 23,
+          "sha256": "20bbde735952b9c6c8193c2c5ae252e05055e7dd3ba216075bc471b6875da11f"
+        },
+        "registry_committeeappointment": {
+          "count": 2,
+          "sha256": "1d0a70688cbb755475101b90959862b6d18820a0b452f3bcff3511ef249a550e"
+        },
+        "documents_documentversion": {
+          "count": 23,
+          "sha256": "f7be0df637d5d03f7d0bb28e72f27f25659a2355f2e884680b8030d429daab2d"
+        },
+        "django_migrations": {
+          "count": 71,
+          "sha256": "62815e3815483b4542aa2c96f09799de1c134866252c91b6ffd9a6847c171a60"
+        },
+        "tickets_stagedattachment": {
+          "count": 2,
+          "sha256": "98f8c5539b4b051b0fdaf06202d36e986e187937e67f62da241a2a03d6713acf"
+        },
+        "real_estate_campus": {
+          "count": 1,
+          "sha256": "7da2a6a1cc99683764fc83fd455afa6de44e933823029083ea55ea9131c471ba"
+        },
+        "identity_specialty": {
+          "count": 1,
+          "sha256": "c452a22a5ab9bc18d21b855162fb853ebe086272db3753afefbdad8c01859293"
+        },
+        "identity_servicearea": {
+          "count": 4,
+          "sha256": "3456589048abfebef32b0c467147b1801d1d2a459fc267529de30955d116b1a2"
+        },
+        "identity_company": {
+          "count": 1,
+          "sha256": "3c4c8172461f28f5c3657a563f9f6659d147e6af67a65fb151e414fb1d46a226"
+        },
+        "core_user": {
+          "count": 18,
+          "sha256": "2eb9818e0ba50437984179d15f4b63738f6706a801088cd80c2317a6d2babbfb"
+        },
+        "identity_invitation": {
+          "count": 19,
+          "sha256": "421c23faf8719789148349dc2ea16fcc80c02cf5698cd8d3ff4c72bbd1e5e3b7"
+        },
+        "tickets_ticketattachment": {
+          "count": 2,
+          "sha256": "2c0c29d43c7c682bab100156ec1d8d5bc76b08d0496c9c28172a91397d528330"
+        },
+        "identity_contactmethod": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_accounttoken": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "file_security_filescanresult": {
+          "count": 27,
+          "sha256": "e48bb6d0128330b91a40bbfcef24557c766e2faf9eb996d59f56e36246b6ddde"
+        },
+        "auth_permission": {
+          "count": 31,
+          "sha256": "3d37cd667cac68ad4b4ebeeef6bf2a1fd3c1f2cd7f64d5be4317e9da5025c440"
+        },
+        "tickets_ticketrelation": {
+          "count": 1,
+          "sha256": "ce5eba4bd53c8aa359fdb92258e729501f56b88940ea5ce5550e5f18b8a6663b"
+        },
+        "tickets_ticketmandate": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_emergencyrecovery": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_administratordutyperiod": {
+          "count": 5,
+          "sha256": "4badb25278fd45fc6ef4bb7123ef1561a20f0bc20bf4cd3910113621d0f7cea8"
+        },
+        "identity_administratorappointment": {
+          "count": 4,
+          "sha256": "d47cef8eb1664282e01617cc41e31d579b69432e289cb17ada7ea14e894d4c2b"
+        },
+        "documents_documentrestriction": {
+          "count": 1,
+          "sha256": "26a6ede660a6832f73e20d1bb746ea7d643c9b4bbdfc9ddbfd7905bdc8b3290e"
+        },
+        "documents_document": {
+          "count": 24,
+          "sha256": "cfbe2f907d2dddf7e265efe2b171091f419de8e12f2ac26022852cae60ef2e02"
+        },
+        "django_content_type": {
+          "count": 80,
+          "sha256": "da34084734933c5086af4cbcb0794c3fd8251a1e40c2313762c44772fbe59793"
+        },
+        "real_estate_office": {
+          "count": 252,
+          "sha256": "b7ac4d3195a9ffc5fca54ac6963839770d7d2a7d31b5b53e689372f16aa79484"
+        },
+        "identity_rolepermission": {
+          "count": 268,
+          "sha256": "e278957741085759d707e21c1adf4e2c4530c78c8d510883396ff38fab818c3d"
+        },
+        "documents_documentcategory": {
+          "count": 5,
+          "sha256": "4b0086eeffee28601bf106bb4ea5c37b2554159457d2e0bb41437fd87152c41b"
+        },
+        "real_estate_floor": {
+          "count": 2,
+          "sha256": "5a568a0cc19eb8df0e2afa0f6c9dae3ace111ca2be6d6448d11688e20d5ab5d6"
+        },
+        "real_estate_building": {
+          "count": 1,
+          "sha256": "2c9f207994ffaf359f715c1caa7ef850f1692653c484350a6c8786ad1ba56a9f"
+        },
+        "real_estate_institution": {
+          "count": 2,
+          "sha256": "c398c86f0e4bb1e2b7dfeb236facd399dac5017846f81f35d94c8115203b6f64"
+        },
+        "identity_role": {
+          "count": 13,
+          "sha256": "070ef689c174b036660ccf60d01c0d17bf09b93fa3a9349931e1f43843fe65c0"
+        },
+        "registry_registryimportreview": {
+          "count": 27,
+          "sha256": "81f7c6ef446cb1f1b96e123fd9950dae7bd965980c3e0356fd77590a83a50a62"
+        },
+        "identity_maildelivery": {
+          "count": 19,
+          "sha256": "6bdc99311e70c39e2a91f60161cd3de1cb02e44632c4305d0068e01804929f40"
+        },
+        "auth_group": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_importreview": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_officeownership": {
+          "count": 305,
+          "sha256": "a8a2aa9ec457bc84c0b338b75e028ddaa4d334bb8580d04988b487cb85a7239d"
+        },
+        "documents_documentcategorypolicy": {
+          "count": 5,
+          "sha256": "8516b3bdb58d99651947f26af50a344b15bc38961a673884e5d928a972f42b70"
+        },
+        "documents_documentapproval": {
+          "count": 14,
+          "sha256": "edad43903fec200fcafa0eb5ad44c8b0333cea2bac058d3d71ea946be9f45edd"
+        },
+        "identity_recoverycode": {
+          "count": 50,
+          "sha256": "6866d6284a9916ad2e6ee6ababb1619317ec3062d6f743bb728a6068e75766db"
+        },
+        "registry_personrecord": {
+          "count": 401,
+          "sha256": "79d856c4c1795059959b8dfa1f1e2e2f8ce19f49020387bbb1d3476e977793e7"
+        },
+        "identity_professionalprofile": {
+          "count": 401,
+          "sha256": "413ac935878dd050183300c6906c41433aeab5e5f36e2e4469cadeeaac17f4cc"
+        },
+        "identity_personprofile": {
+          "count": 410,
+          "sha256": "7623810fc94ef3d809c1eab461f4f85daf768c2c66323500d54811806a66504e"
+        },
+        "identity_roleassignment": {
+          "count": 22,
+          "sha256": "2f14cb974ee517ee22c391e52d69ebdae650682e252c6206dbd4efa85aef06a8"
+        },
+        "documents_documentaccessevent": {
+          "count": 9,
+          "sha256": "567c9cc9794ed5bdc3b10417ddaf0483b3246b9525b1f3438d5e0b30f8864f73"
+        },
+        "registry_officeassignment": {
+          "count": 454,
+          "sha256": "5677913c94ca276d9805d6e33a7aa0a3df0bd07d4dcb2f397c557a9638626332"
+        },
+        "django_session": {
+          "count": 22,
+          "sha256": "d4c9871e670a82562ae55fb6af20c7cb7a5d9225b636e7a5e3463c1b96340d74"
+        },
+        "tickets_ticketassignment": {
+          "count": 500,
+          "sha256": "394e814b51735e45b70b10899c36b0dac0bf2a3b1e58183017cf2e451c7e2cab"
+        },
+        "tickets_ticketpolicy": {
+          "count": 1,
+          "sha256": "17c1d2dfcc2b264a3afd889addc4a369a010eb1193d1b4d76a327e003fdd1765"
+        },
+        "identity_staffassignment": {
+          "count": 3,
+          "sha256": "e8a1337985011f2e8aa00f33d2d524650ac657e81fb19b85406c0e7eacb2d033"
+        },
+        "identity_mfacredential": {
+          "count": 5,
+          "sha256": "47c1f8f4867aed58adb2c8b034a27a7bb7aea9f5ea5e68dadad11f3579233eec"
+        },
+        "file_security_ticketfilescan": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "documents_documentaudience": {
+          "count": 23,
+          "sha256": "64ad48ac957fb1dc731845b78220edde149334afb49b1a6ca7ba254e66c89186"
+        },
+        "documents_documentacknowledgement": {
+          "count": 7,
+          "sha256": "ddd6a12b663511f8f7e12c86a8ff6cf3543c617b06a177b0ac2079af040c3c10"
+        },
+        "identity_institutionmembership": {
+          "count": 18,
+          "sha256": "ada87469bbf71470b3b0495e30a8efe9bd9957ba4ec627fc917f13b7e48ff226"
+        },
+        "documents_documentversionfile": {
+          "count": 24,
+          "sha256": "2ea6bdc7ad85a787b92e85cfc87d6914a317b19e5016428ea4e06c3931810284"
+        },
+        "tickets_ticketcycle": {
+          "count": 671,
+          "sha256": "87519957c7286b3c5a5e23221ed02fdac4f31892da1972d2e80d94086c618f80"
+        },
+        "documents_documentreadingrequirement": {
+          "count": 23,
+          "sha256": "9e0beaeaf0be91ac7eee2809c0bd3418aeb50d361cf40c4093c3baebd8b2b897"
+        },
+        "registry_representationoffice": {
+          "count": 31,
+          "sha256": "a9c823db93cbd8c2613e02b19fa7f394bd761424e6edbccbe64091f0e4281ed5"
+        },
+        "identity_professionalspecialty": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tickets_serviceticket": {
+          "count": 501,
+          "sha256": "20c5e5dfb70564a19fa2489fd2d3d473938967cd73651083b275f75a34e3cdac"
+        },
+        "registry_directoryvisibilitypreference": {
+          "count": 1,
+          "sha256": "85f11ae174a23cf71553c7b45b55ddc1a3c332c9a9ff5b38bc9450683d11ecf7"
+        },
+        "identity_institutionpolicy": {
+          "count": 1,
+          "sha256": "070c1c4e5141dfcbf26f6ba4139f690075c1f63ff7af1048a8883ac35e89ec2e"
+        },
+        "registry_relationshiprevision": {
+          "count": 823,
+          "sha256": "74297b7242dacbfab51353163335dd0b61b788077b876cc6a4420b0dcb0864c9"
+        },
+        "auth_group_permissions": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "tickets_tickettransition": {
+          "count": 1889,
+          "sha256": "c5de9ef2f1141a5621d4352a147db770400916e229859217de9c0cbd28700e16"
+        },
+        "tickets_ticketnotification": {
+          "count": 2233,
+          "sha256": "950a84792ddaf17e503cd80d9357bb938e6b0829c001d57032282b430cb37525"
+        },
+        "documents_documentrecipientsnapshot": {
+          "count": 6983,
+          "sha256": "fcd91829da2e71f7ffdc8c505c7fece9d7297ddc3431377102c6ed86ede24853"
+        },
+        "audit_auditevent": {
+          "count": 5226,
+          "sha256": "70177a06560a77baa034b824ea3e39395dd746fff69e969ff31d9ae9cc7e5a36"
+        },
+        "tickets_ticketentry": {
+          "count": 2072,
+          "sha256": "f079e7d2621649be131f76a86df21d4a53005f497c429545e0ab4711d294b74e"
+        }
+      },
+      "schema": {
+        "constraints": "93fcce0c7736e53816d4b0c50ef22af237c2af02d81143284b31b9f7e9b43e6c",
+        "triggers": "7ddbcb1361ab0147445e3eb20012f77b15359b52014b9e04682574ef2a928cbb",
+        "functions": "942fdeb76eeef91937b56578bf06d8e4faf735b70108a8e8dc2d7fc108934d97",
+        "runtime_grants": "2c3a9afbf76860777eecbc365245685d5a43f317233dee3a13426f3fa972fc2d"
+      }
+    },
+    "original": {
+      "database": "astronexus_cmc",
+      "tables": {
+        "audit_auditevent": {
+          "count": 59,
+          "sha256": "6e7f83d97fd943920e76fcef246a79e4f61d329c9ceef39cc50d6d4e12db5051"
+        },
+        "auth_group": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "auth_group_permissions": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "auth_permission": {
+          "count": 31,
+          "sha256": "3d37cd667cac68ad4b4ebeeef6bf2a1fd3c1f2cd7f64d5be4317e9da5025c440"
+        },
+        "core_user": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "django_content_type": {
+          "count": 47,
+          "sha256": "8ec566f7d2a724ad050f57b1730cf274e7d535c94156674fc01bd4ea140b73d4"
+        },
+        "django_migrations": {
+          "count": 45,
+          "sha256": "aea5f79f0a1900ab34b17009275a89868fc2f0c75871b1b2e8f2ae8d28634f7f"
+        },
+        "django_session": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_accounttoken": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_administratorappointment": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_administratordutyperiod": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_attemptbucket": {
+          "count": 3,
+          "sha256": "7d9e7cba669d686f5e2130e82dfe4559ee2a78b008311bf0cf644236af76cb9a"
+        },
+        "identity_company": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_contactmethod": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_emergencyrecovery": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_importreview": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_institutionmembership": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_institutionpolicy": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_invitation": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_maildelivery": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_mfacredential": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_permission": {
+          "count": 19,
+          "sha256": "3a6bcb324df3b44f9aababf58a9f74fef2f238c52e9c6cb73ace0d3a6e79a2a5"
+        },
+        "identity_personprofile": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_portalsession": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_professionalprofile": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_professionalspecialty": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_recoverycode": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_role": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_roleassignment": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_rolepermission": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_servicearea": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_specialty": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "identity_staffassignment": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "real_estate_building": {
+          "count": 1,
+          "sha256": "3a1c09e80f2e498a05eb3670cfab5a9c3f2cb1d3f6c35dc359abc046d54a6b0e"
+        },
+        "real_estate_campus": {
+          "count": 1,
+          "sha256": "011a1b07ff2a89d77061c56720c300f14eb0f5ef3d4ea1d4c7ec981cde1221c0"
+        },
+        "real_estate_floor": {
+          "count": 12,
+          "sha256": "6174fca4c3f93e691eb937b075bf0ee302e69baff33968530c2e17d1fd794bb9"
+        },
+        "real_estate_institution": {
+          "count": 1,
+          "sha256": "d5731eb4cc3a7aa069d1c79e2fdc292eef871f211395efd09e60ad6ac1a11327"
+        },
+        "real_estate_office": {
+          "count": 17,
+          "sha256": "4ac71066cec7aaa2d0f16cb34e493c1b046da5a79e47618414966316241047d3"
+        },
+        "registry_committeeappointment": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_directoryvisibilitypreference": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_legalentity": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_legalrepresentation": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_officeassignment": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_officeownership": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_personrecord": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_registryimportreview": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_relationshiprevision": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_representationoffice": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        "registry_representationpower": {
+          "count": 0,
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        }
+      },
+      "schema": {
+        "constraints": "8033f76a429d9082b1c4b527cc847bcd6111cefd53be14ff120f4276f5ee17bb",
+        "triggers": "4ccc7ba7045cf02d37a185f2b0223d98524eaf5c4a2543cc23e6cb5956a1baf2",
+        "functions": "ca486e92e0e9d7eeca5ad62c314771ba536b90c37abb03097a3e514ace10ce56",
+        "runtime_grants": "4a4f409c6a8a4c678e8cc4efc41ace0b3a2951443ca76200b861d94cb0abe34d"
+      }
+    }
+  }
+}

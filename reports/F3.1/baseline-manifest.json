@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "functional_f3": "4b4b8265d9b95231ebe8d09699baf2514d7c0c4d",
+  "documentary_f3": "9da3cfc4c8770a98c216343645da256f038fef83",
+  "annotated_tag_object": "f4175db4038ee11be272997837a1dc05e2246068",
+  "tag_created_at": "2026-12-09T13:31:29-06:00",
+  "baseline_f2": "43411a89513227966fd8788e5e8480356d3dc084",
+  "ancestry": "baseline-f2 and functional F3 are ancestors of documentary F3; checked with git merge-base --is-ancestor",
+  "initial_head": "6f274006e03f3dd7d294ca7c8fffb19069286590",
+  "post_closure_changes": "Commit 6f27400 contains credential CSV, Git launcher changes and their evidence; preserved.",
+  "preservation_manifests": [
+    "initial-inspection.json",
+    "database-initial-inspection.json",
+    "historical-private-inventory.json"
+  ],
+  "historical_warning_unchanged": true
+}

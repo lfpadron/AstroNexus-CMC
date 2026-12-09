@@ -119,3 +119,21 @@ Aprobadas sin observaciones por el responsable; se conservan DEC-001–047. Oper
 | DEC-060 | Servicio antimalware local compartido entre tickets y documentos. |
 | DEC-061 | Búsqueda de metadatos y texto PDF autorizado; sin IA ni OCR. |
 | DEC-062 | Lectura del representante atribuida a su identidad real, no automáticamente al representado. |
+
+
+## Ratificación DEC-063–072 — mandato F3.1, 9 de diciembre de 2026
+
+Aprobadas por el responsable para Preview 0.1 local, conservando DEC-001–062 y las reservas F3. No autoriza producción, datos reales, publicación externa ni F4.
+
+| ID | Decisión aprobada |
+|---|---|
+| DEC-063 | Integración mediante proxy inverso local. |
+| DEC-064 | Autenticación única. |
+| DEC-065 | Página inicial personalizada según permisos. |
+| DEC-066 | Demostración persistente. |
+| DEC-067 | Datos exclusivamente sintéticos. |
+| DEC-068 | Lanzadores Windows. |
+| DEC-069 | Acceso opcional seguro desde dispositivos. |
+| DEC-070 | Reinicialización no destructiva. |
+| DEC-071 | Identificación Preview 0.1 y ambiente DEMO. |
+| DEC-072 | Integración F0–F3 sin adelantar F4. |

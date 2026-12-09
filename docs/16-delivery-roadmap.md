@@ -10,6 +10,7 @@
 | F1.3A-E | Padrón, titularidad, representación, ocupación, comité y Excel | Aceptada con reservas por mandato F2 |
 | F2A–F2F | Tickets, ciclos, portal, evidencias privadas, cierre y Excel | Aceptada con reservas por mandato F3 |
 | F3A–F3G | Documentos, audiencias, lectura, búsqueda y antimalware local | Autorizada por mandato F3; operación real y publicación bloqueadas |
+| F3.1A–F3.1F | Preview 0.1: demostración integral local persistente | Autorizada por mandato F3.1 |
 | F4 | Avisos, calendario e IA | Futuro |
 | F5 | Notificaciones y tableros | Futuro |
 | F6 | PWA y estabilización | Futuro |
@@ -56,3 +57,8 @@ El mandato acepta F2 con reservas y revisión visual satisfactoria, autoriza F3A
 ## Candidato local F3A–F3G
 
 Implementación y evidencias consolidadas en [results-F3.md](../results-F3.md), con clasificación WARNING: 729 pruebas únicas aprobadas, cobertura combinada 90.54%, restauración aislada y preservación histórica verificadas. Permanecen abiertos el motor antimalware real, escaneo OCI, revisión humana y custodia independiente. El candidato funcional es `4b4b8265d9b95231ebe8d09699baf2514d7c0c4d`; el cierre documental se registra por separado. Servicios del proyecto detenidos, recursos conservados y máquina compartida preservada. No se crea baseline-f3 ni se inicia F4.
+
+
+## Autorización F3.1 — 9 de diciembre de 2026
+
+El responsable acepta F3 con reservas y reporta validación funcional satisfactoria sin desviaciones observadas. Se conserva WARNING histórico. Autoriza F3.1A–F3.1F, DEC-063–072 y UX-003–005. `baseline-f3` apunta al cierre documental `9da3cfc4c8770a98c216343645da256f038fef83`; el commit posterior legítimo `6f274006e03f3dd7d294ca7c8fffb19069286590` se conserva. Aceptación humana separada en `reports/F3.1/f3-acceptance-and-accessibility.json`, sin transferir resultados a F3.1. Se autoriza integración local Nginx/Astro/Django, copia aislada persistente, lanzadores, respaldo/restauración y reset no destructivo. No se autoriza F4, publicación, datos reales ni baseline-f3.1. Las prohibiciones de baseline-f3 de apartados anteriores describen el alcance histórico, reemplazado en este punto por la autorización expresa.
