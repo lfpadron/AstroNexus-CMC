@@ -79,6 +79,14 @@ class PortalMiddleware:
         response["Cache-Control"] = "no-store, private"
         response["Pragma"] = "no-cache"
         response["Referrer-Policy"] = "no-referrer"
+        if (
+            request.GET.get("native") == "1"
+            and request.resolver_match
+            and request.resolver_match.view_name in {"documents:export", "documents:export-all"}
+        ):
+            # The explicit no-JS export page has no secrets in its URL. Same-origin
+            # referrers let native POST supply Origin without relaxing CSRF checks.
+            response["Referrer-Policy"] = "same-origin"
         response["Content-Security-Policy"] = (
             "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; "
             "object-src 'none'; base-uri 'none'; frame-ancestors 'none'; form-action 'self'"

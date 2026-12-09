@@ -4,6 +4,7 @@
   // navigation POSTs serialize Origin as null under this mandatory privacy policy.
   // Keep Django's Origin and CSRF checks intact; only same-origin actions are allowed.
   document.querySelectorAll('form[method="post"]').forEach(form => {
+    if (form.hasAttribute('data-document-export')) return;
     form.addEventListener('submit', async event => {
       event.preventDefault();
       if (form.dataset.submitting) return;

@@ -3,6 +3,7 @@ from typing import Any, cast
 from uuid import UUID
 
 from django import forms as django_forms
+from django.conf import settings
 from django.core.exceptions import PermissionDenied
 from django.core.paginator import Paginator
 from django.db.models import QuerySet
@@ -86,6 +87,32 @@ def home(request: HttpRequest) -> HttpResponse:
         if can(context, "system_admin.manage_appointments")
         else {"cards": [], "alerts": []}
     )
+    preview_cards: list[dict[str, Any]] = []
+    if getattr(settings, "PREVIEW_VERSION", ""):
+        from apps.documents.reading import pending_versions
+        from apps.real_estate_relationships.authorization import resolve_offices
+        from apps.tickets.queries import select_tickets
+
+        if any(
+            can(context, grant)
+            for grant in ("ticket.view_own", "ticket.view_area", "ticket.view_all")
+        ):
+            preview_cards.append(
+                {
+                    "title": "Incidencias abiertas en mi ámbito",
+                    "value": select_tickets(context)
+                    .exclude(state__in=["CLOSED", "CANCELLED"])
+                    .count(),
+                }
+            )
+        if can(context, "document.acknowledge"):
+            preview_cards.append(
+                {"title": "Lecturas pendientes", "value": len(pending_versions(context))}
+            )
+        if can(context, "office_relationship.view_self"):
+            preview_cards.append(
+                {"title": "Consultorios vinculados", "value": len(resolve_offices(context))}
+            )
     return page(
         request,
         f"Bienvenido, {user.profile.first_name}",
@@ -109,7 +136,9 @@ def home(request: HttpRequest) -> HttpResponse:
                 "value": accounts.active_membership(user, context.institution_id).institution.name,
             },
         ]
-        + status["cards"],
+        + status["cards"]
+        + preview_cards,
+        home_overview=bool(getattr(settings, "PREVIEW_VERSION", "")),
         alerts=status["alerts"],
     )
 

@@ -2,6 +2,7 @@ import io
 
 import pyotp
 import qrcode
+from django.conf import settings
 from django.contrib.auth import logout
 from django.core.exceptions import PermissionDenied, ValidationError
 from django.http import HttpRequest, HttpResponse
@@ -288,6 +289,8 @@ def reauthentication(request: HttpRequest) -> HttpResponse:
 @require_POST
 def logout_view(request: HttpRequest) -> HttpResponse:
     sessions.end_session(request)
+    if getattr(settings, "PREVIEW_VERSION", ""):
+        return redirect("/")
     return redirect("portal:login")
 
 

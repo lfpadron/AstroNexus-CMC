@@ -1,5 +1,6 @@
 """Private document portal. Metadata GETs never create reading events."""
 
+import hashlib
 import json
 from functools import wraps
 from typing import Any, cast
@@ -1008,6 +1009,7 @@ def export(request: HttpRequest, identifier: UUID | None = None) -> HttpResponse
                 content_type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
             )
             response["Content-Disposition"] = 'attachment; filename="lectura-documental.xlsx"'
+            response["X-Export-SHA256"] = hashlib.sha256(content).hexdigest()
             return private(response)
     return private(
         page(
@@ -1015,6 +1017,8 @@ def export(request: HttpRequest, identifier: UUID | None = None) -> HttpResponse
             "Exportar lectura documental",
             form=form,
             submit="Generar reporte Excel",
+            document_export=True,
+            native_export=request.GET.get("native") == "1",
             intro=(
                 "Los filtros de fecha seleccionan eventos. Los pendientes y la audiencia "
                 "actual se calculan al corte. La exportación nominal requiere "

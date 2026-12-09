@@ -87,6 +87,7 @@ def page(
             "navigation": navigation,
             "public_url": settings.PORTAL_PUBLIC_URL,
             "expires_at": expires_at,
+            "preview_version": getattr(settings, "PREVIEW_VERSION", ""),
             **values,
         },
     )

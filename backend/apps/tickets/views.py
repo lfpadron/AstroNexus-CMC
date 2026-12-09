@@ -238,7 +238,9 @@ def dashboard(request: HttpRequest) -> HttpResponse:
             cards=cards,
             state_counts=[(STATES[key], value) for key, value in data["states"].items()],
             area_counts=data["areas"].items(),
-            priority_counts=[(PRIORITIES[key], value) for key, value in data["priorities"].items()],
+            priority_counts=[
+                (PRIORITIES[key], data["priorities"][key]) for key in reversed(PRIORITIES)
+            ],
             intro=(
                 "Los cierres por vencimiento no representan satisfacción. "
                 "Las duraciones son descriptivas; no se aplica un SLA ni se clasifican empleados."

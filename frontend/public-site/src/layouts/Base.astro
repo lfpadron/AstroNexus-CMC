@@ -8,6 +8,7 @@ const t = messages['es-MX'];
 const institution = loadInstitution();
 const { title, description = institution.content.introduction, notFound = false } = Astro.props;
 const demo = institution.mode === 'DEMO';
+const integrated = demo && process.env.PORTAL_INTEGRATED === '1';
 const pageTitle = `${demo ? 'Demostración · ' : ''}${title} · ${institution.name}`;
 const canonical = !demo && !notFound ? new URL(Astro.url.pathname, institution.domain.value).href : undefined;
 const colorVariables = Object.entries(institution.brand.colors).map(([name, value]) => `--color-${name.replace(/[A-Z]/g, letter => '-' + letter.toLowerCase())}:${value}`).join(';');
@@ -29,7 +30,7 @@ const colorVariables = Object.entries(institution.brand.colors).map(([name, valu
   </head>
   <body>
     <a class="skip-link" href="#main">{t.skip}</a>
-    {demo && <aside class="demo-banner" aria-label="Estado de demostración"><div class="wrapper"><strong>Demostración local</strong><span>Contenido e identidad provisionales. Sitio sin autorización de publicación.</span></div></aside>}
+    {demo && <aside class="demo-banner" aria-label="Estado de demostración"><div class="wrapper"><strong>{integrated ? 'AstroNexus CMC — Preview 0.1 · DEMO' : 'Demostración local'}</strong><span>Contenido e identidad provisionales. Sitio sin autorización de publicación.</span></div></aside>}
     <Header institution={institution} />
     <main id="main" class="wrapper" tabindex="-1"><slot /></main>
     <Footer institution={institution} />

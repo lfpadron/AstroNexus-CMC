@@ -1,5 +1,6 @@
 {% extends 'identity/base.html' %}
 {% block content %}
+{% if home_overview %}<section class="panel" aria-labelledby="available-title"><h2 id="available-title">Mis funciones disponibles</h2><p>Los accesos corresponden a sus permisos vigentes en esta institución.</p><ul class="action-links">{% for route,label in navigation %}{% if route != 'portal:home' and route != 'portal:profile' %}<li><a href="{% url route %}">{{ label }}</a></li>{% endif %}{% endfor %}</ul><a href="{% url 'portal:profile' %}">Mi perfil y seguridad</a></section>{% endif %}
 {% if alerts %}<section class="panel" aria-labelledby="expiry-title"><h2 id="expiry-title">Vencimientos en los próximos siete días</h2><ul>{% for alert in alerts %}<li>{{ alert }}</li>{% endfor %}</ul><p>Programe la continuidad con otro administrador antes del vencimiento.</p></section>{% endif %}
 {% if links %}<ul class="action-links">{% for route,label in links %}<li><a href="{% url route %}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}
 {% if direct_links %}<ul class="action-links">{% for url,label in direct_links %}<li><a href="{{ url }}">{{ label }}</a></li>{% endfor %}</ul>{% endif %}

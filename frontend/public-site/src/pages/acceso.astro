@@ -1,6 +1,9 @@
 ---
 import Base from '../layouts/Base.astro';
+const integrated = process.env.PORTAL_INTEGRATED === '1';
 ---
 <Base title="Acceso al portal privado" description="Información sobre el futuro acceso privado de la comunidad.">
-  <section class="content-page" aria-labelledby="access-title"><p class="eyebrow">Médicos, propietarios y administración</p><h1 id="access-title">El portal privado está en preparación</h1><p class="lead">Próximamente estará disponible el acceso mediante invitación.</p><p>En esta página todavía no se puede iniciar sesión ni crear una cuenta. No solicitamos contraseñas ni datos personales.</p><a class="button" href="/">Volver al inicio</a></section>
+  <section class="content-page" aria-labelledby="access-title"><p class="eyebrow">Médicos, propietarios y administración</p>
+    {integrated ? <><h1 id="access-title">Acceso a AstroNexus CMC</h1><p class="lead">Preview 0.1 · DEMO con datos sintéticos.</p><p>Un mismo acceso para todos los perfiles. Sus permisos y relaciones vigentes determinan las funciones disponibles.</p><p>La activación se realiza mediante invitación; no hay registro público.</p><a class="button" href="/portal/login/">Iniciar sesión</a></> : <><h1 id="access-title">El portal privado está en preparación</h1><p class="lead">Próximamente estará disponible el acceso mediante invitación.</p><p>En esta página todavía no se puede iniciar sesión ni crear una cuenta. No solicitamos contraseñas ni datos personales.</p></>}
+    <a class="button" href="/">Volver al inicio</a></section>
 </Base>

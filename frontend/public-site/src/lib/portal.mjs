@@ -1,5 +1,9 @@
 // Explicit local review option. Publication retains the institutional HTTPS/link policy.
 export function portalLinks(config, localUrl = process.env.PORTAL_LOCAL_URL) {
+  if (process.env.PORTAL_INTEGRATED === '1') {
+    if (config.mode !== 'DEMO') throw new Error('La integración Preview solo se permite en DEMO.');
+    return { privatePortalUrl: '/portal/login/', administrativePortalUrl: '/portal/login/', available: true };
+  }
   if (!localUrl) return {
     privatePortalUrl: config.privatePortalUrl,
     administrativePortalUrl: config.administrativePortalUrl,
