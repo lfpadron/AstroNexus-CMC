@@ -18,6 +18,9 @@ def evidence_path(name: str, *, output: bool = False) -> Path:
     relative = Path(name)
     if relative.is_absolute() or ".." in relative.parts or relative.drive:
         raise ValueError("Evidence path must remain inside the current run")
-    path = ROOT / ("outputs" if output else "reports") / "F3" / "runs" / RUN_ID / relative
+    phase = os.environ.get("ASTRONEXUS_EVIDENCE_PHASE", "F3.1")
+    if phase not in {"F3", "F3.1"}:
+        raise ValueError("Invalid evidence phase")
+    path = ROOT / ("outputs" if output else "reports") / phase / "runs" / RUN_ID / relative
     path.parent.mkdir(parents=True, exist_ok=True)
     return path

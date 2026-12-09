@@ -175,7 +175,10 @@ def verify_backup(engine: str, output: Path, *, report_name: str = "backup.json"
     }
     # Earlier phase evidence is protected; new runs belong to the current phase.
     run_id = "backup-" + datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:8]
-    destination = ROOT / "reports" / "F3" / "runs" / run_id / Path(report_name).name
+    phase = os.environ.get("ASTRONEXUS_EVIDENCE_PHASE", "F3.1")
+    if phase not in {"F3", "F3.1"}:
+        raise ValueError("Invalid evidence phase")
+    destination = ROOT / "reports" / phase / "runs" / run_id / Path(report_name).name
     destination.parent.mkdir(parents=True, exist_ok=True)
     result["report"] = str(destination.relative_to(ROOT)).replace("\\", "/")
     with destination.open("x", encoding="utf-8") as report_file:
