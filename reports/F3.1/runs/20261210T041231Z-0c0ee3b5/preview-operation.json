@@ -1,0 +1,11 @@
+{
+  "action": "stop",
+  "status": "FAIL",
+  "exit_code": 130,
+  "elapsed_seconds": 30.059,
+  "resources": {
+    "memory_available_bytes": 672550912,
+    "disk_free_bytes": 21569650688
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}
