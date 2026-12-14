@@ -1,0 +1,286 @@
+{
+  "status": "PASS",
+  "superuser": false,
+  "checks": [
+    {
+      "table": "documents_document",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_document",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_document",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaccessevent",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaccessevent",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaccessevent",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaccessofficesnapshot",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaccessofficesnapshot",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaccessofficesnapshot",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentacknowledgement",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentacknowledgement",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentacknowledgement",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentapproval",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentapproval",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentapproval",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaudience",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaudience",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentaudience",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentcategory",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentcategory",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentcategorypolicy",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentcategorypolicy",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentcategorypolicy",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentdraft",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentdraft",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentdraftrevision",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentdraftrevision",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentdraftrevision",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentfile",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentfile",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentlifecycleevent",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentlifecycleevent",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentlifecycleevent",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentreadingrequirement",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentreadingrequirement",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentreadingrequirement",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentrecipientsnapshot",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentrecipientsnapshot",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentrecipientsnapshot",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentrestriction",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentrestriction",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentrestriction",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentsearchprojection",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentsearchprojection",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentversion",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentversion",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentversion",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentversionfile",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentversionfile",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "documents_documentversionfile",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "file_security_filescanresult",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "file_security_filescanresult",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "file_security_filescanresult",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    },
+    {
+      "table": "file_security_ticketfilescan",
+      "operation": "UPDATE",
+      "status": "PASS"
+    },
+    {
+      "table": "file_security_ticketfilescan",
+      "operation": "DELETE",
+      "status": "PASS"
+    },
+    {
+      "table": "file_security_ticketfilescan",
+      "operation": "TRUNCATE",
+      "status": "PASS"
+    }
+  ]
+}

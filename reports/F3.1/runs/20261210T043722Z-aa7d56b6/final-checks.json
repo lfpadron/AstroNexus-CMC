@@ -1,0 +1,37 @@
+{
+  "checked_at_utc": "2026-12-10T05:07:01.509635+00:00",
+  "checks": [
+    {
+      "id": "TUI-COVERAGE-GATE",
+      "status": "PASS",
+      "command": [
+        "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe",
+        "-m",
+        "coverage",
+        "report",
+        "--data-file=.cache/coverage-tui-combined-verified",
+        "--fail-under=90"
+      ],
+      "evidence": "reports\\F3.1\\runs\\20261210T043722Z-aa7d56b6\\TUI-COVERAGE-GATE.log"
+    },
+    {
+      "id": "TUI-GIT-WHITESPACE",
+      "status": "PASS",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "evidence": "reports\\F3.1\\runs\\20261210T043722Z-aa7d56b6\\TUI-GIT-WHITESPACE.log"
+    },
+    {
+      "id": "TUI-FINAL-STATE",
+      "status": "PASS",
+      "command": "scripts.control_tui.probe()",
+      "demo": "STOPPED",
+      "machine": "running",
+      "built_current": true,
+      "resources_ready": true
+    }
+  ]
+}

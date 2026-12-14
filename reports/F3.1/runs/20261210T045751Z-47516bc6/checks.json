@@ -1,0 +1,16 @@
+[
+  {
+    "id": "TUI-QA-021-instrumented-cycle",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "run",
+      ".cache/tui_covered_cycle.py"
+    ],
+    "status": "FAIL",
+    "exit_code": 1,
+    "seconds": 108.71,
+    "evidence": "reports\\F3.1\\runs\\20261210T045751Z-47516bc6\\TUI-QA-021-instrumented-cycle.log"
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "command": "uv run python tests/validate_preview_lan.py",
+  "checks": [
+    {
+      "id": "NET-HTTP-001",
+      "path": "/",
+      "expected": 200,
+      "observed": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-002",
+      "path": "/api/v1/health/ready/",
+      "expected": 200,
+      "observed": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-003",
+      "path": "/",
+      "expected": 400,
+      "observed": 400,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-004",
+      "path": "/",
+      "expected": 400,
+      "observed": 400,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-005",
+      "path": "/.env",
+      "expected": 404,
+      "observed": 404,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-006",
+      "path": "/private/",
+      "expected": 404,
+      "observed": 404,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-007",
+      "path": "/backups/",
+      "expected": 404,
+      "observed": 404,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-008",
+      "path": "/admin/",
+      "expected": 404,
+      "observed": 404,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-009",
+      "path": "/portal/login/",
+      "expected": 200,
+      "observed": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-010",
+      "path": "/portal/login/",
+      "expected": 403,
+      "observed": 403,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-011",
+      "path": "/portal/login/",
+      "expected": 200,
+      "observed": 200,
+      "status": "PASS"
+    },
+    {
+      "id": "NET-HTTP-012",
+      "path": "/portal/",
+      "expected": 302,
+      "observed": 302,
+      "status": "PASS"
+    }
+  ],
+  "origin": "http://192.168.1.80:8080",
+  "physical_device": "NOT RUN",
+  "scope": "Real HTTP through the host LAN IP; not a physical remote device test"
+}

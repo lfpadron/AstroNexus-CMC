@@ -14,7 +14,7 @@ La preparación copia una demo F3 compatible a base y carpeta nuevas, comprueba 
 
 Respaldo y reset requieren detener el portal. Los respaldos separan dump/archivos y custodia local de clave; no prueban custodia independiente. La restauración crea otro UUID/base, compara datos y esquema y conserva la referencia activa. El reset conserva la instancia anterior y cambia la referencia atómicamente solo al terminar. No se instala scheduler ni servicio de Windows.
 
-LAN permanece bloqueada hasta contar con certificado confiable para los dispositivos y restricción de red verificable. El comando de habilitación informa BLOCKED, sin modificar firewall, certificados o configuración global. No se ofrece HTTP abierto a LAN como alternativa.
+La decisión inicial mantuvo LAN bloqueada hasta contar con certificado confiable y restricción verificable. La excepción HTTP de pruebas autorizada posteriormente se documenta al final; no constituye habilitación productiva ni modifica configuración global.
 
 ## Almacenamiento privado en Windows y Podman
 
@@ -25,3 +25,15 @@ Cada instancia utiliza ahora un volumen Linux nombrado con su UUID, etiqueta de 
 Al detener o respaldar, se conserva un snapshot cifrado/privado de los archivos actuales y de la copia local anterior, se verifican hashes y se actualiza la copia Windows protegida por ACL. La clave permanece fuera del volumen y del bundle ordinario. La copia Windows puede quedar rezagada mientras el backend está activo; el volumen es la fuente operativa. Los archivos de documentos y evidencias son exclusivamente sintéticos.
 
 Referencia técnica: [permisos de archivos WSL](https://learn.microsoft.com/en-us/windows/wsl/file-permissions) y [volúmenes Podman](https://docs.podman.io/en/latest/markdown/podman-run.1.html). No se cambió la configuración global de WSL ni se habilitó metadata.
+
+## Control interactivo local
+
+La TUI Textual agrega una interfaz sobre los comandos Preview existentes. La disponibilidad visual se calcula mediante consultas confirmadas a la máquina documentada, la conexión predeterminada, las etiquetas de los contenedores, la referencia privada y las imágenes. Se consulta otra vez antes de ejecutar; los guardianes de los comandos siguen siendo la autoridad. Un fallo de consulta no habilita el respaldo. «Apagar» conserva la máquina Podman compartida; el respaldo requiere detener la demo y mantener disponible el motor. El CSV usa la exportación privada vigente y abre Excel mediante argumentos separados, sin imprimir su contenido. No habilita F4.
+
+## Excepción HTTP de pruebas y consulta de estado — 9 de diciembre de 2026
+
+El usuario autorizó expresamente relajar HTTPS para probar desde celular/tableta en la misma red. Se conserva la referencia de instancia loopback y se agrega configuración privada optativa `lan.json`. Un proceso del proyecto escucha en una sola IPv4 RFC1918 activa, restringe clientes a su máscara real y reenvía bytes a Nginx loopback. Se eligió este proceso efímero porque Podman/WSL no publica automáticamente su loopback en la IP LAN de Windows; no se instalan reglas globales `portproxy`, firewall ni servicios. Se acotan 32 conexiones y 300 segundos por conexión; no se registran solicitudes. Su identidad combina PID, hora de creación y argumentos de este directorio, incluido el intérprete hijo del redireccionador Python en Windows.
+
+Nginx acepta únicamente Host local o LAN exacto con puerto y lo conserva hacia Django; las cabeceras Forwarded siguen descartadas. Django permite solo esas IP y mantiene la comprobación de CSRF del mismo origen. No cambian settings de producción ni puertos internos. «Apagar» termina el proceso LAN; «Cerrar» conserva el demo. La red física y el firewall pueden requerir verificación humana; una prueba desde el anfitrión no acredita conectividad de otro dispositivo.
+
+La consulta periódica pasa a 60 segundos en un hilo. Durante la espera conserva controles y selección. Aplica únicamente snapshots diferentes y descarta resultados cuyo número de generación preceda una acción. Se permite pulsar botones durante la consulta; la acción vuelve a validar su estado y conserva exclusión durante su ejecución.

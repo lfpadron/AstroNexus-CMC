@@ -1,0 +1,30 @@
+{
+  "id": "NET-UI-001",
+  "status": "PASS",
+  "command": ".venv/Scripts/python.exe .cache/final_network_ui.py",
+  "demo": "READY",
+  "machine": "running",
+  "network": "http://192.168.1.80:8080",
+  "buttons_enabled": [
+    "close",
+    "export_users",
+    "open_browser",
+    "stop_demo"
+  ],
+  "sizes": [
+    [
+      120,
+      40
+    ],
+    [
+      80,
+      24
+    ]
+  ],
+  "screenshots": "outputs\\F3.1\\runs\\20261210T054847Z-db16d923",
+  "physical_device": {
+    "status": "PASS",
+    "source": "User confirmation in chat",
+    "scope": "Opens demo from same-network phone/tablet"
+  }
+}

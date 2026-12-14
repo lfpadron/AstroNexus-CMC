@@ -1,0 +1,53 @@
+[
+  {
+    "id": "TUI-LIVE-build-reuse",
+    "command": "probe: current source digest and images",
+    "status": "PASS"
+  },
+  {
+    "id": "TUI-LIVE-start_demo",
+    "command": "scripts.control_tui.perform(start_demo)",
+    "status": "PASS",
+    "seconds": 47.09
+  },
+  {
+    "id": "TUI-LIVE-ready",
+    "command": "scripts.control_tui.probe",
+    "status": "PASS"
+  },
+  {
+    "id": "TUI-QA-012-playwright-axe",
+    "command": [
+      "npm.cmd",
+      "run",
+      "test:e2e",
+      "--",
+      "--config=playwright.preview.config.ts",
+      "--grep",
+      "F31-E2E-001"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 7.87,
+    "evidence": "reports\\F3.1\\runs\\20261210T043355Z-0204558b\\TUI-QA-012-playwright-axe.log"
+  },
+  {
+    "id": "TUI-LIVE-stop_demo",
+    "command": "scripts.control_tui.perform(stop_demo)",
+    "status": "PASS",
+    "seconds": 37.86
+  },
+  {
+    "id": "TUI-LIVE-backup",
+    "command": "scripts.control_tui.perform(backup)",
+    "status": "PASS",
+    "seconds": 57.76
+  },
+  {
+    "id": "TUI-LIVE-preservation",
+    "command": "active reference and final state comparison",
+    "status": "PASS",
+    "demo": "STOPPED",
+    "machine": "running"
+  }
+]

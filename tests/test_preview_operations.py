@@ -23,6 +23,7 @@ def preview_reference(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> dict[s
         monkeypatch.setattr(module, "PRIVATE", private)
     monkeypatch.setattr(preview_state, "ACTIVE", private / "active.json")
     monkeypatch.setattr(preview, "ACTIVE", private / "active.json")
+    monkeypatch.setattr(preview, "PRIVATE", private)
     monkeypatch.setattr(preview_runtime, "COMPOSE", private / "runtime.compose.json")
     monkeypatch.setattr(
         preview_state, "private_directory", lambda p: p.mkdir(parents=True, exist_ok=True)
@@ -188,9 +189,15 @@ def test_process_errors_never_relay_private_output(
     assert "private value" not in str(error.value)
 
 
+@pytest.mark.parametrize("lan_address", ["", "192.168.1.80"])
 def test_compose_has_only_loopback_ingress_and_runtime_role(
-    preview_reference: dict[str, Any], monkeypatch: pytest.MonkeyPatch
+    preview_reference: dict[str, Any], monkeypatch: pytest.MonkeyPatch, lan_address: str
 ) -> None:
+    if lan_address:
+        preview_state.write_json(
+            preview_runtime.PRIVATE / "lan.json",
+            {"mode": "http-test", "address": lan_address, "network": "192.168.1.0/24"},
+        )
     source = Path(__file__).resolve().parents[1] / "infrastructure/preview"
     target = preview_runtime.ROOT / "infrastructure/preview"
     target.mkdir(parents=True)
@@ -214,6 +221,10 @@ def test_compose_has_only_loopback_ingress_and_runtime_role(
     assert backend["environment"]["DATABASE_NAME"] == preview_reference["database"]
     assert backend["cap_drop"] == proxy["cap_drop"] == ["ALL"]
     assert config["networks"]["web"]["internal"] is True
+    assert backend["environment"]["PREVIEW_LAN_HTTP_ADDRESS"] == lan_address
+    nginx = (preview_runtime.PRIVATE / "nginx.conf").read_text(encoding="utf-8")
+    assert ("192.168.1.80:8080" in nginx) == bool(lan_address)
+    assert '"127.0.0.1:8080" 1;' in nginx and "default 0;" in nginx
 
 
 @pytest.mark.parametrize(

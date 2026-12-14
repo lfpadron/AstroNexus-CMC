@@ -1,0 +1,17 @@
+{
+  "id": "NET-CYCLE-001",
+  "status": "PASS",
+  "command": "uv run coverage run .cache/verify_network_cycle.py",
+  "checks": [
+    "project LAN process stopped",
+    "LAN port closed after stop",
+    "build",
+    "start with same active reference",
+    "idempotent start keeps same LAN process",
+    "network HTTP 200",
+    "backend not published",
+    "proxy remains on loopback"
+  ],
+  "final_state": "READY",
+  "physical_device": "PASS; user reported opening the demo"
+}

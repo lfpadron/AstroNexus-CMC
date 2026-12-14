@@ -1,0 +1,17 @@
+[
+  {
+    "id": "NET-015-browser-axe",
+    "command": [
+      "npm.cmd",
+      "run",
+      "test:e2e",
+      "--",
+      "--config=playwright.preview.config.ts",
+      "--grep",
+      "E2E-001"
+    ],
+    "status": "PASS",
+    "seconds": 13.96,
+    "evidence": "reports\\F3.1\\runs\\20261210T054356Z-2e8ae8ea\\NET-015-browser-axe.log"
+  }
+]

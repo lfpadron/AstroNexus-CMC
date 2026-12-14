@@ -1,6 +1,10 @@
 .git
 .venv
 .env*
+key_astronexus_cmc
+key_astronexus_cmc.pub
+**/key_astronexus_cmc
+**/key_astronexus_cmc.pub
 .cache
 **/.cache
 **/reports

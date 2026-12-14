@@ -1,0 +1,19 @@
+{
+  "id": "TUI-LIVE-instrumented-cycle",
+  "status": "PASS",
+  "command": "uv run coverage run .cache/tui_covered_cycle.py",
+  "seconds": 212.25,
+  "checks": [
+    "build",
+    "start",
+    "idempotent start",
+    "stop",
+    "backup",
+    "restore to new inactive destination",
+    "original tables unchanged",
+    "active reference unchanged",
+    "final demo stopped"
+  ],
+  "restored_authentication": "NOT RUN",
+  "scope": "Local synthetic lifecycle; machine preserved; no reset, cleanup or deployment"
+}

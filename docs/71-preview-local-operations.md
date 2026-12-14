@@ -6,6 +6,29 @@ Esta guía acompaña una implementación en validación. Consultar `results-F3.1
 
 Desde la raíz del proyecto, abrir `start-astronexus.bat` con doble clic. La instancia preparada conserva cuentas, contraseñas cambiadas, permisos, tickets, documentos y lecturas entre arranques. Al estar disponible abre `http://127.0.0.1:8080/`. Para pruebas sin abrir navegador: `start-astronexus.bat --no-open`.
 
+## Control Textual
+
+Abrir `control_tui.bat` con doble clic, incluso desde otra carpeta. Sincroniza el entorno local con `uv sync --locked` y ejecuta `scripts/control_tui.py` como módulo; Textual 8.2.8 queda fijado en `uv.lock` dentro del grupo de desarrollo. No instala herramientas globales ni carga credenciales en la consola. Requiere la instancia Preview ya preparada según esta guía.
+
+| Botón | Disponibilidad y efecto |
+|---|---|
+| Arrancar Podman | Solo si la máquina existente `astrogatolabs` está detenida. No crea máquinas ni cambia la conexión predeterminada. |
+| Construir demo | Podman disponible y proxy/backend detenidos o ausentes, confirmados por la API. Usa `scripts.preview build`. |
+| Encender demo | Instancia válida, demo detenida e imágenes construidas para el código actual. Usa `scripts.preview start --no-open`; conserva los datos. |
+| Abrir navegador local | Solo cuando la demo está READY; abre el navegador predeterminado en el origen validado. |
+| Apagar | Demo encendida, degradada o parcialmente activa. Usa `scripts.preview stop` y conserva la máquina compartida. |
+| CSV de usuarios → Excel | Fixture sintético válido y Excel instalado. Genera un archivo nuevo en `.cache/demo-credentials/`, protegido por ACL, y solicita su apertura en Excel. No muestra contraseñas en el registro. |
+| Ejecutar respaldo | Instancia válida, demo detenida y Podman disponible. Ejecuta literalmente `backup-astronexus.bat` sin pausa. PostgreSQL debe poder iniciar para respaldar. |
+| Cerrar | Cierra únicamente la TUI y conserva el estado de la demo. Se bloquea durante una operación. |
+
+La TUI consulta el estado al abrir, cada **60 segundos** y con F5, siempre en segundo plano. Durante una consulta conserva los botones, el texto y su selección; solo aplica cambios cuando llega un estado distinto. No superpone consultas periódicas y descarta respuestas anteriores a una acción. Vuelve a comprobar el estado antes de ejecutar cada botón. Una consulta fallida no equivale a una demo apagada. Una conexión predeterminada distinta, contenedores ajenos o un bloqueo de operación impiden mutaciones. Construir, encender y respaldar requieren al menos 1 GiB de RAM y 3 GiB de disco libres; el apagado permanece disponible. Los comandos de Preview conservan sus guardianes y bloqueo entre procesos. Durante una operación los botones y Ctrl+Q quedan bloqueados para evitar interrumpir respaldos o construcciones. El cierre forzado de Windows no es una cancelación controlada; revisar el estado al reabrir.
+
+Tab/Shift+Tab recorren los controles; Enter activa el botón enfocado; Ctrl+Q cierra la TUI cuando está libre. Las direcciones **Local** y **Network** son de solo lectura: enfocar el campo, Ctrl+A y Ctrl+C para copiar. Network muestra la IP configurada para las pruebas HTTP; el texto indica si se habilitará al encender o si está activo. `127.0.0.1` solo funciona en la computadora anfitriona. A 80 columnas, los controles y el contenido usan paneles desplazables.
+
+Prueba de apertura sin operar Podman: `control_tui.bat --smoke-test`. La validación automática usa el [piloto de pruebas de Textual](https://textual.textualize.io/guide/testing/); no acredita lector de pantalla ni uso humano de terminal.
+
+## Portal y cuentas
+
 Los accesos «Médicos y propietarios» y «Acceso administrativo» conducen al mismo login. La selección de un botón no asigna un rol. La página privada presenta funciones y contadores de su ámbito. El administrador técnico no obtiene por su rol acceso a tickets ni documentos.
 
 `show-demo-users.bat` genera un CSV privado con la instancia, correo, contraseña inicial, roles iniciales, escenario, MFA y notas de vigencia. No contiene semillas MFA ni enlaces de invitación. Si cambió una contraseña o un permiso en el portal, use el dato vigente; el CSV conserva los datos iniciales. Admin2/admin3 tienen continuidad sintética preparada por 90 días, sujeta a las reglas 4/3 y MFA. El suplente requiere habilitación vigente.
@@ -55,9 +78,17 @@ Las operaciones usan un bloqueo del sistema operativo. Si se interrumpe el proce
 
 ## LAN y dispositivos
 
-LAN está deshabilitada y BLOCKED hasta disponer de HTTPS confiable y restricción de red verificable. `uv run python -m scripts.preview lan-enable` informa el bloqueo; `lan-disable` confirma loopback. No se modifica el firewall ni se instala una autoridad certificadora.
+El responsable autorizó el 9 de diciembre de 2026 una excepción de **HTTP únicamente para pruebas sintéticas en la misma red**. No habilita producción ni relaja autenticación, permisos o MFA. La configuración inicial sigue siendo loopback; para habilitar la excepción, con la demo apagada:
 
-Cuando se autorice y configure esa modalidad, el responsable deberá identificar la interfaz y red permitidas, configurar un certificado cuyo nombre coincida con el host y cuya cadena sea confiable para cada dispositivo, conectar el teléfono a la misma red y verificar la conexión sin advertencias. No se debe continuar ignorando avisos de certificado. Usar cuentas sintéticas y los mismos flujos de MFA. Las pruebas de viewport móvil no acreditan uso de un teléfono físico.
+```powershell
+uv run python -m scripts.preview lan-enable --http-test
+```
+
+Selecciona la IPv4 de la ruta principal y la máscara real de su interfaz. Puede elegir otra interfaz con `--address 192.168.1.66` (sustituir por su IP vigente). Al encender, Network muestra la dirección completa para pegar en el navegador del celular o tableta. Un cambio de IP o máscara requiere apagar y repetir la configuración. Para volver a loopback, apagar y ejecutar `uv run python -m scripts.preview lan-disable`.
+
+El proceso local `scripts.preview_lan` escucha únicamente en esa IPv4, acepta clientes de esa subred y reenvía a Nginx en loopback. Nginx valida los hosts exactos; Django conserva CSRF y no confía en cabeceras reenviadas. Backend y PostgreSQL no publican nuevos puertos. El proceso limita conexiones y tiempos, no registra contenido, se cierra con «Apagar» y permanece al cerrar solo la TUI. No instala servicios, reglas de firewall ni cambios globales de WSL. Esto evita depender de reglas globales de reenvío de puertos descritas en la [documentación de redes WSL](https://learn.microsoft.com/en-us/windows/wsl/networking).
+
+Conectar ambos dispositivos a la misma red, fuera de una red de invitados con aislamiento. Si Windows o el router bloquean conexiones entrantes, la dirección puede responder desde la computadora y no desde el teléfono; la TUI no afirma verificación desde un dispositivo físico. HTTP transmite tráfico sin cifrar: usar únicamente las cuentas y datos sintéticos de esta demo. La exigencia de HTTPS para operación real permanece.
 
 ## Problemas comunes
 

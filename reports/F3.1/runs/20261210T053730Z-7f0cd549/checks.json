@@ -1,0 +1,73 @@
+[
+  {
+    "id": "NET-001-sync",
+    "command": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "status": "PASS",
+    "seconds": 0.09,
+    "evidence": "reports\\F3.1\\runs\\20261210T053730Z-7f0cd549\\NET-001-sync.log"
+  },
+  {
+    "id": "NET-002-targeted",
+    "command": [
+      "uv",
+      "run",
+      "pytest",
+      "tests/test_control_tui.py",
+      "tests/test_preview_lan.py",
+      "tests/test_preview_operations.py",
+      "tests/test_preview_credentials.py",
+      "tests/test_configuration.py",
+      "--no-cov",
+      "-q"
+    ],
+    "status": "PASS",
+    "seconds": 14.31,
+    "evidence": "reports\\F3.1\\runs\\20261210T053730Z-7f0cd549\\NET-002-targeted.log"
+  },
+  {
+    "id": "NET-003-ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "status": "FAIL",
+    "seconds": 0.35,
+    "evidence": "reports\\F3.1\\runs\\20261210T053730Z-7f0cd549\\NET-003-ruff.log"
+  },
+  {
+    "id": "NET-004-format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "status": "PASS",
+    "seconds": 0.36,
+    "evidence": "reports\\F3.1\\runs\\20261210T053730Z-7f0cd549\\NET-004-format.log"
+  },
+  {
+    "id": "NET-005-mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "--no-incremental"
+    ],
+    "status": "PASS",
+    "seconds": 14.38,
+    "evidence": "reports\\F3.1\\runs\\20261210T053730Z-7f0cd549\\NET-005-mypy.log"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "case": "download_revocation",
+  "order": "first_before_second",
+  "sessions": [
+    24195,
+    24196
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "4b870e9c-59b5-4d9f-b744-e916c875dd24",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 2,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

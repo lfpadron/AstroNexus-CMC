@@ -1,0 +1,21 @@
+[
+  {
+    "id": "NET-016-cumulative-coverage",
+    "command": [
+      "uv",
+      "run",
+      "pytest",
+      "tests/test_control_tui.py",
+      "tests/test_preview_lan.py",
+      "tests/test_preview_operations.py",
+      "tests/test_preview_credentials.py",
+      "tests/test_configuration.py",
+      "--cov-append",
+      "--cov-config=C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.cache\\network-coverage-20261210T054515Z-233bddc7.toml",
+      "-q"
+    ],
+    "status": "FAIL",
+    "seconds": 25.06,
+    "evidence": "reports\\F3.1\\runs\\20261210T054515Z-233bddc7\\NET-016-cumulative-coverage.log"
+  }
+]

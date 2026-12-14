@@ -2,7 +2,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $PSScriptRoot
 $run = [DateTime]::UtcNow.ToString('yyyyMMddTHHmmssZ') + '-git-upload-' + [guid]::NewGuid().ToString('N').Substring(0, 8)
-$reportDir = Join-Path $root "reports/F3/runs/$run"
+$reportDir = Join-Path $root "reports/F3.1/runs/$run"
 $fixtureRoot = Join-Path $root ".cache/git-upload/$run"
 $utf8 = New-Object Text.UTF8Encoding($false)
 $results = New-Object 'System.Collections.Generic.List[object]'
@@ -194,6 +194,41 @@ Test-Case 'BAT-F3-014' 'subir_repo.bat check (invalid synthetic private-key mark
     Assert-Result (Invoke-Launcher $key) 1 'Posible clave privada:'
 }
 
+$sshFiles = @('key_astronexus_cmc', 'key_astronexus_cmc.pub')
+Test-Case 'BAT-F3.1-001' 'git check-ignore --no-index (local SSH pair)' {
+    $ignored = @(Invoke-FixtureGit $root (@('check-ignore', '--no-index', '--') + $sshFiles))
+    if (Compare-Object $sshFiles $ignored) { throw 'SSH filenames missing from ignore rules.' }
+}
+
+# Exercise the launcher independently of .gitignore, using only synthetic files.
+$sshFixture = New-Fixture 'synthetic SSH filenames'
+foreach ($name in $sshFiles) {
+    Write-Text (Join-Path $sshFixture $name) "SYNTHETIC FILENAME TEST ONLY`n"
+}
+Test-Case 'BAT-F3.1-002' 'subir_repo.bat diff-only (exclude SSH pair before staging)' {
+    $result = Invoke-Launcher $sshFixture 'diff-only'
+    Assert-Result $result 0 'Diff guardado en:'
+    if ($result.text -notmatch 'Diff guardado en: ([^\r\n]+)') { throw 'Missing patch path.' }
+    $patch = $Matches[1]
+    if (Select-String -LiteralPath $patch -SimpleMatch 'diff --git a/key_astronexus_cmc' -Quiet) {
+        throw 'SSH filename in patch.'
+    }
+    if (@(Invoke-FixtureGit $sshFixture (@('ls-files', '--cached', '--') + $sshFiles)).Count) {
+        throw 'SSH filenames staged.'
+    }
+}
+Test-Case 'BAT-F3.1-003' 'git add -f SSH pair and check (synthetic fixture)' {
+    Invoke-FixtureGit $sshFixture (@('add', '--force', '--') + $sshFiles) | Out-Null
+    $result = Invoke-Launcher $sshFixture
+    foreach ($name in $sshFiles) {
+        Assert-Result $result 1 ('(?m)Archivo bloqueado: ' + [regex]::Escape($name) + '\r?$')
+    }
+}
+Test-Case 'BAT-F3.1-004' 'subir_repo.bat check (synthetic SSH filenames in pending history)' {
+    Invoke-FixtureGit $sshFixture @('commit', '--quiet', '-m', 'Synthetic SSH filename test') | Out-Null
+    Assert-Result (Invoke-Launcher $sshFixture) 1 'Bloqueado en'
+}
+
 Test-Case 'BAT-F3-015' 'Compare HEAD, index SHA-256 and original evidence SHA-256 before/after' {
     if (((Invoke-FixtureGit $root @('rev-parse', 'HEAD')) -join '') -cne $headBefore) { throw 'HEAD changed.' }
     if ((Get-FileHash -LiteralPath (Join-Path $root '.git/index')).Hash -cne $indexBefore) { throw 'Project index changed.' }
@@ -211,5 +246,5 @@ $report = @{
     results = @($results.ToArray())
 }
 Write-Text (Join-Path $reportDir 'git-upload-validation.json') ($report | ConvertTo-Json -Depth 8)
-Write-Host "Evidence: reports/F3/runs/$run/git-upload-validation.json"
+Write-Host "Evidence: reports/F3.1/runs/$run/git-upload-validation.json"
 if (@($results | Where-Object { $_.status -eq 'FAIL' }).Count) { exit 1 }

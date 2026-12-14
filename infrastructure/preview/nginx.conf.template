@@ -18,6 +18,10 @@ http {
     client_header_timeout 15s;
     send_timeout 45s;
     keepalive_timeout 15s;
+    map $http_host $preview_host_allowed {
+        default 0;
+__HOST_MAP__
+    }
     upstream preview_backend {
         zone preview_backend 64k;
         resolver __RESOLVER__ valid=5s ipv6=off;
@@ -31,8 +35,8 @@ http {
     }
     server {
         listen 8080;
-        server_name 127.0.0.1;
-        if ($http_host != "127.0.0.1:__PORT__") { return 400; }
+        server_name __HOSTS__;
+        if ($preview_host_allowed = 0) { return 400; }
         if ($request_uri ~* "^[^?]*(%2e|%2f|%5c|%25|\\\\|//|/\.\.(/|$))") { return 400; }
         root /usr/share/nginx/html;
         index index.html;

@@ -2,6 +2,10 @@
 
 ## Preview 0.1 — demostración integral local
 
+Abrir [control_tui.bat](control_tui.bat) para controlar la demo desde una TUI Textual:
+Podman, construcción, encendido, navegador, apagado, CSV en Excel y respaldo.
+Los botones se habilitan según el estado confirmado. La consulta se realiza cada 60 segundos en segundo plano, conservando los controles mientras consulta. Incluye direcciones Local y Network copiables. [Uso y límites](docs/71-preview-local-operations.md#control-textual).
+
 La instancia persistente F3.1 se inicia con [start-astronexus.bat](start-astronexus.bat),
 abre el portal público en `http://127.0.0.1:8080/` y comparte una sola autenticación.
 Consultar las credenciales sintéticas mediante [show-demo-users.bat](show-demo-users.bat);
@@ -11,7 +15,7 @@ el CSV privado contiene contraseñas iniciales y notas de rol/MFA. Al terminar, 
 [Guía de operación](docs/71-preview-local-operations.md) ·
 [Recorrido de 20 minutos](outputs/F3.1/demo-guide.md) ·
 [Informe F3.1](results-F3.1.md).
-LAN privada y antimalware real continúan bloqueados; usar únicamente datos y archivos sintéticos.
+HTTP por LAN está autorizado solo para pruebas sintéticas y se configura según la [guía de red](docs/71-preview-local-operations.md#lan-y-dispositivos). El antimalware real continúa bloqueado; usar únicamente datos y archivos sintéticos.
 Las instrucciones siguientes conservan el contexto de los portales y fases anteriores.
 
 Portal institucional F0.2 y fundamentos F0.0/F0.1 de **Astrogato Labs** para Capital Medical Center, CDMX. Conecta personas. Organiza espacios. Preserva la historia.
@@ -118,6 +122,13 @@ por estar en `reports/`. Este ajuste conserva las evidencias y evita reescribir
 el historial para resolver el bloqueo por extensión.
 Los controles de nombres, tamaño y claves privadas no detectan todos los secretos
 ni certifican que el contenido sea apto para publicación.
+
+Guarda las llaves SSH fuera del proyecto. Git, el lanzador y el contexto de
+construcción excluyen `key_astronexus_cmc` y `key_astronexus_cmc.pub`. Si ambas
+llaves aparecen como archivos nuevos ya preparados, usa
+`git restore --staged -- key_astronexus_cmc key_astronexus_cmc.pub` para conservarlas
+en disco y retirarlas del índice. Después ejecuta `.\subir_repo.bat check`.
+Si alguna llave privada ya se publicó, revócala y reemplázala.
 
 Solo con autorización explícita para subir el código, ejecutar
 `.\subir_repo.bat push` o `.\subir_repo.bat diff` (guarda también el parche).

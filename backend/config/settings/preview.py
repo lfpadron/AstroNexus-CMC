@@ -1,5 +1,7 @@
-"""Isolated synthetic loopback Preview; production settings remain independent."""
+"""Isolated synthetic Preview with an explicit optional LAN HTTP test address."""
 
+import ipaddress
+import os
 from copy import deepcopy
 from urllib.parse import urlsplit
 
@@ -18,6 +20,18 @@ if origin.scheme != "http" or origin.hostname != "127.0.0.1" or not origin.port:
     raise ImproperlyConfigured("Preview currently supports explicit loopback origins only")
 DEBUG = False
 ALLOWED_HOSTS = ["127.0.0.1"]
+lan_address = os.environ.get("PREVIEW_LAN_HTTP_ADDRESS", "")
+if lan_address:
+    try:
+        lan_ip = ipaddress.IPv4Address(lan_address)
+        if not any(
+            lan_ip in ipaddress.IPv4Network(network)
+            for network in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16")
+        ):
+            raise ValueError("Private LAN required")
+    except ValueError as exc:
+        raise ImproperlyConfigured("Preview LAN requires one explicit private IPv4") from exc
+    ALLOWED_HOSTS.append(str(lan_ip))
 CSRF_TRUSTED_ORIGINS: list[str] = []
 USE_X_FORWARDED_HOST = False
 SECURE_PROXY_SSL_HEADER = None

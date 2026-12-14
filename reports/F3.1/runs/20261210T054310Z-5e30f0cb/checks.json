@@ -1,0 +1,126 @@
+[
+  {
+    "id": "NET-006-proxy",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "tests/validate_preview_proxy.py"
+    ],
+    "status": "PASS",
+    "seconds": 1.03,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-006-proxy.log"
+  },
+  {
+    "id": "NET-007-network-http",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "tests/validate_preview_lan.py"
+    ],
+    "status": "PASS",
+    "seconds": 0.54,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-007-network-http.log"
+  },
+  {
+    "id": "NET-008-browser-axe",
+    "command": [
+      "npm.cmd",
+      "run",
+      "test:e2e",
+      "--",
+      "--config=playwright.preview.config.ts",
+      "--grep",
+      "F31-E2E-001|F31-NET-E2E-001"
+    ],
+    "status": "FAIL",
+    "seconds": 0.04,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-008-browser-axe.log"
+  },
+  {
+    "id": "NET-009-django",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "status": "PASS",
+    "seconds": 1.94,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-009-django.log"
+  },
+  {
+    "id": "NET-010-drift",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "status": "PASS",
+    "seconds": 2.13,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-010-drift.log"
+  },
+  {
+    "id": "NET-011-migrations",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "migrate",
+      "--check"
+    ],
+    "status": "PASS",
+    "seconds": 1.97,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-011-migrations.log"
+  },
+  {
+    "id": "NET-012-compose",
+    "command": [
+      "podman",
+      "compose",
+      "-f",
+      ".cache/preview/runtime.compose.json",
+      "-p",
+      "astronexus-preview",
+      "config",
+      "--quiet"
+    ],
+    "status": "PASS",
+    "seconds": 2.22,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-012-compose.log"
+  },
+  {
+    "id": "NET-013-ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "status": "PASS",
+    "seconds": 0.24,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-013-ruff.log"
+  },
+  {
+    "id": "NET-014-format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "status": "PASS",
+    "seconds": 0.23,
+    "evidence": "reports\\F3.1\\runs\\20261210T054310Z-5e30f0cb\\NET-014-format.log"
+  }
+]

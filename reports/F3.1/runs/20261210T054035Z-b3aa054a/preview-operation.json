@@ -1,0 +1,11 @@
+{
+  "action": "lan-enable",
+  "status": "PASS",
+  "exit_code": 0,
+  "elapsed_seconds": 1.943,
+  "resources": {
+    "memory_available_bytes": 1922453504,
+    "disk_free_bytes": 20747132928
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}

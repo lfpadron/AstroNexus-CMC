@@ -1,0 +1,17 @@
+[
+  {
+    "id": "TUI-QA-011-regression",
+    "command": [
+      "uv",
+      "run",
+      "pytest",
+      "--reuse-db",
+      "-q",
+      "--tb=no"
+    ],
+    "status": "FAIL",
+    "exit_code": 1,
+    "seconds": 1241.51,
+    "evidence": "reports\\F3.1\\runs\\20261210T042408Z-c5a8d10a\\TUI-QA-011-regression.log"
+  }
+]

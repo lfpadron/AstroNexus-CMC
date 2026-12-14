@@ -1,0 +1,11 @@
+{
+  "action": "build",
+  "status": "BLOCKED",
+  "exit_code": 3,
+  "elapsed_seconds": 50.066,
+  "resources": {
+    "memory_available_bytes": 1346179072,
+    "disk_free_bytes": 24970063872
+  },
+  "scope": "Operator command result; not an assertion of full functional validation."
+}

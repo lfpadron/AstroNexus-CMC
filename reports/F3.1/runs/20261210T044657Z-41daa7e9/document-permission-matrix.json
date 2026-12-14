@@ -1,0 +1,1301 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "owner",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "staff",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "receiver",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "publisher",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "editor",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "approver",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "custodian",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 200,
+      "actual": 200,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "view",
+      "route": "",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "portal",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "view",
+      "route": "",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "view",
+      "route": "<version>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "view",
+      "route": "pending/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "draft",
+      "route": "drafts/<draft>/audience/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "history",
+      "route": "?history=1",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "metrics",
+      "route": "<version>/metrics/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    },
+    {
+      "actor": "technical",
+      "surface": "api",
+      "capability": "category",
+      "route": "categories/",
+      "expected": 403,
+      "actual": 403,
+      "status": "PASS"
+    }
+  ]
+}

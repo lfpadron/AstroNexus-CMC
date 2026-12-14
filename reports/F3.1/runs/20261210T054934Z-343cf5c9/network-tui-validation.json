@@ -1,0 +1,111 @@
+{
+  "checked_at_utc": "2026-12-10T05:51:19.771522+00:00",
+  "scope": "F3.1 synthetic demo; explicitly authorized LAN HTTP test exception; no production deployment",
+  "status": "PASS",
+  "changes": [
+    "Network field copies configured LAN HTTP address using Ctrl+A / Ctrl+C",
+    "60-second background poll; no button or selection changes during poll",
+    "Apply changed snapshots only; discard polls preceding a command; revalidate each action",
+    "Bind exact RFC1918 interface; restrict source subnet; relay only to loopback Nginx",
+    "Exact Host validation and same-origin CSRF; no backend/database LAN ports",
+    "Stop closes project-owned relay; closing TUI preserves demo"
+  ],
+  "checks": [
+    {
+      "id": "NET-UNIT",
+      "status": "PASS",
+      "count": 163,
+      "command": "uv run pytest tests/test_control_tui.py tests/test_preview_lan.py tests/test_preview_operations.py tests/test_preview_credentials.py tests/test_configuration.py; follow-up test_LAN_010",
+      "evidence": [
+        "20261210T054515Z-233bddc7/pytest.xml",
+        "20261210T054934Z-343cf5c9/pytest.xml"
+      ]
+    },
+    {
+      "id": "NET-HTTP",
+      "status": "PASS",
+      "command": "uv run python tests/validate_preview_lan.py",
+      "evidence": "20261210T054310Z-5e30f0cb/network-http.json"
+    },
+    {
+      "id": "NET-BROWSER",
+      "status": "PASS",
+      "count": 2,
+      "command": "npm run test:e2e -- --config=playwright.preview.config.ts --grep E2E-001",
+      "evidence": "20261210T054356Z-2e8ae8ea/checks.json"
+    },
+    {
+      "id": "NET-PHYSICAL",
+      "status": "PASS",
+      "command": "Manual opening from same-network phone/tablet",
+      "evidence": "User confirmation in this chat: Sí, abre el demo",
+      "scope": "Reported by user; not independently observed; physical login not assessed"
+    },
+    {
+      "id": "NET-PRESERVATION",
+      "status": "PASS",
+      "command": "stop, lan-enable --http-test, build, start --no-open; compare reference and database snapshot before browser logins",
+      "evidence": "20261210T053957Z-1439de12/checks.json"
+    },
+    {
+      "id": "NET-LIFECYCLE",
+      "status": "PASS",
+      "command": "uv run coverage run .cache/verify_network_cycle.py",
+      "evidence": "20261210T054640Z-dc4f80f6/network-cycle.json"
+    },
+    {
+      "id": "NET-UI",
+      "status": "PASS",
+      "command": ".venv/Scripts/python.exe .cache/final_network_ui.py",
+      "evidence": "20261210T054847Z-db16d923/network-ui.json"
+    },
+    {
+      "id": "NET-QUALITY",
+      "status": "PASS",
+      "command": "uv sync --locked; Ruff; mypy; Django checks/migration drift; actual migrations; Compose config",
+      "evidence": [
+        "20261210T053730Z-7f0cd549/checks.json",
+        "20261210T054310Z-5e30f0cb/checks.json",
+        "20261210T054934Z-343cf5c9/checks.json"
+      ],
+      "note": "Initial lint failure resolved; final Ruff/mypy/format PASS"
+    },
+    {
+      "id": "NET-COVERAGE",
+      "status": "PASS",
+      "percent": 90.00207282526083,
+      "command": "uv run coverage report --precision=2 --fail-under=90",
+      "evidence": "20261210T054934Z-343cf5c9/coverage.json",
+      "provenance": "20261210T054515Z-233bddc7/coverage-provenance.json",
+      "scope": "Cumulative coverage; prior data removed for all edited Python modules before recollection"
+    },
+    {
+      "id": "NET-FINAL",
+      "status": "PASS",
+      "command": "probe + source digest + real Network HTTP",
+      "demo": "READY",
+      "machine": "running",
+      "network": "http://192.168.1.80:8080",
+      "buttons_enabled": [
+        "close",
+        "export_users",
+        "open_browser",
+        "stop_demo"
+      ],
+      "build_current": true
+    }
+  ],
+  "preserved_attempts": [
+    "20261210T053512Z-e14c9834: Windows redirector ownership and mypy failures, corrected",
+    "20261210T053730Z-7f0cd549: lint failure, corrected",
+    "20261210T054310Z-5e30f0cb: shell interpreted browser grep pipe; rerun with E2E-001",
+    "20261210T054515Z-233bddc7: incomplete runtime coverage, supplemented with executed lifecycle and stream checks"
+  ],
+  "limits": [
+    "HTTP is unencrypted and authorized only for synthetic LAN testing",
+    "No firewall/global WSL changes or persistent services",
+    "Earlier full business regression retained; this change uses targeted executed regression",
+    "No new dependency changes; prior npm advisory reservation remains",
+    "Human screen-reader/terminal accessibility assessment not performed"
+  ]
+}

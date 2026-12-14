@@ -1,0 +1,59 @@
+[
+  {
+    "id": "NET-LIVE-stop",
+    "command": [
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe",
+      "-m",
+      "scripts.preview",
+      "stop"
+    ],
+    "status": "PASS",
+    "seconds": 27.04
+  },
+  {
+    "id": "NET-LIVE-lan-enable",
+    "command": [
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe",
+      "-m",
+      "scripts.preview",
+      "lan-enable",
+      "--http-test"
+    ],
+    "status": "PASS",
+    "seconds": 2.38
+  },
+  {
+    "id": "NET-LIVE-build",
+    "command": [
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe",
+      "-m",
+      "scripts.preview",
+      "build"
+    ],
+    "status": "PASS",
+    "seconds": 33.74
+  },
+  {
+    "id": "NET-LIVE-start",
+    "command": [
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\.venv\\Scripts\\python.exe",
+      "-m",
+      "scripts.preview",
+      "start",
+      "--no-open"
+    ],
+    "status": "PASS",
+    "seconds": 41.14
+  },
+  {
+    "id": "NET-LIVE-preservation",
+    "status": "PASS",
+    "checks": [
+      "same active reference",
+      "same database snapshot before browser logins",
+      "local READY",
+      "LAN process owned by project"
+    ],
+    "network_origin": "http://192.168.1.80:8080"
+  }
+]

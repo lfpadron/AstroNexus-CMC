@@ -181,3 +181,14 @@ Los responsables son propuestos. Ningún control implementado equivale a aceptac
 | R98 | Confundir axe con aceptación humana | 20 criterios humanos NOT RUN separados de F3 y de automatización | Abierto; responsable institucional. |
 | R99 | Pérdida de laptop o de llave | Respaldo/restauración local a otro destino verificados; custodia separada local | Abierto; copia externa independiente NOT RUN. |
 | R100 | Recursos limitados o acumulación de artefactos | Guardia 1 GiB RAM/3 GiB disco, límites OCI, inventario sin borrados | Abierto; capacidad productiva no evaluada. |
+
+## Complemento del control Textual — 9 de diciembre de 2026
+
+- R96: el botón de CSV reutiliza la exportación privada y requiere Excel detectado; el registro de la TUI nunca incluye las credenciales. La apertura del archivo no actualiza contraseñas ni permisos.
+- R97 actualizado por autorización explícita del 9 de diciembre de 2026: Network muestra la IP LAN configurada para HTTP de prueba. El tráfico no está cifrado; solo se permiten datos sintéticos. El reenvío queda limitado a una IP y su subred, sin abrir backend/PostgreSQL ni modificar firewall. La conexión desde un dispositivo físico se verifica por separado; el perfil de Windows y el aislamiento del router pueden bloquearla.
+- R98: piloto automático y capturas de terminal no sustituyen revisión humana ni lector de pantalla.
+- R100: la TUI bloquea construcción, encendido y respaldo con menos de 1 GiB de RAM o 3 GiB de disco; conserva el apagado disponible. Se observó el bloqueo real por memoria durante la validación.
+- Consulta de estado incompleta: se deniegan mutaciones cuando Podman no responde o hay contenedores ajenos; se distingue ese estado de una demo detenida. Se repite la consulta antes de cada acción y se conserva el bloqueo propio de Preview.
+- Cierre forzado de la terminal: no equivale a cancelación segura. El cierre normal queda bloqueado durante operaciones; después de un cierre forzado se debe consultar el estado.
+- Estado visual: la consulta de 60 segundos conserva los botones durante su ejecución; por ello el estado mostrado puede tener hasta un intervalo de antigüedad. Cada acción lo valida de nuevo. Las respuestas anteriores a una acción se descartan para evitar revertir su resultado.
+- La auditoría npm de esta ejecución reportó cuatro dependencias con avisos moderados en la cadena Astro/svgo/css-select/css-what. El lockfile JavaScript no cambió; la propuesta automática implica cambiar la versión principal de Astro. Queda pendiente evaluación separada, sin aplicar degradaciones automáticas ni suprimir la auditoría.

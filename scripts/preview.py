@@ -8,9 +8,11 @@ import time
 import psycopg
 
 from scripts import preview_data as data
+from scripts import preview_lan
 from scripts import preview_runtime as runtime
 from scripts.preview_state import (
     ACTIVE,
+    PRIVATE,
     PreviewError,
     operation_lock,
     reference,
@@ -49,6 +51,8 @@ def main() -> int:
         ],
     )
     parser.add_argument("--no-open", action="store_true")
+    parser.add_argument("--http-test", action="store_true", help="HTTP LAN solo para pruebas.")
+    parser.add_argument("--address", help="IPv4 privada local; por omisión usa la ruta principal.")
     parser.add_argument(
         "--confirm", action="store_true", help="Confirmación explícita para reset automatizado."
     )
@@ -59,19 +63,22 @@ def main() -> int:
     parser.add_argument("--apply", action="store_true")
     arguments = parser.parse_args()
     try:
-        if arguments.action.startswith("lan-"):
-            if arguments.action == "lan-enable":
-                raise PreviewError(
-                    "LAN segura BLOCKED: faltan certificado confiable y restricción de red. "
-                    "Loopback permanece disponible; no se cambia firewall ni certificados."
-                )
-            print("LAN deshabilitada. La demostración permanece limitada a 127.0.0.1.")
-            return 0
         if arguments.action == "status":
             print(json.dumps(runtime.status(reference()), ensure_ascii=False, indent=2))
             return 0
         with operation_lock():
-            if arguments.action == "prepare":
+            if arguments.action.startswith("lan-"):
+                stopped()
+                if arguments.action == "lan-enable":
+                    if not arguments.http_test:
+                        raise PreviewError("Para pruebas HTTP indique lan-enable --http-test.")
+                    preview_lan.enable(PRIVATE, arguments.address)
+                    print("Network: " + preview_lan.origin(PRIVATE, reference()["origin"]))
+                    print("HTTP de prueba configurado; se habilitará al encender la demo.")
+                else:
+                    preview_lan.disable(PRIVATE)
+                    print("LAN deshabilitada. Solo 127.0.0.1 al encender la demo.")
+            elif arguments.action == "prepare":
                 stopped()
                 if ACTIVE.exists():
                     raise PreviewError(

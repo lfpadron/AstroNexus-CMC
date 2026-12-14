@@ -1,0 +1,10 @@
+{
+  "unchanged_baseline": ".cache/coverage-tui-combined-verified",
+  "purged_changed_sources": [
+    "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\scripts\\preview_runtime.py",
+    "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\scripts\\control_tui.py",
+    "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\backend\\config\\settings\\preview.py",
+    "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\scripts\\preview.py"
+  ],
+  "source_policy": "Prior coverage retained only for unchanged Python; edited modules recollected"
+}

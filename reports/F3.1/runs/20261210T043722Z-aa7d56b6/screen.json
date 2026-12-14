@@ -1,0 +1,15 @@
+{
+  "id": "TUI-LIVE-screen",
+  "status": "PASS",
+  "command": "DemoControlApp.run_test(size=(120,40)); probe(); screenshot",
+  "demo": "STOPPED",
+  "machine": "running",
+  "buttons_enabled": [
+    "backup",
+    "build_demo",
+    "close",
+    "export_users",
+    "start_demo"
+  ],
+  "human_accessibility": "NOT RUN"
+}

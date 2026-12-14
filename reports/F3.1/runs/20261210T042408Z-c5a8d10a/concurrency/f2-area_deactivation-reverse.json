@@ -1,0 +1,26 @@
+{
+  "case": "area_deactivation",
+  "order": "second_before_first",
+  "sessions": [
+    23233,
+    23234
+  ],
+  "observed_lock_wait": true,
+  "outcomes": [
+    "committed",
+    "rejected"
+  ],
+  "final_invariants": [
+    {
+      "id": "45a97522-c4f3-4221-9d91-b8841e1c0f5d",
+      "state": "OPEN",
+      "cycles": 1,
+      "transitions": 1,
+      "version": 1,
+      "active_cycles": 1,
+      "active_assignments": 0
+    }
+  ],
+  "scope": "Two controlled acquisition orders; not all possible interleavings.",
+  "status": "PASS"
+}

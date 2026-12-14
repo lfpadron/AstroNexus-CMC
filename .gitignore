@@ -21,6 +21,8 @@ frontend/public-site/playwright-report/
 *.dump
 *.pem
 *.key
+key_astronexus_cmc
+key_astronexus_cmc.pub
 *.p12
 *.pfx
 *.tmp

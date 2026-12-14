@@ -1,0 +1,18 @@
+[
+  {
+    "id": "TUI-QA-020-live-status",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "run",
+      "-m",
+      "scripts.preview",
+      "status"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 5.23,
+    "evidence": "reports\\F3.1\\runs\\20261210T045349Z-33193557\\TUI-QA-020-live-status.log"
+  }
+]

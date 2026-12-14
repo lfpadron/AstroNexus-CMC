@@ -1,0 +1,7 @@
+{
+  "id": "TUI-LIVE-export-excel",
+  "status": "PASS",
+  "command": "scripts.control_tui.perform(export_users, probe())",
+  "scope": "CSV privado nuevo y solicitud real de apertura en Excel; contenido no capturado",
+  "visual_excel": "NOT RUN"
+}

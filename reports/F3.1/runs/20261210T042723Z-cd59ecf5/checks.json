@@ -1,0 +1,93 @@
+[
+  {
+    "id": "TUI-QA-013-targeted",
+    "command": [
+      "uv",
+      "run",
+      "pytest",
+      "tests/test_control_tui.py",
+      "tests/test_preview_operations.py",
+      "tests/test_preview_credentials.py",
+      "--no-cov",
+      "-q"
+    ],
+    "status": "FAIL",
+    "exit_code": 1,
+    "seconds": 11.99,
+    "evidence": "reports\\F3.1\\runs\\20261210T042723Z-cd59ecf5\\TUI-QA-013-targeted.log"
+  },
+  {
+    "id": "TUI-QA-014-current-migrations",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "migrate",
+      "--check"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 2.8,
+    "evidence": "reports\\F3.1\\runs\\20261210T042723Z-cd59ecf5\\TUI-QA-014-current-migrations.log"
+  },
+  {
+    "id": "TUI-QA-015-final-mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "--no-incremental"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 16.38,
+    "evidence": "reports\\F3.1\\runs\\20261210T042723Z-cd59ecf5\\TUI-QA-015-final-mypy.log"
+  },
+  {
+    "id": "TUI-QA-016-final-ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.32,
+    "evidence": "reports\\F3.1\\runs\\20261210T042723Z-cd59ecf5\\TUI-QA-016-final-ruff.log"
+  },
+  {
+    "id": "TUI-QA-017-final-format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.31,
+    "evidence": "reports\\F3.1\\runs\\20261210T042723Z-cd59ecf5\\TUI-QA-017-final-format.log"
+  },
+  {
+    "id": "TUI-QA-018-astro",
+    "command": [
+      "npm.cmd",
+      "--prefix",
+      "frontend/public-site",
+      "run",
+      "build"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 6.14,
+    "evidence": "reports\\F3.1\\runs\\20261210T042723Z-cd59ecf5\\TUI-QA-018-astro.log"
+  }
+]

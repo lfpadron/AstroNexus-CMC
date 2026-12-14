@@ -1,0 +1,57 @@
+[
+  {
+    "id": "NET-017-live-cycle-coverage",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "run",
+      "--rcfile=.cache/network-coverage-20261210T054515Z-233bddc7.toml",
+      ".cache/verify_network_cycle.py"
+    ],
+    "status": "PASS",
+    "seconds": 103.37,
+    "evidence": "reports\\F3.1\\runs\\20261210T054640Z-dc4f80f6\\NET-017-live-cycle-coverage.log"
+  },
+  {
+    "id": "NET-018-combine",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "combine",
+      "--append",
+      "--keep"
+    ],
+    "status": "PASS",
+    "seconds": 0.41,
+    "evidence": "reports\\F3.1\\runs\\20261210T054640Z-dc4f80f6\\NET-018-combine.log"
+  },
+  {
+    "id": "NET-019-coverage-json",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "json",
+      "-o",
+      "C:\\Users\\lfpad\\Documents\\Scripts\\AstroNexus-CMC\\reports\\F3.1\\runs\\20261210T054640Z-dc4f80f6\\coverage.json"
+    ],
+    "status": "PASS",
+    "seconds": 2.96,
+    "evidence": "reports\\F3.1\\runs\\20261210T054640Z-dc4f80f6\\NET-019-coverage-json.log"
+  },
+  {
+    "id": "NET-020-coverage-gate",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "report",
+      "--fail-under=90"
+    ],
+    "status": "PASS",
+    "seconds": 2.27,
+    "evidence": "reports\\F3.1\\runs\\20261210T054640Z-dc4f80f6\\NET-020-coverage-gate.log"
+  }
+]

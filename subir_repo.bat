@@ -19,6 +19,7 @@ $blockedGlobs = @(
     '**/.env', '**/.env.*', '**/secrets.toml', '**/credentials.json',
     '**/*.key', '**/*.pem', '**/*.ppk', '**/*.p8', '**/*.p12', '**/*.pfx',
     '**/id_rsa', '**/id_ed25519', '**/id_ecdsa', '**/id_dsa',
+    '**/key_astronexus_cmc', '**/key_astronexus_cmc.pub',
     '**/*.db', '**/*.duckdb', '**/*.sqlite', '**/*.sqlite3',
     '**/diff_*.txt', '**/*.patch', '**/*.log', '**/*.tmp', '**/*.part',
     '**/*.zip', '**/*.gz', '**/*.7z', '**/*.tar', '**/*.parquet', '**/*.jsonl',

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "TUI-QA-001-sync",
+    "command": [
+      "uv",
+      "sync",
+      "--locked"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.06,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-001-sync.log"
+  },
+  {
+    "id": "TUI-QA-002-ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.23,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-002-ruff.log"
+  },
+  {
+    "id": "TUI-QA-003-format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 0.24,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-003-format.log"
+  },
+  {
+    "id": "TUI-QA-004-mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "--no-incremental"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 12.05,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-004-mypy.log"
+  },
+  {
+    "id": "TUI-QA-005-django",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "check"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 2.53,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-005-django.log"
+  },
+  {
+    "id": "TUI-QA-006-drift",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "makemigrations",
+      "--check",
+      "--dry-run"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 2.87,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-006-drift.log"
+  },
+  {
+    "id": "TUI-QA-007-migrations",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "backend/manage.py",
+      "migrate",
+      "--check"
+    ],
+    "status": "FAIL",
+    "exit_code": 1,
+    "seconds": 3.25,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-007-migrations.log"
+  },
+  {
+    "id": "TUI-QA-008-compose",
+    "command": [
+      "uv",
+      "run",
+      "python",
+      "scripts/compose.py",
+      "config",
+      "--quiet"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 3.06,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-008-compose.log"
+  },
+  {
+    "id": "TUI-QA-009-python-audit",
+    "command": [
+      "uv",
+      "run",
+      "pip-audit",
+      "--format",
+      "json"
+    ],
+    "status": "PASS",
+    "exit_code": 0,
+    "seconds": 6.96,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-009-python-audit.log"
+  },
+  {
+    "id": "TUI-QA-010-npm-audit",
+    "command": [
+      "npm.cmd",
+      "--prefix",
+      "frontend/public-site",
+      "audit",
+      "--json"
+    ],
+    "status": "FAIL",
+    "exit_code": 1,
+    "seconds": 3.03,
+    "evidence": "reports\\F3.1\\runs\\20261210T042353Z-018ce226\\TUI-QA-010-npm-audit.log"
+  }
+]

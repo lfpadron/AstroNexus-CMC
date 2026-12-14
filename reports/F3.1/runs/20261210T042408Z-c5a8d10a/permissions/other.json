@@ -1,0 +1,1 @@
+{"actor_role": "other", "checks": [{"endpoint": "", "expected": 200, "observed": 200, "status": "PASS"}, {"endpoint": "00396339-2d60-401d-a9b5-8619811be91b/", "expected": 403, "observed": 403, "status": "PASS"}, {"endpoint": "metrics/", "expected": 403, "observed": 403, "status": "PASS"}]}

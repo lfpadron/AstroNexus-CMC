@@ -1,0 +1,72 @@
+[
+  {
+    "id": "NET-021-stream-coverage",
+    "command": [
+      "uv",
+      "run",
+      "pytest",
+      "tests/test_preview_lan.py::test_LAN_010_stream_forwarding_and_unavailable_upstream",
+      "--cov-append",
+      "-q"
+    ],
+    "status": "PASS",
+    "seconds": 11.87,
+    "evidence": "reports\\F3.1\\runs\\20261210T054934Z-343cf5c9\\NET-021-stream-coverage.log"
+  },
+  {
+    "id": "NET-022-coverage-exact",
+    "command": [
+      "uv",
+      "run",
+      "coverage",
+      "report",
+      "--precision=2",
+      "--fail-under=90"
+    ],
+    "status": "PASS",
+    "seconds": 2.16,
+    "evidence": "reports\\F3.1\\runs\\20261210T054934Z-343cf5c9\\NET-022-coverage-exact.log"
+  },
+  {
+    "id": "NET-023-final-mypy",
+    "command": [
+      "uv",
+      "run",
+      "mypy",
+      "backend",
+      "scripts",
+      "infrastructure",
+      "--no-incremental"
+    ],
+    "status": "PASS",
+    "seconds": 18.02,
+    "evidence": "reports\\F3.1\\runs\\20261210T054934Z-343cf5c9\\NET-023-final-mypy.log"
+  },
+  {
+    "id": "NET-024-final-ruff",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "check",
+      "."
+    ],
+    "status": "PASS",
+    "seconds": 0.26,
+    "evidence": "reports\\F3.1\\runs\\20261210T054934Z-343cf5c9\\NET-024-final-ruff.log"
+  },
+  {
+    "id": "NET-025-final-format",
+    "command": [
+      "uv",
+      "run",
+      "ruff",
+      "format",
+      "--check",
+      "."
+    ],
+    "status": "PASS",
+    "seconds": 0.28,
+    "evidence": "reports\\F3.1\\runs\\20261210T054934Z-343cf5c9\\NET-025-final-format.log"
+  }
+]

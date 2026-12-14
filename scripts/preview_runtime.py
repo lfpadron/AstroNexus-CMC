@@ -16,6 +16,7 @@ from urllib.parse import urlsplit
 
 from dotenv import dotenv_values
 
+from scripts import preview_lan
 from scripts.preview_state import (
     PRIVATE,
     ROOT,
@@ -177,13 +178,19 @@ def configure(value: dict[str, Any]) -> None:
     fixture = json.loads((directory / "browser-document-fixture.json").read_text(encoding="utf-8"))
     env = environment()
     port = urlsplit(value["origin"]).port
+    lan = preview_lan.settings(PRIVATE)
+    hosts = ["127.0.0.1"] + ([lan["address"]] if lan else [])
     for source, target in (
         ("nginx.conf.template", "nginx.conf"),
         ("proxy.conf.template", "proxy.conf"),
     ):
         text = (ROOT / "infrastructure/preview" / source).read_text(encoding="utf-8")
         (PRIVATE / target).write_text(
-            text.replace("__PORT__", str(port)), encoding="utf-8", newline="\n"
+            text.replace("__PORT__", str(port))
+            .replace("__HOSTS__", " ".join(hosts))
+            .replace("__HOST_MAP__", "\n".join(f'        "{host}:{port}" 1;' for host in hosts)),
+            encoding="utf-8",
+            newline="\n",
         )
     backend_environment = {
         "DJANGO_SETTINGS_MODULE": "config.settings.preview",
@@ -198,6 +205,7 @@ def configure(value: dict[str, Any]) -> None:
         "IDENTITY_KEY_FILE": "/run/secrets/identity.key",
         "PORTAL_ORIGIN": value["origin"],
         "PORTAL_PUBLIC_URL": "/",
+        "PREVIEW_LAN_HTTP_ADDRESS": lan.get("address", ""),
         "FILE_SCAN_TRANSPORT": "disabled",
         "DOCUMENTS_SYNTHETIC_FILES": "1",
         "DOCUMENTS_SYNTHETIC_HASHES": ",".join(fixture["documents"]["synthetic_hashes"]),
@@ -389,6 +397,7 @@ def start(value: dict[str, Any], *, open_browser: bool = True) -> dict[str, Any]
         compose(["stop"])
         proxy_state = "exited"
     if proxy_state == "running" and http_status(value["origin"] + "/api/v1/health/ready/") == 200:
+        preview_lan.start(PRIVATE, value["origin"])
         return status(value)
     port = urlsplit(value["origin"]).port
     assert port is not None
@@ -422,6 +431,7 @@ def start(value: dict[str, Any], *, open_browser: bool = True) -> dict[str, Any]
             http_status(value["origin"] + "/") == 200
             and http_status(value["origin"] + "/api/v1/health/ready/") == 200
         ):
+            preview_lan.start(PRIVATE, value["origin"])
             if open_browser:
                 import webbrowser
 
@@ -433,6 +443,7 @@ def start(value: dict[str, Any], *, open_browser: bool = True) -> dict[str, Any]
 
 def stop(value: dict[str, Any]) -> dict[str, Any]:
     verify_ownership(value)
+    preview_lan.stop(PRIVATE)
     if COMPOSE.exists():
         compose(["stop"])
     from scripts.preview_storage import snapshot
@@ -487,7 +498,9 @@ def status(value: dict[str, Any]) -> dict[str, Any]:
         "source_sha256": built.get("source_sha256"),
         "preparation_commit": value["preparation_commit"],
         "origin": value["origin"],
-        "mode": "loopback",
+        "mode": "http-test" if preview_lan.settings(PRIVATE) else "loopback",
+        "network_origin": preview_lan.origin(PRIVATE, value["origin"]),
+        "network_running": preview_lan.owned_process(PRIVATE) is not None,
         "proxy": proxy,
         "public_http": public,
         "backend": backend,
@@ -497,7 +510,7 @@ def status(value: dict[str, Any]) -> dict[str, Any]:
         "antimalware": "SYNTHETIC_ONLY; motor real BLOCKED",
         "reservations": [
             "Archivos reales bloqueados",
-            "LAN segura no habilitada",
+            "HTTP LAN solo para pruebas sintéticas; HTTPS productivo no habilitado",
             "No autorizado para producción",
         ],
         "resources": resources(enforce=False),
